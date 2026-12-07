@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "surveys.json"
 INDEX_PATH = ROOT / "index.html"
-SITE_URL = "https://minmax10.github.io/survey-hub/"
+SITE_URL = "https://minmax10.com/"
 START = "<!-- build:itemlist:start -->"
 END = "<!-- build:itemlist:end -->"
 

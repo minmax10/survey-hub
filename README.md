@@ -3,7 +3,7 @@
 공공기관·기업이 공개한 **설문조사 · 경품 이벤트 · 유료 리서치**를 모아 마감 임박 순으로 보여 주는 정적 웹사이트입니다.
 GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애드센스 광고 슬롯이 준비되어 있습니다.
 
-- 라이브: <https://minmax10.github.io/survey-hub/>
+- 라이브: <https://minmax10.com/>
 - 구성: HTML 1장 + CSS 2장 + JS 2장 + JSON 데이터 1장 (프레임워크·빌드 도구 없음)
 
 ---
@@ -109,7 +109,7 @@ google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
 
 ## 5. GitHub Pages 배포 (현재 배포됨)
 
-- 라이브: <https://minmax10.github.io/survey-hub/>
+- 라이브: <https://minmax10.com/>
 - 저장소: `minmax10/survey-hub` (public)
 - Pages 설정: **Source = `gh-pages` 브랜치 / (root)**
 
@@ -139,11 +139,11 @@ git push origin main:gh-pages      # gh-pages 브랜치가 생기면 Pages가 �
 
 `.nojekyll` 이 포함되어 있어 Jekyll 처리는 생략됩니다.
 
-도메인을 바꾸면 아래 파일의 `https://minmax10.github.io/survey-hub/` 를 함께 바꿔 주세요.
+도메인을 바꾸면 아래 파일의 `https://minmax10.com/` 를 함께 바꿔 주세요.
 `index.html`(canonical·og:url·JSON-LD), `privacy.html`, `about.html`, `robots.txt`, `sitemap.xml`, `scripts/build_jsonld.py`.
 
 ```bash
-grep -rl "minmax10.github.io/survey-hub" . --exclude-dir=.git | xargs sed -i 's|https://minmax10.github.io/survey-hub|https://내도메인|g'
+grep -rl "minmax10.github.io/survey-hub" . --exclude-dir=.git | xargs sed -i 's|https://minmax10.com|https://내도메인|g'
 python3 scripts/build_jsonld.py
 ```
 

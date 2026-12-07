@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://minmax10.github.io/survey-hub/sitemap.xml
+Sitemap: https://minmax10.com/sitemap.xml
