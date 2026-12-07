@@ -89,3 +89,225 @@
 }
 .doc .back a { color: var(--ink-2); text-decoration: none; }
 .doc .back a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 1.4px; }
+
+/* =============================================================
+   참여 꿀팁(guides/) — 읽는 글 전용 레이아웃
+   style.css 의 토큰만 사용합니다.
+   ============================================================= */
+.guide {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 44px 0 56px;
+}
+.guide .crumb,
+.guide-index .crumb {
+  margin: 0 0 18px;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+.crumb a { color: var(--ink-2); text-decoration: none; text-underline-offset: 3px; }
+.crumb a:hover { color: var(--ink); text-decoration: underline; }
+.crumb span { margin: 0 7px; color: var(--line-strong); }
+
+.guide h1,
+.guide-index h1 {
+  margin: 0 0 12px;
+  font-size: clamp(23px, 3.2vw, 29px);
+  font-weight: 700;
+  line-height: 1.42;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+}
+.guide-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 0;
+  margin: 0 0 24px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-3);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.guide-meta span + span::before {
+  content: '·';
+  margin: 0 10px;
+  color: var(--line-strong);
+}
+
+.guide-lede {
+  margin: 0 0 26px;
+  color: var(--ink-2);
+  font-size: 15.5px;
+  line-height: 1.85;
+  font-weight: 400;
+  text-wrap: pretty;
+}
+
+.prose p {
+  margin: 0 0 18px;
+  color: var(--ink-2);
+  font-size: 15px;
+  line-height: 1.92;
+  text-wrap: pretty;
+}
+.prose p strong { color: var(--ink); font-weight: 600; }
+.prose h2 {
+  margin: 40px 0 14px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 18.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+}
+.prose h3 {
+  margin: 26px 0 8px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+.prose ul,
+.prose ol {
+  margin: 0 0 18px;
+  padding-left: 18px;
+  color: var(--ink-2);
+  font-size: 15px;
+  line-height: 1.85;
+}
+.prose li { margin-bottom: 7px; }
+.prose li strong { color: var(--ink); font-weight: 600; }
+.prose a { color: var(--ink); text-underline-offset: 3px; }
+.prose table {
+  width: 100%;
+  margin: 8px 0 22px;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.prose th,
+.prose td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.prose th {
+  border-bottom-color: var(--line-strong);
+  color: var(--ink);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.prose td { color: var(--ink-2); }
+
+.callout {
+  margin: 26px 0;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+}
+.callout p {
+  margin: 0 0 8px;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.8;
+}
+.callout p:last-child { margin-bottom: 0; }
+.callout .callout-title {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.guide-foot {
+  margin-top: 40px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+.guide-foot p {
+  margin: 0 0 14px;
+  color: var(--ink-3);
+  font-size: 12.5px;
+  line-height: 1.75;
+}
+.related {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.related li { border-bottom: 1px solid var(--line); }
+.related a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 0;
+  color: var(--ink);
+  font-size: 13.5px;
+  text-decoration: none;
+}
+.related a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.related .kicker {
+  flex: none;
+  color: var(--ink-3);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 가이드 허브 */
+.guide-index { max-width: 760px; margin: 0 auto; padding: 44px 0 56px; }
+.guide-index h1 { font-size: clamp(24px, 3.4vw, 32px); line-height: 1.35; letter-spacing: -0.03em; }
+.guide-index .lede {
+  margin: 0 0 30px;
+  color: var(--ink-2);
+  font-size: 15px;
+  line-height: 1.85;
+}
+.guide-cards {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.guide-cards li { border-bottom: 1px solid var(--line); }
+.guide-cards a {
+  display: block;
+  padding: 22px 0 24px;
+  color: inherit;
+  text-decoration: none;
+}
+.guide-cards a:hover h2 { text-decoration: underline; text-underline-offset: 4px; }
+.guide-cards h2 {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+}
+.guide-cards p {
+  margin: 0 0 10px;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.75;
+}
+.guide-cards .tag {
+  display: block;
+  margin: 0 0 8px;
+  color: var(--ink-3);
+  font-size: 11.5px;
+  letter-spacing: 0.02em;
+}
+.guide-cards .kicker {
+  color: var(--ink-3);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
