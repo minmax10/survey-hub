@@ -11,7 +11,8 @@
 
   var SCRIPT_SELECTOR = 'script[src*="adsbygoogle.js"]';
   var CLIENT_PATTERN = /^ca-pub-\d{12,}$/;
-  var SLOT_PATTERN = /^\d{6,}$/;
+  // 슬롯 번호는 0으로 시작하지 않는다. 0000000000 같은 자리표시자는 미설정으로 본다.
+  var SLOT_PATTERN = /^[1-9]\d{5,}$/;
 
   var root = document.documentElement;
   var client = (root.getAttribute('data-ads-client') || '').trim();

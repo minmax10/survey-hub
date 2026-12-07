@@ -207,7 +207,8 @@ img, svg { max-width: 100%; }
 
 /* 4) 페이지 머리 -------------------------------------------------- */
 .page-head {
-  padding: 42px 0 26px;
+  padding-top: 42px;
+  padding-bottom: 26px;
 }
 .stamp {
   display: flex;
@@ -308,9 +309,12 @@ img, svg { max-width: 100%; }
 .ad-zone {
   max-width: var(--read);
   margin: 4px auto 0;
-  padding: 10px 0;
+  padding: 10px 16px;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
+}
+@media (min-width: 761px) {
+  .ad-zone { padding: 10px 0; }
 }
 .ad-label {
   display: block;
@@ -774,7 +778,7 @@ img, svg { max-width: 100%; }
 .link-btn[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
 
 /* 8) 안내·FAQ ---------------------------------------------------- */
-.article { padding: 8px 0 0; }
+.article { padding-top: 8px; }
 .article section {
   max-width: var(--read);
   margin: 0 auto;
