@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python (scripts/)
+__pycache__/
+*.pyc
+.venv/
+
+# 편집기
+.vscode/
+.idea/
