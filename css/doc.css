@@ -1,0 +1,79 @@
+/* =============================================================
+   doc.css — 문서형 페이지(개인정보처리방침·소개·404) 공통 스타일
+   style.css 의 디자인 토큰을 그대로 사용합니다.
+   ============================================================= */
+
+.doc {
+  max-width: var(--read);
+  margin: 0 auto;
+  padding: 32px 0 40px;
+}
+.doc h1 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(26px, 4.6vw, 34px);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.doc .updated {
+  margin: 0 0 26px;
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.doc h2 {
+  margin: 34px 0 10px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.doc h3 {
+  margin: 20px 0 6px;
+  font-size: 15px;
+  font-weight: 800;
+}
+.doc p {
+  margin: 0 0 12px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+.doc ul,
+.doc ol {
+  margin: 0 0 14px;
+  padding-left: 20px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+.doc li { margin-bottom: 6px; }
+.doc table {
+  width: 100%;
+  margin: 8px 0 16px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.doc th,
+.doc td {
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.doc th {
+  background: var(--paper-2);
+  font-weight: 800;
+  white-space: nowrap;
+}
+.doc .box {
+  margin: 18px 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--paper-2);
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.75;
+}
+.doc .back {
+  margin-top: 30px;
+  font-size: 14px;
+}
