@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:32:00+09:00",
+  "updated": "2026-12-08T06:20:00+09:00",
   "site": {
     "name": "설문레이더",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,65 @@
     }
   ],
   "items": [
+    {
+      "id": "nps-webzine-ox-quiz-2026",
+      "title": "웹진 〈내 곁에 국민연금〉 2026년 하반기호 OX 퀴즈",
+      "organizer": "국민연금공단",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "편의점 기프티콘",
+      "winners": "15명",
+      "deadline": "2026-12-25T23:30:00+09:00",
+      "deadlineNote": "2026-11-09 ~ 12-25 23:30",
+      "estimatedMinutes": 3,
+      "eligibility": [
+        "누구나 참여(연령·지역 제한 없음)",
+        "네이버폼 응모, 로그인 불필요",
+        "웹진 구독 여부는 선택"
+      ],
+      "summary": "국민연금 웹진 206호를 읽고 O/X 세 문항을 고르는 퀴즈입니다. 생애 첫 연금보험료 지원, 군복무 크레딧 확대, 치매안심 재산관리서비스가 문제로 나옵니다.",
+      "tip": "정답은 모두 206호 기사 본문에 있습니다. 문항 선택 후 이름·연락처·이메일만 입력하면 끝나고, 3분이면 마칩니다.",
+      "url": "https://form.naver.com/response/GPydxAZDVPH"
+    },
+    {
+      "id": "nps-webzine-chosung-quiz-2026",
+      "title": "웹진 〈내 곁에 국민연금〉 2026년 하반기호 초성 퀴즈",
+      "organizer": "국민연금공단",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "커피 기프티콘",
+      "winners": "15명",
+      "deadline": "2026-12-25T23:30:00+09:00",
+      "deadlineNote": "2026-11-09 ~ 12-25 23:30",
+      "estimatedMinutes": 4,
+      "eligibility": [
+        "누구나 참여(연령·지역 제한 없음)",
+        "네이버폼 응모, 로그인 불필요",
+        "웹진 구독 여부는 선택"
+      ],
+      "summary": "초성 힌트를 보고 서비스 이름 한 가지를 적는 퀴즈입니다. 2026년 시범사업으로 시작한 노후 재산관리 지원 서비스를 묻습니다.",
+      "tip": "힌트 문장이 서비스 설명을 그대로 담고 있어 웹진을 읽지 않아도 답을 찾을 수 있습니다. 정답 입력 후 연락처 단계에서 끝납니다.",
+      "url": "https://form.naver.com/response/85CTF0wqK8r"
+    },
+    {
+      "id": "gwangsan-musicon-survey-2026",
+      "title": "제4회 광산뮤직ON페스티벌 시민의견 수렴",
+      "organizer": "광주광역시 광산구",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "커피 기프티콘 1만원",
+      "winners": "150명",
+      "deadline": "2026-12-17T00:00:00+09:00",
+      "deadlineNote": "2026-12-02 ~ 12-17 00:00",
+      "estimatedMinutes": 5,
+      "eligibility": [
+        "전국 누구나(거주지 '기타' 선택 가능)",
+        "네이버폼 응모, 로그인 불필요"
+      ],
+      "summary": "광산구가 여는 음악축제의 운영 방식, 선호 장르, 관람 형태를 묻는 26문항 설문입니다. 축제를 실제로 관람한 사람을 전제로 한 문항이 섞여 있습니다.",
+      "tip": "관람 경험이 없으면 15번 이후 문항이 답하기 어렵습니다. 참여 전에 문항 구성을 먼저 확인하세요.",
+      "url": "https://form.naver.com/response/EP3khT2pyL2"
+    },
     {
       "id": "asan-facility-quiz-2026",
       "title": "세계 반부패의 날·세계 인권의 날 기념 퀴즈 이벤트",
