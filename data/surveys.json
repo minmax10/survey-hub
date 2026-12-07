@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:44:09+09:00",
+  "updated": "2026-12-08T02:21:02+09:00",
   "site": {
     "name": "설문레이더",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,81 @@
     }
   ],
   "items": [
+    {
+      "id": "kbedu-juvenile-ox",
+      "title": "소년보호기관 응원 OX퀴즈 이벤트",
+      "organizer": "교보교육재단",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "모바일 커피 상품권 1만원",
+      "winners": "300명",
+      "deadline": "2026-12-10T23:59:00+09:00",
+      "deadlineNote": "당첨 발표 12/15",
+      "estimatedMinutes": 3,
+      "eligibility": [
+        "누구나 참여(1인 1회)"
+      ],
+      "summary": "소년원·소년보호교육에 관한 OX 퀴즈 7문항을 풀고 교직원에게 응원 메시지를 남기는 이벤트입니다.",
+      "tip": "정답은 퀴즈 화면 안내문에서 확인할 수 있습니다. 마지막 단계에서 100자 이내 응원 메시지와 휴대전화번호를 입력해야 응모로 인정됩니다.",
+      "url": "https://www.kbedu.or.kr/event/2026/juvenile-support/index.html"
+    },
+    {
+      "id": "nifs-survey-2026",
+      "title": "2026년 국립수산과학원 홈페이지 이용자 만족도 설문조사",
+      "organizer": "국립수산과학원",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "모바일 상품권",
+      "winners": "35명",
+      "deadline": "2026-12-11T18:00:00+09:00",
+      "deadlineNote": "",
+      "estimatedMinutes": 5,
+      "eligibility": [
+        "홈페이지 이용자",
+        "연령·지역 제한 없음"
+      ],
+      "summary": "서비스 품질·정보 품질·사용 편의·종합 만족을 5점 척도로 묻는 14문항 설문입니다.",
+      "tip": "누리집 팝업의 만족도 조사 배너로 들어가면 개인정보 동의 후 바로 응답할 수 있습니다. 응답 인원이 적어 상대적으로 확률이 높습니다.",
+      "url": "https://www.nifs.go.kr/qestnar/actionQestnarAgree.do?QUSTNR_ID=00007"
+    },
+    {
+      "id": "lh-ux-2026",
+      "title": "2026년 LH홈페이지 사용편의성 만족도 조사",
+      "organizer": "한국토지주택공사(LH)",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "디지털 온누리상품권 1만원",
+      "winners": "100명",
+      "deadline": "2026-12-16T23:30:00+09:00",
+      "deadlineNote": "당첨 발표 12/23",
+      "estimatedMinutes": 3,
+      "eligibility": [
+        "LH 홈페이지 이용자",
+        "연령·지역 제한 없음"
+      ],
+      "summary": "메뉴 구성, 디자인, 응답 속도, 모바일 이용 편의 등 9개 항목을 5점 척도로 묻습니다.",
+      "tip": "네이버폼이라 로그인 없이 3분이면 끝납니다. 성함과 휴대전화번호만 남기면 응모가 완료됩니다.",
+      "url": "https://form.naver.com/response/GSAUVEvsrTy"
+    },
+    {
+      "id": "tour-know-2026",
+      "title": "2026년 관광지식정보시스템 만족체감도 조사",
+      "organizer": "한국문화관광연구원",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "올리브영 모바일상품권",
+      "winners": "100명",
+      "deadline": "2026-12-13T23:59:00+09:00",
+      "deadlineNote": "",
+      "estimatedMinutes": 5,
+      "eligibility": [
+        "관광지식정보시스템·SNS 이용자",
+        "연령·지역 제한 없음"
+      ],
+      "summary": "홈페이지 이용 경로·빈도와 정보 품질, 메뉴 편의성, 전반 만족도를 묻는 설문입니다.",
+      "tip": "회원가입 없이 응답할 수 있고, 경품 발송용 이메일 주소만 입력합니다. 두 번째 장부터 척도 문항이 이어집니다.",
+      "url": "https://forms.gle/ERBUH37ThyA2m7hAA"
+    },
     {
       "id": "suwon-art-museum-2026h2",
       "title": "2026년 하반기 수원시립미술관 홈페이지 만족도 설문조사",
