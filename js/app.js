@@ -91,7 +91,7 @@
   function ddayLabel(days) {
     if (days === null) return '상시';
     if (days < 0) return '마감';
-    if (days === 0) return '오늘';
+    if (days === 0) return 'D-0';
     return 'D-' + days;
   }
 
@@ -159,6 +159,25 @@
 
   function compareByTitle(a, b) {
     return String(a.title).localeCompare(String(b.title), 'ko');
+  }
+
+  /** 금액 표기(예: '1만5천원', '5,000원')를 찾는 패턴. */
+  var MONEY_RE = /(\d[\d,]*\s*(?:만\s*(?:\d+\s*천)?|천)?\s*원)/;
+
+  function formatWon(value) {
+    return String(value).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '원';
+  }
+
+  /** 경품 문구에서 금액만 짧게 뽑는다. 없으면 빈 문자열. */
+  function priceToken(text) {
+    var match = MONEY_RE.exec(String(text == null ? '' : text));
+    return match ? match[1].replace(/\s+/g, '') : '';
+  }
+
+  function shortTitle(text, limit) {
+    var value = String(text == null ? '' : text).trim();
+    if (value.length <= limit) return value;
+    return value.slice(0, limit - 1).trim() + '…';
   }
 
   /**
@@ -340,12 +359,36 @@
       parts.push(
         el('span', {}, [
           el('span', { className: 'k', text: '경품' }),
-          el('span', { className: 'amount', text: item.reward })
+          el('span', { className: 'amount' }, moneyNodes(item.reward))
         ])
       );
     }
-    if (item.winners) parts.push(el('span', { className: 'winners', text: item.winners }));
+    if (item.winners) {
+      parts.push(
+        el('span', { className: 'winners' }, [
+          el('span', { className: 'k', text: '당첨' }),
+          el('b', { text: item.winners })
+        ])
+      );
+    }
     return parts.length ? el('p', { className: 'item-reward' }, parts) : null;
+  }
+
+  /** 금액 표기만 고정폭 숫자 배지처럼 강조한다. */
+  function moneyNodes(text) {
+    var source = String(text == null ? '' : text);
+    var nodes = [];
+    var index = 0;
+    var pattern = new RegExp(MONEY_RE.source, 'g');
+    var match = pattern.exec(source);
+    while (match) {
+      if (match.index > index) nodes.push(document.createTextNode(source.slice(index, match.index)));
+      nodes.push(el('b', { className: 'px', text: match[1] }));
+      index = match.index + match[1].length;
+      match = pattern.exec(source);
+    }
+    if (index < source.length) nodes.push(document.createTextNode(source.slice(index)));
+    return nodes;
   }
 
   function renderEligibility(item) {
@@ -487,20 +530,27 @@
   function renderStats(openItems, now) {
     var todayCount = 0;
     var weekCount = 0;
+    var topReward = 0;
     openItems.forEach(function (item) {
       var days = daysLeft(item.deadline, now);
-      if (days === null) return;
-      if (days <= 0) todayCount += 1;
-      if (days <= WEEK_DAYS) weekCount += 1;
+      if (days !== null) {
+        if (days <= 0) todayCount += 1;
+        if (days <= WEEK_DAYS) weekCount += 1;
+      }
+      var value = parseRewardValue(item.reward);
+      if (value !== null && value > topReward) topReward = value;
     });
     setStat('open', openItems.length);
-    setStat('today', todayCount);
+    setStat('today', todayCount, true);
     setStat('week', weekCount);
+    setStat('top', topReward ? formatWon(topReward) : '—');
   }
 
-  function setStat(key, value) {
+  function setStat(key, value, urgent) {
     var node = document.querySelector('[data-stat="' + key + '"]');
-    if (node) node.textContent = String(value);
+    if (!node) return;
+    node.textContent = String(value);
+    if (urgent) node.classList.toggle('is-urgent', Number(value) > 0);
   }
 
   function renderExpiredToggle(hiddenCount) {
@@ -534,6 +584,93 @@
     renderCounts(countByCategory(searched), visible.length);
     renderStats(openItems, state.now);
     renderExpiredToggle(hiddenExpired);
+  }
+
+  /* 4a) 마감 시세 티커 ------------------------------------------- */
+
+  /** 티커에 올릴 종목: 고단가 TOP 3 + 마감 임박(7일 내) 최대 9건. */
+  function tickerQuotes(openItems, now) {
+    var quotes = [];
+    var used = {};
+    var top = sortItems(
+      openItems.filter(function (item) {
+        return parseRewardValue(item.reward) !== null;
+      }),
+      'reward-desc'
+    ).slice(0, 3);
+    top.forEach(function (item) {
+      used[item.id] = true;
+      quotes.push({ item: item, kind: 'top' });
+    });
+    sortItems(openItems, 'deadline').some(function (item) {
+      if (quotes.length >= 12) return true;
+      if (used[item.id]) return false;
+      var days = daysLeft(item.deadline, now);
+      if (days === null || days < 0 || days > WEEK_DAYS) return false;
+      used[item.id] = true;
+      quotes.push({ item: item, kind: days === 0 ? 'today' : 'soon' });
+      return false;
+    });
+    return quotes;
+  }
+
+  function tickerEntry(quote, interactive) {
+    var item = quote.item;
+    var days = daysLeft(item.deadline, state.now);
+    var kickerText = quote.kind === 'top' ? '고단가' : quote.kind === 'today' ? '오늘 마감' : '마감 임박';
+    var kickerClass = 'tick-kicker' + (quote.kind === 'top' ? ' is-top' : quote.kind === 'today' ? ' is-today' : '');
+    var amount = priceToken(item.reward) || shortTitle(item.reward || '경품 공고', 10);
+
+    var link = el(
+      'a',
+      {
+        className: 'tick',
+        attrs: {
+          href: detailHref(item.id),
+          title: item.title + ' · ' + item.organizer,
+          tabindex: interactive ? null : '-1'
+        }
+      },
+      [
+        el('span', { className: kickerClass, text: kickerText }),
+        el('span', { className: 'tick-org', text: item.organizer }),
+        el('span', { className: 'tick-title', text: shortTitle(item.title, 28) }),
+        el('span', { className: 'tick-amt', text: amount }),
+        el('span', {
+          className: 'tick-dday',
+          text: ddayLabel(days),
+          attrs: { 'data-urgency': urgencyOf(days) }
+        })
+      ]
+    );
+    if (interactive) bindDetailLink(link, item.id);
+    return link;
+  }
+
+  /** 티커는 데이터를 받은 뒤 한 번만 그린다(필터와 무관한 전체 시세). */
+  function buildTicker(openItems) {
+    var group = dom.tickerGroup;
+    var clone = dom.tickerClone;
+    var track = dom.tickerTrack;
+    if (!group || !clone || !track) return;
+
+    clear(group);
+    clear(clone);
+    var quotes = tickerQuotes(openItems, state.now);
+
+    if (!quotes.length) {
+      group.append(el('span', { className: 'tick-empty', text: '지금 응모 가능한 공고가 없습니다. 새 공고가 올라오면 여기에 표시됩니다.' }));
+      track.style.animation = 'none';
+      return;
+    }
+
+    quotes.forEach(function (quote) {
+      group.append(tickerEntry(quote, true));
+      clone.append(tickerEntry(quote, false));
+    });
+
+    // 종목 수에 맞춰 흐르는 속도를 정한다(한 종목당 꼬박 6초).
+    track.style.animationDuration = Math.max(48, quotes.length * 6) + 's';
   }
 
   /* 4b) 상세 뷰 -------------------------------------------------- */
@@ -1246,6 +1383,9 @@
     dom.updatedStamp = document.getElementById('updatedStamp');
     dom.listView = document.getElementById('listView');
     dom.detailView = document.getElementById('detailView');
+    dom.tickerTrack = document.getElementById('tickerTrack');
+    dom.tickerGroup = document.getElementById('tickerGroup');
+    dom.tickerClone = document.getElementById('tickerClone');
   }
 
   function renderLoadError() {
@@ -1283,6 +1423,11 @@
 
         bindEvents();
         render();
+        buildTicker(
+          state.items.filter(function (item) {
+            return !isExpired(item.deadline, state.now);
+          })
+        );
 
         // 주소에 ?survey=<id> 가 있거나, 다른 경로로 들어온 상세 요청이면 바로 상세를 연다.
         var initialSurvey = readSurveyIdFromUrl();

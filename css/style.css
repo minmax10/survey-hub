@@ -208,10 +208,193 @@ img, svg { max-width: 100%; }
   .share-btn svg { width: 15px; height: 15px; }
 }
 
+/* 3b) 마감 시세 티커 ---------------------------------------------- */
+.ticker {
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+}
+.ticker-inner {
+  display: flex;
+  align-items: stretch;
+  height: 42px;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+@media (max-width: 600px) {
+  .ticker-inner { height: 38px; padding: 0 16px; }
+}
+
+.ticker-indices {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 14px;
+  margin-right: 14px;
+  padding-right: 14px;
+  border-right: 1px solid var(--line);
+}
+.ticker-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ink);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+.ticker-live .pulse {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--urgent);
+  animation: ticker-pulse 2.6s ease-in-out infinite;
+}
+@keyframes ticker-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.8); }
+}
+.tick-stat {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+.tick-stat b {
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+.tick-stat b.is-urgent { color: var(--urgent); }
+
+.ticker-rail {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  min-width: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 20px, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 20px, #000 calc(100% - 28px), transparent 100%);
+}
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 80s linear infinite;
+}
+.ticker:hover .ticker-track,
+.ticker:focus-within .ticker-track { animation-play-state: paused; }
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker-group {
+  display: flex;
+  align-items: center;
+}
+
+.tick {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 42px;
+  padding: 0 13px;
+  border-left: 1px solid var(--line);
+  color: var(--ink-2);
+  font-size: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.12s ease;
+}
+.tick:first-child { border-left: 0; }
+.tick:hover,
+.tick:focus-visible { background: var(--bg-soft); }
+.tick-kicker {
+  flex: none;
+  padding: 1px 4px;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  color: var(--ink-3);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+.tick-kicker.is-top { border-color: var(--ink-3); color: var(--ink); }
+.tick-kicker.is-today { border-color: color-mix(in srgb, var(--urgent) 50%, transparent); color: var(--urgent); }
+.tick-org { color: var(--ink-3); font-size: 11px; }
+.tick-title {
+  max-width: 24ch;
+  overflow: hidden;
+  color: var(--ink);
+  font-weight: 500;
+  text-overflow: ellipsis;
+}
+.tick-amt {
+  color: var(--ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+.tick-dday {
+  color: var(--ink-2);
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.tick-dday[data-urgency="today"],
+.tick-dday[data-urgency="soon"] { color: var(--urgent); }
+.tick-dday[data-urgency="none"],
+.tick-dday[data-urgency="past"] { color: var(--ink-3); font-weight: 500; }
+.tick-empty {
+  padding: 0 4px;
+  color: var(--ink-3);
+  font-size: 11.5px;
+}
+
+@media (max-width: 760px) {
+  .tick-stat.is-wide { display: none; }
+  .ticker-indices { gap: 10px; margin-right: 10px; padding-right: 10px; }
+  .ticker-track { animation: none; }
+  .ticker-group.is-clone { display: none; }
+  .ticker-rail {
+    overflow-x: auto;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 16px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 16px), transparent 100%);
+  }
+  .ticker-rail::-webkit-scrollbar { display: none; }
+  .tick { height: 38px; padding: 0 11px; scroll-snap-align: start; }
+  .tick-title { max-width: 15ch; font-size: 11.5px; }
+  .tick-amt { font-size: 11.5px; }
+}
+@media (max-width: 420px) {
+  .tick-stat .opt { display: none; }
+  .ticker-indices { gap: 9px; margin-right: 9px; padding-right: 9px; }
+  .ticker-live { font-size: 9px; }
+  .tick-stat { font-size: 10px; gap: 3px; }
+  .tick-stat b { font-size: 11.5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticker-rail { overflow-x: auto; scrollbar-width: none; }
+  .ticker-group.is-clone { display: none; }
+}
+
 /* 4) 페이지 머리 -------------------------------------------------- */
 .page-head {
-  padding-top: 42px;
+  padding-top: 36px;
   padding-bottom: 26px;
+}
+@media (max-width: 600px) {
+  .page-head { padding-top: 28px; }
 }
 .stamp {
   display: flex;
@@ -259,33 +442,12 @@ img, svg { max-width: 100%; }
   gap: 12px 20px;
   margin-top: 24px;
 }
-.stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 10px;
+.head-note {
   margin: 0;
-  padding: 0;
-  list-style: none;
   color: var(--ink-3);
   font-size: 12.5px;
+  line-height: 1.5;
 }
-.stats li { display: flex; align-items: baseline; gap: 5px; }
-.stats li + li::before {
-  content: '';
-  display: inline-block;
-  width: 1px;
-  height: 10px;
-  margin-right: 4px;
-  background: var(--line-strong);
-  align-self: center;
-}
-.stats b {
-  color: var(--ink);
-  font-size: 14.5px;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-}
-.stats li.is-urgent b { color: var(--urgent); }
 
 .quiet-btn {
   display: inline-flex;
@@ -612,9 +774,20 @@ img, svg { max-width: 100%; }
   margin-right: 2px;
 }
 .item-reward .amount { color: var(--ink); font-weight: 500; }
+.item-reward .px {
+  color: var(--ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
 .item-reward .winners {
   color: var(--ink-3);
   font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.item-reward .winners b {
+  color: var(--ink-2);
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -659,19 +832,25 @@ img, svg { max-width: 100%; }
   border-top: 1px solid var(--line);
 }
 
-/* 마감 표기 */
+/* 마감 표기 - D-0 같은 시세 배지 */
 .dday {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 7px;
   min-width: 0;
   font-variant-numeric: tabular-nums;
 }
 .dday .num {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 6px;
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
   color: var(--ink);
-  font-size: 12.5px;
+  font-size: 11.5px;
   font-weight: 600;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.005em;
   white-space: nowrap;
 }
 .dday .date {
@@ -681,8 +860,17 @@ img, svg { max-width: 100%; }
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.dday[data-urgency="today"] .num,
-.dday[data-urgency="soon"] .num { color: var(--urgent); }
+.dday[data-urgency="today"] .num {
+  border-color: var(--urgent);
+  background: var(--urgent);
+  color: var(--bg);
+  font-weight: 700;
+}
+.dday[data-urgency="soon"] .num {
+  border-color: color-mix(in srgb, var(--urgent) 55%, transparent);
+  background: color-mix(in srgb, var(--urgent) 7%, transparent);
+  color: var(--urgent);
+}
 .dday[data-urgency="past"] .num { color: var(--ink-3); font-weight: 500; }
 .dday[data-urgency="none"] .num { color: var(--ink-2); font-weight: 500; }
 
