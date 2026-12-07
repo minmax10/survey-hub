@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:21:02+09:00",
+  "updated": "2026-12-08T03:14:32+09:00",
   "site": {
     "name": "설문레이더",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,25 @@
     }
   ],
   "items": [
+    {
+      "id": "kgonggam-satisfaction-2026",
+      "title": "2026 K-공감 누리집 만족도 조사",
+      "organizer": "문화체육관광부",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "배달의민족 3만원·커피·상품권",
+      "winners": "180명",
+      "deadline": "2026-12-10T23:59:00+09:00",
+      "deadlineNote": "당첨 발표 12/16",
+      "estimatedMinutes": 5,
+      "eligibility": [
+        "누구나 참여(연령·지역 제한 없음)",
+        "K-공감 누리집 이용자"
+      ],
+      "summary": "정책주간지 K-공감 누리집의 콘텐츠·디자인·이용 편의를 4단계에 걸쳐 묻는 만족도 조사입니다. 응답자 중 170명에게 1만원 상당, 10명에게 배달의민족 3만원권을 줍니다.",
+      "tip": "K-공감 홈페이지(gonggam.korea.kr)에 뜨는 '2026 K-공감 이벤트(만족도조사)' 팝업 배너로 들어가면 바로 응모 폼이 열립니다. 로그인 없이 응답할 수 있고, 마지막 단계의 자유의견은 선택 사항입니다.",
+      "url": "https://form.naver.com/response/JHhdZ41OxC8"
+    },
     {
       "id": "kbedu-juvenile-ox",
       "title": "소년보호기관 응원 OX퀴즈 이벤트",
