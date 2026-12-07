@@ -135,11 +135,11 @@
   color: var(--line-strong);
 }
 
-.guide-lede {
-  margin: 0 0 26px;
+.prose .guide-lede {
+  margin: 0 0 27px;
   color: var(--ink-2);
-  font-size: 15.5px;
-  line-height: 1.85;
+  font-size: 16px;
+  line-height: 1.88;
   font-weight: 400;
   text-wrap: pretty;
 }
