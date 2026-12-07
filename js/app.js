@@ -29,7 +29,28 @@
     query: '',
     sort: 'deadline',
     includeExpired: false,
-    now: new Date()
+    now: new Date(),
+    detailId: null,
+    lastOpenedId: null,
+    listScrollY: 0
+  };
+
+  var DEFAULT_TITLE = document.title;
+
+  /* 카테고리별로 함께 읽으면 좋은 꿀팁 글 */
+  var GUIDE_LINKS = {
+    vote: [
+      { href: 'guides/public-survey-odds.html', kicker: '1편 · 경쟁률', title: '공공기관 설문 이벤트, 왜 생각보다 잘 될까?' },
+      { href: 'guides/privacy-line.html', kicker: '2편 · 개인정보', title: '개인정보 지키면서 경품 챙기는 현실적인 선' }
+    ],
+    gift: [
+      { href: 'guides/privacy-line.html', kicker: '2편 · 개인정보', title: '개인정보 지키면서 경품 챙기는 현실적인 선' },
+      { href: 'guides/public-survey-odds.html', kicker: '1편 · 경쟁률', title: '공공기관 설문 이벤트, 왜 생각보다 잘 될까?' }
+    ],
+    research: [
+      { href: 'guides/focus-group-screening.html', kicker: '3편 · 좌담회', title: '비대면 좌담회, 스크리닝에서 안 떨어지는 법' },
+      { href: 'guides/privacy-line.html', kicker: '2편 · 개인정보', title: '개인정보 지키면서 경품 챙기는 현실적인 선' }
+    ]
   };
 
   var dom = {};
@@ -266,6 +287,24 @@
     while (node.firstChild) node.removeChild(node.firstChild);
   }
 
+  function isPlainClick(event) {
+    return (
+      event.button === 0 &&
+      !event.metaKey &&
+      !event.ctrlKey &&
+      !event.shiftKey &&
+      !event.altKey
+    );
+  }
+
+  function hostOf(url) {
+    try {
+      return new URL(url).hostname.replace(/^www\./, '');
+    } catch (error) {
+      return '';
+    }
+  }
+
   /* 4) 렌더러 ---------------------------------------------------- */
 
   function renderDeadline(item, now) {
@@ -306,11 +345,17 @@
     var minutes = item.estimatedMinutes
       ? el('span', { className: 'minutes', text: '약 ' + item.estimatedMinutes + '분' })
       : null;
+    var more = el('a', {
+      className: 'item-more',
+      text: '자세히 보기',
+      attrs: { href: detailHref(item.id), tabindex: '-1', 'aria-hidden': 'true' }
+    });
+    bindDetailLink(more, item.id);
     var button = externalLink(item.url, '참여하기', {
       className: 'go-btn',
       'aria-label': item.title + ' 참여 페이지 새 창에서 열기'
     });
-    return el('div', { className: 'item-go' }, [minutes, button]);
+    return el('div', { className: 'item-go' }, [minutes, more, button]);
   }
 
   function renderThumb(item) {
@@ -340,12 +385,16 @@
       el('span', { className: 'org', text: item.organizer })
     ]);
 
+    var titleLink = el('a', {
+      text: item.title,
+      attrs: { href: detailHref(item.id), 'aria-label': item.title + ' 상세 보기' }
+    });
+    bindDetailLink(titleLink, item.id);
+
     var body = el('div', { className: 'item-body' }, [
       renderThumb(item),
       el('div', { className: 'item-content' }, [
-        el('h3', { className: 'item-title' }, [
-          externalLink(item.url, item.title, { 'aria-label': item.title + ' (새 창)' })
-        ]),
+        el('h3', { className: 'item-title' }, [titleLink]),
         renderReward(item),
         item.summary ? el('p', { className: 'item-tip', text: item.summary }) : null,
         renderEligibility(item)
@@ -354,11 +403,21 @@
 
     var foot = el('div', { className: 'item-foot' }, [renderDeadline(item, now), renderAction(item)]);
 
-    return el(
+    var row = el(
       'li',
-      { className: 'item', dataset: { category: item.category, id: item.id } },
+      { className: 'item is-card', dataset: { category: item.category, id: item.id } },
       [head, body, foot]
     );
+
+    // 카드 어디를 눌러도 같은 화면에서 상세로 전환한다(링크·버튼은 기본 동작 유지).
+    row.addEventListener('click', function (event) {
+      if (!event.target.closest || event.target.closest('a, button')) return;
+      if (!isPlainClick(event)) return;
+      state.lastOpenedId = item.id;
+      openDetail(item.id);
+    });
+
+    return row;
   }
 
   function renderList(items) {
@@ -459,6 +518,409 @@
     renderExpiredToggle(hiddenExpired);
   }
 
+  /* 4b) 상세 뷰 -------------------------------------------------- */
+
+  function detailHref(id) {
+    var params = new URLSearchParams(window.location.search);
+    params.set('survey', id);
+    return window.location.pathname + '?' + params.toString();
+  }
+
+  function listHref() {
+    var params = new URLSearchParams(window.location.search);
+    params.delete('survey');
+    var query = params.toString();
+    return window.location.pathname + (query ? '?' + query : '');
+  }
+
+  function readSurveyIdFromUrl() {
+    var params = new URLSearchParams(window.location.search);
+    return params.get('survey') || '';
+  }
+
+  function findItem(id) {
+    for (var i = 0; i < state.items.length; i += 1) {
+      if (state.items[i].id === id) return state.items[i];
+    }
+    return null;
+  }
+
+  function isOpen(item, now) {
+    return !isExpired(item.deadline, now);
+  }
+
+  /** 같은 카테고리의 마감 임박 공고를 먼저, 모자라면 다른 카테고리로 채운다. */
+  function similarItems(item, limit) {
+    var pool = state.items.filter(function (other) {
+      return other.id !== item.id && isOpen(other, state.now);
+    });
+    var same = pool.filter(function (other) {
+      return other.category === item.category;
+    });
+    var rest = pool.filter(function (other) {
+      return other.category !== item.category;
+    });
+    return sortItems(same, 'deadline').concat(sortItems(rest, 'deadline')).slice(0, limit);
+  }
+
+  /** 마감 임박순으로 정렬한 목록에서 바로 앞·뒤 공고. */
+  function neighbours(item) {
+    var pool = state.items.filter(function (other) {
+      return isOpen(other, state.now);
+    });
+    var present = pool.some(function (other) {
+      return other.id === item.id;
+    });
+    if (!present) pool = state.items.slice();
+    var ordered = sortItems(pool, 'deadline');
+    var index = -1;
+    ordered.some(function (other, position) {
+      if (other.id === item.id) {
+        index = position;
+        return true;
+      }
+      return false;
+    });
+    return {
+      prev: index > 0 ? ordered[index - 1] : null,
+      next: index > -1 && index < ordered.length - 1 ? ordered[index + 1] : null
+    };
+  }
+
+  function bindDetailLink(anchor, id) {
+    anchor.addEventListener('click', function (event) {
+      if (!isPlainClick(event)) return;
+      event.preventDefault();
+      state.lastOpenedId = id;
+      openDetail(id);
+    });
+  }
+
+  function detailSection(title, children) {
+    return el('section', { className: 'detail-section' }, [el('h2', { text: title })].concat(children));
+  }
+
+  function backButton() {
+    var button = el('button', { className: 'detail-back', text: '← 공고 목록으로', attrs: { type: 'button' } });
+    button.addEventListener('click', function () {
+      closeDetail();
+    });
+    return button;
+  }
+
+  function factCell(term, value, sub, urgent) {
+    var dd = el('dd', { text: value });
+    if (sub) dd.append(el('span', { className: 'sub' + (urgent ? ' is-urgent' : ''), text: sub }));
+    return el('div', {}, [el('dt', { text: term }), dd]);
+  }
+
+  function detailChecks(item, expired) {
+    var checks = [];
+    if (item.deadline) {
+      checks.push(
+        '마감은 ' + formatDeadline(item.deadline) + '입니다. 마감 직전에는 폼이 느려지거나 닫히는 경우가 있어 미리 응모하는 편이 안전합니다.'
+      );
+    } else {
+      checks.push('마감일이 따로 적히지 않은 상시 모집 공고입니다. 공식 페이지에서 현재 모집 여부를 확인하세요.');
+    }
+    var host = hostOf(item.url);
+    if (host) {
+      checks.push('참여 링크가 여는 주소는 ' + host + '입니다. 주최 기관의 공식 도메인인지 확인하세요.');
+    }
+    checks.push(
+      '이름·휴대전화번호는 당첨 연락에 필요한 정보입니다. 주민등록번호·계좌 비밀번호·신분증 사진을 요구하면 응모하지 마세요.'
+    );
+    if (item.deadlineNote && /발표|당첨/.test(item.deadlineNote)) {
+      checks.push(item.deadlineNote + '. 발표일이 지나도 연락이 없으면 기관 공지를 확인하세요.');
+    } else if (!expired) {
+      checks.push('당첨자는 개별 연락이나 기관 홈페이지 공지로 발표됩니다. 응모 뒤에도 공지를 한 번 확인해 두세요.');
+    }
+    return el(
+      'ol',
+      { className: 'detail-checks' },
+      checks.map(function (text) {
+        return el('li', { text: text });
+      })
+    );
+  }
+
+  function guideSection(item) {
+    var guides = GUIDE_LINKS[item.category] || GUIDE_LINKS.vote;
+    var rows = guides.map(function (guide) {
+      return el('li', {}, [
+        el('a', { attrs: { href: guide.href } }, [
+          el('span', { text: guide.title }),
+          el('span', { className: 'kicker', text: guide.kicker })
+        ])
+      ]);
+    });
+    rows.push(
+      el('li', {}, [
+        el('a', { attrs: { href: 'guides/' } }, [
+          el('span', { text: '설문참여 꿀팁 전체 보기' }),
+          el('span', { className: 'kicker', text: '3편' })
+        ])
+      ])
+    );
+    return el('section', { className: 'detail-guides' }, [
+      el('h2', { text: '함께 읽으면 좋은 글' }),
+      el('ul', { className: 'detail-link-list' }, rows)
+    ]);
+  }
+
+  function similarSection(item) {
+    var list = similarItems(item, 3);
+    if (!list.length) return null;
+    var rows = list.map(function (other) {
+      var days = daysLeft(other.deadline, state.now);
+      var link = el('a', { attrs: { href: detailHref(other.id) } }, [
+        el('span', { text: other.title }),
+        el('span', {
+          className: 'dday-inline',
+          text: ddayLabel(days),
+          attrs: { 'data-urgency': urgencyOf(days) }
+        })
+      ]);
+      bindDetailLink(link, other.id);
+      return el('li', {}, [link]);
+    });
+    return el('section', { className: 'detail-more' }, [
+      el('h2', { text: '비슷한 마감 임박 공고' }),
+      el('ul', { className: 'detail-link-list' }, rows)
+    ]);
+  }
+
+  function pagerSection(item) {
+    var near = neighbours(item);
+    var links = [];
+    if (near.prev) {
+      var prevLink = el('a', { attrs: { href: detailHref(near.prev.id) } }, [
+        el('span', { className: 'dir', text: '← 이전 공고' }),
+        el('strong', { text: near.prev.title })
+      ]);
+      bindDetailLink(prevLink, near.prev.id);
+      links.push(prevLink);
+    }
+    if (near.next) {
+      var nextLink = el('a', { attrs: { href: detailHref(near.next.id) } }, [
+        el('span', { className: 'dir', text: '다음 공고 →' }),
+        el('strong', { text: near.next.title })
+      ]);
+      bindDetailLink(nextLink, near.next.id);
+      links.push(nextLink);
+    }
+    var nodes = [];
+    if (links.length) {
+      nodes.push(el('nav', { className: 'detail-pager', attrs: { 'aria-label': '이전·다음 공고' } }, links));
+    }
+    var back = el('a', { text: '공고 목록으로 돌아가기', attrs: { href: listHref() } });
+    back.addEventListener('click', function (event) {
+      if (!isPlainClick(event)) return;
+      event.preventDefault();
+      closeDetail();
+    });
+    nodes.push(el('p', { className: 'detail-backline' }, [back]));
+    return el('div', {}, nodes);
+  }
+
+  function buildDetail(item) {
+    if (!item) {
+      var noticeBack = el('a', { className: 'btn', text: '공고 목록으로 돌아가기', attrs: { href: listHref() } });
+      noticeBack.addEventListener('click', function (event) {
+        if (!isPlainClick(event)) return;
+        event.preventDefault();
+        closeDetail();
+      });
+      return el('div', { className: 'wrap detail-wrap detail-notice' }, [
+        backButton(),
+        el('h1', { text: '공고를 찾을 수 없습니다', attrs: { id: 'detailTitle', tabindex: '-1' } }),
+        el('p', { text: '주소의 공고 번호가 목록에 없습니다. 마감되어 내려갔거나 잘못된 링크일 수 있습니다.' }),
+        noticeBack
+      ]);
+    }
+
+    var days = daysLeft(item.deadline, state.now);
+    var expired = isExpired(item.deadline, state.now);
+    var deadlineValue = item.deadline ? formatDeadline(item.deadline) : '상시';
+    var deadlineSub = [];
+    if (item.deadline) deadlineSub.push(ddayLabel(days));
+    if (item.deadlineNote) deadlineSub.push(item.deadlineNote);
+    var urgent = days !== null && days >= 0 && days <= SOON_DAYS;
+    var host = hostOf(item.url);
+
+    var badges = el('div', { className: 'detail-badges' }, [
+      el('span', { className: 'badge is-cat', text: categoryLabel(item.category) }),
+      host ? el('span', { className: 'badge is-source', text: '출처 · ' + host }) : null,
+      expired ? el('span', { className: 'badge', text: '마감' }) : null
+    ]);
+
+    var title = el('h1', {
+      className: 'detail-title',
+      text: item.title,
+      attrs: { id: 'detailTitle', tabindex: '-1' }
+    });
+
+    var org = el('p', {
+      className: 'detail-org',
+      text: '주최 ' + item.organizer + (item.tag ? ' · ' + item.tag : '')
+    });
+
+    var facts = el('dl', { className: 'detail-facts' }, [
+      factCell('경품', item.reward || '공고 참조'),
+      factCell('당첨 인원', item.winners || '공고 참조'),
+      factCell('마감', deadlineValue, deadlineSub.join(' · '), urgent),
+      factCell('예상 소요', item.estimatedMinutes ? '약 ' + item.estimatedMinutes + '분' : '공고 참조')
+    ]);
+
+    var sections = [];
+
+    sections.push(
+      detailSection('이런 조사입니다', [
+        el('p', {
+          text:
+            item.summary ||
+            item.title + ' 공고입니다. 자세한 내용과 참여 방법은 주최 기관의 공식 페이지에서 확인하세요.'
+        })
+      ])
+    );
+
+    if (item.eligibility && item.eligibility.length) {
+      sections.push(
+        detailSection('참여 조건', [
+          el(
+            'ul',
+            { className: 'detail-list' },
+            item.eligibility.map(function (label) {
+              return el('li', { text: label });
+            })
+          )
+        ])
+      );
+    } else {
+      sections.push(
+        detailSection('참여 조건', [
+          el('p', { text: '공고에 따로 적힌 참여 조건은 없습니다. 공식 페이지에서 대상과 유의 사항을 한 번 더 확인하세요.' })
+        ])
+      );
+    }
+
+    if (item.tip) {
+      sections.push(detailSection('이렇게 참여하면 빠릅니다', [el('p', { text: item.tip })]));
+    }
+
+    sections.push(detailSection('참여 전에 확인할 것', [detailChecks(item, expired)]));
+
+    var cta = el('a', {
+      className: 'detail-cta' + (expired ? ' is-past' : ''),
+      text: expired ? '공식 페이지 열어보기' : '공식 페이지에서 참여하기',
+      attrs: { href: item.url, target: '_blank', rel: 'noopener noreferrer' }
+    });
+
+    var ctaBlock = el('div', { className: 'detail-cta-block' }, [
+      cta,
+      el('p', {
+        className: 'detail-cta-note',
+        text: expired
+          ? '마감 시각이 지난 공고입니다. 주최 기관의 공지로 다시 열렸는지 확인해 보세요.'
+          : '주최 기관의 공식 페이지가 새 창에서 열립니다. 마감·경품 조건은 공지가 우선합니다.'
+      })
+    ]);
+
+    var wrapper = el('div', { className: 'wrap detail-wrap' }, [
+      backButton(),
+      badges,
+      title,
+      org,
+      facts,
+      el('div', {}, sections),
+      ctaBlock,
+      guideSection(item),
+      similarSection(item),
+      pagerSection(item)
+    ]);
+
+    return wrapper;
+  }
+
+  function renderDetail(item) {
+    var view = dom.detailView;
+    clear(view);
+    view.append(buildDetail(item));
+  }
+
+  function focusDetailHeading() {
+    var heading = dom.detailView.querySelector('#detailTitle');
+    if (!heading) return;
+    try {
+      heading.focus({ preventScroll: true });
+    } catch (error) {
+      heading.focus();
+    }
+  }
+
+  function openDetail(id, options) {
+    var opts = options || {};
+    var item = findItem(id);
+    if (state.detailId === null) state.listScrollY = window.scrollY;
+    state.detailId = id;
+    state.lastOpenedId = id;
+
+    renderDetail(item);
+    document.body.classList.add('is-detail');
+    dom.listView.hidden = true;
+    dom.detailView.hidden = false;
+
+    if (opts.push !== false) {
+      var params = new URLSearchParams(window.location.search);
+      params.set('survey', id);
+      window.history.pushState({ survey: id }, '', window.location.pathname + '?' + params.toString());
+    }
+
+    document.title = item ? item.title + ' | 설문레이더' : '공고를 찾을 수 없습니다 | 설문레이더';
+
+    if (opts.restoreScroll !== true) window.scrollTo(0, 0);
+    focusDetailHeading();
+  }
+
+  function closeDetail(options) {
+    var opts = options || {};
+    if (state.detailId === null) return;
+
+    state.detailId = null;
+    document.body.classList.remove('is-detail');
+    dom.detailView.hidden = true;
+    clear(dom.detailView);
+    dom.listView.hidden = false;
+    document.title = DEFAULT_TITLE;
+
+    if (opts.updateUrl !== false) {
+      var params = new URLSearchParams(window.location.search);
+      params.delete('survey');
+      var query = params.toString();
+      window.history.replaceState(null, '', window.location.pathname + (query ? '?' + query : ''));
+    }
+
+    window.scrollTo(0, state.listScrollY || 0);
+
+    var focusId = state.lastOpenedId;
+    if (!focusId || !dom.list) return;
+    var card = null;
+    Array.prototype.some.call(dom.list.children, function (li) {
+      if (li.dataset && li.dataset.id === focusId) {
+        card = li;
+        return true;
+      }
+      return false;
+    });
+    var link = card ? card.querySelector('.item-title a') : null;
+    if (!link) return;
+    try {
+      link.focus({ preventScroll: true });
+    } catch (error) {
+      link.focus();
+    }
+  }
+
   /* 5) 이벤트 ---------------------------------------------------- */
 
   function setCategory(category) {
@@ -548,14 +1010,39 @@
     }
 
     window.addEventListener('popstate', function () {
-      state.category = readCategoryFromUrl();
-      state.query = readQueryFromUrl();
-      if (dom.search) dom.search.value = state.query;
-      dom.chips.forEach(function (chip) {
-        chip.setAttribute('aria-pressed', chip.dataset.cat === state.category ? 'true' : 'false');
-      });
-      render();
+      var surveyId = readSurveyIdFromUrl();
+      if (surveyId) {
+        if (surveyId !== state.detailId) openDetail(surveyId, { push: false });
+        return;
+      }
+      if (state.detailId) closeDetail({ updateUrl: false });
+      syncListFromUrl();
     });
+
+    // 상세를 보는 중에 Esc 를 누르면 목록으로 돌아간다.
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape' || !state.detailId) return;
+      closeDetail();
+    });
+
+    // 상세를 보는 중에 헤더·푸터의 '목록' 링크를 누르면 목록으로 돌아간다.
+    document.addEventListener('click', function (event) {
+      if (!state.detailId || !event.target.closest) return;
+      var link = event.target.closest('a[href="#list"]');
+      if (!link) return;
+      event.preventDefault();
+      closeDetail();
+    });
+  }
+
+  function syncListFromUrl() {
+    state.category = readCategoryFromUrl();
+    state.query = readQueryFromUrl();
+    if (dom.search) dom.search.value = state.query;
+    dom.chips.forEach(function (chip) {
+      chip.setAttribute('aria-pressed', chip.dataset.cat === state.category ? 'true' : 'false');
+    });
+    render();
   }
 
   /* 공유 ---------------------------------------------------------- */
@@ -604,12 +1091,24 @@
   }
 
   function sharePage() {
-    var url = window.location.origin + window.location.pathname;
-    var shareData = {
-      title: '오늘의 설문조사 이벤트 모음 | 설문레이더',
-      text: '마감 임박 순으로 정리한 공공기관 설문·경품 이벤트 목록이에요.',
-      url: url
-    };
+    var url = window.location.href;
+    var item = state.detailId ? findItem(state.detailId) : null;
+    var shareData = item
+      ? {
+          title: item.title + ' | 설문레이더',
+          text:
+            (item.deadline ? formatDeadline(item.deadline) : '상시') +
+            ' 마감 · ' +
+            (item.reward || '경품 공고') +
+            ' — ' +
+            item.organizer,
+          url: url
+        }
+      : {
+          title: '오늘의 설문조사 이벤트 모음 | 설문레이더',
+          text: '마감 임박 순으로 정리한 공공기관 설문·경품 이벤트 목록이에요.',
+          url: url
+        };
 
     if (navigator.share) {
       navigator
@@ -648,6 +1147,8 @@
     dom.sharePage = document.getElementById('sharePage');
     dom.toast = document.getElementById('toast');
     dom.updatedStamp = document.getElementById('updatedStamp');
+    dom.listView = document.getElementById('listView');
+    dom.detailView = document.getElementById('detailView');
   }
 
   function renderLoadError() {
@@ -683,6 +1184,10 @@
 
         bindEvents();
         render();
+
+        // 주소에 ?survey=<id> 가 있거나, 다른 경로로 들어온 상세 요청이면 바로 상세를 연다.
+        var initialSurvey = readSurveyIdFromUrl();
+        if (initialSurvey) openDetail(initialSurvey, { push: false });
       })
       .catch(function (error) {
         console.error('[설문레이더] 데이터 로드 실패:', error);

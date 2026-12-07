@@ -95,9 +95,9 @@
    style.css 의 토큰만 사용합니다.
    ============================================================= */
 .guide {
-  max-width: 700px;
+  max-width: 680px;
   margin: 0 auto;
-  padding: 44px 0 56px;
+  padding: 48px 0 64px;
 }
 .guide .crumb,
 .guide-index .crumb {
@@ -135,32 +135,47 @@
   color: var(--line-strong);
 }
 
+.prose {
+  counter-reset: chapter;
+}
 .prose .guide-lede {
-  margin: 0 0 27px;
+  margin: 0 0 32px;
   color: var(--ink-2);
-  font-size: 16px;
-  line-height: 1.88;
+  font-size: 16.5px;
+  line-height: 1.9;
   font-weight: 400;
   text-wrap: pretty;
 }
 
 .prose p {
-  margin: 0 0 18px;
+  margin: 0 0 19px;
   color: var(--ink-2);
-  font-size: 15px;
-  line-height: 1.92;
+  font-size: 15.5px;
+  line-height: 1.95;
   text-wrap: pretty;
 }
 .prose p strong { color: var(--ink); font-weight: 600; }
 .prose h2 {
-  margin: 40px 0 14px;
-  padding-top: 26px;
+  margin: 52px 0 16px;
+  padding-top: 30px;
   border-top: 1px solid var(--line);
   color: var(--ink);
-  font-size: 18.5px;
+  font-size: 19px;
   font-weight: 600;
   line-height: 1.45;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.022em;
+  counter-increment: chapter;
+  text-wrap: balance;
+}
+.prose h2::before {
+  content: counter(chapter, decimal-leading-zero);
+  display: block;
+  margin-bottom: 9px;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  font-variant-numeric: tabular-nums;
 }
 .prose h3 {
   margin: 26px 0 8px;
@@ -261,7 +276,7 @@
 }
 
 /* 가이드 허브 */
-.guide-index { max-width: 760px; margin: 0 auto; padding: 44px 0 56px; }
+.guide-index { max-width: 680px; margin: 0 auto; padding: 48px 0 64px; }
 .guide-index h1 { font-size: clamp(24px, 3.4vw, 32px); line-height: 1.35; letter-spacing: -0.03em; }
 .guide-index .lede {
   margin: 0 0 30px;
@@ -310,4 +325,157 @@
   color: var(--ink-3);
   font-size: 11.5px;
   font-variant-numeric: tabular-nums;
+}
+
+/* =============================================================
+   매거진(guides/) — 브런치식 읽기 화면
+   ============================================================= */
+
+/* 헤더 워드마크 */
+.mag-mark {
+  margin-left: 9px;
+  padding-left: 9px;
+  border-left: 1px solid var(--line-strong);
+  color: var(--ink-3);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+}
+.mag-header .site-nav a[aria-current="page"] { pointer-events: none; }
+
+/* 읽기 화면 리드 */
+.mag-kicker {
+  margin: 0 0 14px;
+  color: var(--ink-3);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+}
+.mag-kicker a { color: inherit; text-decoration: none; }
+.mag-kicker a:hover { color: var(--ink); }
+
+.guide .crumb,
+.guide-index .crumb { margin-bottom: 22px; }
+
+/* 허브 마스트헤드 */
+.mag-masthead {
+  margin: 0 0 8px;
+  padding: 0 0 30px;
+  border-bottom: 1px solid var(--line);
+}
+.mag-masthead h1 {
+  margin: 0 0 16px;
+  font-size: clamp(26px, 3.8vw, 36px);
+  line-height: 1.32;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+  text-wrap: balance;
+}
+.mag-standfirst {
+  margin: 0 0 20px;
+  color: var(--ink-2);
+  font-size: 15.5px;
+  line-height: 1.88;
+  text-wrap: pretty;
+}
+.mag-issue {
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 허브 글 목록 */
+.mag-cards { border-top: 0; }
+.mag-cards li:last-child { border-bottom: 0; }
+.mag-cards a { padding: 26px 0 28px; }
+.mag-cards .mag-no {
+  display: block;
+  margin: 0 0 11px;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  font-variant-numeric: tabular-nums;
+}
+.mag-cards .tag { margin-bottom: 9px; color: var(--ink-2); font-size: 11.5px; }
+.mag-cards h2 {
+  margin: 0 0 11px;
+  font-size: clamp(18px, 2.5vw, 21px);
+  line-height: 1.46;
+  letter-spacing: -0.025em;
+}
+.mag-cards p { margin: 0 0 13px; font-size: 14px; line-height: 1.8; }
+.mag-cards .kicker { font-size: 11px; letter-spacing: 0.02em; }
+
+/* 글 하단 이전·다음 */
+.guide-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 48px 0 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.guide-pager a {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 18px 0 20px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.guide-pager a + a { padding-left: 20px; border-left: 1px solid var(--line); }
+.guide-pager a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.guide-pager .dir {
+  color: var(--ink-3);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+}
+.guide-pager strong {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+}
+.guide-pager .is-next {
+  grid-column: 2;
+  align-items: flex-end;
+  text-align: right;
+}
+.guide-pager .is-next + a { border-left: 0; }
+
+/* 글 하단 */
+.guide-foot { margin-top: 34px; padding-top: 24px; }
+.guide-foot .guide-source {
+  margin: 0 0 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-3);
+  font-size: 12px;
+  line-height: 1.78;
+}
+.guide-bottom {
+  margin: 22px 0 0;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+.guide-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink-2);
+  font-size: 12.5px;
+  text-decoration: none;
+  transition: color 0.12s ease;
+}
+.guide-bottom a::after { content: '→'; font-size: 12px; }
+.guide-bottom a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 560px) {
+  .mag-mark { letter-spacing: 0.1em; }
+  .guide-pager strong { font-size: 13px; }
+  .guide-pager a + a { padding-left: 14px; }
 }
