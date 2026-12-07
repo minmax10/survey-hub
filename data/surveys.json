@@ -1,16 +1,82 @@
 {
-  "updated": "2026-12-08T01:13:55+09:00",
+  "updated": "2026-12-08T01:44:09+09:00",
   "site": {
     "name": "설문레이더",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
   },
   "categories": [
-    { "id": "all", "label": "전체", "desc": "지금 응모할 수 있는 모든 항목" },
-    { "id": "vote", "label": "설문·투표", "desc": "공공기관·기업의 만족도 조사와 정책 투표, 설문지 응답형" },
-    { "id": "gift", "label": "기프티콘·이벤트", "desc": "퀴즈·SNS 이벤트·체험단처럼 짧게 응모하고 모바일 상품권·쿠폰을 노리는 항목" },
-    { "id": "research", "label": "고단가 리서치", "desc": "좌담회·인터뷰·패널 모집처럼 사례금이 큰 항목" }
+    {
+      "id": "all",
+      "label": "전체",
+      "desc": "지금 응모할 수 있는 모든 항목"
+    },
+    {
+      "id": "vote",
+      "label": "설문·투표",
+      "desc": "공공기관·기업의 만족도 조사와 정책 투표, 설문지 응답형"
+    },
+    {
+      "id": "gift",
+      "label": "기프티콘·이벤트",
+      "desc": "퀴즈·SNS 이벤트·체험단처럼 짧게 응모하고 모바일 상품권·쿠폰을 노리는 항목"
+    },
+    {
+      "id": "research",
+      "label": "고단가 리서치",
+      "desc": "좌담회·인터뷰·패널 모집처럼 사례금이 큰 항목"
+    }
   ],
   "items": [
+    {
+      "id": "suwon-art-museum-2026h2",
+      "title": "2026년 하반기 수원시립미술관 홈페이지 만족도 설문조사",
+      "organizer": "수원시립미술관",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "커피 기프티콘",
+      "winners": "20명",
+      "deadline": "2026-12-12T23:59:00+09:00",
+      "deadlineNote": "당첨 발표 12/18",
+      "estimatedMinutes": 3,
+      "eligibility": [
+        "거주 지역 선택(수원·경기·서울 등, 지역 제한 없음)"
+      ],
+      "summary": "방문 경로와 이용 목적, 콘텐츠·디자인·시스템 만족도를 묻는 14문항 설문입니다.",
+      "tip": "회원가입 없이 누리집 설문 목록에서 바로 응답할 수 있습니다. 경품은 추첨 후 문자로 발송됩니다.",
+      "url": "https://suma.suwon.go.kr/news/survey_list.do"
+    },
+    {
+      "id": "incheon-tour-bca-2026",
+      "title": "인천투어 BEST CONTENT AWARDS 투표",
+      "organizer": "인천광역시·인천관광공사",
+      "category": "vote",
+      "tag": "투표",
+      "reward": "이마트 5천원권",
+      "winners": "50명",
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "deadlineNote": "당첨 발표 12/18",
+      "estimatedMinutes": 2,
+      "eligibility": [],
+      "summary": "올해 인천투어 콘텐츠 6편 중 최고의 콘텐츠를 고르고 참여자 정보를 남기는 투표입니다.",
+      "tip": "콘텐츠를 하나 선택한 뒤 투표하기를 눌러야 넘어갑니다. 이름·연락처·성별·나이를 입력합니다.",
+      "url": "https://itour.incheon.go.kr/tourinfo/evnt/detail.do"
+    },
+    {
+      "id": "mogef-homepage-2026",
+      "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+      "organizer": "성평등가족부",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "커피·제과상품권 1만원",
+      "winners": "300명",
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "deadlineNote": "당첨 발표 12/24",
+      "estimatedMinutes": 3,
+      "eligibility": [],
+      "summary": "누리집 메뉴 구성과 정보 접근성, 개선 의견을 묻는 13문항 안팎의 만족도 조사입니다.",
+      "tip": "로그인 없이 3분이면 끝나고 당첨 인원이 300명으로 큰 편입니다. 마감은 12월 20일 일요일.",
+      "url": "https://forms.gle/qBqAYrDdLrEm7ANK9"
+    },
     {
       "id": "wonju-2026",
       "title": "2026년 원주시 누리집 이용 만족도 설문조사",
@@ -70,7 +136,10 @@
       "deadline": "2026-12-08T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 10,
-      "eligibility": ["유형테스트 결과 캡처 첨부", "구글 로그인 필요"],
+      "eligibility": [
+        "유형테스트 결과 캡처 첨부",
+        "구글 로그인 필요"
+      ],
       "summary": "핵심가치 유형테스트를 마친 뒤 결과 이미지를 폼에 올리는 방식입니다.",
       "tip": "테스트 결과 화면을 캡처해 두고 시작하세요. 파일 업로드 문항이 있어 구글 로그인이 필요합니다.",
       "url": "https://forms.gle/WKFtzATHpHvuHCxq7"
@@ -86,7 +155,9 @@
       "deadline": "2026-12-08T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 3,
-      "eligibility": ["인스타그램 아이디 기재"],
+      "eligibility": [
+        "인스타그램 아이디 기재"
+      ],
       "summary": "선호하는 프로그램과 채널을 고르는 짧은 선호도 조사입니다.",
       "tip": "인스타 아이디를 미리 복사해 두면 입력이 빨라집니다.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScm8BP6SJGcjQQfssKk5HXtAXRJAi0mhrwUQX7Lee2pqBhQhw/viewform",
@@ -119,7 +190,9 @@
       "deadline": "2026-12-09T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 2,
-      "eligibility": ["인스타그램 아이디 기재"],
+      "eligibility": [
+        "인스타그램 아이디 기재"
+      ],
       "summary": "겨울 여행지 TOP3를 맞히는 SNS 퀴즈입니다.",
       "tip": "정답은 인제군 SNS 게시물 안에 있습니다. 게시물을 먼저 확인하고 응모하세요.",
       "url": "https://form.naver.com/response/GFA9sIwBrTp"
@@ -151,7 +224,10 @@
       "deadline": "2026-12-10T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 5,
-      "eligibility": ["인스타그램 아이디 기재", "구글 로그인 필요"],
+      "eligibility": [
+        "인스타그램 아이디 기재",
+        "구글 로그인 필요"
+      ],
       "summary": "공단 SNS 콘텐츠 만족도와 개선 요청을 묻는 조사입니다.",
       "tip": "당첨 인원이 40명으로 적은 편이라 마감 전에 응모하는 게 유리합니다.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA/viewform",
@@ -168,7 +244,9 @@
       "deadline": "2026-12-11T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 4,
-      "eligibility": ["구글 로그인 필요"],
+      "eligibility": [
+        "구글 로그인 필요"
+      ],
       "summary": "웹사이트 이용 편의성과 정보 만족도를 묻는 12문항 내외 조사입니다.",
       "tip": "구글 로그인 후 바로 응답할 수 있습니다. 사이트를 한 번 둘러보고 답하면 문항이 쉬워요.",
       "url": "https://forms.gle/Cpe4AwimesDYkiww7",
@@ -217,7 +295,9 @@
       "deadline": "2026-12-11T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 10,
-      "eligibility": ["관광인 회원가입·본인인증 필요"],
+      "eligibility": [
+        "관광인 회원가입·본인인증 필요"
+      ],
       "summary": "관광인력포털 신규 가입과 활용을 독려하는 이벤트입니다.",
       "tip": "당첨 인원이 1,000명으로 많지만 관광인 회원 가입과 본인인증이 먼저 필요합니다.",
       "url": "https://moapick24.com/e/ev254/",
@@ -234,7 +314,9 @@
       "deadline": "2026-12-11T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 3,
-      "eligibility": ["도로명에 관심 있는 누구나"],
+      "eligibility": [
+        "도로명에 관심 있는 누구나"
+      ],
       "summary": "경북도청 신도시 2단계에 붙일 예비도로명 후보 중 선호하는 이름을 고르는 조사입니다.",
       "tip": "도로명 후보를 고르는 9문항이라 3분이면 끝납니다. 설문 링크 외에 우편·방문 제출도 받습니다.",
       "url": "https://form.naver.com/response/DvRt8UXwKUv"
@@ -250,7 +332,9 @@
       "deadline": "2026-12-12T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 8,
-      "eligibility": ["마지막 단계 보안문자 입력"],
+      "eligibility": [
+        "마지막 단계 보안문자 입력"
+      ],
       "summary": "소비자24 서비스 이용 만족도, 18문항 조사입니다.",
       "tip": "마지막에 보안문자(캡차)가 나옵니다. 응답을 모두 마친 뒤 화면을 닫지 마세요.",
       "url": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5425.do"
@@ -266,7 +350,9 @@
       "deadline": "2026-12-13T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 5,
-      "eligibility": ["테스트 결과 캡처 필요"],
+      "eligibility": [
+        "테스트 결과 캡처 필요"
+      ],
       "summary": "능력 테스트를 마친 뒤 결과 화면을 캡처해 응모하는 방식입니다.",
       "tip": "결과 화면을 캡처해 두고 폼에서 이미지로 올리면 됩니다.",
       "url": "https://form.naver.com/response/DOirTVCThQg"
@@ -282,7 +368,9 @@
       "deadline": "2026-12-13T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 6,
-      "eligibility": ["구글 로그인 필요"],
+      "eligibility": [
+        "구글 로그인 필요"
+      ],
       "summary": "소방청 SNS 콘텐츠 만족도와 개선 의견을 묻습니다.",
       "tip": "당첨 인원 590명으로 규모가 큰 편입니다. 구글 로그인만 미리 해 두면 됩니다.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
@@ -299,7 +387,9 @@
       "deadline": "2026-12-13T23:59:00+09:00",
       "deadlineNote": "당첨 발표 12/15",
       "estimatedMinutes": 6,
-      "eligibility": ["인스타그램 아이디 기재"],
+      "eligibility": [
+        "인스타그램 아이디 기재"
+      ],
       "summary": "SNS 채널 운영 만족도 조사로, 5단계 폼으로 진행됩니다.",
       "tip": "발표가 12/15로 빠른 편입니다. 인스타 아이디를 정확히 입력하세요.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform",
@@ -332,7 +422,9 @@
       "deadline": "2026-12-14T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 5,
-      "eligibility": ["유튜브 구독 인증샷 첨부"],
+      "eligibility": [
+        "유튜브 구독 인증샷 첨부"
+      ],
       "summary": "채널 구독 인증과 콘텐츠 만족도를 함께 제출하는 방식입니다.",
       "tip": "구독 화면을 캡처해 첨부해야 합니다. 거주 지역과 무관하게 참여할 수 있습니다.",
       "url": "https://form.naver.com/response/2wMFSsuV0Xf"
@@ -348,7 +440,9 @@
       "deadline": "2026-12-13T23:59:00+09:00",
       "deadlineNote": "당첨 발표 12/18",
       "estimatedMinutes": 5,
-      "eligibility": ["경품 수령하려면 이름·연락처 동의 필요"],
+      "eligibility": [
+        "경품 수령하려면 이름·연락처 동의 필요"
+      ],
       "summary": "공사의 홍보물과 온라인 매체, 캐릭터에 대한 이미지와 만족도를 묻는 15문항 조사입니다.",
       "tip": "연령과 도시철도 이용 빈도를 먼저 묻습니다. 개인정보 동의를 하지 않으면 추첨에서 빠지니 마지막 저장 버튼까지 눌러야 합니다.",
       "url": "https://www.grtc.co.kr/subway/poll/poll121"
@@ -397,7 +491,9 @@
       "deadline": "2026-12-14T23:59:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 10,
-      "eligibility": ["올리브영 앱 전용"],
+      "eligibility": [
+        "올리브영 앱 전용"
+      ],
       "summary": "선정되면 제품을 받고 리뷰를 작성하는 체험단 모집입니다.",
       "tip": "앱에서만 신청할 수 있습니다. 리뷰 작성 부담이 있는 만큼 활동 조건을 먼저 확인하세요.",
       "url": "https://www.oliveyoung.co.kr/store/main/getEventList.do?evtType=100"
@@ -479,7 +575,9 @@
       "deadline": "2026-12-15T23:30:00+09:00",
       "deadlineNote": "",
       "estimatedMinutes": 8,
-      "eligibility": ["퀴즈 정답자 우선 추첨"],
+      "eligibility": [
+        "퀴즈 정답자 우선 추첨"
+      ],
       "summary": "모바일 장애인등록증 등 신규 제도 인지도와 카카오톡 챗코디 이용 만족도를 묻는 16문항 조사입니다.",
       "tip": "2~8번 퀴즈 정답자를 우선 추첨합니다. 국민생각함 카드뉴스를 먼저 읽고 푸는 편이 안전합니다.",
       "url": "https://form.naver.com/response/BSVsqyqZKSG"
@@ -511,7 +609,9 @@
       "deadline": "2026-12-31T23:59:00+09:00",
       "deadlineNote": "당첨 발표 2027-01-15",
       "estimatedMinutes": 6,
-      "eligibility": ["국민생각함 로그인 필요"],
+      "eligibility": [
+        "국민생각함 로그인 필요"
+      ],
       "summary": "개방이 필요한 외교 공공데이터 수요를 묻는 조사입니다.",
       "tip": "기간이 길어 여유가 있습니다. 국민생각함 계정이 없다면 가입 절차가 먼저 필요해요.",
       "url": "https://www.suto.co.kr/cpevent/671319"
@@ -527,7 +627,9 @@
       "deadline": null,
       "deadlineNote": "12월 중 마감",
       "estimatedMinutes": 6,
-      "eligibility": ["개편 전·후 사이트 이용 경험 필요"],
+      "eligibility": [
+        "개편 전·후 사이트 이용 경험 필요"
+      ],
       "summary": "콘텐츠랩 개편 전후 사이트의 이용 만족도를 비교하는 조사입니다.",
       "tip": "둘 다 이용해 본 적이 없으면 대상이 아닙니다. 이용 경험이 있다면 1,300명 규모라 확률이 높아요.",
       "url": "https://www.suto.co.kr/cpevent/672832"
@@ -543,7 +645,9 @@
       "deadline": null,
       "deadlineNote": "상시 모집",
       "estimatedMinutes": 5,
-      "eligibility": ["무신사 로그인"],
+      "eligibility": [
+        "무신사 로그인"
+      ],
       "summary": "브랜드별 체험단을 골라 신청하는 상시 모집 게시판입니다.",
       "tip": "카테고리별로 마감일이 다릅니다. 신청 전 상세 공고에서 마감일을 확인하세요.",
       "url": "https://www.musinsa.com/preuser/main"
@@ -559,7 +663,10 @@
       "deadline": null,
       "deadlineNote": "12/11부터 진행",
       "estimatedMinutes": null,
-      "eligibility": ["만 25~60세", "면세점 이용 경험"],
+      "eligibility": [
+        "만 25~60세",
+        "면세점 이용 경험"
+      ],
       "summary": "면세점 구매 경험에 대한 온라인 조사입니다.",
       "tip": "사례금이 12만원으로 큰 편입니다. 최근 이용 내역을 떠올릴 수 있어야 통과됩니다.",
       "url": "https://researchi.co.kr/newjob/30068"
@@ -575,7 +682,9 @@
       "deadline": null,
       "deadlineNote": "1/12~22 인터뷰",
       "estimatedMinutes": null,
-      "eligibility": ["사업주·실무 담당자"],
+      "eligibility": [
+        "사업주·실무 담당자"
+      ],
       "summary": "챗봇 도입·운영 경험을 묻는 심층 인터뷰입니다.",
       "tip": "개인 자격이 아니라 담당자 자격으로 참여하는 인터뷰입니다. 회사 정보 제출에 유의하세요.",
       "url": "https://researchi.co.kr/newjob/30058"
@@ -591,7 +700,9 @@
       "deadline": null,
       "deadlineNote": "12/10~18 세션 진행",
       "estimatedMinutes": null,
-      "eligibility": ["만 18~40세"],
+      "eligibility": [
+        "만 18~40세"
+      ],
       "summary": "온라인 화상으로 진행하는 제품 경험 좌담회입니다.",
       "tip": "세션 시간이 정해져 있어 캘린더를 먼저 확인하세요. 화상 접속 환경이 필요합니다.",
       "url": "https://aded.co.kr/panel/view.php?id=64040"
@@ -607,7 +718,9 @@
       "deadline": null,
       "deadlineNote": "상시 모집",
       "estimatedMinutes": null,
-      "eligibility": ["만 18~30세"],
+      "eligibility": [
+        "만 18~30세"
+      ],
       "summary": "게임 커뮤니티 이용 행태를 관찰하는 패널 활동입니다.",
       "tip": "6개월 동안 꾸준히 참여해야 하는 장기 활동입니다. 단발성 응모와 성격이 달라요.",
       "url": "https://kon.kric.com/project/2609018_B/INDEX.asp"
@@ -623,7 +736,9 @@
       "deadline": null,
       "deadlineNote": "모집 마감 공고 참조",
       "estimatedMinutes": null,
-      "eligibility": ["만 20~64세"],
+      "eligibility": [
+        "만 20~64세"
+      ],
       "summary": "생성형 AI 사용 경험자를 대상으로 한 커뮤니티 모집입니다.",
       "tip": "AI를 업무에 쓰는 사람을 주로 찾습니다. 사용 도구와 빈도를 미리 정리해 두세요.",
       "url": "https://aded.co.kr/panel/view.php?id=64024"
