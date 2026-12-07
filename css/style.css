@@ -281,8 +281,25 @@ img, svg { max-width: 100%; }
   align-items: center;
   min-width: 0;
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 20px, #000 calc(100% - 28px), transparent 100%);
-  mask-image: linear-gradient(to right, transparent 0, #000 20px, #000 calc(100% - 28px), transparent 100%);
+}
+/* 가장자리 페이드: 마스크 대신 레일 안쪽 그라데이션으로 처리해 내용이 잘린다. */
+.ticker-rail::before,
+.ticker-rail::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 2;
+  width: 24px;
+  pointer-events: none;
+}
+.ticker-rail::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg), transparent);
+}
+.ticker-rail::after {
+  right: 0;
+  background: linear-gradient(to left, var(--bg), transparent);
 }
 .ticker-track {
   display: flex;
@@ -368,8 +385,6 @@ img, svg { max-width: 100%; }
     scrollbar-width: none;
     overscroll-behavior-x: contain;
     scroll-snap-type: x proximity;
-    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 16px), transparent 100%);
-    mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 16px), transparent 100%);
   }
   .ticker-rail::-webkit-scrollbar { display: none; }
   .tick { height: 38px; padding: 0 11px; scroll-snap-align: start; }
