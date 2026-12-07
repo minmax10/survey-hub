@@ -263,39 +263,23 @@
   }
 
   function renderThumb(item) {
-    if (item.thumb) {
-      var img = el('img', {
-        className: 'item-thumb',
-        attrs: {
-          src: item.thumb,
-          alt: '',
-          width: '320',
-          height: '180',
-          loading: 'lazy',
-          decoding: 'async'
-        }
-      });
-      img.addEventListener('error', function () {
-        if (img.parentNode) img.parentNode.replaceChild(renderInitialThumb(item), img);
-      });
-      return img;
-    }
-    return renderInitialThumb(item);
-  }
-
-  /** 미리보기 이미지가 없는 공고는 기관 이름 두 글자로 된 최소 타일을 쓴다. */
-  function renderInitialThumb(item) {
-    var label = String(item.organizer || '')
-      .replace(/\(.*?\)/g, '')
-      .replace(/[0-9]/g, '')
-      .trim()
-      .slice(0, 2);
-    if (!label) label = String(item.organizer || '?').slice(0, 2);
-    return el('span', {
-      className: 'item-thumb is-initials',
-      attrs: { 'aria-hidden': 'true' },
-      text: label
+    if (!item.thumb) return null;
+    var img = el('img', {
+      className: 'item-thumb',
+      attrs: {
+        src: item.thumb,
+        alt: '',
+        width: '320',
+        height: '180',
+        loading: 'lazy',
+        decoding: 'async'
+      }
     });
+    // 이미지가 깨지면 카드에서 조용히 빼고 텍스트만 남긴다.
+    img.addEventListener('error', function () {
+      if (img.parentNode) img.parentNode.removeChild(img);
+    });
+    return img;
   }
 
   function renderItem(item, now) {
