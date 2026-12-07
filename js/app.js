@@ -17,7 +17,7 @@
   var DATA_URL = 'data/surveys.json';
   var DAY_MS = 86400000;
   var KST_OFFSET_MS = 9 * 60 * 60 * 1000;
-  var SOON_DAYS = 3;
+  var SOON_DAYS = 1;
   var WEEK_DAYS = 7;
   var SEARCH_DEBOUNCE_MS = 140;
   var ALL = 'all';
@@ -61,7 +61,8 @@
 
   function urgencyOf(days) {
     if (days === null) return 'none';
-    if (days <= 0) return 'today';
+    if (days < 0) return 'past';
+    if (days === 0) return 'today';
     if (days <= SOON_DAYS) return 'soon';
     return 'normal';
   }
@@ -229,10 +230,13 @@
     var parts = [];
     if (item.reward) {
       parts.push(
-        el('span', {}, [el('span', { className: 'k', text: '경품 ' }), document.createTextNode(item.reward)])
+        el('span', {}, [
+          el('span', { className: 'k', text: '경품' }),
+          el('span', { className: 'amount', text: item.reward })
+        ])
       );
     }
-    if (item.winners) parts.push(el('span', { className: 'mono', text: item.winners }));
+    if (item.winners) parts.push(el('span', { className: 'winners', text: item.winners }));
     return parts.length ? el('p', { className: 'item-reward' }, parts) : null;
   }
 
@@ -251,19 +255,21 @@
     var minutes = item.estimatedMinutes
       ? el('span', { className: 'minutes', text: '약 ' + item.estimatedMinutes + '분' })
       : null;
-    var button = externalLink(item.url, '참여하기 ↗', {
+    var button = externalLink(item.url, '참여하기', {
       className: 'go-btn',
       'aria-label': item.title + ' 참여 페이지 새 창에서 열기'
     });
-    return el('div', { className: 'item-action' }, [button, minutes]);
+    return el('div', { className: 'item-go' }, [minutes, button]);
   }
 
   function renderItem(item, now) {
+    var head = el('div', { className: 'item-head' }, [
+      el('span', { className: 'cat', text: categoryLabel(item.category) }),
+      el('span', { className: 'dim', text: '·', attrs: { 'aria-hidden': 'true' } }),
+      el('span', { className: 'org', text: item.organizer })
+    ]);
+
     var body = el('div', { className: 'item-body' }, [
-      el('div', { className: 'item-tags' }, [
-        el('span', { className: 'tag cat', text: categoryLabel(item.category) }),
-        el('span', { className: 'tag org', text: item.organizer })
-      ]),
       el('h3', { className: 'item-title' }, [
         externalLink(item.url, item.title, { 'aria-label': item.title + ' (새 창)' })
       ]),
@@ -272,10 +278,12 @@
       renderEligibility(item)
     ]);
 
+    var foot = el('div', { className: 'item-foot' }, [renderDeadline(item, now), renderAction(item)]);
+
     return el(
       'li',
       { className: 'item', dataset: { category: item.category, id: item.id } },
-      [renderDeadline(item, now), body, renderAction(item)]
+      [head, body, foot]
     );
   }
 
@@ -511,7 +519,7 @@
 
   function cacheDom() {
     dom.list = document.getElementById('list');
-    dom.chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-cat]'));
+    dom.chips = Array.prototype.slice.call(document.querySelectorAll('.tab[data-cat]'));
     dom.search = document.getElementById('search');
     dom.sort = document.getElementById('sort');
     dom.resultCount = document.getElementById('resultCount');
