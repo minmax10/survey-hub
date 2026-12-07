@@ -262,6 +262,42 @@
     return el('div', { className: 'item-go' }, [minutes, button]);
   }
 
+  function renderThumb(item) {
+    if (item.thumb) {
+      var img = el('img', {
+        className: 'item-thumb',
+        attrs: {
+          src: item.thumb,
+          alt: '',
+          width: '320',
+          height: '180',
+          loading: 'lazy',
+          decoding: 'async'
+        }
+      });
+      img.addEventListener('error', function () {
+        if (img.parentNode) img.parentNode.replaceChild(renderInitialThumb(item), img);
+      });
+      return img;
+    }
+    return renderInitialThumb(item);
+  }
+
+  /** 미리보기 이미지가 없는 공고는 기관 이름 두 글자로 된 최소 타일을 쓴다. */
+  function renderInitialThumb(item) {
+    var label = String(item.organizer || '')
+      .replace(/\(.*?\)/g, '')
+      .replace(/[0-9]/g, '')
+      .trim()
+      .slice(0, 2);
+    if (!label) label = String(item.organizer || '?').slice(0, 2);
+    return el('span', {
+      className: 'item-thumb is-initials',
+      attrs: { 'aria-hidden': 'true' },
+      text: label
+    });
+  }
+
   function renderItem(item, now) {
     var head = el('div', { className: 'item-head' }, [
       el('span', { className: 'cat', text: categoryLabel(item.category) }),
@@ -270,12 +306,15 @@
     ]);
 
     var body = el('div', { className: 'item-body' }, [
-      el('h3', { className: 'item-title' }, [
-        externalLink(item.url, item.title, { 'aria-label': item.title + ' (새 창)' })
-      ]),
-      renderReward(item),
-      item.summary ? el('p', { className: 'item-tip', text: item.summary }) : null,
-      renderEligibility(item)
+      renderThumb(item),
+      el('div', { className: 'item-content' }, [
+        el('h3', { className: 'item-title' }, [
+          externalLink(item.url, item.title, { 'aria-label': item.title + ' (새 창)' })
+        ]),
+        renderReward(item),
+        item.summary ? el('p', { className: 'item-tip', text: item.summary }) : null,
+        renderEligibility(item)
+      ])
     ]);
 
     var foot = el('div', { className: 'item-foot' }, [renderDeadline(item, now), renderAction(item)]);
@@ -297,6 +336,25 @@
     list.append(fragment);
     list.setAttribute('aria-busy', 'false');
     dom.empty.hidden = items.length > 0;
+    if (items.length === 0) renderEmptyMessage();
+  }
+
+  function renderEmptyMessage() {
+    if (!dom.emptyDesc) return;
+    var query = state.query.trim();
+    var category = state.category === ALL ? '' : categoryLabel(state.category);
+    if (query && category) {
+      dom.emptyDesc.textContent =
+        category + '에 ‘' + query + '’ 검색 결과가 없습니다. 검색어를 줄이거나 다른 카테고리를 눌러 보세요.';
+    } else if (query) {
+      dom.emptyDesc.textContent =
+        '‘' + query + '’ 검색 결과가 없습니다. 기관 이름이나 경품으로 다시 찾아보세요.';
+    } else if (category) {
+      dom.emptyDesc.textContent =
+        category + '에 지금 응모할 수 있는 항목이 없습니다. 다른 카테고리를 눌러 보세요.';
+    } else {
+      dom.emptyDesc.textContent = '검색어를 짧게 바꾸거나 필터를 초기화해 보세요.';
+    }
   }
 
   function renderCounts(counts, visibleCount) {
@@ -305,12 +363,13 @@
       if (node) node.textContent = String(counts[key]);
     });
 
-    if (visibleCount === 0) {
-      dom.resultCount.textContent = '0건';
-      return;
-    }
     var label = state.category === ALL ? '전체' : categoryLabel(state.category);
-    dom.resultCount.textContent = label + ' ' + visibleCount + '건';
+    var query = state.query.trim();
+    if (query) {
+      dom.resultCount.textContent = label + ' · ‘' + query + '’ ' + visibleCount + '건';
+    } else {
+      dom.resultCount.textContent = label + ' ' + visibleCount + '건';
+    }
   }
 
   function renderStats(openItems, now) {
@@ -350,13 +409,17 @@
     });
     var hiddenExpired = state.items.length - openItems.length;
     var pool = state.includeExpired ? state.items : openItems;
+    // 탭 개수는 현재 검색어 기준으로 계산해, 탭을 눌렀을 때 보이는 수와 맞춘다.
+    var searched = pool.filter(function (item) {
+      return matchesQuery(item, state.query);
+    });
     var visible = sortItems(
       filterItems(pool, { category: state.category, query: state.query, includeExpired: state.includeExpired }, state.now),
       state.sort
     );
 
     renderList(visible);
-    renderCounts(countByCategory(pool), visible.length);
+    renderCounts(countByCategory(searched), visible.length);
     renderStats(openItems, state.now);
     renderExpiredToggle(hiddenExpired);
   }
@@ -377,6 +440,8 @@
     var url = new URL(window.location.href);
     if (state.category === ALL) url.searchParams.delete('cat');
     else url.searchParams.set('cat', state.category);
+    if (state.query.trim()) url.searchParams.set('q', state.query);
+    else url.searchParams.delete('q');
     window.history.replaceState(null, '', url.toString());
   }
 
@@ -387,6 +452,12 @@
       return category.id === cat;
     });
     return known ? cat : ALL;
+  }
+
+  function readQueryFromUrl() {
+    var params = new URLSearchParams(window.location.search);
+    var query = params.get('q');
+    return query ? query : '';
   }
 
   function debounce(fn, wait) {
@@ -411,6 +482,7 @@
       'input',
       debounce(function (event) {
         state.query = event.target.value;
+        syncUrl();
         render();
       }, SEARCH_DEBOUNCE_MS)
     );
@@ -439,6 +511,16 @@
     if (dom.sharePage) {
       dom.sharePage.addEventListener('click', sharePage);
     }
+
+    window.addEventListener('popstate', function () {
+      state.category = readCategoryFromUrl();
+      state.query = readQueryFromUrl();
+      if (dom.search) dom.search.value = state.query;
+      dom.chips.forEach(function (chip) {
+        chip.setAttribute('aria-pressed', chip.dataset.cat === state.category ? 'true' : 'false');
+      });
+      render();
+    });
   }
 
   /* 공유 ---------------------------------------------------------- */
@@ -524,6 +606,8 @@
     dom.sort = document.getElementById('sort');
     dom.resultCount = document.getElementById('resultCount');
     dom.empty = document.getElementById('emptyState');
+    dom.emptyTitle = document.getElementById('emptyTitle');
+    dom.emptyDesc = document.getElementById('emptyDesc');
     dom.resetFilters = document.getElementById('resetFilters');
     dom.expiredToggle = document.getElementById('expiredToggle');
     dom.sharePage = document.getElementById('sharePage');
@@ -535,7 +619,8 @@
     clear(dom.list);
     dom.empty.hidden = false;
     dom.resultCount.textContent = '목록을 불러오지 못했습니다';
-    dom.empty.querySelector('strong').textContent = '목록을 불러오지 못했습니다';
+    if (dom.emptyTitle) dom.emptyTitle.textContent = '목록을 불러오지 못했습니다';
+    if (dom.emptyDesc) dom.emptyDesc.textContent = '잠시 뒤 새로고침해 주세요.';
   }
 
   function init() {
@@ -551,6 +636,8 @@
         state.items = Array.isArray(data.items) ? data.items : [];
         state.categories = Array.isArray(data.categories) ? data.categories : [];
         state.category = readCategoryFromUrl();
+        state.query = readQueryFromUrl();
+        if (dom.search) dom.search.value = state.query;
 
         if (dom.updatedStamp && data.updated) {
           dom.updatedStamp.textContent = formatUpdated(data.updated) + ' · 매일 갱신';

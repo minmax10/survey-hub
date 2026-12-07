@@ -496,6 +496,42 @@ img, svg { max-width: 100%; }
 }
 .item-head .dim { flex: none; color: var(--line-strong); }
 
+/* 카드 본문 (썸네일 + 텍스트) */
+.item-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.item-thumb {
+  flex: none;
+  display: block;
+  width: 84px;
+  height: 48px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--bg-soft);
+  object-fit: cover;
+}
+.item-thumb.is-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-3);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  user-select: none;
+}
+.item-content {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+@media (max-width: 400px) {
+  .item-thumb { width: 64px; height: 38px; }
+  .item-body { gap: 10px; }
+}
+
 .item-title {
   margin: 0 0 8px;
   font-size: 15.5px;
@@ -656,6 +692,12 @@ img, svg { max-width: 100%; }
   color: var(--ink);
   font-size: 14px;
   font-weight: 600;
+}
+.empty .empty-desc {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.6;
 }
 .empty[hidden] { display: none; }
 

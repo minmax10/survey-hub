@@ -89,7 +89,8 @@
       "eligibility": ["인스타그램 아이디 기재"],
       "summary": "선호하는 프로그램과 채널을 고르는 짧은 선호도 조사입니다.",
       "tip": "인스타 아이디를 미리 복사해 두면 입력이 빨라집니다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScm8BP6SJGcjQQfssKk5HXtAXRJAi0mhrwUQX7Lee2pqBhQhw/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScm8BP6SJGcjQQfssKk5HXtAXRJAi0mhrwUQX7Lee2pqBhQhw/viewform",
+      "thumb": "assets/thumbs/suwon-media.jpg"
     },
     {
       "id": "kwater-drought",
@@ -153,7 +154,8 @@
       "eligibility": ["인스타그램 아이디 기재", "구글 로그인 필요"],
       "summary": "공단 SNS 콘텐츠 만족도와 개선 요청을 묻는 조사입니다.",
       "tip": "당첨 인원이 40명으로 적은 편이라 마감 전에 응모하는 게 유리합니다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA/viewform",
+      "thumb": "assets/thumbs/busan-env.jpg"
     },
     {
       "id": "lti-translate",
@@ -169,7 +171,8 @@
       "eligibility": ["구글 로그인 필요"],
       "summary": "웹사이트 이용 편의성과 정보 만족도를 묻는 12문항 내외 조사입니다.",
       "tip": "구글 로그인 후 바로 응답할 수 있습니다. 사이트를 한 번 둘러보고 답하면 문항이 쉬워요.",
-      "url": "https://forms.gle/Cpe4AwimesDYkiww7"
+      "url": "https://forms.gle/Cpe4AwimesDYkiww7",
+      "thumb": "assets/thumbs/lti-translate.jpg"
     },
     {
       "id": "badaon",
@@ -217,7 +220,8 @@
       "eligibility": ["관광인 회원가입·본인인증 필요"],
       "summary": "관광인력포털 신규 가입과 활용을 독려하는 이벤트입니다.",
       "tip": "당첨 인원이 1,000명으로 많지만 관광인 회원 가입과 본인인증이 먼저 필요합니다.",
-      "url": "https://moapick24.com/e/ev254/"
+      "url": "https://moapick24.com/e/ev254/",
+      "thumb": "assets/thumbs/kto-gwanin.jpg"
     },
     {
       "id": "yecheon-roadname",
@@ -281,7 +285,8 @@
       "eligibility": ["구글 로그인 필요"],
       "summary": "소방청 SNS 콘텐츠 만족도와 개선 의견을 묻습니다.",
       "tip": "당첨 인원 590명으로 규모가 큰 편입니다. 구글 로그인만 미리 해 두면 됩니다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
+      "thumb": "assets/thumbs/fire-agency.jpg"
     },
     {
       "id": "kmrb",
@@ -297,7 +302,8 @@
       "eligibility": ["인스타그램 아이디 기재"],
       "summary": "SNS 채널 운영 만족도 조사로, 5단계 폼으로 진행됩니다.",
       "tip": "발표가 12/15로 빠른 편입니다. 인스타 아이디를 정확히 입력하세요.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform",
+      "thumb": "assets/thumbs/kmrb.jpg"
     },
     {
       "id": "krc-nongji",
@@ -361,7 +367,8 @@
       "eligibility": [],
       "summary": "영상을 듣고 4문항을 푸는 형식으로, 정답자 중 추첨합니다.",
       "tip": "영상에 자막이 없어 한 번 더 듣는 게 안전합니다. 당첨 인원이 1,000명으로 많아요.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+      "thumb": "assets/thumbs/ssal-test.jpg"
     },
     {
       "id": "kofst-10news",
@@ -409,7 +416,8 @@
       "eligibility": [],
       "summary": "올해의 서울시 정책 뉴스를 고르는 투표입니다.",
       "tip": "뉴스는 최대 3개까지 고를 수 있습니다. 화면 안내 문구를 먼저 읽어 보세요.",
-      "url": "https://campaign.daum-kg.net/2026seoulnews/"
+      "url": "https://campaign.daum-kg.net/2026seoulnews/",
+      "thumb": "assets/thumbs/seoul-news10.jpg"
     },
     {
       "id": "kofice",
@@ -425,7 +433,8 @@
       "eligibility": [],
       "summary": "홈페이지 방문 목적과 정보 만족도, 12문항 조사입니다.",
       "tip": "당첨 인원이 10명으로 적습니다. 경쟁률을 감안해 여러 건을 함께 응모하는 편이 좋아요.",
-      "url": "https://forms.gle/rhnFpdm7X8H3MtUv7"
+      "url": "https://forms.gle/rhnFpdm7X8H3MtUv7",
+      "thumb": "assets/thumbs/kofice.jpg"
     },
     {
       "id": "mpva-channel-2026",
