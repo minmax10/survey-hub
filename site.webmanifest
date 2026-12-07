@@ -1,0 +1,14 @@
+{
+  "name": "설문레이더 — 오늘의 설문·이벤트 모음",
+  "short_name": "설문레이더",
+  "description": "지금 응모할 수 있는 공공기관 설문조사와 경품 이벤트를 마감 임박 순으로 모아 보여 줍니다.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ec",
+  "theme_color": "#0f5c46",
+  "icons": [
+    { "src": "favicon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
