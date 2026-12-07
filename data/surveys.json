@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:50:00+09:00",
+  "updated": "2026-12-08T01:13:55+09:00",
   "site": {
     "name": "설문레이더",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -220,6 +220,22 @@
       "url": "https://moapick24.com/e/ev254/"
     },
     {
+      "id": "yecheon-roadname",
+      "title": "호명읍 신도시 2단계 예비도로명 선호도 조사",
+      "organizer": "예천군",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "홍보물품",
+      "winners": "50명",
+      "deadline": "2026-12-11T23:59:00+09:00",
+      "deadlineNote": "",
+      "estimatedMinutes": 3,
+      "eligibility": ["도로명에 관심 있는 누구나"],
+      "summary": "경북도청 신도시 2단계에 붙일 예비도로명 후보 중 선호하는 이름을 고르는 조사입니다.",
+      "tip": "도로명 후보를 고르는 9문항이라 3분이면 끝납니다. 설문 링크 외에 우편·방문 제출도 받습니다.",
+      "url": "https://form.naver.com/response/DvRt8UXwKUv"
+    },
+    {
       "id": "ftc-consumer24",
       "title": "2026 소비자24 만족도 조사",
       "organizer": "공정거래위원회",
@@ -316,6 +332,22 @@
       "url": "https://form.naver.com/response/2wMFSsuV0Xf"
     },
     {
+      "id": "grtc-banner-2026",
+      "title": "2026년 광주교통공사 홍보 이미지 만족도 조사",
+      "organizer": "광주교통공사",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "음료교환권 5천원",
+      "winners": "100명",
+      "deadline": "2026-12-13T23:59:00+09:00",
+      "deadlineNote": "당첨 발표 12/18",
+      "estimatedMinutes": 5,
+      "eligibility": ["경품 수령하려면 이름·연락처 동의 필요"],
+      "summary": "공사의 홍보물과 온라인 매체, 캐릭터에 대한 이미지와 만족도를 묻는 15문항 조사입니다.",
+      "tip": "연령과 도시철도 이용 빈도를 먼저 묻습니다. 개인정보 동의를 하지 않으면 추첨에서 빠지니 마지막 저장 버튼까지 눌러야 합니다.",
+      "url": "https://www.grtc.co.kr/subway/poll/poll121"
+    },
+    {
       "id": "ssal-test",
       "title": "2026 쌀력고사 듣기평가",
       "organizer": "한국쌀산업연합회",
@@ -396,6 +428,22 @@
       "url": "https://forms.gle/rhnFpdm7X8H3MtUv7"
     },
     {
+      "id": "mpva-channel-2026",
+      "title": "국가보훈부 온라인 채널 만족도 조사",
+      "organizer": "국가보훈부",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "네이버페이 3만원 등",
+      "winners": "총 70명",
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "deadlineNote": "",
+      "estimatedMinutes": 6,
+      "eligibility": [],
+      "summary": "보훈부 유튜브·인스타그램 등 온라인 채널의 콘텐츠와 운영 만족도를 묻는 8단계 조사입니다.",
+      "tip": "쓰지 않는 채널은 '이용 안 함'으로 골라도 제출됩니다. 단계가 8개라 중간에 멈추지 말고 끝까지 진행하세요.",
+      "url": "https://form.naver.com/response/6U9YIulcjGH"
+    },
+    {
       "id": "kostat-ox",
       "title": "통계청 방송통계포털 12월 OX 퀴즈",
       "organizer": "통계청",
@@ -410,6 +458,22 @@
       "summary": "방송 통계 관련 OX 퀴즈로, 정답자 중 추첨합니다.",
       "tip": "매달 열리는 퀴즈라 정답이 사이트 내 통계 자료에 있습니다. 1분이면 확인돼요.",
       "url": "https://www.mediastat.or.kr/kor/event/EventPage.html"
+    },
+    {
+      "id": "koddi-chatcody-2026",
+      "title": "대국민 장애인복지서비스제도 인지조사·챗코디 만족도",
+      "organizer": "한국장애인개발원",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "CU 모바일 상품권",
+      "winners": "200명",
+      "deadline": "2026-12-15T23:30:00+09:00",
+      "deadlineNote": "",
+      "estimatedMinutes": 8,
+      "eligibility": ["퀴즈 정답자 우선 추첨"],
+      "summary": "모바일 장애인등록증 등 신규 제도 인지도와 카카오톡 챗코디 이용 만족도를 묻는 16문항 조사입니다.",
+      "tip": "2~8번 퀴즈 정답자를 우선 추첨합니다. 국민생각함 카드뉴스를 먼저 읽고 푸는 편이 안전합니다.",
+      "url": "https://form.naver.com/response/BSVsqyqZKSG"
     },
     {
       "id": "bundang-olympic",
