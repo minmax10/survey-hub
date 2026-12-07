@@ -140,6 +140,51 @@
     return String(a.title).localeCompare(String(b.title), 'ko');
   }
 
+  /**
+   * 경품 문구에서 원화 금액을 뽑아낸다.
+   * "15만원" → 150000, "1만5천원" → 15000, "5천원" → 5000, "2,000원" → 2000.
+   * 금액이 적혀 있지 않은 문구(예: "모바일 상품권", "홍보물품")는 null.
+   * 여러 금액이 섞인 문구(예: "네이버페이 1만원·투썸")는 가장 큰 값을 쓴다.
+   */
+  function parseRewardValue(text) {
+    if (!text) return null;
+    var source = String(text).replace(/,/g, '');
+    var values = [];
+    var manWon = /(\d+)\s*만(?:\s*(\d+)\s*천)?\s*원?/g;
+    var match = manWon.exec(source);
+    while (match) {
+      values.push(parseInt(match[1], 10) * 10000 + (match[2] ? parseInt(match[2], 10) * 1000 : 0));
+      match = manWon.exec(source);
+    }
+    var cheonWon = /(\d+)\s*천\s*원/g;
+    match = cheonWon.exec(source);
+    while (match) {
+      values.push(parseInt(match[1], 10) * 1000);
+      match = cheonWon.exec(source);
+    }
+    var won = /(\d+)\s*원/g;
+    match = won.exec(source);
+    while (match) {
+      values.push(parseInt(match[1], 10));
+      match = won.exec(source);
+    }
+    var filtered = values.filter(function (value) {
+      return value > 0;
+    });
+    return filtered.length ? Math.max.apply(null, filtered) : null;
+  }
+
+  function compareByReward(a, b, direction) {
+    var left = parseRewardValue(a.reward);
+    var right = parseRewardValue(b.reward);
+    // 금액을 알 수 없는 항목은 어느 방향이든 뒤로 보낸다.
+    if (left === null && right === null) return compareByDeadline(a, b, 1);
+    if (left === null) return 1;
+    if (right === null) return -1;
+    if (left === right) return compareByDeadline(a, b, 1);
+    return (left - right) * direction;
+  }
+
   function compareByDeadline(a, b, direction) {
     var left = parseDate(a.deadline);
     var right = parseDate(b.deadline);
@@ -152,6 +197,12 @@
   function sortItems(items, sort) {
     var copy = items.slice();
     if (sort === 'title') return copy.sort(compareByTitle);
+    if (sort === 'reward-desc' || sort === 'reward-asc') {
+      var direction = sort === 'reward-desc' ? -1 : 1;
+      return copy.sort(function (a, b) {
+        return compareByReward(a, b, direction);
+      });
+    }
     return copy.sort(function (a, b) {
       return compareByDeadline(a, b, sort === 'deadline-desc' ? -1 : 1);
     });
