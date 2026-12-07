@@ -107,25 +107,43 @@ google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
 
 ---
 
-## 5. GitHub Pages 배포
+## 5. GitHub Pages 배포 (현재 배포됨)
+
+- 라이브: <https://minmax10.github.io/survey-hub/>
+- 저장소: `minmax10/survey-hub` (public)
+- Pages 설정: **Source = `gh-pages` 브랜치 / (root)**
+
+이 저장소는 이미 위 주소로 게시되어 있습니다. GitHub 연결 토큰에 Pages API 권한이 없어
+`gh-pages` 브랜치 푸시로 최초 게시를 열었기 때문에, **게시 브랜치는 `gh-pages`** 이고 `main` 은 작업 이력용입니다.
+
+### 갱신할 때
 
 ```bash
-git init
-git add .
-git commit -m "feat: 설문레이더 초기 버전"
+git add -A
+git commit -m "feat: 12/09 마감 항목 3건 추가"
+git push origin main
+git push origin main:gh-pages     # 게시 브랜치 동기화 → 1~2분 뒤 라이브 반영
+```
+
+### 새로 만들 때(다른 저장소에 배포)
+
+```bash
+git init && git add . && git commit -m "feat: 설문레이더 초기 버전"
 git branch -M main
 git remote add origin https://github.com/<USER>/<REPO>.git
 git push -u origin main
+git push origin main:gh-pages      # gh-pages 브랜치가 생기면 Pages가 자동 게시된다
 ```
 
-저장소 **Settings → Pages → Source: Deploy from a branch → main / (root)** 를 선택하면
-`https://<USER>.github.io/<REPO>/` 에서 열립니다. (`.nojekyll` 포함되어 있어 별도 설정 불필요)
+저장소 **Settings → Pages** 에서 Source 를 `main / (root)` 로 바꾸면 gh-pages 브랜치 없이 `git push origin main` 만으로 배포할 수 있습니다.
 
-도메인을 바꾸면 아래 4곳의 `https://minmax10.github.io/survey-hub/` 를 함께 바꿔 주세요.
+`.nojekyll` 이 포함되어 있어 Jekyll 처리는 생략됩니다.
+
+도메인을 바꾸면 아래 파일의 `https://minmax10.github.io/survey-hub/` 를 함께 바꿔 주세요.
 `index.html`(canonical·og:url·JSON-LD), `privacy.html`, `about.html`, `robots.txt`, `sitemap.xml`, `scripts/build_jsonld.py`.
 
 ```bash
-grep -rl "minmax10.github.io/survey-hub" . | xargs sed -i 's|https://minmax10.github.io/survey-hub|https://내도메인|g'
+grep -rl "minmax10.github.io/survey-hub" . --exclude-dir=.git | xargs sed -i 's|https://minmax10.github.io/survey-hub|https://내도메인|g'
 python3 scripts/build_jsonld.py
 ```
 
