@@ -305,6 +305,24 @@
     }
   }
 
+  /** 공유할 수 있는 절대 주소. 상세는 ?survey=<id> 형태를 그대로 쓴다. */
+  function absoluteSurveyUrl(item) {
+    if (!item) return window.location.origin + window.location.pathname;
+    return window.location.origin + window.location.pathname + '?survey=' + encodeURIComponent(item.id);
+  }
+
+  /** 카드·공유 문구에 쓰는 한 줄 요약. */
+  function shareText(item) {
+    if (!item) return '마감 임박 순으로 정리한 공공기관 설문·경품 이벤트 목록이에요.';
+    return (
+      (item.deadline ? formatDeadline(item.deadline) : '상시') +
+      ' 마감 · ' +
+      (item.reward || '경품 공고') +
+      ' — ' +
+      item.organizer
+    );
+  }
+
   /* 4) 렌더러 ---------------------------------------------------- */
 
   function renderDeadline(item, now) {
@@ -614,6 +632,89 @@
     return el('div', {}, [el('dt', { text: term }), dd]);
   }
 
+  /* 공유 버튼 ----------------------------------------------------- */
+
+  function iconSpan(markup) {
+    var span = document.createElement('span');
+    span.className = 'share-action-icon';
+    span.setAttribute('aria-hidden', 'true');
+    span.innerHTML = markup;
+    return span;
+  }
+
+  function copyLinkIcon() {
+    return iconSpan(
+      '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">' +
+        '<rect x="7.5" y="7.5" width="9" height="9" rx="1.6"></rect>' +
+        '<path d="M12.5 4.5H4.6A1.1 1.1 0 0 0 3.5 5.6v7.9" stroke-linecap="round"></path>' +
+        '</svg>'
+    );
+  }
+
+  function shareIcon() {
+    return iconSpan(
+      '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">' +
+        '<path d="M7.6 11.4l4.8-2.8M7.6 8.6l4.8 2.8" stroke-linecap="round"></path>' +
+        '<circle cx="5.2" cy="10" r="2"></circle>' +
+        '<circle cx="14.8" cy="6.6" r="2"></circle>' +
+        '<circle cx="14.8" cy="13.4" r="2"></circle>' +
+        '</svg>'
+    );
+  }
+
+  function copyLink(url, message) {
+    copyText(url).then(function (ok) {
+      showToast(
+        ok
+          ? message || '링크를 복사했어요. 붙여넣기로 공유하세요.'
+          : '링크 복사에 실패했어요. 주소창의 주소를 복사해 주세요.'
+      );
+    });
+  }
+
+  /** 기기의 기본 공유 화면을 연다. 지원하지 않으면 링크 복사로 대신한다. */
+  function nativeShare(data, fallbackUrl, message) {
+    if (navigator.share) {
+      navigator
+        .share(data)
+        .catch(function (error) {
+          if (error && error.name === 'AbortError') return;
+          copyLink(fallbackUrl, message);
+        });
+      return true;
+    }
+    return false;
+  }
+
+  function detailShare(item) {
+    var url = absoluteSurveyUrl(item);
+
+    var copyButton = el('button', { className: 'share-action', attrs: { type: 'button' } }, [
+      copyLinkIcon(),
+      el('span', { text: '공고 링크 복사' })
+    ]);
+    copyButton.addEventListener('click', function () {
+      copyLink(url, '공고 링크를 복사했어요. 붙여넣기로 보내세요.');
+    });
+
+    var shareButton = el('button', { className: 'share-action', attrs: { type: 'button' } }, [
+      shareIcon(),
+      el('span', { text: '공유하기' })
+    ]);
+    shareButton.addEventListener('click', function () {
+      var data = { title: item.title + ' | 설문레이더', text: shareText(item), url: url };
+      if (!nativeShare(data, url, '공고 링크를 복사했어요. 붙여넣기로 보내세요.')) {
+        copyLink(url, '공고 링크를 복사했어요. 붙여넣기로 보내세요.');
+      }
+    });
+
+    return el('div', { className: 'detail-share' }, [
+      el('span', { className: 'detail-share-label', text: '지인에게 보내기' }),
+      copyButton,
+      shareButton
+    ]);
+  }
+
   function detailChecks(item, expired) {
     var checks = [];
     if (item.deadline) {
@@ -823,7 +924,8 @@
         text: expired
           ? '마감 시각이 지난 공고입니다. 주최 기관의 공지로 다시 열렸는지 확인해 보세요.'
           : '주최 기관의 공식 페이지가 새 창에서 열립니다. 마감·경품 조건은 공지가 우선합니다.'
-      })
+      }),
+      detailShare(item)
     ]);
 
     var wrapper = el('div', { className: 'wrap detail-wrap' }, [
@@ -939,6 +1041,8 @@
     else url.searchParams.set('cat', state.category);
     if (state.query.trim()) url.searchParams.set('q', state.query);
     else url.searchParams.delete('q');
+    if (state.sort && state.sort !== 'deadline') url.searchParams.set('sort', state.sort);
+    else url.searchParams.delete('sort');
     window.history.replaceState(null, '', url.toString());
   }
 
@@ -955,6 +1059,14 @@
     var params = new URLSearchParams(window.location.search);
     var query = params.get('q');
     return query ? query : '';
+  }
+
+  var SORT_KEYS = ['deadline', 'deadline-desc', 'reward-desc', 'reward-asc', 'title'];
+
+  function readSortFromUrl() {
+    var params = new URLSearchParams(window.location.search);
+    var sort = params.get('sort');
+    return SORT_KEYS.indexOf(sort) !== -1 ? sort : 'deadline';
   }
 
   function debounce(fn, wait) {
@@ -986,6 +1098,7 @@
 
     dom.sort.addEventListener('change', function (event) {
       state.sort = event.target.value;
+      syncUrl();
       render();
     });
 
@@ -1007,6 +1120,12 @@
 
     if (dom.sharePage) {
       dom.sharePage.addEventListener('click', sharePage);
+    }
+
+    if (dom.copyPageLink) {
+      dom.copyPageLink.addEventListener('click', function () {
+        copyLink(window.location.href);
+      });
     }
 
     window.addEventListener('popstate', function () {
@@ -1038,7 +1157,9 @@
   function syncListFromUrl() {
     state.category = readCategoryFromUrl();
     state.query = readQueryFromUrl();
+    state.sort = readSortFromUrl();
     if (dom.search) dom.search.value = state.query;
+    if (dom.sort) dom.sort.value = state.sort;
     dom.chips.forEach(function (chip) {
       chip.setAttribute('aria-pressed', chip.dataset.cat === state.category ? 'true' : 'false');
     });
@@ -1093,42 +1214,17 @@
   function sharePage() {
     var url = window.location.href;
     var item = state.detailId ? findItem(state.detailId) : null;
+    if (item) url = absoluteSurveyUrl(item);
     var shareData = item
-      ? {
-          title: item.title + ' | 설문레이더',
-          text:
-            (item.deadline ? formatDeadline(item.deadline) : '상시') +
-            ' 마감 · ' +
-            (item.reward || '경품 공고') +
-            ' — ' +
-            item.organizer,
-          url: url
-        }
+      ? { title: item.title + ' | 설문레이더', text: shareText(item), url: url }
       : {
-          title: '오늘의 설문조사 이벤트 모음 | 설문레이더',
+          title: '공공기관 설문조사·경품 이벤트 모음 | 설문레이더',
           text: '마감 임박 순으로 정리한 공공기관 설문·경품 이벤트 목록이에요.',
           url: url
         };
 
-    if (navigator.share) {
-      navigator
-        .share(shareData)
-        .then(function () {
-          return null;
-        })
-        .catch(function (error) {
-          if (error && error.name === 'AbortError') return null;
-          return copyText(url).then(function (ok) {
-            showToast(ok ? '링크를 복사했어요.' : '링크 복사에 실패했어요.');
-            return null;
-          });
-        });
-      return;
-    }
-
-    copyText(url).then(function (ok) {
-      showToast(ok ? '링크를 복사했어요. 붙여넣기로 공유하세요.' : '링크 복사에 실패했어요.');
-    });
+    if (nativeShare(shareData, url)) return;
+    copyLink(url);
   }
 
   /* 6) 부트스트랩 ------------------------------------------------- */
@@ -1145,6 +1241,7 @@
     dom.resetFilters = document.getElementById('resetFilters');
     dom.expiredToggle = document.getElementById('expiredToggle');
     dom.sharePage = document.getElementById('sharePage');
+    dom.copyPageLink = document.getElementById('copyPageLink');
     dom.toast = document.getElementById('toast');
     dom.updatedStamp = document.getElementById('updatedStamp');
     dom.listView = document.getElementById('listView');
@@ -1173,7 +1270,9 @@
         state.categories = Array.isArray(data.categories) ? data.categories : [];
         state.category = readCategoryFromUrl();
         state.query = readQueryFromUrl();
+        state.sort = readSortFromUrl();
         if (dom.search) dom.search.value = state.query;
+        if (dom.sort) dom.sort.value = state.sort;
 
         if (dom.updatedStamp && data.updated) {
           dom.updatedStamp.textContent = formatUpdated(data.updated) + ' · 매일 갱신';
