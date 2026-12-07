@@ -694,7 +694,7 @@
     var near = neighbours(item);
     var links = [];
     if (near.prev) {
-      var prevLink = el('a', { attrs: { href: detailHref(near.prev.id) } }, [
+      var prevLink = el('a', { className: 'is-prev', attrs: { href: detailHref(near.prev.id) } }, [
         el('span', { className: 'dir', text: '← 이전 공고' }),
         el('strong', { text: near.prev.title })
       ]);
@@ -702,7 +702,7 @@
       links.push(prevLink);
     }
     if (near.next) {
-      var nextLink = el('a', { attrs: { href: detailHref(near.next.id) } }, [
+      var nextLink = el('a', { className: 'is-next', attrs: { href: detailHref(near.next.id) } }, [
         el('span', { className: 'dir', text: '다음 공고 →' }),
         el('strong', { text: near.next.title })
       ]);
@@ -713,7 +713,7 @@
     if (links.length) {
       nodes.push(el('nav', { className: 'detail-pager', attrs: { 'aria-label': '이전·다음 공고' } }, links));
     }
-    var back = el('a', { text: '공고 목록으로 돌아가기', attrs: { href: listHref() } });
+    var back = el('a', { text: '← 공고 목록으로 돌아가기', attrs: { href: listHref() } });
     back.addEventListener('click', function (event) {
       if (!isPlainClick(event)) return;
       event.preventDefault();

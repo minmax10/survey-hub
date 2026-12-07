@@ -447,7 +447,7 @@
 .guide-pager .is-next + a { border-left: 0; }
 
 /* 글 하단 */
-.guide-foot { margin-top: 34px; padding-top: 24px; }
+.guide-foot { margin-top: 34px; padding-top: 24px; border-top: 0; }
 .guide-foot .guide-source {
   margin: 0 0 20px;
   padding-bottom: 20px;
