@@ -16,9 +16,10 @@ GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애�
 ├── privacy.html          # 개인정보처리방침 (애드센스 심사 필수)
 ├── about.html            # 사이트 소개·선별 기준·문의 (심사 시 신뢰도에 도움)
 ├── 404.html              # GitHub Pages 오류 페이지
+├── guides/               # 설문참여 꿀팁(매거진) — index.html 허브 + 글 3편
 ├── css/
-│   ├── style.css         # 디자인 토큰·레이아웃·목록 카드·반응형·다크모드
-│   └── doc.css           # 문서형 페이지(방침·소개·404) 공통
+│   ├── style.css         # 디자인 토큰·레이아웃·목록 카드·상세 뷰·반응형·다크모드
+│   └── doc.css           # 문서형 페이지(방침·소개·404) + 매거진(글 읽기) 공통
 ├── js/
 │   ├── app.js            # 데이터 로드 · 필터 · 검색 · 정렬 · 렌더링 · 공유
 │   └── ads.js            # 애드센스 로더(플레이스홀더면 광고 영역 제거)
@@ -76,10 +77,16 @@ python3 scripts/build_jsonld.py
 | `estimatedMinutes` | number \| `null` | 예상 소요 시간(분) |
 | `eligibility` | string[] | 참여 조건(연령·로그인·인증샷 등) |
 | `summary` | string | 한 줄 설명 |
-| `tip` | string | 참여 팁 (카드에서는 `summary` 를 표시, `tip` 은 검색 대상) |
+| `tip` | string | 참여 팁 (카드에서는 `summary` 를 표시, `tip` 은 상세 뷰와 검색에 사용) |
 | `url` | string | **주최 측 원본 링크** (추적 파라미터 금지) |
 
 > 마감이 지난 항목은 자동으로 숨겨집니다. 목록 위 ‘지난 항목 보기’로 확인할 수 있습니다.
+
+### 상세 뷰(`?survey=<id>`)와 매거진(`/guides/`)
+
+- 카드를 누르면 같은 페이지에서 목록이 사라지고 `?survey=<id>` 상세 뷰로 전환됩니다(`history.pushState` + `popstate`, 직접 URL 접근 지원). 상세 뷰는 `js/app.js` 가 `data/surveys.json` 으로 그리므로 **별도 HTML 파일을 만들 필요가 없습니다.**
+- 상세 뷰 구성: `← 공고 목록으로` · 카테고리/출처 배지 · 경품·당첨 인원·마감·예상 소요 · 요약·참여 조건·참여 팁·참여 전 확인 · 공식 페이지 CTA · 꿀팁 글 링크 · 비슷한 마감 임박 공고 · 이전/다음 공고. `document.title` 도 공고 제목으로 바뀝니다.
+- `/guides/` 는 ‘설문레이더 매거진’으로 부르는 읽기 전용 섹션입니다. 허브(`guides/index.html`) + 글 3편으로 이루어지고, 새 글은 같은 head(애드센스·canonical·OG·`Article` JSON-LD)를 복사해 추가합니다.
 
 ---
 
