@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:48:04+09:00",
+  "updated": "2026-12-08T10:58:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,46 @@
     }
   ],
   "items": [
+    {
+      "id": "kotsa-drive-stats-2026",
+      "title": "자동차주행거리통계 대국민 의견 설문조사",
+      "organizer": "한국교통안전공단",
+      "category": "gift",
+      "tag": "설문",
+      "reward": "네이버페이 5천원권",
+      "winners": "100명",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "deadlineNote": "2026-12-07 ~ 12-18, 추첨 100명",
+      "estimatedMinutes": 3,
+      "eligibility": [
+        "대한민국 국민 누구나(지역·연령 제한 없음)",
+        "영상 퀴즈 1문항 + 추가 희망 통계 항목 최대 3개 선택 + 주관식 1문항",
+        "이름과 휴대폰 번호만 입력(주소 없음)"
+      ],
+      "summary": "한국교통안전공단이 해마다 만드는 자동차주행거리통계에 어떤 항목이 더 있으면 좋을지 묻는 의견 조사입니다. 영상 퀴즈와 선택형 문항, 짧은 주관식으로 구성되고 참여자 100명에게 네이버페이 5천원권을 줍니다.",
+      "tip": "첫 문항 정답은 안내된 유튜브 숏폼에 나옵니다. 2025년 자동차 1대당 하루 평균 주행거리는 37.8km입니다. 구글 로그인 없이 응답할 수 있습니다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q/viewform"
+    },
+    {
+      "id": "ktl-paperbag-design-vote-2026",
+      "title": "새로워질 종이가방 시안 대국민 투표",
+      "organizer": "한국산업기술시험원(KTL)",
+      "category": "gift",
+      "tag": "투표",
+      "reward": "할리스 핫초코",
+      "winners": "80명",
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "deadlineNote": "2026-12-01 ~ 12-09, 발표 12-11",
+      "estimatedMinutes": 2,
+      "eligibility": [
+        "대한민국 국민 누구나(지역·연령 제한 없음)",
+        "시안 4개 중 하나를 고르는 1문항 투표",
+        "이름과 휴대폰 번호만 입력(주소 없음)"
+      ],
+      "summary": "한국산업기술시험원이 기관 종이가방 디자인을 새로 고르는 국민 투표를 엽니다. 4개 시안 중 하나를 고르고 이름과 연락처를 남기면 추첨으로 80명에게 할리스 핫초코를 줍니다.",
+      "tip": "네이버폼으로 1분이면 끝나고 로그인이 필요 없습니다. 1인 1회만 참여됩니다.",
+      "url": "https://form.naver.com/response/2odqwOkhr2i"
+    },
     {
       "id": "bpa-busan-port-top10-vote-2026",
       "title": "2026년도 부산항 10대 성과 대국민 투표",
