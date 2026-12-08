@@ -1812,39 +1812,6 @@
       "url": "https://forms.gle/qBqAYrDdLrEm7ANK9"
     },
     {
-      "id": "wonju-2026",
-      "title": "2026년 원주시 누리집 이용 만족도 설문조사",
-      "organizer": "원주시",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "커피 기프티콘",
-      "winners": "50명",
-      "deadline": "2026-12-08T18:00:00+09:00",
-      "deadlineNote": "",
-      "estimatedMinutes": 5,
-      "winChance": {
-        "level": "mid",
-        "label": "보통",
-        "note": "50명",
-        "count": 50
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [],
-      "summary": "누리집 방문 경로와 메뉴 만족도, 모두 19문항입니다.",
-      "tip": "방문 이력이 거의 없어도 응답할 수 있습니다. 오후 6시 마감이라 점심시간에 처리하기 좋아요.",
-      "url": "https://www.wonju.go.kr/survey/survey_write/IspOuJaR"
-    },
-    {
       "id": "at-2026-2",
       "title": "aT 2026년 중장기경영전략 2차 설문조사",
       "organizer": "한국농수산식품유통공사(aT)",
