@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:20:00+09:00",
+  "updated": "2026-12-09T03:40:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,83 @@
     }
   ],
   "items": [
+    {
+      "id": "yangpyeong-pr-survey-2026",
+      "title": "2026년 양평군 군정홍보 선호도 및 실태조사",
+      "organizer": "양평군",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "모바일 편의점 상품권 1만원",
+      "winners": "200명",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "deadlineNote": "2026-12-09 ~ 12-18, 당첨자 발표 12-23",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "200명",
+        "count": 200
+      },
+      "privacy": {
+        "label": "로그인 불필요",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "양평군 군정홍보 콘텐츠를 접해본 사람이면 누구나(군민 한정 아님)",
+        "로그인·주소 입력 없이 네이버 폼으로 참여",
+        "연락처만 입력"
+      ],
+      "summary": "양평군이 공식 SNS·전광판·언론 등 군정홍보 채널을 얼마나 접하고 어떻게 느끼는지 확인하려고 여는 조사입니다. 거주지, 세대, 홍보물을 본 경로, 기억에 남는 콘텐츠, 개선 희망 사항을 묻고 참여자 200명에게 편의점 상품권 1만원을 보냅니다.",
+      "tip": "군민이 아니어도 참여할 수 있지만 '홍보 콘텐츠를 본 적 있느냐'는 문항이 있어, 참여 전에 양평군 공식 SNS나 보도자료를 한 번 둘러보면 답하기 쉬워집니다. 홍보물을 본 경로와 기억나는 콘텐츠는 솔직하게 적는 편이 자연스럽습니다.",
+      "url": "https://form.naver.com/response/AXwqcHBrOdW"
+    },
+    {
+      "id": "acrc-homepage-satisfaction-2026",
+      "title": "2026년 국민권익위원회 대표 홈페이지 이용자 만족도 조사",
+      "organizer": "국민권익위원회",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "모바일 상품권 5,000원",
+      "winners": "50명",
+      "deadline": "2026-12-17T23:59:00+09:00",
+      "deadlineNote": "2026-12-08 ~ 12-17, 발표는 홈페이지 공지",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "연락처·주소",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "연락처",
+          "주소"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "대표 홈페이지를 방문하는 모든 이용자",
+        "로그인·주소·보안문자 없이 참여",
+        "성명·휴대전화만 입력"
+      ],
+      "summary": "국민권익위원회가 대표 홈페이지를 찾는 사람들이 어떤 정보를 찾고 무엇이 불편한지 확인하려고 진행하는 만족도 조사입니다. 방문 빈도와 주로 보는 메뉴, 접속 속도·디자인·메뉴 구성, 정책정보의 신속성과 정확성, 전반 만족도를 묻고 50명에게 모바일 상품권 5,000원을 줍니다.",
+      "tip": "보도자료·민원 안내처럼 실제로 확인한 메뉴를 골라 답하면 설문이 빨리 끝납니다. 마지막 자유의견은 첫 화면에서 원하는 정보를 찾기 어려웠던 점 하나를 적으면 충분합니다.",
+      "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006"
+    },
     {
       "id": "keiti-website-satisfaction-2026",
       "title": "2026년 한국환경산업기술원 홈페이지 사용자 만족도 조사",
@@ -1247,83 +1324,6 @@
       "url": "https://form.naver.com/response/A9ez79gXKd2"
     },
     {
-      "id": "ggart-sns-satisfaction-2026",
-      "title": "2026년도 경기아트센터 SNS 채널 이용자 만족도 조사",
-      "organizer": "경기아트센터",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "치킨 5명 · 메가커피 195명",
-      "winners": "200명",
-      "deadline": "2026-12-08T23:30:00+09:00",
-      "deadlineNote": "당첨 발표 개별 안내",
-      "estimatedMinutes": 4,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "200명",
-        "count": 200
-      },
-      "privacy": {
-        "label": "연락처",
-        "level": "contact",
-        "login": false,
-        "fields": [
-          "연락처"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "경기아트센터 SNS 채널 이용자(관심 있는 사람 누구나)",
-        "네이버폼 응모, 로그인 불필요",
-        "성명·휴대전화 입력"
-      ],
-      "summary": "경기아트센터가 인스타그램·유튜브 등 SNS 채널 운영에 대한 이용 현황과 만족도를 묻는 조사입니다. 참여자 중 200명에게 치킨·커피 기프티콘을 줍니다.",
-      "tip": "SNS에서 어떤 콘텐츠(카드뉴스·영상·공연 일정)를 보고 싶은지 고르는 문항이 핵심입니다. 자유의견에 예매 링크·공연장 안내 개선점을 적으면 성실 응답으로 인정되기 쉽습니다.",
-      "url": "https://form.naver.com/response/K03kpNT3INE"
-    },
-    {
-      "id": "night-tourism-pavilion-2026",
-      "title": "야간관광 테마관 운영 만족도 조사",
-      "organizer": "한국관광공사",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "모바일 상품권",
-      "winners": "추첨(인원 공고 기준)",
-      "deadline": "2026-12-08T23:30:00+09:00",
-      "deadlineNote": "당첨 발표 개별 안내",
-      "estimatedMinutes": 3,
-      "winChance": {
-        "level": "unknown",
-        "label": "공고 참조",
-        "note": "추첨(인원 공고 기준)"
-      },
-      "privacy": {
-        "label": "연락처",
-        "level": "contact",
-        "login": false,
-        "fields": [
-          "연락처"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "야간관광 테마관을 둘러본 사람 누구나",
-        "네이버폼 응모, 로그인 불필요",
-        "성명·휴대전화 입력"
-      ],
-      "summary": "한국관광공사가 운영하는 야간관광 테마관의 메뉴 구성·정보 탐색·콘텐츠 흥미도를 묻는 만족도 조사입니다. 참여자 중 추첨으로 모바일 상품권을 줍니다.",
-      "tip": "테마관을 둘러본 뒤 바로 응답하면 됩니다. 방문 목적과 새로 알게 된 야간관광지 문항이 있어, 실제로 본 콘텐츠를 떠올리며 답하면 성실 응답으로 처리됩니다.",
-      "url": "https://form.naver.com/response/40fhsz2VPHw"
-    },
-    {
       "id": "mapo-citizen-paper-2026h2",
       "title": "2026년 하반기 구정소식지 「내고장마포」 만족도 조사",
       "organizer": "서울특별시 마포구",
@@ -1851,148 +1851,6 @@
       "summary": "누리집 메뉴 구성과 정보 접근성, 개선 의견을 묻는 13문항 안팎의 만족도 조사입니다.",
       "tip": "로그인 없이 3분이면 끝나고 당첨 인원이 300명으로 큰 편입니다. 마감은 12월 20일 일요일.",
       "url": "https://forms.gle/qBqAYrDdLrEm7ANK9"
-    },
-    {
-      "id": "at-2026-2",
-      "title": "aT 2026년 중장기경영전략 2차 설문조사",
-      "organizer": "한국농수산식품유통공사(aT)",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "모바일 상품권",
-      "winners": "100명",
-      "deadline": "2026-12-08T22:00:00+09:00",
-      "deadlineNote": "",
-      "estimatedMinutes": 10,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "100명",
-        "count": 100
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "10분 분량"
-      },
-      "eligibility": [],
-      "summary": "경영전략 인식과 체감도를 묻는 22문항, 주관식 의견 1건이 포함됩니다.",
-      "tip": "척도 문항이 길게 이어집니다. 주관식은 한 줄이라도 채우면 완료가 수월해요.",
-      "url": "https://form.naver.com/response/4DA5ieRG7qo"
-    },
-    {
-      "id": "korad-vote",
-      "title": "KORAD 혁신·적극행정 국민 공감 투표",
-      "organizer": "한국원자력환경공단",
-      "category": "vote",
-      "tag": "투표",
-      "reward": "스타벅스 1만원",
-      "winners": "200명",
-      "deadline": "2026-12-08T23:30:00+09:00",
-      "deadlineNote": "",
-      "estimatedMinutes": 2,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "200명",
-        "count": 200
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "짧은 문항"
-      },
-      "eligibility": [],
-      "summary": "혁신·적극행정 우수사례 중 공감 가는 사례를 고르는 투표입니다.",
-      "tip": "문항이 거의 없는 투표형이라 2분이면 끝납니다. 밤 11시 30분 마감이에요.",
-      "url": "https://form.naver.com/response/KhJCd9vinJP"
-    },
-    {
-      "id": "kspo-valuequest",
-      "title": "KSPO 핵심가치 유형테스트 인증 이벤트",
-      "organizer": "국민체육진흥공단",
-      "category": "gift",
-      "tag": "퀴즈",
-      "reward": "커피 5천원",
-      "winners": "200명",
-      "deadline": "2026-12-08T23:59:00+09:00",
-      "deadlineNote": "",
-      "estimatedMinutes": 10,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "200명",
-        "count": 200
-      },
-      "privacy": {
-        "label": "로그인 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "캡처·인증 첨부 필요"
-      },
-      "eligibility": [
-        "유형테스트 결과 캡처 첨부",
-        "구글 로그인 필요"
-      ],
-      "summary": "핵심가치 유형테스트를 마친 뒤 결과 이미지를 폼에 올리는 방식입니다.",
-      "tip": "테스트 결과 화면을 캡처해 두고 시작하세요. 파일 업로드 문항이 있어 구글 로그인이 필요합니다.",
-      "url": "https://forms.gle/WKFtzATHpHvuHCxq7"
-    },
-    {
-      "id": "suwon-media",
-      "title": "수원시미디어센터 선호 프로그램 조사",
-      "organizer": "수원시미디어센터",
-      "category": "gift",
-      "tag": "이벤트",
-      "reward": "네이버페이 1만원·투썸",
-      "winners": "30명",
-      "deadline": "2026-12-08T23:59:00+09:00",
-      "deadlineNote": "",
-      "estimatedMinutes": 3,
-      "winChance": {
-        "level": "mid",
-        "label": "보통",
-        "note": "30명",
-        "count": 30
-      },
-      "privacy": {
-        "label": "성명·연락처·SNS 아이디",
-        "level": "wide",
-        "login": false,
-        "fields": [
-          "성명",
-          "연락처",
-          "SNS 아이디"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "인스타그램 아이디 기재"
-      ],
-      "summary": "선호하는 프로그램과 채널을 고르는 짧은 선호도 조사입니다.",
-      "tip": "인스타 아이디를 미리 복사해 두면 입력이 빨라집니다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScm8BP6SJGcjQQfssKk5HXtAXRJAi0mhrwUQX7Lee2pqBhQhw/viewform",
-      "thumb": "assets/thumbs/suwon-media.jpg"
     },
     {
       "id": "kwater-drought",
