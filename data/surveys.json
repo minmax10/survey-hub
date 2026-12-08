@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:30:25+09:00",
+  "updated": "2026-12-08T21:20:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,47 @@
     }
   ],
   "items": [
+    {
+      "id": "keiti-website-satisfaction-2026",
+      "title": "2026년 한국환경산업기술원 홈페이지 사용자 만족도 조사",
+      "organizer": "한국환경산업기술원",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "샴푸+클렌징바 세트",
+      "winners": "160명",
+      "deadline": "2026-12-10T23:59:00+09:00",
+      "deadlineNote": "2026-12-01 ~ 12-10(공고 기준), 당첨 발표 12-14 개별 문자",
+      "estimatedMinutes": 6,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "160명",
+        "count": 160
+      },
+      "privacy": {
+        "label": "성명·연락처·주소",
+        "level": "wide",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처",
+          "주소"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "로그인 후 참여"
+      },
+      "eligibility": [
+        "홈페이지를 이용하는 국민 누구나",
+        "구글 계정 로그인 필요",
+        "성명·휴대전화·주소 입력(경품 발송용)"
+      ],
+      "summary": "한국환경산업기술원이 홈페이지 사용 만족도와 불편 사항을 확인하려고 진행하는 조사입니다. 8페이지 분량으로 사이트 이용 경험, 정보 탐색의 편의성, 개선이 필요한 부분을 묻고 참여자 160명에게 샴푸·클렌징바 세트를 보냅니다.",
+      "tip": "경품이 실제로 배송되는 조사라 주소 입력란이 필수입니다. 사이트를 한 번 둘러본 뒤 메뉴 구성과 정보 찾기 경험을 구체적으로 적으면 설문이 훨씬 수월합니다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform"
+    },
     {
       "id": "busan-env-sns-satisfaction-2026",
       "title": "2026 부산환경공단 SNS 만족도 조사 이벤트",
