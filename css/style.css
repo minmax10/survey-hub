@@ -1184,7 +1184,7 @@ img, svg { max-width: 100%; }
 .guides-strip-head > a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .guide-strip-list {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1196,7 +1196,7 @@ img, svg { max-width: 100%; }
 .guide-strip-list a {
   display: block;
   height: 100%;
-  padding: 17px 18px 19px;
+  padding: 17px 15px 19px;
   text-decoration: none;
 }
 .guide-strip-list a:hover { background: var(--bg-soft); }
@@ -1224,7 +1224,7 @@ img, svg { max-width: 100%; }
   font-size: 12.5px;
   line-height: 1.65;
 }
-@media (max-width: 760px) {
+@media (max-width: 860px) {
   .guide-strip-list { grid-template-columns: 1fr; }
   .guide-strip-list li { border-right: 0; border-bottom: 1px solid var(--line); }
   .guide-strip-list li:last-child { border-bottom: 0; }
