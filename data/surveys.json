@@ -1326,10 +1326,12 @@
         "count": 35
       },
       "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
+        "label": "연락처",
+        "level": "contact",
         "login": false,
-        "fields": []
+        "fields": [
+          "연락처"
+        ]
       },
       "difficulty": {
         "level": "normal",
@@ -1724,10 +1726,12 @@
         "count": 100
       },
       "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
+        "label": "연락처",
+        "level": "contact",
         "login": false,
-        "fields": []
+        "fields": [
+          "연락처"
+        ]
       },
       "difficulty": {
         "level": "normal",
@@ -2040,10 +2044,13 @@
         "count": 100
       },
       "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
+        "label": "성명·연락처",
+        "level": "contact",
         "login": false,
-        "fields": []
+        "fields": [
+          "성명",
+          "연락처"
+        ]
       },
       "difficulty": {
         "level": "normal",
@@ -2394,10 +2401,13 @@
         "count": 350
       },
       "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
+        "label": "성명·연락처",
+        "level": "contact",
         "login": false,
-        "fields": []
+        "fields": [
+          "성명",
+          "연락처"
+        ]
       },
       "difficulty": {
         "level": "easy",
@@ -2498,10 +2508,13 @@
         "count": 204
       },
       "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
+        "label": "성명·연락처",
+        "level": "contact",
         "login": false,
-        "fields": []
+        "fields": [
+          "성명",
+          "연락처"
+        ]
       },
       "difficulty": {
         "level": "easy",

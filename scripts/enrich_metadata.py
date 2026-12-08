@@ -71,6 +71,27 @@ OVERRIDES: dict[str, dict] = {
             "fields": ["성명", "연락처", "SNS 아이디"],
         },
     },
+    # 2026-12-08: 각 기관 응모 페이지의 '개인정보 수집·이용' 고지문 확인
+    # "[필수] 항목 휴대전화번호"
+    "nifs-survey-2026": {
+        "privacy": {"label": "연락처", "level": "contact", "login": False, "fields": ["연락처"]},
+    },
+    # 응모 스크립트의 개인정보 동의 항목: 휴대폰 번호
+    "kwater-drought": {
+        "privacy": {"label": "연락처", "level": "contact", "login": False, "fields": ["연락처"]},
+    },
+    # "수집하려는 개인정보의 항목 : 이름, 휴대폰 번호"
+    "ftc-consumer24": {
+        "privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]},
+    },
+    # "개인정보 수집 및 이용 항목 : 이름, 연락처"
+    "seoul-news10": {
+        "privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]},
+    },
+    # "수집하려는 개인정보의 항목 1) 이벤트 참여 : 이름, 휴대전화번호"
+    "kostat-ox": {
+        "privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]},
+    },
 }
 
 
