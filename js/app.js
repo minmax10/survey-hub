@@ -292,7 +292,7 @@
     var extras = extra || {};
     var options = {
       text: text,
-      attrs: { href: href, target: '_blank', rel: 'noopener noreferrer' }
+      attrs: { href: safeUrl(href), target: '_blank', rel: 'noopener noreferrer' }
     };
     if (extras.className) options.className = extras.className;
     Object.keys(extras).forEach(function (key) {
@@ -316,9 +316,30 @@
     );
   }
 
-  function hostOf(url) {
+  /**
+   * 링크로 쓸 수 있는 주소만 통과시킨다.
+   * http(s)와 같은 사이트의 상대 경로만 허용하고 javascript:, data:, vbscript:
+   * 처럼 스크립트가 실행될 수 있는 스킴은 빈 문자열로 막는다.
+   */
+  function safeUrl(url, fallback) {
+    var raw = typeof url === 'string' ? url.trim() : '';
+    if (!raw) return fallback || '';
     try {
-      return new URL(url).hostname.replace(/^www\./, '');
+      var parsed = new URL(raw, window.location.origin);
+      if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
+        return parsed.href;
+      }
+    } catch (error) {
+      return fallback || '';
+    }
+    return fallback || '';
+  }
+
+  function hostOf(url) {
+    var safe = safeUrl(url);
+    if (!safe) return '';
+    try {
+      return new URL(safe).hostname.replace(/^www\./, '');
     } catch (error) {
       return '';
     }
@@ -421,10 +442,12 @@
 
   function renderThumb(item) {
     if (!item.thumb) return null;
+    var thumbUrl = safeUrl(item.thumb);
+    if (!thumbUrl) return null;
     var img = el('img', {
       className: 'item-thumb',
       attrs: {
-        src: item.thumb,
+        src: thumbUrl,
         alt: '',
         width: '320',
         height: '180',
@@ -1048,11 +1071,17 @@
 
     sections.push(detailSection('참여 전에 확인할 것', [detailChecks(item, expired)]));
 
-    var cta = el('a', {
-      className: 'detail-cta' + (expired ? ' is-past' : ''),
-      text: expired ? '공식 페이지 열어보기' : '공식 페이지에서 참여하기',
-      attrs: { href: item.url, target: '_blank', rel: 'noopener noreferrer' }
-    });
+    var ctaUrl = safeUrl(item.url);
+    var cta = ctaUrl
+      ? el('a', {
+          className: 'detail-cta' + (expired ? ' is-past' : ''),
+          text: expired ? '공식 페이지 열어보기' : '공식 페이지에서 참여하기',
+          attrs: { href: ctaUrl, target: '_blank', rel: 'noopener noreferrer' }
+        })
+      : el('span', {
+          className: 'detail-cta is-past',
+          text: '공식 페이지 주소를 확인할 수 없습니다'
+        });
 
     var ctaBlock = el('div', { className: 'detail-cta-block' }, [
       cta,

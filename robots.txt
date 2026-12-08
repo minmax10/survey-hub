@@ -1,4 +1,20 @@
 User-agent: *
 Allow: /
 
+# 구글 검색·애드센스 크롤러는 항상 허용한다 (광고 게재·색인 유지)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
 Sitemap: https://minmax10.com/sitemap.xml

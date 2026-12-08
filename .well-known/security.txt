@@ -1,0 +1,5 @@
+Contact: https://github.com/minmax10/survey-hub/issues
+Expires: 2027-12-08T00:00:00.000Z
+Preferred-Languages: ko, en
+Canonical: https://minmax10.com/.well-known/security.txt
+Policy: https://minmax10.com/about.html
