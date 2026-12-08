@@ -17,7 +17,7 @@ GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애�
 ├── privacy.html          # 개인정보처리방침 (애드센스 심사 필수)
 ├── about.html            # 사이트 소개·선별 기준·문의 (심사 시 신뢰도에 도움)
 ├── 404.html              # GitHub Pages 오류 페이지
-├── guides/               # 설문참여 꿀팁(매거진) — index.html 허브 + 글 3편
+├── guides/               # 설문참여 꿀팁(매거진) — index.html 허브 + 글 11편
 ├── css/
 │   ├── style.css         # 디자인 토큰·레이아웃·목록 카드·상세 뷰·반응형·다크모드
 │   └── doc.css           # 문서형 페이지(방침·소개·404) + 매거진(글 읽기) 공통
@@ -98,7 +98,7 @@ python3 scripts/build_jsonld.py
 - 페이지 구성: 보안 메타 헤더(CSP 등, `guides/index.html` 값을 그대로 복사) · 애드센스 `<head>` 로더 · canonical/OG/Twitter · JSON-LD(WebPage·Breadcrumb·Organization, 접수 시작일을 알 수 있으면 Event) · 당첨확률/소요/개인정보/난이도 요약 · 요약·참여 조건·참여 팁·참여 전 확인 · 공식 링크(`rel="noopener noreferrer"`) · 관련 글 · 마감 임박 다른 공고.
 - `events/index.html` 은 전체 공고를 분류별로 모은 목록입니다. `sitemap.xml` 은 `scripts/build_sitemap.py` 가 마감이 지나지 않은 공고만 넣습니다.
 - 예전 공유 링크(`?survey=<id>`)도 계속 열립니다(같은 화면에서 상세 뷰로 전환, canonical 은 홈).
-- `/guides/` 는 ‘앤서픽 매거진’으로 부르는 읽기 전용 섹션입니다. 허브(`guides/index.html`) + 글 3편으로 이루어지고, 새 글은 같은 head(애드센스·canonical·OG·`Article` JSON-LD)를 복사해 추가합니다.
+- `/guides/` 는 ‘앤서픽 매거진’으로 부르는 읽기 전용 섹션입니다. 허브(`guides/index.html`) + 글 11편(2026-12-09 기준)으로 이루어지고, 새 글은 같은 head(애드센스·canonical·OG·`Article` JSON-LD)를 복사해 추가합니다.
 
 ---
 
