@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:58:27+09:00",
+  "updated": "2026-12-08T14:20:31+09:00",
   "note": "검토 후보 목록입니다. 사이트에 싣기 전에 주최 기관 원문에서 값을 확인하세요.",
   "sources": [
     {
@@ -7,30 +7,30 @@
       "name": "이벤트하우스",
       "url": "https://www.eventhouse.kr/site/website.php",
       "status": "ok",
-      "items": 4,
+      "items": 6,
       "note": "robots.txt 없음. 목록 1장만 읽고 1초 간격을 둔다.",
       "httpStatus": null,
-      "new": 4
+      "new": 6
     },
     {
       "id": "moapick",
       "name": "모아픽",
       "url": "https://moapick24.com/",
-      "status": "ok",
-      "items": 4,
-      "note": "robots.txt 전체 허용(대량 수집 봇만 차단). 목록 1장만 읽는다.",
-      "httpStatus": null,
-      "new": 3
+      "status": "blocked",
+      "items": 0,
+      "note": "HTTP 403 — 사이트가 접속을 거부했습니다. (파서 문제가 아니라 접속 거부입니다)",
+      "httpStatus": 403,
+      "new": 0
     },
     {
       "id": "thinkcontest",
       "name": "씽굿",
       "url": "https://www.thinkcontest.com/thinkgood/user/contest/index.do",
       "status": "ok",
-      "items": 4,
+      "items": 6,
       "note": "robots.txt Allow: /. sitemap 의 공개 상세 주소만 읽고 1초 간격을 둔다.",
       "httpStatus": null,
-      "new": 4
+      "new": 6
     },
     {
       "id": "ppomppu",
@@ -54,120 +54,12 @@
     }
   ],
   "counts": {
-    "total": 11,
-    "registered": 1,
+    "total": 12,
+    "registered": 0,
     "duplicate": 0,
     "expired": 0
   },
   "items": [
-    {
-      "id": "moapick-ev028",
-      "source": "moapick",
-      "sourceName": "모아픽",
-      "title": "2027 계룡내컷 주제 공모 이벤트",
-      "organizer": "계룡시청",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "",
-      "winners": "10명 추첨",
-      "deadline": "2026-12-08T18:00:00+09:00",
-      "deadlineNote": "12.08 18:00 마감",
-      "estimatedMinutes": 5,
-      "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "10명 추첨",
-        "count": 10
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "url": "https://moapick24.com/e/ev028/",
-      "sourceUrl": "https://moapick24.com/",
-      "summary": "로그인 불필요",
-      "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
-    },
-    {
-      "id": "moapick-ev029",
-      "source": "moapick",
-      "sourceName": "모아픽",
-      "title": "aT 2026년 중장기경영전략 2차 설문조사",
-      "organizer": "한국농수산식품유통공사",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "",
-      "winners": "100명 추첨",
-      "deadline": "2026-12-08T22:00:00+09:00",
-      "deadlineNote": "12.08 22:00 마감",
-      "estimatedMinutes": 3,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "100명 추첨",
-        "count": 100
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "url": "https://moapick24.com/e/ev029/",
-      "sourceUrl": "https://moapick24.com/",
-      "summary": "로그인 불필요",
-      "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
-    },
-    {
-      "id": "moapick-ev074",
-      "source": "moapick",
-      "sourceName": "모아픽",
-      "title": "2026 강서구 SNS 만족도 조사 이벤트",
-      "organizer": "서울특별시 강서구",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "",
-      "winners": "170명 추첨",
-      "deadline": "2026-12-08T23:30:00+09:00",
-      "deadlineNote": "12.08 23:30 마감",
-      "estimatedMinutes": 8,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "170명 추첨",
-        "count": 170
-      },
-      "privacy": {
-        "label": "로그인 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "로그인 후 참여"
-      },
-      "url": "https://moapick24.com/e/ev074/",
-      "sourceUrl": "https://moapick24.com/",
-      "summary": "로그인 필요",
-      "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
-    },
     {
       "id": "thinkcontest-112401",
       "source": "thinkcontest",
@@ -201,7 +93,42 @@
       "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401",
       "summary": "영상/UCC 어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
+      "lastSeen": "2026-12-08T14:22:25+09:00"
+    },
+    {
+      "id": "thinkcontest-112354",
+      "source": "thinkcontest",
+      "sourceName": "씽굿",
+      "title": "﻿VIVID RE: PLAY - 총상금 2천만원 AI 영상 창작 공모전",
+      "organizer": "ARKAIN, VIVID",
+      "category": "gift",
+      "tag": "공모전",
+      "reward": "상금",
+      "winners": "상금",
+      "deadline": "2026-12-13T00:00:00+09:00",
+      "deadlineNote": "2026-10-30 11:00 ~ 2026-12-13 00:00 · 영상/UCC · 시상 상금",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "상금"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "url": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112354",
+      "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112354",
+      "summary": "영상/UCC 어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
+      "firstSeen": "2026-12-08T14:22:25+09:00",
+      "lastSeen": "2026-12-08T14:22:25+09:00"
     },
     {
       "id": "eventhouse-322218",
@@ -237,7 +164,7 @@
       "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322218-515aaee7&go=1",
       "summary": "① 대국민 슬로건 공모전 투표 ② 폼제출",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
+      "lastSeen": "2026-12-08T14:22:25+09:00"
     },
     {
       "id": "eventhouse-322217",
@@ -273,7 +200,79 @@
       "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322217-45406b71&go=1",
       "summary": "① 밍글링 투어 사전알림 신청",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
+      "lastSeen": "2026-12-08T14:22:25+09:00"
+    },
+    {
+      "id": "eventhouse-322208",
+      "source": "eventhouse",
+      "sourceName": "이벤트하우스",
+      "title": "어울림플라자 이용만족도 설문하고 커피 받자 이벤트!!",
+      "organizer": "서울특별시",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "기프티콘",
+      "winners": "커피 기프티콘-00명",
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "deadlineNote": "2026-12-01 ~ 2026-12-14 24 :00 · 설문/투표 · 발표 2026-12-21",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "커피 기프티콘-00명",
+        "count": 0
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322208-e46edadd&go=2",
+      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322208-e46edadd&go=1",
+      "summary": "①어울림플라자 이용만족도 설문 ② 폼제출",
+      "firstSeen": "2026-12-08T14:22:25+09:00",
+      "lastSeen": "2026-12-08T14:22:25+09:00"
+    },
+    {
+      "id": "eventhouse-322209",
+      "source": "eventhouse",
+      "sourceName": "이벤트하우스",
+      "title": "서울특별시 10대뉴스 선정하고 치킨 받자 이벤트!!",
+      "organizer": "서울특별시",
+      "category": "gift",
+      "tag": "이벤트",
+      "reward": "상품권",
+      "winners": "치킨 상품권-50명 (포함 총) 350 명",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "deadlineNote": "2026-12-07 ~ 2026-12-18 24 :00 · 단순응모 · 발표 2026-12-24",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "치킨 상품권-50명 (포함 총) 350 명",
+        "count": 350
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322209-3462f9ef&go=2",
+      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322209-3462f9ef&go=1",
+      "summary": "① 서울특별시 10대뉴스 선정 ② 개인정보 입력",
+      "firstSeen": "2026-12-08T14:22:25+09:00",
+      "lastSeen": "2026-12-08T14:22:25+09:00"
     },
     {
       "id": "eventhouse-322215",
@@ -309,7 +308,7 @@
       "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322215-d3ae472f&go=1",
       "summary": "① 국민참여재판 응원 댓글 작성",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
+      "lastSeen": "2026-12-08T14:22:25+09:00"
     },
     {
       "id": "eventhouse-322210",
@@ -345,7 +344,44 @@
       "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322210-692987ef&go=1",
       "summary": "① 국가보훈부 12월 퀴즈 풀기 ② 폼제출",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
+      "lastSeen": "2026-12-08T14:22:25+09:00"
+    },
+    {
+      "id": "thinkcontest-112350",
+      "source": "thinkcontest",
+      "sourceName": "씽굿",
+      "title": "2026 제1회 KIBE 융합디자인 공모전",
+      "organizer": "(사)한국녹색플랜연구원",
+      "category": "gift",
+      "tag": "공모전",
+      "reward": "상금",
+      "winners": "상금",
+      "deadline": "2026-12-31T17:00:00+09:00",
+      "deadlineNote": "2026-12-28 09:00 ~ 2026-12-31 17:00 · 건축 디자인 · 시상 상금",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "상금"
+      },
+      "privacy": {
+        "label": "이메일",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "이메일"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "url": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112350",
+      "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112350",
+      "summary": "건축 디자인 대학생 대학원생 공모요강 확인",
+      "firstSeen": "2026-12-08T14:22:25+09:00",
+      "lastSeen": "2026-12-08T14:22:25+09:00"
     },
     {
       "id": "thinkcontest-112370",
@@ -380,7 +416,7 @@
       "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112370",
       "summary": "문학/수기 어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
+      "lastSeen": "2026-12-08T14:22:25+09:00"
     },
     {
       "id": "thinkcontest-112394",
@@ -415,7 +451,7 @@
       "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112394",
       "summary": "영상/UCC 어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
+      "lastSeen": "2026-12-08T14:22:25+09:00"
     },
     {
       "id": "thinkcontest-112402",
@@ -450,7 +486,7 @@
       "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112402",
       "summary": "문학/수기 어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 제한 없음",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T11:59:30+09:00"
+      "lastSeen": "2026-12-08T14:22:25+09:00"
     }
   ]
 }
