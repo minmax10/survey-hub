@@ -4,7 +4,7 @@ import pathlib, sys
 
 CSP = (
     "default-src 'self'; "
-    "script-src 'self' "
+    "script-src 'self' https://static.cloudflareinsights.com "
     "https://pagead2.googlesyndication.com https://*.googlesyndication.com "
     "https://googleads.g.doubleclick.net https://*.doubleclick.net "
     "https://tpc.googlesyndication.com "
@@ -16,7 +16,7 @@ CSP = (
     "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; "
     "font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; "
     "img-src 'self' data: https:; "
-    "connect-src 'self' "
+    "connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com "
     "https://pagead2.googlesyndication.com https://*.googlesyndication.com "
     "https://googleads.g.doubleclick.net https://*.doubleclick.net "
     "https://www.google.com https://*.google.com "
