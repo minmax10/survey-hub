@@ -49,6 +49,14 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="css/style.css?v=20261208s">
+<style>
+  /* 매거진 글이 11편으로 늘어 스트립을 데스크톱에서 4열·여러 줄로 배치 */
+  @media (min-width: 861px) {
+    .guide-strip-list { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 26px; }
+    .guide-strip-list li { border-right: 0; }
+    .guide-strip-list a { padding: 15px 0 17px; }
+  }
+</style>
 
 <!--
   ========================================================================
@@ -314,7 +322,7 @@
     <div class="guides-strip-head">
       <div class="guides-strip-title">
         <h2 id="guides-title">설문참여 꿀팁</h2>
-        <p>응모 전에 반복해서 생기는 질문 다섯 가지를 글로 정리했습니다.</p>
+        <p>응모 전에 반복해서 생기는 질문 열한 가지를 글로 정리했습니다.</p>
       </div>
       <a href="guides/">매거진 전체 보기 →</a>
     </div>
@@ -352,6 +360,48 @@
           <span class="kicker">5편 · 당첨 확인 · 6분</span>
           <strong>당첨 문자·기프티콘 놓치지 않는 루틴</strong>
           <p>스팸함 확인부터 발표일 관리, 기프티콘 유효기간까지.</p>
+        </a>
+      </li>
+      <li>
+        <a href="guides/condition-filter-guide.html">
+          <span class="kicker">6편 · 참여 조건 · 5분</span>
+          <strong>참여 조건만 보고 10초 만에 거르는 법</strong>
+          <p>로그인·배송 주소·SNS. 참여 방법 세 줄에서 시간과 노출을 따져 걸러냅니다.</p>
+        </a>
+      </li>
+      <li>
+        <a href="guides/event-type-map.html">
+          <span class="kicker">7편 · 유형별 비교 · 7분</span>
+          <strong>같은 '이벤트'가 아닙니다</strong>
+          <p>투표·설문은 3분, 체험단은 3주. 유형별 시간과 보상, 탈락 위험 비교표.</p>
+        </a>
+      </li>
+      <li>
+        <a href="guides/form-platform-compare.html">
+          <span class="kicker">8편 · 응모 폼 · 6분</span>
+          <strong>구글폼·네이버폼, 어디서 막히나</strong>
+          <p>로그인·중복 제한·첨부·수정 가능 여부가 도구마다 다릅니다. 날아가는 지점과 대비법.</p>
+        </a>
+      </li>
+      <li>
+        <a href="guides/survey-answer-guide.html">
+          <span class="kicker">9편 · 문항 답변 · 5분</span>
+          <strong>설문 주관식, 세 문장이면 충분합니다</strong>
+          <p>상황 한 문장, 불편 한 문장, 개선 한 줄. 무성의 응답으로 걸리는 지점까지.</p>
+        </a>
+      </li>
+      <li>
+        <a href="guides/reward-reading-guide.html">
+          <span class="kicker">10편 · 경품과 세금 · 6분</span>
+          <strong>'5천원권'과 '5천 포인트'는 다릅니다</strong>
+          <p>표기를 실제 가치로 환산하는 법과 5만원 넘는 경품의 원천징수 기준.</p>
+        </a>
+      </li>
+      <li>
+        <a href="guides/new-event-sources.html">
+          <span class="kicker">11편 · 공고 찾기 · 6분</span>
+          <strong>새 공고는 어디에 먼저 올라오나</strong>
+          <p>검색은 색인까지 며칠. 기관 게시판 네 곳을 도는 주 1회 10분 루틴.</p>
         </a>
       </li>
     </ul>
