@@ -22,6 +22,7 @@ INK_3 = (150, 148, 138)
 GREEN = (15, 92, 70)
 GREEN_SOFT = (226, 239, 232)
 LINE = (207, 198, 176)
+CARD = (255, 255, 255)
 
 
 def font(size, mono=False):
@@ -38,64 +39,74 @@ def make_og():
     img = Image.new("RGB", (width, height), PAPER)
     draw = ImageDraw.Draw(img)
 
-    # 오른쪽 레이더 그래픽 (은은한 장식)
-    cx, cy, base_r = 985, 300, 205
-    for ring, alpha in ((1.0, 60), (0.72, 45), (0.46, 90), (0.2, 130)):
-        r = int(base_r * ring)
-        draw.ellipse(
-            [cx - r, cy - r, cx + r, cy + r],
-            outline=(15, 92, 70, alpha),
-            width=2,
-        )
-    for angle in (0, 90, 180, 270):
-        import math
-
-        rad = math.radians(angle)
-        draw.line(
-            [
-                cx - int(base_r * math.cos(rad)),
-                cy - int(base_r * math.sin(rad)),
-                cx + int(base_r * math.cos(rad)),
-                cy + int(base_r * math.sin(rad)),
-            ],
-            fill=(15, 92, 70, 35),
-            width=1,
-        )
-    import math
-
-    sweep = math.radians(312)
-    draw.line(
-        [cx, cy, cx + int(base_r * math.cos(sweep)), cy + int(base_r * math.sin(sweep))],
-        fill=(15, 92, 70, 120),
-        width=3,
+    # 오른쪽 응답지 카드 (브랜드 '앤서픽' — 답을 고르는 장면)
+    card = [806, 148, 1128, 470]
+    draw.rounded_rectangle(
+        [card[0] + 4, card[1] + 8, card[2] + 4, card[3] + 8], radius=30, fill=(232, 227, 214)
     )
-    for (bx, by, br) in ((cx - 62, cy - 54, 7), (cx + 74, cy + 31, 5), (cx - 18, cy + 96, 6)):
-        draw.ellipse([bx - br, by - br, bx + br, by + br], fill=GREEN)
+    draw.rounded_rectangle(card, radius=30, fill=CARD, outline=LINE, width=2)
 
-    # 상단 라벨
-    text(draw, (72, 74), "SURVEY  RADAR", font(22, mono=True), GREEN)
-    draw.line([(72, 112), (72 + 48, 112)], fill=GREEN, width=3)
+    rows = [
+        (0.78, False),
+        (0.52, True),
+        (0.66, False),
+    ]
+    row_y = 206
+    for ratio, picked in rows:
+        cy = row_y
+        cx = card[0] + 44
+        if picked:
+            draw.ellipse([cx - 15, cy - 15, cx + 15, cy + 15], fill=GREEN)
+            draw.line(
+                [cx - 7, cy, cx - 2, cy + 6, cx + 8, cy - 7],
+                fill=CARD,
+                width=4,
+                joint="curve",
+            )
+            bar = GREEN
+        else:
+            draw.ellipse([cx - 14, cy - 14, cx + 14, cy + 14], outline=LINE, width=3)
+            bar = LINE
+        bar_w = int((card[2] - card[0] - 96) * ratio)
+        draw.rounded_rectangle(
+            [cx + 32, cy - 7, cx + 32 + bar_w, cy + 7], radius=7, fill=bar
+        )
+        row_y += 74
 
-    # 제목
-    text(draw, (70, 140), "오늘 열린 설문·이벤트,", font(66), INK, bold=2)
-    text(draw, (70, 226), "한곳에 모았습니다", font(66), INK, bold=2)
+    # 카드 안 하단 라벨
+    draw.line([card[0] + 40, 388, card[2] - 40, 388], fill=(236, 231, 220), width=2)
+    text(draw, (card[0] + 40, 410), "오늘 마감  ·  조건 확인됨", font(21), INK_3)
+
+    # 상단 워드마크
+    brand_font = font(27)
+    text(draw, (70, 64), "앤서픽", brand_font, GREEN, bold=1)
+    brand_w = int(draw.textbbox((0, 0), "앤서픽", font=brand_font)[2])
+    text(draw, (70 + brand_w + 20, 72), "ANSWER  PICK", font(19, mono=True), GREEN)
+
+    # 제목 (첫 화면 H1)
+    title_lines = ["헛걸음 없이 골라", "참여하는 공공기관", "설문·리서치"]
+    title_font = font(62)
+    y = 132
+    for line in title_lines:
+        text(draw, (68, y), line, title_font, INK, bold=2)
+        y += 76
 
     # 부제
-    text(draw, (72, 330), "마감 임박 순 · 경품·참여 조건까지 한눈에", font(30), INK_2)
+    text(draw, (72, 384), "마감 임박 순 · 경품·참여 조건까지 한눈에", font(28), INK_2)
 
     # 카테고리 칩
     chips = ["설문·투표", "기프티콘·이벤트", "고단가 리서치"]
     x = 72
     for label in chips:
-        f = font(24)
+        f = font(23)
         w = draw.textbbox((0, 0), label, font=f)[2]
-        box = [x, 402, x + w + 44, 402 + 52]
-        draw.rounded_rectangle(box, radius=26, fill=GREEN_SOFT)
-        text(draw, (x + 22, 413), label, f, GREEN)
+        box = [x, 444, x + w + 44, 444 + 50]
+        draw.rounded_rectangle(box, radius=25, fill=GREEN_SOFT)
+        text(draw, (x + 22, 454), label, f, GREEN)
         x = box[2] + 12
 
     # 하단 주소
-    text(draw, (72, 546), "minmax10.github.io/survey-hub", font(22, mono=True), INK_3)
+    text(draw, (72, 560), "minmax10.com", font(22, mono=True), INK_3)
 
     img.save(ROOT / "og-image.png", optimize=True)
     print("saved", ROOT / "og-image.png")

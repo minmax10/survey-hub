@@ -1,4 +1,4 @@
-# 설문레이더 (Survey Radar)
+# 앤서픽 (AnswerPick)
 
 공공기관·기업이 공개한 **설문조사 · 경품 이벤트 · 유료 리서치**를 모아 마감 임박 순으로 보여 주는 정적 웹사이트입니다.
 GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애드센스 광고 슬롯이 준비되어 있습니다.
@@ -86,7 +86,7 @@ python3 scripts/build_jsonld.py
 
 - 카드를 누르면 같은 페이지에서 목록이 사라지고 `?survey=<id>` 상세 뷰로 전환됩니다(`history.pushState` + `popstate`, 직접 URL 접근 지원). 상세 뷰는 `js/app.js` 가 `data/surveys.json` 으로 그리므로 **별도 HTML 파일을 만들 필요가 없습니다.**
 - 상세 뷰 구성: `← 공고 목록으로` · 카테고리/출처 배지 · 경품·당첨 인원·마감·예상 소요 · 요약·참여 조건·참여 팁·참여 전 확인 · 공식 페이지 CTA · 꿀팁 글 링크 · 비슷한 마감 임박 공고 · 이전/다음 공고. `document.title` 도 공고 제목으로 바뀝니다.
-- `/guides/` 는 ‘설문레이더 매거진’으로 부르는 읽기 전용 섹션입니다. 허브(`guides/index.html`) + 글 3편으로 이루어지고, 새 글은 같은 head(애드센스·canonical·OG·`Article` JSON-LD)를 복사해 추가합니다.
+- `/guides/` 는 ‘앤서픽 매거진’으로 부르는 읽기 전용 섹션입니다. 허브(`guides/index.html`) + 글 3편으로 이루어지고, 새 글은 같은 head(애드센스·canonical·OG·`Article` JSON-LD)를 복사해 추가합니다.
 
 ---
 
@@ -135,7 +135,7 @@ git push origin main:gh-pages     # 게시 브랜치 동기화 → 1~2분 뒤 �
 ### 새로 만들 때(다른 저장소에 배포)
 
 ```bash
-git init && git add . && git commit -m "feat: 설문레이더 초기 버전"
+git init && git add . && git commit -m "feat: 앤서픽 초기 버전"
 git branch -M main
 git remote add origin https://github.com/<USER>/<REPO>.git
 git push -u origin main

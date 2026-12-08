@@ -1,5 +1,5 @@
 /* =============================================================
-   app.js — 설문레이더 목록 렌더링·필터·검색·정렬·공유
+   app.js — 앤서픽 목록 렌더링·필터·검색·정렬·공유
    -------------------------------------------------------------
    구조
      1) 상수와 상태
@@ -839,7 +839,7 @@
       el('span', { text: '공유하기' })
     ]);
     shareButton.addEventListener('click', function () {
-      var data = { title: item.title + ' | 설문레이더', text: shareText(item), url: url };
+      var data = { title: item.title + ' | 앤서픽', text: shareText(item), url: url };
       if (!nativeShare(data, url, '공고 링크를 복사했어요. 붙여넣기로 보내세요.')) {
         copyLink(url, '공고 링크를 복사했어요. 붙여넣기로 보내세요.');
       }
@@ -1115,7 +1115,7 @@
       window.history.pushState({ survey: id }, '', window.location.pathname + '?' + params.toString());
     }
 
-    document.title = item ? item.title + ' | 설문레이더' : '공고를 찾을 수 없습니다 | 설문레이더';
+    document.title = item ? item.title + ' | 앤서픽' : '공고를 찾을 수 없습니다 | 앤서픽';
 
     if (opts.restoreScroll !== true) window.scrollTo(0, 0);
     focusDetailHeading();
@@ -1353,9 +1353,9 @@
     var item = state.detailId ? findItem(state.detailId) : null;
     if (item) url = absoluteSurveyUrl(item);
     var shareData = item
-      ? { title: item.title + ' | 설문레이더', text: shareText(item), url: url }
+      ? { title: item.title + ' | 앤서픽', text: shareText(item), url: url }
       : {
-          title: '공공기관 설문조사·경품 이벤트 모음 | 설문레이더',
+          title: '공공기관 설문조사·경품 이벤트 모음 | 앤서픽',
           text: '마감 임박 순으로 정리한 공공기관 설문·경품 이벤트 목록이에요.',
           url: url
         };
@@ -1434,7 +1434,7 @@
         if (initialSurvey) openDetail(initialSurvey, { push: false });
       })
       .catch(function (error) {
-        console.error('[설문레이더] 데이터 로드 실패:', error);
+        console.error('[앤서픽] 데이터 로드 실패:', error);
         renderLoadError();
       });
   }
