@@ -345,10 +345,10 @@
     }
   }
 
-  /** 공유할 수 있는 절대 주소. 상세는 ?survey=<id> 형태를 그대로 쓴다. */
+  /** 공유할 수 있는 절대 주소. 개별 공고는 /events/<id>.html 정적 페이지다. */
   function absoluteSurveyUrl(item) {
-    if (!item) return window.location.origin + window.location.pathname;
-    return window.location.origin + window.location.pathname + '?survey=' + encodeURIComponent(item.id);
+    if (!item) return window.location.origin + '/';
+    return window.location.origin + '/events/' + encodeURIComponent(item.id) + '.html';
   }
 
   /** 카드·공유 문구에 쓰는 한 줄 요약. */
@@ -432,7 +432,6 @@
       text: '자세히 보기',
       attrs: { href: detailHref(item.id), tabindex: '-1', 'aria-hidden': 'true' }
     });
-    bindDetailLink(more, item.id);
     var button = externalLink(item.url, '참여하기', {
       className: 'go-btn',
       'aria-label': item.title + ' 참여 페이지 새 창에서 열기'
@@ -462,6 +461,48 @@
     return img;
   }
 
+  function renderMeta(item) {
+    var chips = [];
+    var chance = item.winChance || null;
+    if (chance && chance.label) {
+      chips.push(
+        el('li', { className: 'meta-chip is-chance', dataset: { level: chance.level || 'unknown' } }, [
+          el('span', { className: 'k', text: '당첨확률' }),
+          el('b', { text: chance.label }),
+          chance.note ? el('em', { text: chance.note }) : null
+        ])
+      );
+    }
+    if (item.estimatedMinutes) {
+      chips.push(
+        el('li', { className: 'meta-chip' }, [
+          el('span', { className: 'k', text: '소요' }),
+          el('b', { text: '약 ' + item.estimatedMinutes + '분' })
+        ])
+      );
+    }
+    var privacy = item.privacy || null;
+    if (privacy && privacy.label) {
+      chips.push(
+        el('li', { className: 'meta-chip is-privacy', dataset: { level: privacy.level || 'unknown' } }, [
+          el('span', { className: 'k', text: '개인정보' }),
+          el('b', { text: privacy.label })
+        ])
+      );
+    }
+    var difficulty = item.difficulty || null;
+    if (difficulty && difficulty.label) {
+      chips.push(
+        el('li', { className: 'meta-chip is-level', dataset: { level: difficulty.level || 'normal' } }, [
+          el('span', { className: 'k', text: '난이도' }),
+          el('b', { text: difficulty.label })
+        ])
+      );
+    }
+    if (!chips.length) return null;
+    return el('ul', { className: 'item-meta', attrs: { 'aria-label': '미리보기 정보' } }, chips);
+  }
+
   function renderItem(item, now) {
     var head = el('div', { className: 'item-head' }, [
       el('span', { className: 'cat', text: categoryLabel(item.category) }),
@@ -473,13 +514,13 @@
       text: item.title,
       attrs: { href: detailHref(item.id), 'aria-label': item.title + ' 상세 보기' }
     });
-    bindDetailLink(titleLink, item.id);
 
     var body = el('div', { className: 'item-body' }, [
       renderThumb(item),
       el('div', { className: 'item-content' }, [
         el('h3', { className: 'item-title' }, [titleLink]),
         renderReward(item),
+        renderMeta(item),
         item.summary ? el('p', { className: 'item-tip', text: item.summary }) : null,
         renderEligibility(item)
       ])
@@ -493,12 +534,11 @@
       [head, body, foot]
     );
 
-    // 카드 어디를 눌러도 같은 화면에서 상세로 전환한다(링크·버튼은 기본 동작 유지).
+    // 카드 어디를 눌러도 개별 공고 페이지로 이동한다(링크·버튼은 기본 동작 유지).
     row.addEventListener('click', function (event) {
       if (!event.target.closest || event.target.closest('a, button')) return;
       if (!isPlainClick(event)) return;
-      state.lastOpenedId = item.id;
-      openDetail(item.id);
+      window.location.href = detailHref(item.id);
     });
 
     return row;
@@ -666,7 +706,6 @@
         })
       ]
     );
-    if (interactive) bindDetailLink(link, item.id);
     return link;
   }
 
@@ -699,9 +738,7 @@
   /* 4b) 상세 뷰 -------------------------------------------------- */
 
   function detailHref(id) {
-    var params = new URLSearchParams(window.location.search);
-    params.set('survey', id);
-    return window.location.pathname + '?' + params.toString();
+    return 'events/' + encodeURIComponent(id) + '.html';
   }
 
   function listHref() {
@@ -763,15 +800,6 @@
       prev: index > 0 ? ordered[index - 1] : null,
       next: index > -1 && index < ordered.length - 1 ? ordered[index + 1] : null
     };
-  }
-
-  function bindDetailLink(anchor, id) {
-    anchor.addEventListener('click', function (event) {
-      if (!isPlainClick(event)) return;
-      event.preventDefault();
-      state.lastOpenedId = id;
-      openDetail(id);
-    });
   }
 
   function detailSection(title, children) {
@@ -942,7 +970,6 @@
           attrs: { 'data-urgency': urgencyOf(days) }
         })
       ]);
-      bindDetailLink(link, other.id);
       return el('li', {}, [link]);
     });
     return el('section', { className: 'detail-more' }, [
@@ -959,7 +986,6 @@
         el('span', { className: 'dir', text: '← 이전 공고' }),
         el('strong', { text: near.prev.title })
       ]);
-      bindDetailLink(prevLink, near.prev.id);
       links.push(prevLink);
     }
     if (near.next) {
@@ -967,7 +993,6 @@
         el('span', { className: 'dir', text: '다음 공고 →' }),
         el('strong', { text: near.next.title })
       ]);
-      bindDetailLink(nextLink, near.next.id);
       links.push(nextLink);
     }
     var nodes = [];
@@ -1030,7 +1055,22 @@
       factCell('경품', item.reward || '공고 참조'),
       factCell('당첨 인원', item.winners || '공고 참조'),
       factCell('마감', deadlineValue, deadlineSub.join(' · '), urgent),
-      factCell('예상 소요', item.estimatedMinutes ? '약 ' + item.estimatedMinutes + '분' : '공고 참조')
+      factCell('예상 소요', item.estimatedMinutes ? '약 ' + item.estimatedMinutes + '분' : '공고 참조'),
+      factCell(
+        '당첨확률',
+        item.winChance && item.winChance.label ? item.winChance.label : '공고 참조',
+        item.winChance && item.winChance.note ? item.winChance.note : ''
+      ),
+      factCell(
+        '개인정보',
+        item.privacy && item.privacy.label ? item.privacy.label : '공고 참조',
+        item.privacy && item.privacy.login ? '로그인 필요' : ''
+      ),
+      factCell(
+        '참여 난이도',
+        item.difficulty && item.difficulty.label ? item.difficulty.label : '공고 참조',
+        item.difficulty && item.difficulty.note ? item.difficulty.note : ''
+      )
     ]);
 
     var sections = [];

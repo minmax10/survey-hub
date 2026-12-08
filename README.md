@@ -4,7 +4,7 @@
 GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애드센스 광고 슬롯이 준비되어 있습니다.
 
 - 라이브: <https://minmax10.com/>
-- 구성: HTML 1장 + CSS 2장 + JS 2장 + JSON 데이터 1장 (프레임워크·빌드 도구 없음)
+- 구성: 정적 HTML(목록 1장 + 공고별 페이지) + CSS 2장 + JS 2장 + JSON 데이터
 
 ---
 
@@ -13,6 +13,7 @@ GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애�
 ```
 .
 ├── index.html            # 메인(목록·필터·검색·FAQ) + SEO/OG/JSON-LD + 애드센스 슬롯
+├── events/               # 공고별 정적 페이지 (<id>.html) + 전체 목록(index.html) — build_event_pages.py 가 생성
 ├── privacy.html          # 개인정보처리방침 (애드센스 심사 필수)
 ├── about.html            # 사이트 소개·선별 기준·문의 (심사 시 신뢰도에 도움)
 ├── 404.html              # GitHub Pages 오류 페이지
@@ -24,10 +25,16 @@ GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애�
 │   ├── app.js            # 데이터 로드 · 필터 · 검색 · 정렬 · 렌더링 · 공유
 │   └── ads.js            # 애드센스 로더(플레이스홀더면 광고 영역 제거)
 ├── data/
-│   └── surveys.json      # ★ 콘텐츠 원본 (여기만 고치면 목록이 바뀜)
+│   ├── surveys.json      # ★ 콘텐츠 원본 (여기만 고치면 목록이 바뀜)
+│   └── collected_notices.json  # 수집기가 모은 '검토 후보' (사이트에 바로 올라가지 않음)
 ├── scripts/
-│   ├── build_jsonld.py   # JSON → index.html ItemList 구조화 데이터 재생성
-│   └── make_og_image.py  # og-image.png / favicon.png 재생성
+│   ├── collect_notices.py      # 여러 사이트 최신 공고 수집 → 정규화·중복 제거·마감 정리
+│   ├── collectors/             # 사이트별 파서 모듈(moapick·eventhouse·thinkcontest·ppomppu·suto)
+│   ├── enrich_metadata.py      # 모든 공고에 당첨확률·소요시간·개인정보·난이도 채우기
+│   ├── build_event_pages.py    # events/<id>.html 생성
+│   ├── build_sitemap.py        # sitemap.xml 재생성(공고 페이지 자동 반영)
+│   ├── build_jsonld.py         # JSON → index.html ItemList 구조화 데이터 재생성
+│   └── make_og_image.py        # og-image.png / favicon.png 재생성
 ├── robots.txt
 ├── sitemap.xml
 ├── ads.txt               # 애드센스 승인 후 pub ID 입력
@@ -75,6 +82,9 @@ python3 scripts/build_jsonld.py
 | `deadline` | ISO 8601 \| `null` | 마감 시각. `null` 이면 상시/미정 |
 | `deadlineNote` | string | `당첨 발표 12/15` 처럼 보조 설명 |
 | `estimatedMinutes` | number \| `null` | 예상 소요 시간(분) |
+| `winChance` | object | `{level: high\|mid\|low\|unknown, label: 높음\|보통\|낮음\|공고 참조, note: '400명 추첨', count}` — 당첨 인원 규모를 나눈 참고 지표 |
+| `privacy` | object | `{label: '성명·연락처', level, login: bool, fields: []}` — 공고·폼에 적힌 수집 항목만. 모르면 `label: '공고 참조'` |
+| `difficulty` | object | `{level: easy\|normal\|hard, label: 쉬움\|보통\|까다로움, note}` — 문항 수·로그인·자격 확인 기준 참고 표시 |
 | `eligibility` | string[] | 참여 조건(연령·로그인·인증샷 등) |
 | `summary` | string | 한 줄 설명 |
 | `tip` | string | 참여 팁 (카드에서는 `summary` 를 표시, `tip` 은 상세 뷰와 검색에 사용) |
@@ -82,11 +92,41 @@ python3 scripts/build_jsonld.py
 
 > 마감이 지난 항목은 자동으로 숨겨집니다. 목록 위 ‘지난 항목 보기’로 확인할 수 있습니다.
 
-### 상세 뷰(`?survey=<id>`)와 매거진(`/guides/`)
+### 공고 페이지(`/events/<id>.html`)와 매거진(`/guides/`)
 
-- 카드를 누르면 같은 페이지에서 목록이 사라지고 `?survey=<id>` 상세 뷰로 전환됩니다(`history.pushState` + `popstate`, 직접 URL 접근 지원). 상세 뷰는 `js/app.js` 가 `data/surveys.json` 으로 그리므로 **별도 HTML 파일을 만들 필요가 없습니다.**
-- 상세 뷰 구성: `← 공고 목록으로` · 카테고리/출처 배지 · 경품·당첨 인원·마감·예상 소요 · 요약·참여 조건·참여 팁·참여 전 확인 · 공식 페이지 CTA · 꿀팁 글 링크 · 비슷한 마감 임박 공고 · 이전/다음 공고. `document.title` 도 공고 제목으로 바뀝니다.
+- 카드를 누르면 `events/<id>.html` 로 이동합니다. 페이지는 `scripts/build_event_pages.py` 가 `data/surveys.json` 으로 만듭니다(직접 고치지 마세요 — 다음 빌드에 덮어씁니다).
+- 페이지 구성: 보안 메타 헤더(CSP 등, `guides/index.html` 값을 그대로 복사) · 애드센스 `<head>` 로더 · canonical/OG/Twitter · JSON-LD(WebPage·Breadcrumb·Organization, 접수 시작일을 알 수 있으면 Event) · 당첨확률/소요/개인정보/난이도 요약 · 요약·참여 조건·참여 팁·참여 전 확인 · 공식 링크(`rel="noopener noreferrer"`) · 관련 글 · 마감 임박 다른 공고.
+- `events/index.html` 은 전체 공고를 분류별로 모은 목록입니다. `sitemap.xml` 은 `scripts/build_sitemap.py` 가 마감이 지나지 않은 공고만 넣습니다.
+- 예전 공유 링크(`?survey=<id>`)도 계속 열립니다(같은 화면에서 상세 뷰로 전환, canonical 은 홈).
 - `/guides/` 는 ‘앤서픽 매거진’으로 부르는 읽기 전용 섹션입니다. 허브(`guides/index.html`) + 글 3편으로 이루어지고, 새 글은 같은 head(애드센스·canonical·OG·`Article` JSON-LD)를 복사해 추가합니다.
+
+---
+
+### 수집 → 반영 → 빌드 순서
+
+```bash
+# 1) 여러 사이트에서 최신 공고 '후보' 모으기 (사이트에 바로 올라가지 않습니다)
+python3 scripts/collect_notices.py --limit 20
+#    → data/collected_notices.json · 소스별 상태/신규 건수 표
+
+# 2) 후보 중 실을 공고를 주최 기관 원문에서 확인하고 data/surveys.json 에 추가
+
+# 3) 미리보기 4종(당첨확률·소요시간·개인정보·난이도) 채우기
+python3 scripts/enrich_metadata.py
+
+# 4) 공고 페이지·구조화 데이터·사이트맵
+python3 scripts/build_event_pages.py
+python3 scripts/build_jsonld.py
+python3 scripts/build_sitemap.py
+```
+
+수집기 원칙
+
+- 수집 결과는 **검토 후보**입니다. 사이트에 싣는 값은 주최 기관 원문에서 다시 확인한 것만 `surveys.json` 에 넣습니다(자동 게재 없음).
+- 모르는 값은 비워 두고 `공고 참조`로 표시합니다. 추정해서 채우지 않습니다.
+- **슈퍼투데이(suto.co.kr)는 푸터에서 자동 수집·타 서비스 이용을 명시적으로 금지**합니다. 그래서 `collectors/suto.py` 는 값을 가져오지 않고 그 사실만 보고합니다(운영진 허락·API 없이는 수집하지 않습니다).
+- 뽐뿌는 robots.txt 가 `/zboard/` 를 허용하지만 이 작업 환경(해외 회선)에서는 403 으로 막힙니다. 접속되는 환경에서만 값을 긁습니다.
+- 요청은 목록 1장(씽굿은 sitemap + 상세 몇 장)만, 요청 사이 1초 간격으로 보냅니다.
 
 ---
 
@@ -147,7 +187,7 @@ git push origin main:gh-pages      # gh-pages 브랜치가 생기면 Pages가 �
 `.nojekyll` 이 포함되어 있어 Jekyll 처리는 생략됩니다.
 
 도메인을 바꾸면 아래 파일의 `https://minmax10.com/` 를 함께 바꿔 주세요.
-`index.html`(canonical·og:url·JSON-LD), `privacy.html`, `about.html`, `robots.txt`, `sitemap.xml`, `scripts/build_jsonld.py`.
+`index.html`(canonical·og:url·JSON-LD), `privacy.html`, `about.html`, `robots.txt`, `sitemap.xml`, `scripts/build_jsonld.py`, `scripts/build_event_pages.py`, `scripts/build_sitemap.py`.
 
 ```bash
 grep -rl "minmax10.github.io/survey-hub" . --exclude-dir=.git | xargs sed -i 's|https://minmax10.com|https://내도메인|g'
