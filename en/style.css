@@ -476,7 +476,7 @@ input.num::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 
 /* the won sign overhangs its cell in monospace faces; give it its own small box */
 .cur-mark {
-  font-size: .56em; letter-spacing: 0; margin-right: .07em;
+  font-size: .62em; letter-spacing: 0; margin-right: .14em;
   color: var(--ink-3);
 }
 .burn-v .cur-mark { font-size: .62em; }
