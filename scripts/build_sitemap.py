@@ -47,6 +47,7 @@ def main() -> int:
     entries = [
         url_entry(SITE_URL, today, "daily", "1.0"),
         url_entry(SITE_URL + "events/", today, "daily", "0.8"),
+        url_entry(SITE_URL + "en/", today, "weekly", "0.7"),
     ]
     for item in open_items:
         entries.append(url_entry(f"{SITE_URL}events/{item['id']}.html", today, "daily", "0.7"))

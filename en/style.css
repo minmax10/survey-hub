@@ -690,6 +690,12 @@ input.num::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
   .top-nav a:first-child { display: none; }
 }
 
+@media (max-width: 460px) {
+  .ln { flex-wrap: wrap; }
+  .ln .lead { display: none; }
+  .ln dd { margin-left: auto; }
+}
+
 @media (max-width: 520px) {
   .row-2 { grid-template-columns: 1fr; gap: 0; }
   .hidden-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
