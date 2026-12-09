@@ -619,7 +619,19 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://minmax10.com/guides/gifticon-claim-guide.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://minmax10.com/guides/new-event-sources.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/guides/official-answer-search.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -656,6 +668,12 @@
   </url>
   <url>
     <loc>https://minmax10.com/guides/winning-check-routine.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/guides/year-end-survey-routine.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
