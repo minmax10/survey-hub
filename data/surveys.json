@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:14:00+09:00",
+  "updated": "2026-12-09T11:45:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,46 @@
     }
   ],
   "items": [
+    {
+      "id": "jejunolda-portal-satisfaction-2026",
+      "title": "2026년 제주문화예술종합포털 '제주인놀다' 이용자 만족도 조사",
+      "organizer": "제주특별자치도 · 제주문화예술재단",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "CU 모바일 금액권 5,000원권",
+      "winners": "선착순 400명",
+      "deadline": "2026-12-23T23:59:00+09:00",
+      "deadlineNote": "2026-12-09 ~ 12-23 24:00 (공고 기준)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "선착순 400명",
+        "count": 400
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "제주인놀다 홈페이지를 이용해 본 사람(비회원도 참여 가능)",
+        "만 20세 이상 응답 가능",
+        "로그인 없이 응답, 경품 지급용 이름·휴대전화번호 입력"
+      ],
+      "summary": "제주특별자치도와 제주문화예술재단이 제주인놀다(제주 문화예술 종합포털)를 더 편하게 만들기 위해 여는 이용자 만족도 조사입니다. 구글 폼 3단계, 객관식 13문항에 선택 주관식 하나로 약 3분이면 끝나고, 먼저 응답한 400명에게 5,000원 상당 CU 모바일 금액권을 줍니다.",
+      "tip": "회원 가입 여부와 제주도민 여부를 먼저 묻기 때문에, 가입하지 않은 사람과 제주 밖에 사는 사람도 응답할 수 있습니다. 이용 빈도는 '월 1회 미만(연 수회)'까지 있어 실제로 가끔 봤다면 그대로 고르면 되고, 만족도는 한쪽으로 몰지 말고 항목별로 다르게 답하는 편이 자연스럽습니다. 선착순이라 늦게 제출하면 경품에서 밀릴 수 있습니다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg/viewform"
+    },
     {
       "id": "keiti-homepage-satisfaction-2026",
       "title": "2026년 한국환경산업기술원 홈페이지 사용자 만족도 조사",
