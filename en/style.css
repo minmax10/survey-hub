@@ -691,7 +691,8 @@ input.num::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 }
 
 @media (max-width: 460px) {
-  .ln { flex-wrap: wrap; }
+  .ln { flex-wrap: wrap; row-gap: 2px; }
+  .ln dt { min-width: max-content; }
   .ln .lead { display: none; }
   .ln dd { margin-left: auto; }
 }
