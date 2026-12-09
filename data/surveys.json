@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:30:00+09:00",
+  "updated": "2026-12-09T11:14:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,81 @@
     }
   ],
   "items": [
+    {
+      "id": "keiti-homepage-satisfaction-2026",
+      "title": "2026년 한국환경산업기술원 홈페이지 사용자 만족도 조사",
+      "organizer": "한국환경산업기술원",
+      "category": "gift",
+      "tag": "설문",
+      "reward": "샴푸+클렌징바 세트",
+      "winners": "160명",
+      "deadline": "2026-12-10T23:59:00+09:00",
+      "deadlineNote": "2026-12-01 ~ 12-10 23:59",
+      "estimatedMinutes": 6,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "160명",
+        "count": 160
+      },
+      "privacy": {
+        "label": "연락처",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "대한민국 국민 누구나",
+        "로그인 없이 구글 폼으로 응답",
+        "휴대전화번호 등 연락처 입력"
+      ],
+      "summary": "한국환경산업기술원이 홈페이지 이용 경험과 불편 사항을 듣기 위해 여는 연말 만족도 조사입니다. 구글 폼 8단계로 약 6분이면 끝나고, 응답자 가운데 160명을 추첨해 샴푸와 클렌징바 세트를 보냅니다.",
+      "tip": "홈페이지를 거의 쓰지 않았다면 방문 목적을 '자료 확인' 정도로 두고 불편 사항은 솔직하게 적으면 됩니다. 당첨자는 12월 14일까지 개별 문자로 안내하니 휴대전화번호를 정확히 넣으세요.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform"
+    },
+    {
+      "id": "childcare-data-satisfaction-2026",
+      "title": "2026년 대국민 데이터 제공 만족도 조사",
+      "organizer": "한국영유아보육·교육진흥원(임신육아종합포털)",
+      "category": "gift",
+      "tag": "설문",
+      "reward": "GS25 모바일 상품권 1만원권",
+      "winners": "170명",
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "deadlineNote": "2026-11-30 ~ 12-09",
+      "estimatedMinutes": 6,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "170명",
+        "count": 170
+      },
+      "privacy": {
+        "label": "로그인 불필요",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "대한민국 국민 누구나",
+        "로그인 없이 설문 링크로 참여"
+      ],
+      "summary": "보육·교육 통계자료를 어떻게 쓰고 있는지, 어떤 데이터가 더 필요한지를 묻는 대국민 설문입니다. 임신육아종합포털 공지에 걸린 링크로 약 6분 응답하면 되고, 추첨으로 170명에게 GS25 모바일 상품권 1만원권을 줍니다.",
+      "tip": "통계를 실제로 내려받아 써 본 적이 없다면 '이용 경험 없음'으로 두고 필요한 데이터 항목만 골라도 참여됩니다. 마감이 12월 9일이라 당일 접속이 몰릴 수 있습니다.",
+      "url": "https://isurvey.panel.co.kr/?Alias=8139233100"
+    },
     {
       "id": "goesan-content-vote-2026",
       "title": "2026 괴산군 SNS를 빛낸 최고의 콘텐츠 투표",
