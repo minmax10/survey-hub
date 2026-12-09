@@ -632,6 +632,87 @@
 .guide-bottom a::after { content: '→'; font-size: 12px; }
 .guide-bottom a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
+/* 매거진 특집 배너 (번호 없는 별도 글) */
+.mag-feature {
+  margin: 20px 0 34px;
+  padding: 22px 22px 24px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+}
+.mag-feature-kicker {
+  margin: 0 0 11px;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+}
+.mag-feature a { display: block; color: inherit; text-decoration: none; }
+.mag-feature h2 {
+  margin: 0 0 11px;
+  font-size: clamp(20px, 2.8vw, 24px);
+  line-height: 1.44;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.mag-feature a:hover h2 { text-decoration: underline; text-underline-offset: 4px; }
+.mag-feature p {
+  margin: 0 0 13px;
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+.mag-feature-meta {
+  color: var(--ink-3);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+/* 참고 문헌 — 학술 서지 목록 */
+.prose h2 .refs-lang {
+  margin-left: 8px;
+  color: var(--ink-3);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  vertical-align: middle;
+}
+.prose .refs-note {
+  margin-bottom: 20px;
+  color: var(--ink-3);
+  font-size: 13px;
+  line-height: 1.75;
+}
+.prose .refs {
+  margin: 0;
+  padding: 0 0 0 18px;
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--ink-2);
+}
+.prose .refs > li {
+  margin-bottom: 13px;
+  padding-left: 2px;
+  text-wrap: pretty;
+}
+.prose .refs > li::marker {
+  color: var(--ink-3);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+.prose .refs em { font-style: italic; }
+.prose .refs a {
+  color: var(--ink-3);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  word-break: break-all;
+}
+.prose .refs a:hover {
+  color: var(--ink);
+  border-bottom-color: var(--ink-3);
+}
+
 @media (max-width: 560px) {
   .mag-mark { letter-spacing: 0.1em; }
   .guide-pager strong { font-size: 13px; }
