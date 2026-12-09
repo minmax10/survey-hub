@@ -43,6 +43,7 @@
     barPaidTxt: $('barPaidTxt'), barHiddenTxt: $('barHiddenTxt'),
     oScreen: $('oScreen'), oScreenYear: $('oScreenYear'),
     oDay: $('oDay'), oMonth: $('oMonth'), oYear: $('oYear'), oTen: $('oTen'),
+    oNominalMark: $('oNominalMark'), oNetMark: $('oNetMark'), oCostMark: $('oCostMark'),
     oRealMark: $('oRealMark'), oDayMark: $('oDayMark'), oMonthMark: $('oMonthMark'),
     oYearMark: $('oYearMark'), oTenMark: $('oTenMark'),
     oCapSave: $('oCapSave'), oBuys: $('oBuys'), rDate: $('rDate'),
@@ -222,9 +223,9 @@
       .toString().replace(/\.0$/, '') + ' h a week';
 
     /* step 1 lines */
-    tween(el.oNominal, p.nominal, m2);
-    tween(el.oNet, p.net, m2);
-    tween(el.oCostYear, Math.abs(p.costAnnual), m0);
+    setMoney(el.oNominal, el.oNominalMark, p.nominal, p.cur, p.cur === 'KRW' ? 0 : 2);
+    setMoney(el.oNet, el.oNetMark, p.net, p.cur, p.cur === 'KRW' ? 0 : 2);
+    setMoney(el.oCostYear, el.oCostMark, Math.abs(p.costAnnual), p.cur, 0);
     el.oTied.textContent = fmtHours(p.tiedWeek);
 
     setMoney(el.oReal, el.oRealMark, p.real, p.cur, p.cur === 'KRW' ? 0 : 2);
