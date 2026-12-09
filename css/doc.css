@@ -242,6 +242,15 @@
 @media (prefers-color-scheme: dark) {
   .prose figure img { border-color: var(--line-strong); }
 }
+/* 글 폭(680px)보다 넓게 — 도해 안의 글씨를 읽을 수 있게 */
+@media (min-width: 900px) {
+  .prose .guide-figure {
+    position: relative;
+    left: 50%;
+    width: min(1000px, calc(100vw - 48px));
+    transform: translateX(-50%);
+  }
+}
 
 .callout {
   margin: 26px 0;
