@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:30:00+09:00",
+  "updated": "2026-12-09T11:10:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,241 @@
     }
   ],
   "items": [
+    {
+      "id": "mois-goodprice-survey-2026",
+      "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
+      "organizer": "행정안전부",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "모바일 편의점 상품권 5,000원 / 아이스크림 상품권 1만원",
+      "winners": "100명 / 3명",
+      "deadline": "2026-12-16T23:59:00+09:00",
+      "deadlineNote": "2026-11-19 ~ 12-16",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명 / 3명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "로그인 불필요",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "착한가격업소를 이용해 본 사람이면 누구나",
+        "로그인·주소 없이 구글 폼으로 참여",
+        "연령대와 연락처만 입력"
+      ],
+      "summary": "행정안전부가 착한가격업소와 누리집을 더 쓰기 좋게 만들려고 여는 만족도 조사입니다. 업소를 알게 된 경로, 방문 목적과 횟수, 정보 충분성·정확성·최신성, 화면 편의성, 전반 만족과 개선 의견을 묻고 참여자에게 편의점 5,000원권(100명)과 아이스크림 1만원권(3명)을 보냅니다.",
+      "tip": "업소를 실제로 이용해 본 적이 없다면 첫 문항에서 '이용한 적 없음'을 고르고, 만족도 문항은 경험한 범위에서 보통으로 답하면 됩니다. 개선 의견에는 지역별 지도와 가격 업데이트 날짜 표시처럼 구체적인 제안을 적으면 성실한 응답으로 보입니다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform"
+    },
+    {
+      "id": "tongyeong-seafood-survey-2026",
+      "title": "통영 대표 명품 수산물 설문조사 이벤트",
+      "organizer": "통영시",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "스타벅스 5,000원 교환권",
+      "winners": "100명",
+      "deadline": "2026-12-11T09:00:00+09:00",
+      "deadlineNote": "2026-12-04 ~ 12-11 09:00",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "연락처·성별",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "연락처",
+          "성별"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "전국 누구나 참여 가능",
+        "로그인·주소 없이 네이버 폼으로 참여",
+        "이름·연락처·성별·연령대·거주 지역 입력"
+      ],
+      "summary": "통영시가 대표 수산물을 정하고 소비 트렌드를 확인하려고 여는 설문입니다. 수산물 구입 빈도와 경로, 통영 대표 수산물로 알맞은 품목, 앞으로 필요한 분야를 묻고 참여자 100명에게 스타벅스 5,000원 교환권을 보냅니다.",
+      "tip": "수산물 구입 빈도와 주 구매처만 고르면 되는 짧은 설문입니다. 대표 수산물 문항은 여러 개를 고를 수 있으니 평소 먹어 본 품목을 중심으로 선택하면 됩니다.",
+      "url": "https://form.naver.com/response/JNGZ0eABOxH"
+    },
+    {
+      "id": "opm-sns-satisfaction-2026",
+      "title": "2026 국무총리실 SNS 채널 만족도 조사",
+      "organizer": "국무총리실",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "네이버페이 포인트 1만원",
+      "winners": "550명",
+      "deadline": "2026-12-13T23:59:00+09:00",
+      "deadlineNote": "2026-12-05 ~ 12-13",
+      "estimatedMinutes": 10,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "550명",
+        "count": 550
+      },
+      "privacy": {
+        "label": "연락처·성별",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "연락처",
+          "성별"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "10분 분량"
+      },
+      "eligibility": [
+        "누구나 참여 가능",
+        "로그인·주소 없이 네이버 폼으로 참여",
+        "이름·연락처·성별·연령대·직업 입력"
+      ],
+      "summary": "국무총리실이 소통 채널을 개선하려고 여는 만족도 조사입니다. 주로 보는 채널과 방문 횟수, 콘텐츠 이해도와 흥미, 정보의 유용성, 채널별 만족도와 SNS 이용 태도를 묻고 참여자 550명에게 네이버페이 포인트 1만원을 보냅니다.",
+      "tip": "채널을 실제로 보지 않았다면 홈페이지 위주로 답하고 SNS 문항은 '방문하지 않음'을 고르면 됩니다. 10단계 중 리커트 문항이 여러 페이지 이어지므로 중간에 창을 닫지 말고 한 번에 끝내는 편이 좋습니다.",
+      "url": "https://form.naver.com/response/AOMyFsxvyFC"
+    },
+    {
+      "id": "nier-homepage-survey-2026",
+      "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사",
+      "organizer": "국립환경과학원",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "기프티콘",
+      "winners": "50명",
+      "deadline": "2026-12-13T18:00:00+09:00",
+      "deadlineNote": "~2026-12-13 18:00",
+      "estimatedMinutes": 7,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "성명·연락처·주소",
+        "level": "wide",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처",
+          "주소"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "누구나 참여 가능",
+        "로그인·주소·이름·연락처 없이 네이버 폼으로 참여",
+        "당첨 확인용 닉네임만 입력"
+      ],
+      "summary": "국립환경과학원이 대표홈페이지를 개선하려고 여는 서비스 만족도 조사입니다. 홈페이지를 알게 된 경로와 방문 목적·횟수, 디자인과 정보 구조, 검색과 메뉴 사용성, 전반 만족도를 7점 척도로 묻고 참여자 50명에게 기프티콘을 보냅니다.",
+      "tip": "이름과 연락처를 받지 않고 당첨 확인용 닉네임만 받는 드문 형태입니다. 닉네임을 잊으면 당첨 확인이 어려우니 따로 적어 두고, 홈페이지를 처음 본 경우 '처음 방문'과 '연구정보 파악'을 고르면 됩니다.",
+      "url": "https://form.naver.com/response/AzVRgpv7cus"
+    },
+    {
+      "id": "anyang-top10-news-vote-2026",
+      "title": "2026년 시민이 뽑은 안양시 10대 뉴스 투표",
+      "organizer": "안양시",
+      "category": "vote",
+      "tag": "투표",
+      "reward": "메가커피 기프티콘",
+      "winners": "50명",
+      "deadline": "2026-12-14T00:00:00+09:00",
+      "deadlineNote": "2026-11-30 ~ 12-14 00:00",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "성별",
+        "level": "basic",
+        "login": false,
+        "fields": [
+          "성별"
+        ]
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "안양시민이 아니어도 참여 가능",
+        "로그인·주소 없이 네이버 폼으로 참여",
+        "연락처·성별·연령대·거주 지역 입력"
+      ],
+      "summary": "안양시가 한 해의 주요 성과를 시민 투표로 정리하는 이벤트입니다. 민선 9기 출범부터 철도지하화, 스마트도시, 자율주행버스, 통합돌봄까지 18개 후보 가운데 10개를 고르고 참여자 50명에게 메가커피 기프티콘을 보냅니다.",
+      "tip": "18개 중 정확히 10개를 골라야 제출됩니다. 10개를 넘기면 선택이 막히니, 관심 가는 항목을 세어 가며 고르고 관심 분야가 겹치지 않게 나눠 선택하면 됩니다.",
+      "url": "https://form.naver.com/response/E81AltezcIg"
+    },
+    {
+      "id": "junggu-gwangjang-survey-2026",
+      "title": "2026 중구 소식지 '중구광장' 구민 만족도 조사",
+      "organizer": "서울 중구청",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "이디야 커피 모바일 쿠폰",
+      "winners": "100명",
+      "deadline": "2026-12-20T23:30:00+09:00",
+      "deadlineNote": "2026-11-27 ~ 12-20 23:30, 당첨자 발표 2027년 1월호",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "로그인 불필요",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "중구광장을 받아 보는 구독자 대상(서울 거주 여부는 무관)",
+        "로그인·주소 없이 네이버 폼으로 참여",
+        "연락처만 입력",
+        "폼에 'AI에 의한 자동응모를 금지합니다' 안내가 있다"
+      ],
+      "summary": "서울 중구가 소식지 '중구광장'을 개선하려고 여는 구독자 만족도 조사입니다. 읽게 된 경로, 전반 만족과 도움 정도, 관심 분야와 확대 희망 콘텐츠, 글자 크기와 지면·배부 방식, 모바일 소식지 이용까지 묻고 참여자 100명에게 이디야 커피 쿠폰을 보냅니다.",
+      "tip": "분량이 22문항으로 길지만 대부분 선택형입니다. 소식지를 받아 본 적이 없다면 배부 방식 문항에서 '받아보지 않아 모른다'를 고를 수 있고, 폼에 자동응모 금지 문구가 있으니 직접 응답해야 합니다.",
+      "url": "https://form.naver.com/response/LAkb7Ymy3v9"
+    },
     {
       "id": "sejong-hakdang-website-survey-2026",
       "title": "2026 세종학당재단 누리집 이용자 만족도 조사",
