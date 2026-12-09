@@ -28,6 +28,42 @@
   ],
   "items": [
     {
+      "id": "sople-k-export-market-vote-2026",
+      "title": "앞으로 가장 기대되는 K-수출 유망 시장은? (소플투표)",
+      "organizer": "대한상공회의소 소플(SOPL)",
+      "category": "vote",
+      "tag": "투표",
+      "reward": "네이버페이(참여자 전원)",
+      "winners": "참여자 전원",
+      "deadline": "2026-12-23T18:00:00+09:00",
+      "deadlineNote": "2026-12-09 ~ 12-23 18:00 (소플 투표 페이지 표기) · 당첨자 발표일 미입력",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "참여자 전원"
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "로그인 후 참여"
+      },
+      "eligibility": [
+        "대한민국 누구나(소플 계정 로그인 후 투표)",
+        "글로벌 사우스 시장 안에서 가장 공략해야 할 지역 1곳 선택",
+        "투표만 하면 참여자 전원 네이버페이 지급(공고 표기)"
+      ],
+      "summary": "대한상공회의소의 정책 참여 플랫폼 '소플'이 여는 12월 소플투표입니다. 아세안·인도·중동·라틴아메리카·아프리카 가운데 앞으로 가장 기대되는 K-수출 시장을 고르는 한 문항짜리 투표로, 공고상 참여자 전원에게 네이버페이를 준다고 표기돼 있습니다.",
+      "tip": "슈퍼투데이 공고에는 '참여자 전원'으로 적혀 있지만 실제 지급은 소플 계정 포인트·네이버페이 교환 방식일 수 있으니 투표 전 소플의 지급 안내를 한 번 확인하세요. 마감은 12월 23일 오후 6시입니다.",
+      "url": "https://sople.me/survey/355262?boardType=ISSUE_PICK_VOTE"
+    },
+    {
       "id": "techfocus-3rd-anniversary-quiz-2026",
       "title": "테크 포커스 3주년 기념 '케박사 찾기' 퀴즈",
       "organizer": "한국산업기술기획평가원(KEIT)",
