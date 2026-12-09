@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:00:00+09:00",
+  "updated": "2026-12-09",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,47 @@
     }
   ],
   "items": [
+    {
+      "id": "techfocus-3rd-anniversary-quiz-2026",
+      "title": "테크 포커스 3주년 기념 '케박사 찾기' 퀴즈",
+      "organizer": "한국산업기술기획평가원(KEIT)",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "커피 교환권",
+      "winners": "200명",
+      "deadline": "2026-12-09T23:59:00+09:00",
+      "deadlineNote": "2026-11-10 ~ 12-09, 당첨자 발표 공지 없음(개별 안내)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "200명",
+        "count": 200
+      },
+      "privacy": {
+        "label": "성명·연락처·이메일",
+        "level": "wide",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처",
+          "이메일"
+        ]
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "누구나 참여(지역·연령 제한 없음)",
+        "월간지 웹진에서 케박사가 든 6글자 키워드를 찾아 입력",
+        "이름·직업·전화번호·이메일 입력, 개인정보 동의"
+      ],
+      "summary": "한국산업기술기획평가원이 발행하는 산업기술 월간지 <테크 포커스>가 창간 3주년을 맞아 여는 퀴즈 이벤트입니다. 웹진 vol.37을 넘기며 케박사가 들고 있는 6글자 키워드를 찾아 응모 폼에 적으면 정답자 중 200명에게 커피 교환권을 줍니다.",
+      "tip": "키워드는 웹진(techfocus.kr) 페이지를 한 장씩 넘기며 케박사가 든 말풍선에서 찾습니다. 6칸짜리 입력란이라 철자 수를 맞춰 넣으면 됩니다. 마감이 12월 9일 23:59라 늦은 시간에는 폼이 느려질 수 있습니다.",
+      "url": "https://www.techfocus.kr/event.php"
+    },
     {
       "id": "mmca-mukeulli-survey-2026",
       "title": "뉴스레터 《뮤클리》 2026 설문조사",
@@ -2093,42 +2134,6 @@
       "summary": "축산물품질평가원이 기관 홍보(등급제·이력제 콘텐츠 등)에 대한 인지도와 만족도를 묻는 12문항 조사입니다. 응답자 중 40명에게 투썸플레이스 5천원권을 줍니다.",
       "tip": "기관 인지도·콘텐츠 접한 경로를 묻고, 마지막에 개선 요청을 주관식으로 받습니다. 응답은 4분이면 끝나고 로그인 없이 제출됩니다.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform"
-    },
-    {
-      "id": "kdca-health-talk-2026",
-      "title": "국민 제안 캠페인 '건강 궁금증 톡(Talk)'",
-      "organizer": "질병관리청",
-      "category": "gift",
-      "tag": "설문",
-      "reward": "모바일 커피 쿠폰 2만원권",
-      "winners": "50명",
-      "deadline": "2026-12-09T18:00:00+09:00",
-      "deadlineNote": "2026-12-08 ~ 12-09 18:00",
-      "estimatedMinutes": 3,
-      "winChance": {
-        "level": "mid",
-        "label": "보통",
-        "note": "50명",
-        "count": 50
-      },
-      "privacy": {
-        "label": "로그인 불필요",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "누구나 참여(연령·지역 제한 없음)",
-        "네이버폼 응모, 로그인 불필요"
-      ],
-      "summary": "질병관리청이 국민이 궁금해하는 건강 정보 주제를 직접 받아 정책·콘텐츠에 반영하려고 여는 제안 캠페인입니다. 궁금한 건강 주제와 이유, 알고 싶은 내용을 적으면 50명을 추첨해 커피 2만원권을 줍니다.",
-      "tip": "정답이 없는 주관식 설문이라 부담 없이 참여할 수 있습니다. 너무 개인적인 내용보다는 건강검진 수치 해석, 수면·피로 관리처럼 누구나 겪는 주제를 구체적으로 쓰면 채택되기 쉽습니다.",
-      "url": "https://form.naver.com/response/A9ez79gXKd2"
     },
     {
       "id": "mapo-citizen-paper-2026h2",
