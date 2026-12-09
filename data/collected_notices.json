@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:20:31+09:00",
+  "updated": "2026-12-10T00:09:56+09:00",
   "note": "검토 후보 목록입니다. 사이트에 싣기 전에 주최 기관 원문에서 값을 확인하세요.",
   "sources": [
     {
@@ -7,10 +7,10 @@
       "name": "이벤트하우스",
       "url": "https://www.eventhouse.kr/site/website.php",
       "status": "ok",
-      "items": 6,
+      "items": 5,
       "note": "robots.txt 없음. 목록 1장만 읽고 1초 간격을 둔다.",
       "httpStatus": null,
-      "new": 6
+      "new": 5
     },
     {
       "id": "moapick",
@@ -27,10 +27,10 @@
       "name": "씽굿",
       "url": "https://www.thinkcontest.com/thinkgood/user/contest/index.do",
       "status": "ok",
-      "items": 6,
+      "items": 4,
       "note": "robots.txt Allow: /. sitemap 의 공개 상세 주소만 읽고 1초 간격을 둔다.",
       "httpStatus": null,
-      "new": 6
+      "new": 4
     },
     {
       "id": "ppomppu",
@@ -54,7 +54,7 @@
     }
   ],
   "counts": {
-    "total": 12,
+    "total": 9,
     "registered": 0,
     "duplicate": 0,
     "expired": 0
@@ -93,61 +93,26 @@
       "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401",
       "summary": "영상/UCC 어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
+      "lastSeen": "2026-12-10T00:11:39+09:00"
     },
     {
-      "id": "thinkcontest-112354",
-      "source": "thinkcontest",
-      "sourceName": "씽굿",
-      "title": "﻿VIVID RE: PLAY - 총상금 2천만원 AI 영상 창작 공모전",
-      "organizer": "ARKAIN, VIVID",
-      "category": "gift",
-      "tag": "공모전",
-      "reward": "상금",
-      "winners": "상금",
-      "deadline": "2026-12-13T00:00:00+09:00",
-      "deadlineNote": "2026-10-30 11:00 ~ 2026-12-13 00:00 · 영상/UCC · 시상 상금",
-      "estimatedMinutes": null,
-      "winChance": {
-        "level": "unknown",
-        "label": "공고 참조",
-        "note": "상금"
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "url": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112354",
-      "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112354",
-      "summary": "영상/UCC 어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
-      "firstSeen": "2026-12-08T14:22:25+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
-    },
-    {
-      "id": "eventhouse-322218",
+      "id": "eventhouse-322291",
       "source": "eventhouse",
       "sourceName": "이벤트하우스",
-      "title": "대국민 슬로건 공모전 투표하고 이벤트!!",
-      "organizer": "국립청주해양과학관",
+      "title": "혁신진단지수 설문조사 참여하고 상품 받자 이벤트!!",
+      "organizer": "공무원연금공단",
       "category": "vote",
       "tag": "설문",
-      "reward": "기프티콘",
-      "winners": "모바일 기프티콘-24명",
-      "deadline": "2026-12-13T23:59:00+09:00",
-      "deadlineNote": "2026-12-06 ~ 2026-12-13 24 :00 · 설문/투표 · 발표 2026-12-18",
+      "reward": "생활용품",
+      "winners": "경품-20명",
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "deadlineNote": "2026-12-07 ~ 2026-12-14 24 :00 · 설문/투표 · 발표 2026-12-21",
       "estimatedMinutes": null,
       "winChance": {
         "level": "mid",
         "label": "보통",
-        "note": "모바일 기프티콘-24명",
-        "count": 24
+        "note": "경품-20명",
+        "count": 20
       },
       "privacy": {
         "label": "공고 참조",
@@ -160,173 +125,29 @@
         "label": "보통",
         "note": "설문 응답"
       },
-      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322218-515aaee7&go=2",
-      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322218-515aaee7&go=1",
-      "summary": "① 대국민 슬로건 공모전 투표 ② 폼제출",
-      "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
+      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322291-4cd0cfcb&go=2",
+      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322291-4cd0cfcb&go=1",
+      "summary": "① 혁신진단지수 설문조사 참여 ② 폼제출",
+      "firstSeen": "2026-12-10T00:11:39+09:00",
+      "lastSeen": "2026-12-10T00:11:39+09:00"
     },
     {
-      "id": "eventhouse-322217",
+      "id": "eventhouse-322304",
       "source": "eventhouse",
       "sourceName": "이벤트하우스",
-      "title": "밍글링 투어 사전알림받고 케이크 받자 이벤트!!",
-      "organizer": "하나투어",
-      "category": "gift",
-      "tag": "이벤트",
-      "reward": "상품권",
-      "winners": "홀케이크-5명 (포함 총) 55 명",
-      "deadline": "2026-12-14T23:59:00+09:00",
-      "deadlineNote": "2026-12-07 ~ 2026-12-14 24 :00 · 단순응모 · 발표 2026-12-21",
-      "estimatedMinutes": null,
-      "winChance": {
-        "level": "mid",
-        "label": "보통",
-        "note": "홀케이크-5명 (포함 총) 55 명",
-        "count": 55
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322217-45406b71&go=2",
-      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322217-45406b71&go=1",
-      "summary": "① 밍글링 투어 사전알림 신청",
-      "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
-    },
-    {
-      "id": "eventhouse-322208",
-      "source": "eventhouse",
-      "sourceName": "이벤트하우스",
-      "title": "어울림플라자 이용만족도 설문하고 커피 받자 이벤트!!",
-      "organizer": "서울특별시",
+      "title": "부산항 10대 성과 온라인 투표하고 커피 받자 이벤트!!",
+      "organizer": "부산항만공사",
       "category": "vote",
       "tag": "설문",
       "reward": "기프티콘",
-      "winners": "커피 기프티콘-00명",
-      "deadline": "2026-12-14T23:59:00+09:00",
-      "deadlineNote": "2026-12-01 ~ 2026-12-14 24 :00 · 설문/투표 · 발표 2026-12-21",
-      "estimatedMinutes": null,
-      "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "커피 기프티콘-00명",
-        "count": 0
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322208-e46edadd&go=2",
-      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322208-e46edadd&go=1",
-      "summary": "①어울림플라자 이용만족도 설문 ② 폼제출",
-      "firstSeen": "2026-12-08T14:22:25+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
-    },
-    {
-      "id": "eventhouse-322209",
-      "source": "eventhouse",
-      "sourceName": "이벤트하우스",
-      "title": "서울특별시 10대뉴스 선정하고 치킨 받자 이벤트!!",
-      "organizer": "서울특별시",
-      "category": "gift",
-      "tag": "이벤트",
-      "reward": "상품권",
-      "winners": "치킨 상품권-50명 (포함 총) 350 명",
-      "deadline": "2026-12-18T23:59:00+09:00",
-      "deadlineNote": "2026-12-07 ~ 2026-12-18 24 :00 · 단순응모 · 발표 2026-12-24",
+      "winners": "커피 기프티콘-100명",
+      "deadline": "2026-12-16T23:59:00+09:00",
+      "deadlineNote": "2026-12-07 ~ 2026-12-16 24 :00 · 설문/투표 · 발표 2026-12-23",
       "estimatedMinutes": null,
       "winChance": {
         "level": "high",
         "label": "높음",
-        "note": "치킨 상품권-50명 (포함 총) 350 명",
-        "count": 350
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322209-3462f9ef&go=2",
-      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322209-3462f9ef&go=1",
-      "summary": "① 서울특별시 10대뉴스 선정 ② 개인정보 입력",
-      "firstSeen": "2026-12-08T14:22:25+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
-    },
-    {
-      "id": "eventhouse-322215",
-      "source": "eventhouse",
-      "sourceName": "이벤트하우스",
-      "title": "국민참여재판 응원 댓글 작성하고 이벤트!!",
-      "organizer": "국민참여재판",
-      "category": "gift",
-      "tag": "이벤트",
-      "reward": "기프티콘",
-      "winners": "메가커피 아메리카노-200명",
-      "deadline": "2026-12-20T23:59:00+09:00",
-      "deadlineNote": "2026-12-07 ~ 2026-12-20 24 :00 · 댓글/단문 · 발표 2026-12-25",
-      "estimatedMinutes": null,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "메가커피 아메리카노-200명",
-        "count": 200
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322215-d3ae472f&go=2",
-      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322215-d3ae472f&go=1",
-      "summary": "① 국민참여재판 응원 댓글 작성",
-      "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
-    },
-    {
-      "id": "eventhouse-322210",
-      "source": "eventhouse",
-      "sourceName": "이벤트하우스",
-      "title": "국가보훈부 12월 퀴즈 풀고 선물 받자 이벤트!!",
-      "organizer": "국가보훈부",
-      "category": "gift",
-      "tag": "퀴즈",
-      "reward": "기타경품",
-      "winners": "선물-100명",
-      "deadline": "2026-12-22T23:59:00+09:00",
-      "deadlineNote": "2026-12-07 ~ 2026-12-22 24 :00 · 퀴즈/퍼즐 · 발표 2026-12-23",
-      "estimatedMinutes": null,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "선물-100명",
+        "note": "커피 기프티콘-100명",
         "count": 100
       },
       "privacy": {
@@ -336,52 +157,123 @@
         "fields": []
       },
       "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "짧은 문항"
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
       },
-      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322210-692987ef&go=2",
-      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322210-692987ef&go=1",
-      "summary": "① 국가보훈부 12월 퀴즈 풀기 ② 폼제출",
-      "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
+      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322304-2dd799e6&go=2",
+      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322304-2dd799e6&go=1",
+      "summary": "①부산항 10대 성과 온라인 투표 ② 폼제출",
+      "firstSeen": "2026-12-10T00:11:39+09:00",
+      "lastSeen": "2026-12-10T00:11:39+09:00"
     },
     {
-      "id": "thinkcontest-112350",
-      "source": "thinkcontest",
-      "sourceName": "씽굿",
-      "title": "2026 제1회 KIBE 융합디자인 공모전",
-      "organizer": "(사)한국녹색플랜연구원",
-      "category": "gift",
-      "tag": "공모전",
-      "reward": "상금",
-      "winners": "상금",
-      "deadline": "2026-12-31T17:00:00+09:00",
-      "deadlineNote": "2026-12-28 09:00 ~ 2026-12-31 17:00 · 건축 디자인 · 시상 상금",
+      "id": "eventhouse-322284",
+      "source": "eventhouse",
+      "sourceName": "이벤트하우스",
+      "title": "시민의견 설문조사하고 커피 받자 이벤트!!",
+      "organizer": "서울특별시",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "기프티콘",
+      "winners": "커피 기프티콘-100명",
+      "deadline": "2026-12-16T23:59:00+09:00",
+      "deadlineNote": "2026-12-07 ~ 2026-12-16 24 :00 · 설문/투표 · 발표 2026-12-23",
       "estimatedMinutes": null,
       "winChance": {
-        "level": "unknown",
-        "label": "공고 참조",
-        "note": "상금"
+        "level": "high",
+        "label": "높음",
+        "note": "커피 기프티콘-100명",
+        "count": 100
       },
       "privacy": {
-        "label": "이메일",
-        "level": "contact",
+        "label": "공고 참조",
+        "level": "unknown",
         "login": false,
-        "fields": [
-          "이메일"
-        ]
+        "fields": []
       },
       "difficulty": {
         "level": "normal",
         "label": "보통",
         "note": "설문 응답"
       },
-      "url": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112350",
-      "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112350",
-      "summary": "건축 디자인 대학생 대학원생 공모요강 확인",
-      "firstSeen": "2026-12-08T14:22:25+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
+      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322284-7fe2dfd3&go=2",
+      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322284-7fe2dfd3&go=1",
+      "summary": "① AI 악용 위험에 대한 시민의견 설문조사 참여",
+      "firstSeen": "2026-12-10T00:11:39+09:00",
+      "lastSeen": "2026-12-10T00:11:39+09:00"
+    },
+    {
+      "id": "eventhouse-322318",
+      "source": "eventhouse",
+      "sourceName": "이벤트하우스",
+      "title": "벤타 윈터 빅세일 소문내고 커피 받자 이벤트!!",
+      "organizer": "벤타코리아",
+      "category": "gift",
+      "tag": "이벤트",
+      "reward": "기프티콘",
+      "winners": "커피 기프티콘-20명",
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "deadlineNote": "2026-12-08 ~ 2026-12-20 24 :00 · 소문내기 · 발표 2026-12-25",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "커피 기프티콘-20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322318-60c6fc25&go=2",
+      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322318-60c6fc25&go=1",
+      "summary": "① 벤타 윈터 빅세일 소문내기 ② 링크 댓글 작성",
+      "firstSeen": "2026-12-10T00:11:39+09:00",
+      "lastSeen": "2026-12-10T00:11:39+09:00"
+    },
+    {
+      "id": "eventhouse-322347",
+      "source": "eventhouse",
+      "sourceName": "이벤트하우스",
+      "title": "바이브코딩 체험하고 아이폰 아이패드 받자 이벤트!!",
+      "organizer": "한국지능정보사회진흥원 모두의 AI 실험실",
+      "category": "gift",
+      "tag": "이벤트",
+      "reward": "가전제품",
+      "winners": "아이폰 18 PRO 256GB-1명 (포함 총) 103 명",
+      "deadline": "2026-12-23T23:59:00+09:00",
+      "deadlineNote": "2026-12-09 ~ 2026-12-23 24 :00 · 참여인증 · 발표 2026-12-31",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "아이폰 18 PRO 256GB-1명 (포함 총) 103 명",
+        "count": 256
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322347-b170526c&go=2",
+      "sourceUrl": "https://www.eventhouse.kr/site/fgo.php?fnum=322347-b170526c&go=1",
+      "summary": "① 4만 포인트 소진시 아이폰 아이패드 응모 ② AI 뽐내기 게시판 등록시 애플워치 응모 ③ 사용 후 개선점 작성시 커피 응모",
+      "firstSeen": "2026-12-10T00:11:39+09:00",
+      "lastSeen": "2026-12-10T00:11:39+09:00"
     },
     {
       "id": "thinkcontest-112370",
@@ -416,7 +308,7 @@
       "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112370",
       "summary": "문학/수기 어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
+      "lastSeen": "2026-12-10T00:11:39+09:00"
     },
     {
       "id": "thinkcontest-112394",
@@ -451,7 +343,7 @@
       "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112394",
       "summary": "영상/UCC 어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
+      "lastSeen": "2026-12-10T00:11:39+09:00"
     },
     {
       "id": "thinkcontest-112402",
@@ -486,7 +378,7 @@
       "sourceUrl": "https://thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112402",
       "summary": "문학/수기 어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 제한 없음",
       "firstSeen": "2026-12-08T11:58:15+09:00",
-      "lastSeen": "2026-12-08T14:22:25+09:00"
+      "lastSeen": "2026-12-10T00:11:39+09:00"
     }
   ]
 }

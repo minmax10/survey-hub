@@ -64,47 +64,6 @@
       "url": "https://sople.me/survey/355262?boardType=ISSUE_PICK_VOTE"
     },
     {
-      "id": "techfocus-3rd-anniversary-quiz-2026",
-      "title": "테크 포커스 3주년 기념 '케박사 찾기' 퀴즈",
-      "organizer": "한국산업기술기획평가원(KEIT)",
-      "category": "gift",
-      "tag": "퀴즈",
-      "reward": "커피 교환권",
-      "winners": "200명",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineNote": "2026-11-10 ~ 12-09, 당첨자 발표 공지 없음(개별 안내)",
-      "estimatedMinutes": 2,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "200명",
-        "count": 200
-      },
-      "privacy": {
-        "label": "성명·연락처·이메일",
-        "level": "wide",
-        "login": false,
-        "fields": [
-          "성명",
-          "연락처",
-          "이메일"
-        ]
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "짧은 문항"
-      },
-      "eligibility": [
-        "누구나 참여(지역·연령 제한 없음)",
-        "월간지 웹진에서 케박사가 든 6글자 키워드를 찾아 입력",
-        "이름·직업·전화번호·이메일 입력, 개인정보 동의"
-      ],
-      "summary": "한국산업기술기획평가원이 발행하는 산업기술 월간지 <테크 포커스>가 창간 3주년을 맞아 여는 퀴즈 이벤트입니다. 웹진 vol.37을 넘기며 케박사가 들고 있는 6글자 키워드를 찾아 응모 폼에 적으면 정답자 중 200명에게 커피 교환권을 줍니다.",
-      "tip": "키워드는 웹진(techfocus.kr) 페이지를 한 장씩 넘기며 케박사가 든 말풍선에서 찾습니다. 6칸짜리 입력란이라 철자 수를 맞춰 넣으면 됩니다. 마감이 12월 9일 23:59라 늦은 시간에는 폼이 느려질 수 있습니다.",
-      "url": "https://www.techfocus.kr/event.php"
-    },
-    {
       "id": "mmca-mukeulli-survey-2026",
       "title": "뉴스레터 《뮤클리》 2026 설문조사",
       "organizer": "국립현대미술관",
@@ -264,42 +223,6 @@
       "summary": "제주특별자치도와 제주문화예술재단이 제주인놀다(제주 문화예술 종합포털)를 더 편하게 만들기 위해 여는 이용자 만족도 조사입니다. 구글 폼 3단계, 객관식 13문항에 선택 주관식 하나로 약 3분이면 끝나고, 먼저 응답한 400명에게 5,000원 상당 CU 모바일 금액권을 줍니다.",
       "tip": "회원 가입 여부와 제주도민 여부를 먼저 묻기 때문에, 가입하지 않은 사람과 제주 밖에 사는 사람도 응답할 수 있습니다. 이용 빈도는 '월 1회 미만(연 수회)'까지 있어 실제로 가끔 봤다면 그대로 고르면 되고, 만족도는 한쪽으로 몰지 말고 항목별로 다르게 답하는 편이 자연스럽습니다. 선착순이라 늦게 제출하면 경품에서 밀릴 수 있습니다.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg/viewform"
-    },
-    {
-      "id": "childcare-data-satisfaction-2026",
-      "title": "2026년 대국민 데이터 제공 만족도 조사",
-      "organizer": "한국영유아보육·교육진흥원(임신육아종합포털)",
-      "category": "gift",
-      "tag": "설문",
-      "reward": "GS25 모바일 상품권 1만원권",
-      "winners": "170명",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineNote": "2026-11-30 ~ 12-09",
-      "estimatedMinutes": 6,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "170명",
-        "count": 170
-      },
-      "privacy": {
-        "label": "로그인 불필요",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "대한민국 국민 누구나",
-        "로그인 없이 설문 링크로 참여"
-      ],
-      "summary": "보육·교육 통계자료를 어떻게 쓰고 있는지, 어떤 데이터가 더 필요한지를 묻는 대국민 설문입니다. 임신육아종합포털 공지에 걸린 링크로 약 6분 응답하면 되고, 추첨으로 170명에게 GS25 모바일 상품권 1만원권을 줍니다.",
-      "tip": "통계를 실제로 내려받아 써 본 적이 없다면 '이용 경험 없음'으로 두고 필요한 데이터 항목만 골라도 참여됩니다. 마감이 12월 9일이라 당일 접속이 몰릴 수 있습니다.",
-      "url": "https://isurvey.panel.co.kr/?Alias=8139233100"
     },
     {
       "id": "goesan-content-vote-2026",
@@ -873,43 +796,6 @@
       "summary": "세종학당재단이 한국어·한국문화 교육 정보를 담은 누리집을 개선하려고 여는 이용자 만족도 조사입니다. 누리집 인지 경로, 주로 찾는 정보, 화면 사용성과 만족도, 개선 의견을 묻고 참여자 20명에게 네이버페이 1만원 또는 아마존 기프트카드 $10을 보냅니다.",
       "tip": "응모 폼이 모아폼이고 시작 전에 자동 응답 방지 확인을 거칩니다. 브라우저에 따라 확인이 늦게 뜨거나 실패할 수 있으니 창을 닫지 말고 몇 초 기다리면 시작됩니다. 누리집을 한 번 둘러본 뒤 답하면 문항이 수월합니다.",
       "url": "https://answer.moaform.com/answers/MV0K3O/start?st=WWKopr"
-    },
-    {
-      "id": "kspo-sports-trend-newsletter-2026",
-      "title": "《스포츠산업 동향》 뉴스레터 만족도 조사 2026",
-      "organizer": "국민체육진흥공단 한국스포츠과학원",
-      "category": "survey",
-      "tag": "설문",
-      "reward": "메가커피 아이스 아메리카노 교환권",
-      "winners": "200명",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineNote": "2026-12-09까지",
-      "estimatedMinutes": 4,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "200명",
-        "count": 200
-      },
-      "privacy": {
-        "label": "로그인 불필요",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "기존 구독자와 신규 구독 희망자(누구나 응모 가능)",
-        "로그인·주소 입력 없이 네이버 폼으로 참여",
-        "응답에 이메일 주소 입력"
-      ],
-      "summary": "한국스포츠과학원이 발행하는 《스포츠산업 동향》 뉴스레터를 더 읽기 좋게 만들기 위해 여는 만족도 조사입니다. 뉴스레터를 읽어본 경험, 관심 분야, 원하는 제공 방식, 디자인, 직업·연령대, 자유 제안을 묻고 참여자 200명에게 메가커피 교환권을 보냅니다.",
-      "tip": "문항마다 '아직 읽어본 적이 없다', '해당 경험이 없어 평가할 수 없다' 같은 선택지가 있어 뉴스레터를 처음 접해도 그대로 응답할 수 있습니다. 관심 분야와 자유 제안은 짧게라도 적으면 성실 응답으로 보입니다.",
-      "url": "https://form.naver.com/response/8xNQPUR2j6K"
     },
     {
       "id": "yangpyeong-pr-survey-2026",
@@ -1540,48 +1426,6 @@
       "url": "https://forms.gle/nQjUfuaoMR8BgTQbA"
     },
     {
-      "id": "ffszine-reader-quiz-2026",
-      "title": "〈금감원이야기〉 독자 퀴즈 이벤트",
-      "organizer": "금융감독원",
-      "category": "gift",
-      "tag": "퀴즈",
-      "reward": "커피 기프티콘 1만원권",
-      "winners": "5명",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineNote": "2026년 12월 09일 마감, 추첨 5명",
-      "estimatedMinutes": 4,
-      "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "5명",
-        "count": 5
-      },
-      "privacy": {
-        "label": "성명·연락처·이메일",
-        "level": "wide",
-        "login": false,
-        "fields": [
-          "성명",
-          "연락처",
-          "이메일"
-        ]
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "짧은 문항"
-      },
-      "eligibility": [
-        "대한민국 국민 누구나(지역·연령 제한 없음)",
-        "웹진 기사에서 힌트를 찾아 퀴즈 2문항에 답하고 독자의견 4문항 작성",
-        "이름·이메일·연락처 입력(주소 없음)",
-        "제출 직전 자동등록방지(보안문자) 입력 필요"
-      ],
-      "summary": "금융감독원이 발행하는 웹진 〈금감원이야기〉가 독자 퀴즈 이벤트를 열었습니다. 이번 호 기사에서 힌트를 찾아 2문항에 답하고 짧은 독자의견을 남기면, 추첨으로 5명에게 커피 기프티콘 1만원권을 줍니다.",
-      "tip": "정답은 웹진의 〈체크리스트〉 코너 본문에 그대로 적혀 있습니다. Q1은 관계에 지나치게 의존하는 모습을 일컫는 말로 ‘관계중독’, Q2는 문자(SMS)와 피싱을 합친 말로 ‘스미싱’입니다. 로그인 없이 참여되지만 마지막에 보안문자를 입력해야 제출됩니다.",
-      "url": "https://www.fsszine.or.kr/data/26_0910/event.html"
-    },
-    {
       "id": "kotsa-drive-stats-2026",
       "title": "자동차주행거리통계 대국민 의견 설문조사",
       "organizer": "한국교통안전공단",
@@ -1620,46 +1464,6 @@
       "summary": "한국교통안전공단이 해마다 만드는 자동차주행거리통계에 어떤 항목이 더 있으면 좋을지 묻는 의견 조사입니다. 영상 퀴즈와 선택형 문항, 짧은 주관식으로 구성되고 참여자 100명에게 네이버페이 5천원권을 줍니다.",
       "tip": "첫 문항 정답은 안내된 유튜브 숏폼에 나옵니다. 2025년 자동차 1대당 하루 평균 주행거리는 37.8km입니다. 구글 로그인 없이 응답할 수 있습니다.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q/viewform"
-    },
-    {
-      "id": "ktl-paperbag-design-vote-2026",
-      "title": "새로워질 종이가방 시안 대국민 투표",
-      "organizer": "한국산업기술시험원(KTL)",
-      "category": "gift",
-      "tag": "투표",
-      "reward": "할리스 핫초코",
-      "winners": "80명",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineNote": "2026-12-01 ~ 12-09, 발표 12-11",
-      "estimatedMinutes": 2,
-      "winChance": {
-        "level": "mid",
-        "label": "보통",
-        "note": "80명",
-        "count": 80
-      },
-      "privacy": {
-        "label": "성명·연락처",
-        "level": "contact",
-        "login": false,
-        "fields": [
-          "성명",
-          "연락처"
-        ]
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "짧은 문항"
-      },
-      "eligibility": [
-        "대한민국 국민 누구나(지역·연령 제한 없음)",
-        "시안 4개 중 하나를 고르는 1문항 투표",
-        "이름과 휴대폰 번호만 입력(주소 없음)"
-      ],
-      "summary": "한국산업기술시험원이 기관 종이가방 디자인을 새로 고르는 국민 투표를 엽니다. 4개 시안 중 하나를 고르고 이름과 연락처를 남기면 추첨으로 80명에게 할리스 핫초코를 줍니다.",
-      "tip": "네이버폼으로 1분이면 끝나고 로그인이 필요 없습니다. 1인 1회만 참여됩니다.",
-      "url": "https://form.naver.com/response/2odqwOkhr2i"
     },
     {
       "id": "bpa-busan-port-top10-vote-2026",
@@ -2699,111 +2503,6 @@
       "summary": "누리집 메뉴 구성과 정보 접근성, 개선 의견을 묻는 13문항 안팎의 만족도 조사입니다.",
       "tip": "로그인 없이 3분이면 끝나고 당첨 인원이 300명으로 큰 편입니다. 마감은 12월 20일 일요일.",
       "url": "https://forms.gle/qBqAYrDdLrEm7ANK9"
-    },
-    {
-      "id": "kwater-drought",
-      "title": "국가가뭄정보포털 사용자 만족도 조사",
-      "organizer": "한국수자원공사",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "버즈4 프로·에어팟5·스타벅스 1만원",
-      "winners": "100명",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineNote": "",
-      "estimatedMinutes": 5,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "100명",
-        "count": 100
-      },
-      "privacy": {
-        "label": "연락처",
-        "level": "contact",
-        "login": false,
-        "fields": [
-          "연락처"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [],
-      "summary": "가뭄정보포털 이용 경험과 개선 의견을 묻는 만족도 조사입니다.",
-      "tip": "경품 규모가 큰 편이라 마감 전에 몰릴 수 있어요. 접속이 느리면 새벽에 시도해 보세요.",
-      "url": "https://www.drought.go.kr/menu/surv/satisfactionSurv.do"
-    },
-    {
-      "id": "injae-quiz",
-      "title": "인제군 겨울 여행지 SNS 퀴즈",
-      "organizer": "인제군",
-      "category": "gift",
-      "tag": "퀴즈",
-      "reward": "네이버페이 1만원",
-      "winners": "146명",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineNote": "",
-      "estimatedMinutes": 2,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "146명",
-        "count": 146
-      },
-      "privacy": {
-        "label": "SNS 아이디",
-        "level": "basic",
-        "login": false,
-        "fields": [
-          "SNS 아이디"
-        ]
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "짧은 문항"
-      },
-      "eligibility": [
-        "인스타그램 아이디 기재"
-      ],
-      "summary": "겨울 여행지 TOP3를 맞히는 SNS 퀴즈입니다.",
-      "tip": "정답은 인제군 SNS 게시물 안에 있습니다. 게시물을 먼저 확인하고 응모하세요.",
-      "url": "https://form.naver.com/response/GFA9sIwBrTp"
-    },
-    {
-      "id": "incheon-airport-csr",
-      "title": "인천국제공항공사 사회공헌 전략 설문조사",
-      "organizer": "인천국제공항공사",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "기프티콘 1만원",
-      "winners": "300명",
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "deadlineNote": "",
-      "estimatedMinutes": 12,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "300명",
-        "count": 300
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "hard",
-        "label": "까다로움",
-        "note": "12분 분량"
-      },
-      "eligibility": [],
-      "summary": "사회공헌 사업 인식과 앞으로의 방향에 대한 의견을 묻습니다.",
-      "tip": "문항 수가 많은 편(전체 71문항)이지만 필수 항목만 채우면 제출됩니다. 시간 여유를 두세요.",
-      "url": "https://form.naver.com/response/4eB7DF26rdL"
     },
     {
       "id": "busan-env",
