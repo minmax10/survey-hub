@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:45:00+09:00",
+  "updated": "2026-12-09T12:20:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -27,6 +27,87 @@
     }
   ],
   "items": [
+    {
+      "id": "gov-sns-digital-survey-2026",
+      "title": "2026 정부 디지털 소통 활동 온라인 평가",
+      "organizer": "문화체육관광부 국민소통실",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "디지털 온누리상품권 3만원권 / 커피 교환권",
+      "winners": "총 500명 (상품권 50명·커피 450명)",
+      "deadline": "2026-12-13T23:59:00+09:00",
+      "deadlineNote": "2026-11-30 ~ 12-13 (공고 기준) · 발표 12-17 · 경품 발송 12-23",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "총 500명 (상품권 50명·커피 450명)",
+        "count": 500
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "대한민국 국민 누구나",
+        "구글 계정으로 응답(설문 안내에 응답자 이메일은 수집하지 않는다고 명시)",
+        "경품 지급용 이름·휴대전화번호 입력"
+      ],
+      "summary": "문화체육관광부 국민소통실이 인스타그램·유튜브·페이스북 등 대한민국 정부 공식 SNS를 통한 정책 소통에 대해 국민 인식을 묻는 조사입니다. 정부 SNS 콘텐츠 예시 7편을 보고 방문 목적·만족도·개선점을 답하는 구글 폼으로, 3분 안팎이면 끝납니다. 추첨으로 디지털 온누리상품권 3만원권 50명과 커피 교환권 450명, 모두 500명에게 경품을 줍니다.",
+      "tip": "정부 SNS를 실제로 얼마나 보는지 묻는 문항이 많아, 평소 보는 채널과 빈도를 사실대로 적으면 됩니다. 응답은 무기명으로 통계 처리된다고 안내되어 있고, 당첨자는 인스타그램 스토리와 '대한민국 정부' 네이버 블로그에 발표됩니다. 마감이 12월 13일이라 주말에 몰리기 전에 제출하는 편이 안전합니다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform"
+    },
+    {
+      "id": "yangcheon-proposal-vote-2026",
+      "title": "2026 하반기 양천구 우수제안 국민투표",
+      "organizer": "서울특별시 양천구",
+      "category": "vote",
+      "tag": "투표",
+      "reward": "모바일 커피 기프티콘 5,000원 상당",
+      "winners": "20명 추첨",
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "deadlineNote": "2026-12-08 ~ 12-14 23:59 · 당첨자 12월 중 문자 안내",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명 추첨",
+        "count": 20
+      },
+      "privacy": {
+        "label": "성명·연락처·이메일",
+        "level": "wide",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처",
+          "이메일"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "캡처·인증 첨부 필요"
+      },
+      "eligibility": [
+        "양천구에 관심 있는 누구나(거주지 제한 없음)",
+        "국민생각함(epeople.go.kr) 로그인 — 카카오·네이버 간편인증",
+        "구민제안 8건 중 2건, 공무원제안 8건 중 2건 선택"
+      ],
+      "summary": "양천구가 2026년 하반기 우수제안 16건(구민제안 8건·공무원제안 8건) 가운데 최종 수상작을 고르는 국민투표입니다. 국민권익위원회 국민생각함에서 '양천구'를 검색해 첨부자료를 읽고, 구민제안 2건과 공무원제안 2건을 고르면 끝납니다. 참여자 중 20명에게 5,000원 상당 모바일 커피 기프티콘을 줍니다.",
+      "tip": "투표만 하면 자동 응모가 아니라, 투표를 마친 뒤 '이벤트 참여' 화면에서 성함·연락처·이메일을 한 번 더 입력해야 추첨 대상이 됩니다. 간편인증 로그인이 필요해 1분 남짓 걸리고, 문항은 두 개뿐이라 부담이 없습니다.",
+      "url": "https://www.epeople.go.kr/idea/index.npaid"
+    },
     {
       "id": "jejunolda-portal-satisfaction-2026",
       "title": "2026년 제주문화예술종합포털 '제주인놀다' 이용자 만족도 조사",
@@ -66,45 +147,6 @@
       "summary": "제주특별자치도와 제주문화예술재단이 제주인놀다(제주 문화예술 종합포털)를 더 편하게 만들기 위해 여는 이용자 만족도 조사입니다. 구글 폼 3단계, 객관식 13문항에 선택 주관식 하나로 약 3분이면 끝나고, 먼저 응답한 400명에게 5,000원 상당 CU 모바일 금액권을 줍니다.",
       "tip": "회원 가입 여부와 제주도민 여부를 먼저 묻기 때문에, 가입하지 않은 사람과 제주 밖에 사는 사람도 응답할 수 있습니다. 이용 빈도는 '월 1회 미만(연 수회)'까지 있어 실제로 가끔 봤다면 그대로 고르면 되고, 만족도는 한쪽으로 몰지 말고 항목별로 다르게 답하는 편이 자연스럽습니다. 선착순이라 늦게 제출하면 경품에서 밀릴 수 있습니다.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg/viewform"
-    },
-    {
-      "id": "keiti-homepage-satisfaction-2026",
-      "title": "2026년 한국환경산업기술원 홈페이지 사용자 만족도 조사",
-      "organizer": "한국환경산업기술원",
-      "category": "gift",
-      "tag": "설문",
-      "reward": "샴푸+클렌징바 세트",
-      "winners": "160명",
-      "deadline": "2026-12-10T23:59:00+09:00",
-      "deadlineNote": "2026-12-01 ~ 12-10 23:59",
-      "estimatedMinutes": 6,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "160명",
-        "count": 160
-      },
-      "privacy": {
-        "label": "연락처",
-        "level": "contact",
-        "login": false,
-        "fields": [
-          "연락처"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "대한민국 국민 누구나",
-        "로그인 없이 구글 폼으로 응답",
-        "휴대전화번호 등 연락처 입력"
-      ],
-      "summary": "한국환경산업기술원이 홈페이지 이용 경험과 불편 사항을 듣기 위해 여는 연말 만족도 조사입니다. 구글 폼 8단계로 약 6분이면 끝나고, 응답자 가운데 160명을 추첨해 샴푸와 클렌징바 세트를 보냅니다.",
-      "tip": "홈페이지를 거의 쓰지 않았다면 방문 목적을 '자료 확인' 정도로 두고 불편 사항은 솔직하게 적으면 됩니다. 당첨자는 12월 14일까지 개별 문자로 안내하니 휴대전화번호를 정확히 넣으세요.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform"
     },
     {
       "id": "childcare-data-satisfaction-2026",
