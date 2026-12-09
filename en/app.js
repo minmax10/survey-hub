@@ -577,29 +577,20 @@
       ctx.stroke();
       ctx.restore();
     }
-    /* money with the currency sign set small, so ₩ never runs into its digits */
+    /* money: the currency sign keeps its own advance plus air, so ₩ never
+       runs into the first digit of the amount */
     function money(str, x0, y, size, color, align, weight) {
       var parts = splitMoney(str);
       var w = weight || 500;
-      var symSize = Math.max(11, Math.round(size * 0.56));
       var symW = 0;
       ctx.fillStyle = color;
-      if (parts.sym) {
-        mono(symSize, w);
-        symW = ctx.measureText(parts.sym).width + Math.round(size * 0.06);
-      }
       mono(size, w);
+      if (parts.sym) symW = ctx.measureText(parts.sym).width + Math.round(size * 0.08);
       var bodyW = ctx.measureText(parts.sign + parts.body).width;
       var total = symW + bodyW;
       var startX = align === 'right' ? x0 - total : x0;
-      if (parts.sym) {
-        mono(symSize, w);
-        ctx.fillText(parts.sym, startX, y);
-        mono(size, w);
-        ctx.fillText(parts.sign + parts.body, startX + symW, y);
-      } else {
-        ctx.fillText(parts.sign + parts.body, startX, y);
-      }
+      if (parts.sym) ctx.fillText(parts.sym, startX, y);
+      ctx.fillText(parts.sign + parts.body, startX + symW, y);
       return total;
     }
     function row(y, label, value, opts) {
