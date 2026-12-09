@@ -210,6 +210,39 @@
 }
 .prose td { color: var(--ink-2); }
 
+/* 본문 도해(figure) — 1200x675 자체 제작 도해 */
+.prose figure,
+.prose .guide-figure {
+  margin: 26px 0 30px;
+}
+.prose figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #ffffff;
+}
+.prose figcaption {
+  margin-top: 10px;
+  color: var(--ink-3);
+  font-size: 13px;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+.prose figcaption strong {
+  color: var(--ink-2);
+  font-weight: 600;
+}
+.prose figcaption .fig-source {
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+@media (prefers-color-scheme: dark) {
+  .prose figure img { border-color: var(--line-strong); }
+}
+
 .callout {
   margin: 26px 0;
   padding: 16px 18px;
