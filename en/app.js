@@ -43,6 +43,8 @@
     barPaidTxt: $('barPaidTxt'), barHiddenTxt: $('barHiddenTxt'),
     oScreen: $('oScreen'), oScreenYear: $('oScreenYear'),
     oDay: $('oDay'), oMonth: $('oMonth'), oYear: $('oYear'), oTen: $('oTen'),
+    oRealMark: $('oRealMark'), oDayMark: $('oDayMark'), oMonthMark: $('oMonthMark'),
+    oYearMark: $('oYearMark'), oTenMark: $('oTenMark'),
     oCapSave: $('oCapSave'), oBuys: $('oBuys'), rDate: $('rDate'),
     btnCopy: $('btnCopy'), btnImage: $('btnImage'), btnShare: $('btnShare'),
     note: $('actionNote'), sr: $('srSummary')
@@ -72,6 +74,30 @@
       if (f) return f.format(v);
       return (SYMBOL[cur] || '$') + v.toFixed(dec);
     };
+  }
+
+  function plainFormatter(cur, dec) {
+    var f;
+    try {
+      f = new Intl.NumberFormat(LOCALE[cur] || 'en-US', {
+        minimumFractionDigits: dec, maximumFractionDigits: dec
+      });
+    } catch (e) {
+      f = null;
+    }
+    return function (v) { return f ? f.format(v) : v.toFixed(dec); };
+  }
+
+  /* The won sign is drawn wider than its cell in most monospace faces, so for
+     KRW the symbol sits in its own small span and the number is formatted bare. */
+  function setMoney(node, mark, value, cur, dec) {
+    if (cur === 'KRW') {
+      mark.textContent = (value < 0 ? '\u2212' : '') + '\u20a9';
+      tween(node, Math.abs(value), plainFormatter(cur, dec));
+    } else {
+      mark.textContent = '';
+      tween(node, value, moneyFormatter(cur, dec));
+    }
   }
 
   function tween(node, target, format) {
@@ -201,7 +227,7 @@
     tween(el.oCostYear, Math.abs(p.costAnnual), m0);
     el.oTied.textContent = fmtHours(p.tiedWeek);
 
-    tween(el.oReal, p.real, m2);
+    setMoney(el.oReal, el.oRealMark, p.real, p.cur, p.cur === 'KRW' ? 0 : 2);
     el.oDrop.textContent = (p.cut >= 0 ? '−' : '+') + Math.abs(p.cut * 100).toFixed(1) + '%';
 
     var paidPct = clamp(p.paidShare * 100, 0, 100);
@@ -215,10 +241,10 @@
     el.oScreenYear.textContent = Math.round(p.screenHoursYear).toLocaleString(LOCALE[p.cur] || 'en-US') +
       ' h · ' + Math.round(p.screenDaysYear) + ' workdays';
 
-    tween(el.oDay, p.burnDay, m2);
-    tween(el.oMonth, p.burnMonth, m0);
-    tween(el.oYear, p.burnYear, m0);
-    tween(el.oTen, p.burnTen, m0);
+    setMoney(el.oDay, el.oDayMark, p.burnDay, p.cur, p.cur === 'KRW' ? 0 : 2);
+    setMoney(el.oMonth, el.oMonthMark, p.burnMonth, p.cur, 0);
+    setMoney(el.oYear, el.oYearMark, p.burnYear, p.cur, 0);
+    setMoney(el.oTen, el.oTenMark, p.burnTen, p.cur, 0);
 
     tween(el.oCapSave, p.capSave, m0);
     el.screenOut.textContent = p.screen.toFixed(1);
@@ -473,6 +499,16 @@
   }
 
   /* ---------- canvas receipt --------------------------------- */
+  function splitMoney(str) {
+    var s = String(str);
+    var sign = '';
+    if (s.charAt(0) === '\u2212' || s.charAt(0) === '-') { sign = '\u2212'; s = s.slice(1); }
+    var m = s.match(/^[^\d.,]+/);
+    var sym = '';
+    if (m) { sym = m[0]; s = s.slice(sym.length); }
+    return { sign: sign, sym: sym.trim(), body: s };
+  }
+
   function drawReceipt() {
     var p = STORAGE;
     var W = 1080, H = 1350;
@@ -491,7 +527,6 @@
 
     var m2 = moneyFormatter(p.cur, p.cur === 'KRW' ? 0 : 2);
     var m0 = moneyFormatter(p.cur, 0);
-    var sym = SYMBOL[p.cur];
 
     ctx.fillStyle = paper;
     ctx.fillRect(0, 0, W, H);
@@ -532,7 +567,7 @@
     }
     function ruleLine(y, dashed) {
       ctx.save();
-      ctx.strokeStyle = dashed ? rule : rule;
+      ctx.strokeStyle = rule;
       ctx.lineWidth = 2;
       if (dashed) ctx.setLineDash([4, 7]);
       ctx.beginPath();
@@ -541,10 +576,35 @@
       ctx.stroke();
       ctx.restore();
     }
+    /* money with the currency sign set small, so ₩ never runs into its digits */
+    function money(str, x0, y, size, color, align, weight) {
+      var parts = splitMoney(str);
+      var w = weight || 500;
+      var symSize = Math.max(11, Math.round(size * 0.56));
+      var symW = 0;
+      ctx.fillStyle = color;
+      if (parts.sym) {
+        mono(symSize, w);
+        symW = ctx.measureText(parts.sym).width + Math.round(size * 0.06);
+      }
+      mono(size, w);
+      var bodyW = ctx.measureText(parts.sign + parts.body).width;
+      var total = symW + bodyW;
+      var startX = align === 'right' ? x0 - total : x0;
+      if (parts.sym) {
+        mono(symSize, w);
+        ctx.fillText(parts.sym, startX, y);
+        mono(size, w);
+        ctx.fillText(parts.sign + parts.body, startX + symW, y);
+      } else {
+        ctx.fillText(parts.sign + parts.body, startX, y);
+      }
+      return total;
+    }
     function row(y, label, value, opts) {
       opts = opts || {};
-      mono(opts.size || 27, 400);
-      ctx.fillStyle = opts.muted ? ink3 : ink2;
+      mono(opts.size || 26, 400);
+      ctx.fillStyle = ink2;
       ctx.textAlign = 'left';
       ctx.fillText(label, px, y);
       var labelW = ctx.measureText(label).width;
@@ -552,10 +612,7 @@
       for (var dx = px + labelW + 12; dx < pright - 8; dx += 11) {
         ctx.fillRect(dx, y - 3, 2, 2);
       }
-      mono(opts.size || 27, 500);
-      ctx.fillStyle = opts.color || ink;
-      ctx.textAlign = 'right';
-      ctx.fillText(value, pright, y);
+      money(value, pright, y, opts.size || 26, opts.color || ink, 'right', 500);
       ctx.textAlign = 'left';
     }
 
@@ -569,65 +626,83 @@
     ctx.textAlign = 'left';
     ruleLine(top + 88, false);
 
-    /* title */
     serif(58);
     ctx.fillStyle = ink;
     ctx.fillText('Your hour, itemised.', px, top + 158);
 
-    /* big number */
-    var y = top + 240;
+    /* big number, shrunk if the amount is long */
+    var y = top + 236;
     mono(18, 400);
     ctx.fillStyle = ink3;
     spaced('REAL HOURLY WAGE', px, y, 3);
     y += 92;
-    mono(96, 500);
-    ctx.fillStyle = ink;
-    ctx.fillText(m2(p.real), px, y);
-    var bw = ctx.measureText(m2(p.real)).width;
-    mono(24, 400);
+    var realStr = m2(p.real);
+    var big = 96;
+    mono(big, 500);
+    while (big > 58 && ctx.measureText(realStr).width > (pright - px) * 0.72) {
+      big -= 6;
+      mono(big, 500);
+    }
+    var realW = money(realStr, px, y, big, ink, 'left', 500);
+    mono(22, 400);
     ctx.fillStyle = ink3;
-    ctx.fillText('/h', px + bw + 10, y);
-    mono(23, 500);
+    ctx.fillText('/h', px + realW + 8, y);
+    mono(22, 500);
     ctx.fillStyle = accent;
-    y += 36;
+    y += 34;
     ctx.fillText((p.cut >= 0 ? '\u2212' : '+') + Math.abs(p.cut * 100).toFixed(1) + '% from the ' +
       m2(p.nominal) + ' you were quoted', px, y);
 
     /* rows */
     y += 34;
     ruleLine(y, true);
-    y += 46;
+    y += 44;
     row(y, 'Paid hours, weekly', fmtHours(p.paidWeek));
-    y += 42;
+    y += 40;
     row(y, 'Hours work takes', fmtHours(p.tiedWeek), { color: accent });
-    y += 42;
+    y += 40;
     row(y, 'Screen time, daily', p.screen.toFixed(1) + ' h');
 
     /* burn block */
-    y += 54;
-    ruleLine(y, true);
     y += 52;
+    ruleLine(y, true);
+    y += 50;
     mono(18, 400);
     ctx.fillStyle = ink3;
     spaced('AT THAT RATE, A YEAR OF IT', px, y, 3);
     y += 72;
-    mono(76, 500);
-    ctx.fillStyle = ink;
-    ctx.fillText(m0(p.burnYear), px, y);
+    var burnStr = m0(p.burnYear);
+    var burnSize = 76;
+    mono(burnSize, 500);
+    while (burnSize > 48 && ctx.measureText(burnStr).width > (pright - px) * 0.92) {
+      burnSize -= 4;
+      mono(burnSize, 500);
+    }
+    money(burnStr, px, y, burnSize, ink, 'left', 500);
 
-    y += 46;
-    mono(24, 400);
+    /* a month / ten years, each with its own sign */
+    y += 44;
+    var cx = px;
+    mono(23, 400);
     ctx.fillStyle = ink2;
-    ctx.fillText('a month ' + m0(p.burnMonth) + '   ·   ten years ' + m0(p.burnTen), px, y);
+    var seg = 'a month ';
+    ctx.fillText(seg, cx, y);
+    cx += ctx.measureText(seg).width;
+    cx += money(m0(p.burnMonth), cx, y, 23, ink2, 'left', 400);
+    mono(23, 400);
+    seg = '   \u00b7   ten years ';
+    ctx.fillText(seg, cx, y);
+    cx += ctx.measureText(seg).width;
+    money(m0(p.burnTen), cx, y, 23, ink2, 'left', 400);
 
     /* what it buys */
-    y += 62;
+    y += 56;
     ruleLine(y, false);
-    y += 46;
+    y += 44;
     mono(18, 400);
     ctx.fillStyle = ink3;
     spaced('A YEAR OF IT, PRICED IN THINGS', px, y, 3);
-    y += 40;
+    y += 38;
 
     var shown = 0;
     ITEMS.forEach(function (item) {
@@ -636,42 +711,61 @@
       var count = price > 0 ? Math.floor(p.burnYear / price) : 0;
       if (count < 1) return;
       shown++;
-      y += 38;
-      mono(23, 400);
+      y += 37;
+      mono(22, 400);
       ctx.fillStyle = ink2;
       ctx.fillText(item.name, px, y);
-      mono(23, 500);
+      mono(22, 500);
       ctx.fillStyle = pos;
       ctx.textAlign = 'right';
       ctx.fillText('\u00d7' + count.toLocaleString(LOCALE[p.cur] || 'en-US'), pright, y);
       ctx.textAlign = 'left';
     });
+    if (shown === 0) {
+      y += 37;
+      mono(22, 400);
+      ctx.fillStyle = ink3;
+      ctx.fillText('not enough yet for any of them', px, y);
+    }
+
+    /* cap line */
+    y += 50;
+    ruleLine(y, true);
+    y += 34;
+    mono(15, 400);
+    ctx.fillStyle = ink3;
+    spaced('IF YOU CAP IT AT ' + p.cap.toFixed(1) + ' H A DAY, YOU KEEP', px, y, 2.6);
+    y += 44;
+    var capW = money(m0(p.capSave), px, y, 34, pos, 'left', 500);
+    mono(19, 400);
+    ctx.fillStyle = ink2;
+    ctx.fillText('a year', px + capW + 10, y);
 
     /* stamp */
     if (p.cut > 0.02) {
       ctx.save();
-      ctx.translate(pright - 108, bottom - 152);
-      ctx.rotate(-0.09);
+      ctx.translate(pright - 104, 700);
+      ctx.rotate(-0.085);
       ctx.strokeStyle = accent;
       ctx.lineWidth = 3;
-      var sw = 210, sh = 84;
+      var sw = 196, sh = 78;
       ctx.strokeRect(-sw / 2, -sh / 2, sw, sh);
       ctx.fillStyle = accent;
       ctx.textAlign = 'center';
-      mono(30, 500);
+      mono(29, 500);
       ctx.fillText('\u2212' + Math.abs(p.cut * 100).toFixed(0) + '%', 0, 2);
-      mono(13, 400);
-      ctx.fillText('OFF THE QUOTE', 0, 28);
+      mono(12, 400);
+      ctx.fillText('OFF THE QUOTE', 0, 26);
       ctx.restore();
       ctx.textAlign = 'left';
     }
 
     /* foot */
-    mono(19, 400);
+    mono(18, 400);
     ctx.fillStyle = ink3;
-    ctx.fillText('minmax10.com/en', px, bottom - 34);
+    ctx.fillText('minmax10.com/en', px, bottom - 32);
     ctx.textAlign = 'right';
-    ctx.fillText('estimates, not advice', pright, bottom - 34);
+    ctx.fillText('estimates, not advice', pright, bottom - 32);
     ctx.textAlign = 'left';
 
     return canvas;
