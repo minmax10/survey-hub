@@ -28,6 +28,47 @@
   ],
   "items": [
     {
+      "id": "goesan-content-vote-2026",
+      "title": "2026 괴산군 SNS를 빛낸 최고의 콘텐츠 투표",
+      "organizer": "괴산군",
+      "category": "gift",
+      "tag": "투표",
+      "reward": "5,000원 상당 모바일 기프티콘",
+      "winners": "100명",
+      "deadline": "2026-12-14T23:30:00+09:00",
+      "deadlineNote": "2026-12-08 ~ 12-14 23:30",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "연락처·이메일·SNS 아이디",
+        "level": "wide",
+        "login": false,
+        "fields": [
+          "연락처",
+          "이메일",
+          "SNS 아이디"
+        ]
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "지역·연령 제한 없이 누구나 참여",
+        "로그인 없이 네이버 폼으로 투표",
+        "이름·휴대전화번호·SNS 아이디(또는 이메일) 입력"
+      ],
+      "summary": "괴산군이 한 해 동안 공식 SNS에 올린 콘텐츠 가운데 가장 기억에 남는 것을 뽑는 투표입니다. 후보 4개 중 하나를 고르고 참여자 정보를 남기면, 추첨으로 100명에게 5,000원 상당 모바일 기프티콘을 보냅니다. 1인 1회 참여할 수 있습니다.",
+      "tip": "후보는 괴산군 공식 SNS 게시물이므로, 투표 전에 게시물을 훑어보고 고르면 판단이 쉽습니다. 블로그 게시글에 댓글을 남기거나 게시글을 공유하면 당첨 확률이 높아진다고 공고에 적혀 있습니다.",
+      "url": "https://form.naver.com/response/LHr6TKmacam"
+    },
+    {
       "id": "modu-card-survey-2026",
       "title": "〈모두의 카드〉 정책 홍보 캠페인 설문조사",
       "organizer": "대한민국 정부",
