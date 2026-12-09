@@ -476,10 +476,10 @@ input.num::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
 
 /* the won sign overhangs its cell in monospace faces; give it its own small box */
 .cur-mark {
-  font-size: .62em; letter-spacing: 0; margin-right: .14em;
+  font-size: 1em; letter-spacing: 0; margin-right: .1em;
   color: var(--ink-3);
 }
-.burn-v .cur-mark { font-size: .62em; }
+.burn-v .cur-mark { margin-right: .08em; }
 .burn-v-lg .cur-mark { color: var(--accent); opacity: .8; }
 .cur-mark:empty { display: none; }
 
