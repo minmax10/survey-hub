@@ -725,3 +725,274 @@
   .prose th,
   .prose td { padding: 9px 10px; }
 }
+
+/* =============================================================
+   댓글 (매거진 글 하단) — Cloudflare D1 · Turnstile
+   에디토리얼 톤 유지: 헤어라인 경계, 작은 라벨, 넉넉한 여백,
+   모바일 터치 영역 44px 이상.
+   ============================================================= */
+.comments {
+  margin: 52px 0 0;
+  padding: 30px 0 0;
+  border-top: 1px solid var(--line);
+}
+.comments-head { margin: 0 0 22px; }
+.comments-title {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.comments-title .comments-count {
+  margin-left: 7px;
+  color: var(--ink-3);
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.comments-note {
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 12.5px;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+/* --- 쓰기 폼 --- */
+.comment-form {
+  margin: 0 0 8px;
+  padding: 18px 18px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg-soft);
+}
+.comment-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 14px;
+}
+.comment-field { margin: 0 0 12px; }
+.comment-field label {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--ink-3);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+.comment-field input,
+.comment-field textarea {
+  display: block;
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14.5px;
+  line-height: 1.55;
+  transition: border-color 0.12s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.comment-field textarea {
+  min-height: 104px;
+  resize: vertical;
+  line-height: 1.7;
+}
+.comment-field input::placeholder,
+.comment-field textarea::placeholder { color: var(--ink-3); }
+.comment-field input:focus,
+.comment-field textarea:focus {
+  outline: none;
+  border-color: var(--ink-3);
+}
+.comment-field input:focus-visible,
+.comment-field textarea:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+.comment-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.comment-turnstile { min-height: 0; }
+.comment-submit {
+  margin-left: auto;
+  min-height: 46px;
+  padding: 12px 22px;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  cursor: pointer;
+  transition: opacity 0.12s ease;
+}
+.comment-submit:hover { opacity: 0.86; }
+.comment-submit:disabled { opacity: 0.45; cursor: default; }
+.comment-status {
+  margin: 12px 0 0;
+  color: var(--ink-2);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+.comment-status:empty { margin: 0; }
+.comment-status.is-error { color: #b42318; }
+.comment-status.is-ok { color: #157347; }
+@media (prefers-color-scheme: dark) {
+  .comment-status.is-error { color: #ff8b7e; }
+  .comment-status.is-ok { color: #6ed39a; }
+}
+
+/* --- 목록 --- */
+.comment-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.comment {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.comment-list > .comment:first-child { border-top: 1px solid var(--line); }
+.comment-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 7px;
+  margin: 0 0 7px;
+}
+.comment-name {
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.comment-no {
+  color: var(--ink-3);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.comment-time {
+  color: var(--ink-3);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+.comment-del {
+  margin-left: auto;
+  padding: 6px 2px 6px 10px;
+  border: 0;
+  background: none;
+  color: var(--ink-3);
+  font-family: inherit;
+  font-size: 11.5px;
+  cursor: pointer;
+}
+.comment-del:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.comment-body {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 14.5px;
+  line-height: 1.78;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+/* 삭제 확인 */
+.comment-delbox {
+  margin: 12px 0 0;
+  padding: 14px 14px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.comment-delbox-label {
+  display: block;
+  margin: 0 0 9px;
+  color: var(--ink-3);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.comment-delbox-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.comment-delbox-input {
+  flex: 1 1 140px;
+  min-height: 44px;
+  padding: 10px 11px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14.5px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.comment-delbox-input:focus {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+.comment-delbox-ok,
+.comment-delbox-cancel {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.comment-delbox-cancel {
+  border-color: var(--line-strong);
+  background: none;
+  color: var(--ink-2);
+  font-weight: 500;
+}
+.comment-delbox-ok:disabled { opacity: 0.5; cursor: default; }
+.comment-delbox-note {
+  margin: 9px 0 0;
+  color: #b42318;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.comment-delbox-note:empty { margin: 0; }
+@media (prefers-color-scheme: dark) {
+  .comment-delbox-note { color: #ff8b7e; }
+}
+
+.comment-empty {
+  margin: 16px 0 0;
+  color: var(--ink-3);
+  font-size: 12.5px;
+}
+.comment-empty[hidden] { display: none; }
+
+@media (max-width: 560px) {
+  .comments { margin-top: 44px; padding-top: 26px; }
+  .comment-fields { grid-template-columns: 1fr; gap: 0; }
+  .comment-form { padding: 15px 15px 14px; }
+  /* iOS 가 입력할 때 화면을 확대하지 않도록 16px */
+  .comment-field input,
+  .comment-field textarea,
+  .comment-delbox-input { font-size: 16px; }
+  .comment-submit { width: 100%; margin-left: 0; }
+  .comment-foot { gap: 10px; }
+  .comment-del { padding: 10px 0 10px 12px; }
+  .comment-delbox-ok,
+  .comment-delbox-cancel { flex: 1 1 auto; }
+}
