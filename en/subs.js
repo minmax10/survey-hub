@@ -908,16 +908,6 @@
   }
 
   /* ---------- canvas receipt --------------------------------- */
-  function splitMoney(str) {
-    var s = String(str);
-    var sign = '';
-    if (s.charAt(0) === '\u2212' || s.charAt(0) === '-') { sign = '\u2212'; s = s.slice(1); }
-    var m = s.match(/^[^\d.,]+/);
-    var sym = '';
-    if (m) { sym = m[0]; s = s.slice(sym.length); }
-    return { sign: sign, sym: sym.trim(), body: s };
-  }
-
   function drawReceipt() {
     var p = LAST.p;
     var dec = state.cur === 'KRW' ? 0 : 2;
@@ -999,26 +989,13 @@
       ctx.restore();
     }
     function money(str, x0, y, size, color, align, weight) {
-      var parts = splitMoney(str);
-      var w = weight || 500;
-      var symW = 0;
-      var symSize = Math.round(size * 0.82);
+      /* One string at one size: letting the mono face place its own currency
+         sign is the only way a wide glyph such as ₩ never touches the digits. */
+      mono(size, weight || 500);
       ctx.fillStyle = color;
-      mono(size, w);
-      /* measure the sign at full size, then draw it a little smaller inside that
-         advance, so a wide glyph such as ₩ can never run into the first digit */
-      if (parts.sym) {
-        symW = ctx.measureText(parts.sym).width + Math.round(size * 0.06);
-      }
-      var bodyW = ctx.measureText(parts.sign + parts.body).width;
-      var total = symW + bodyW;
+      var total = ctx.measureText(str).width;
       var startX = align === 'right' ? x0 - total : x0;
-      if (parts.sym) {
-        mono(symSize, 400);
-        ctx.fillText(parts.sym, startX, y);
-        mono(size, w);
-      }
-      ctx.fillText(parts.sign + parts.body, startX + symW, y);
+      ctx.fillText(str, startX, y);
       return total;
     }
     function fit(str, max, size, weight) {
