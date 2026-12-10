@@ -103,6 +103,9 @@
 
   /* ---------- helpers ---------------------------------------- */
   function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function safeDecode(v) {
+    try { return decodeURIComponent(v); } catch (e) { return v; }
+  }
   function num(node, fallback) {
     var v = parseFloat(node.value);
     return isFinite(v) ? v : fallback;
@@ -756,7 +759,8 @@
     pr.set('r', round2(state.rate));
     pr.set('s', state.subs.map(function (s) {
       return [
-        encodeURIComponent(s.name), round2(s.amount), s.period, s.cat, s.keep ? 1 : 0, s.id || ''
+        String(s.name || 'Subscription').replace(/[|~]/g, '-'),
+        round2(s.amount), s.period, s.cat, s.keep ? 1 : 0, s.id || ''
       ].join('|');
     }).join('~'));
     return pr;
@@ -793,7 +797,7 @@
           if (!isFinite(amt)) amt = 0;
           out.push({
             id: f[5] || '',
-            name: decodeURIComponent(f[0] || 'Subscription'),
+            name: safeDecode(f[0] || 'Subscription'),
             amount: Math.max(0, amt),
             period: f[2] === 'yr' ? 'yr' : 'mo',
             cat: ADD[f[5]] ? ADD[f[5]].cat : (f[3] || 'other'),
