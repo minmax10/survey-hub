@@ -1476,6 +1476,12 @@
       })
       .then(function (data) {
         state.items = Array.isArray(data.items) ? data.items : [];
+        // 데이터에 사이트가 모르는 category 값이 들어오면(예: 'survey') 카드가 필터에서 사라진다.
+        // 알 수 없는 값은 설문·투표로 붙여 목록에서 빠지지 않게 한다.
+        var KNOWN = { vote: 1, gift: 1, research: 1 };
+        state.items.forEach(function (item) {
+          if (!KNOWN[item.category]) item.category = 'vote';
+        });
         state.categories = Array.isArray(data.categories) ? data.categories : [];
         state.category = readCategoryFromUrl();
         state.query = readQueryFromUrl();

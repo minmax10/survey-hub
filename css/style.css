@@ -1725,6 +1725,33 @@ img, svg { max-width: 100%; }
 }
 .hub .item { margin-bottom: 10px; }
 .hub .item-content { padding: 0; }
+.hub-notes {
+  max-width: var(--read);
+  margin: 8px auto 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+.hub-notes h2 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.hub-notes p {
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 12px;
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+.hub-notes-links {
+  margin-top: 10px !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+.hub-notes-links a { color: var(--ink-2); }
+.detail-check-note { margin-top: 12px; }
 .hub-reward {
   margin: 0 0 7px;
   color: var(--ink-2);

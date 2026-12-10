@@ -544,7 +544,7 @@
       "id": "mmca-mukeulli-survey-2026",
       "title": "뉴스레터 《뮤클리》 2026 설문조사",
       "organizer": "국립현대미술관",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "아티제 모바일금액권 1만원권",
       "winners": "63명 추첨",
@@ -584,7 +584,7 @@
       "id": "gov-sns-digital-survey-2026",
       "title": "2026 정부 디지털 소통 활동 온라인 평가",
       "organizer": "문화체육관광부 국민소통실",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "디지털 온누리상품권 3만원권 / 커피 교환권",
       "winners": "총 500명 (상품권 50명·커피 450명)",
@@ -746,7 +746,7 @@
       "id": "modu-card-survey-2026",
       "title": "〈모두의 카드〉 정책 홍보 캠페인 설문조사",
       "organizer": "대한민국 정부",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "백화점 상품권 3만원권 / 치킨 교환권 / 커피 교환권",
       "winners": "100명",
@@ -783,7 +783,7 @@
       "id": "seoulmetro-priority-seat-survey-2026",
       "title": "교통약자 배려문화 및 임산부 배려석 설문조사",
       "organizer": "서울교통공사",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "올리브영 모바일 상품권 5,000원권",
       "winners": "50명",
@@ -895,7 +895,7 @@
       "id": "kopis-monthly-survey-2026",
       "title": "KOPIS 〈월간공연전산망〉 만족도 조사",
       "organizer": "예술경영지원센터",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "투썸플레이스 아메리카노(R) 기프티콘",
       "winners": "30명",
@@ -932,7 +932,7 @@
       "id": "kdca-sns-satisfaction-2026",
       "title": "2026년 질병관리청 SNS 채널 만족도 조사",
       "organizer": "질병관리청",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "네이버페이 포인트 1만원권",
       "winners": "50명",
@@ -1006,7 +1006,7 @@
       "id": "mois-goodprice-survey-2026",
       "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
       "organizer": "행정안전부",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "모바일 편의점 상품권 5,000원 / 아이스크림 상품권 1만원",
       "winners": "100명 / 3명",
@@ -1043,7 +1043,7 @@
       "id": "tongyeong-seafood-survey-2026",
       "title": "통영 대표 명품 수산물 설문조사 이벤트",
       "organizer": "통영시",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "스타벅스 5,000원 교환권",
       "winners": "100명",
@@ -1083,7 +1083,7 @@
       "id": "opm-sns-satisfaction-2026",
       "title": "2026 국무총리실 SNS 채널 만족도 조사",
       "organizer": "국무총리실",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "네이버페이 포인트 1만원",
       "winners": "550명",
@@ -1123,7 +1123,7 @@
       "id": "nier-homepage-survey-2026",
       "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사",
       "organizer": "국립환경과학원",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "기프티콘",
       "winners": "50명",
@@ -1202,13 +1202,13 @@
     {
       "id": "junggu-gwangjang-survey-2026",
       "title": "2026 중구 소식지 '중구광장' 구민 만족도 조사",
-      "organizer": "서울 중구청",
-      "category": "survey",
+      "organizer": "서울특별시 중구",
+      "category": "vote",
       "tag": "설문",
       "reward": "이디야 커피 모바일 쿠폰",
       "winners": "100명",
       "deadline": "2026-12-20T23:30:00+09:00",
-      "deadlineNote": "2026-11-27 ~ 12-20 23:30, 당첨자 발표 2027년 1월호",
+      "deadlineNote": "2026-11-27 ~ 12-20 23:30, 당첨자 발표 2027년 1월호 모바일 중구광장",
       "estimatedMinutes": 5,
       "winChance": {
         "level": "high",
@@ -1241,7 +1241,7 @@
       "id": "sejong-hakdang-website-survey-2026",
       "title": "2026 세종학당재단 누리집 이용자 만족도 조사",
       "organizer": "세종학당재단",
-      "category": "survey",
+      "category": "vote",
       "tag": "설문",
       "reward": "네이버페이 1만원 또는 아마존 기프트카드 $10",
       "winners": "20명",
@@ -1430,7 +1430,8 @@
       ],
       "summary": "부산환경공단이 운영하는 SNS 채널의 콘텐츠 만족도를 확인하려고 진행하는 이벤트입니다. 채널을 알게 된 경로, 만족도, 기억에 남는 콘텐츠, 어려웠던 내용, 보고 싶은 콘텐츠와 형식을 묻고 40명에게 배달의민족 상품권을 줍니다.",
       "tip": "공단 채널을 처음 봤다면 '이번 이벤트로 처음 봄'을 골라도 참여됩니다. 마지막에 인스타그램 ID와 휴대전화를 적고 개인정보 동의를 체크해야 응모됩니다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA/viewform",
+      "thumb": "assets/thumbs/busan-env.jpg"
     },
     {
       "id": "lti-website-satisfaction-2026h2",
@@ -1547,7 +1548,8 @@
       ],
       "summary": "소방청이 공식 인스타그램·유튜브 등 온라인 채널의 콘텐츠 만족도를 확인하려고 진행하는 조사입니다. 이용 채널과 빈도, 전반 만족도, 항목별 평가, 개선이 필요한 부분, 원하는 콘텐츠를 묻고 총 590명에게 경품을 줍니다.",
       "tip": "첫 문항에서 올해 콘텐츠를 본 적이 없다고 답하면 바로 설문이 끝납니다. 평소 인스타그램이나 유튜브에서 소방청 카드뉴스·숏폼을 본 적이 있다면 '예'를 고르고, 채널별 만족도는 실제로 본 콘텐츠를 떠올리며 답하세요.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
+      "thumb": "assets/thumbs/fire-agency.jpg"
     },
     {
       "id": "bpa-north-port-feel-survey-2026",
@@ -2338,43 +2340,6 @@
       "url": "https://naver.me/GgUaxiw4"
     },
     {
-      "id": "junggu-plaza-survey-2026",
-      "title": "2026 중구 소식지 '중구광장' 구민 만족도 조사",
-      "organizer": "서울특별시 중구",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "이디야 커피 모바일 쿠폰",
-      "winners": "100명",
-      "deadline": "2026-12-20T23:30:00+09:00",
-      "deadlineNote": "2026-11-27 ~ 12-20 23:30, 당첨자 발표 2027년 1월호 모바일 중구광장",
-      "estimatedMinutes": 5,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "100명",
-        "count": 100
-      },
-      "privacy": {
-        "label": "로그인 불필요",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "누구나 참여(중구 소식지를 읽은 경험 기준)",
-        "네이버폼으로 제출, 로그인 불필요",
-        "별도 회원가입 없음"
-      ],
-      "summary": "서울 중구가 구정 소식지 '중구광장'의 만족도를 묻는 설문입니다. 소식지 이용 경험과 개선 의견을 남기면 100명을 추첨해 이디야 커피 모바일 쿠폰을 줍니다.",
-      "tip": "폼 첫 화면에 'AI에 의한 자동응모를 금지합니다'가 적혀 있습니다. 본인이 직접 응답해야 하며, 약 5분이면 끝납니다.",
-      "url": "https://form.naver.com/response/LAkb7Ymy3v9"
-    },
-    {
       "id": "moe-youth-campaign-2026",
       "title": "청년의 오늘이 더 빛날 수 있도록 캠페인 이벤트",
       "organizer": "교육부",
@@ -2982,45 +2947,6 @@
       "url": "https://forms.gle/qBqAYrDdLrEm7ANK9"
     },
     {
-      "id": "busan-env",
-      "title": "부산환경공단 SNS 만족도 조사",
-      "organizer": "부산환경공단",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "배달의민족 1만원",
-      "winners": "40명",
-      "deadline": "2026-12-10T23:59:00+09:00",
-      "deadlineNote": "",
-      "estimatedMinutes": 5,
-      "winChance": {
-        "level": "mid",
-        "label": "보통",
-        "note": "40명",
-        "count": 40
-      },
-      "privacy": {
-        "label": "SNS 아이디",
-        "level": "basic",
-        "login": true,
-        "fields": [
-          "SNS 아이디"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "로그인 후 참여"
-      },
-      "eligibility": [
-        "인스타그램 아이디 기재",
-        "구글 로그인 필요"
-      ],
-      "summary": "공단 SNS 콘텐츠 만족도와 개선 요청을 묻는 조사입니다.",
-      "tip": "당첨 인원이 40명으로 적은 편이라 마감 전에 응모하는 게 유리합니다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA/viewform",
-      "thumb": "assets/thumbs/busan-env.jpg"
-    },
-    {
       "id": "badaon",
       "title": "바다온(해양레저관광정보시스템) 사용편의성 설문",
       "organizer": "해양수산부",
@@ -3230,42 +3156,6 @@
       "summary": "능력 테스트를 마친 뒤 결과 화면을 캡처해 응모하는 방식입니다.",
       "tip": "결과 화면을 캡처해 두고 폼에서 이미지로 올리면 됩니다.",
       "url": "https://form.naver.com/response/DOirTVCThQg"
-    },
-    {
-      "id": "fire-agency",
-      "title": "소방청 2026 공식 SNS 채널 만족도 조사",
-      "organizer": "소방청",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "추첨(응모자 대상)",
-      "winners": "590명",
-      "deadline": "2026-12-13T23:59:00+09:00",
-      "deadlineNote": "",
-      "estimatedMinutes": 6,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "590명",
-        "count": 590
-      },
-      "privacy": {
-        "label": "로그인 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "로그인 후 참여"
-      },
-      "eligibility": [
-        "구글 로그인 필요"
-      ],
-      "summary": "소방청 SNS 콘텐츠 만족도와 개선 의견을 묻습니다.",
-      "tip": "당첨 인원 590명으로 규모가 큰 편입니다. 구글 로그인만 미리 해 두면 됩니다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg/viewform",
-      "thumb": "assets/thumbs/fire-agency.jpg"
     },
     {
       "id": "kmrb",

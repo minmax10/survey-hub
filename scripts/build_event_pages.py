@@ -252,7 +252,7 @@ def head_html(item: dict, head: dict, now) -> str:
         )
 
     return f"""<!DOCTYPE html>
-<html lang="ko" data-ads-client="{ADS_CLIENT}" data-ads-slot="0000000000">
+<html lang="ko" data-ads-client="{ADS_CLIENT}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -333,7 +333,7 @@ def footer_html(head: dict) -> str:
     </nav>
     <p class="footer-legal">
       © 2026 {SITE_NAME}. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
-      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고 영역은 본문과 분리해 표시합니다.
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
     </p>
   </div>
 </footer>
@@ -369,25 +369,31 @@ def facts_html(item: dict, now) -> str:
 
 
 def checks_html(item: dict, now) -> str:
+    """이 공고에만 해당하는 확인 사항 1~2줄.
+
+    예전에는 106개 페이지가 거의 같은 4줄을 반복했는데(마감·도메인·개인정보·당첨 발표),
+    그 고정 안내는 about.html 의 ‘응모 전 공통 확인’과 privacy.html 로 옮기고
+    여기에는 마감 시각·참여 도메인처럼 이 공고에서만 달라지는 값만 남긴다.
+    """
     checks = []
     if item.get("deadline"):
-        checks.append(
-            f"마감은 {format_deadline(item['deadline'])}입니다. 마감 직전에는 폼이 느려지거나 닫히는 경우가 있어 미리 응모하는 편이 안전합니다."
-        )
+        checks.append(f"마감은 {format_deadline(item['deadline'])}입니다. 마감 직전에는 폼이 닫히기도 하니 미리 응모하세요.")
     else:
         checks.append("마감일이 따로 적히지 않은 상시 모집 공고입니다. 공식 페이지에서 현재 모집 여부를 확인하세요.")
     host = host_of(item.get("url", ""))
     if host:
-        checks.append(f"참여 링크가 여는 주소는 {host}입니다. 주최 기관의 공식 도메인인지 확인하세요.")
-    checks.append(
-        "이름·휴대전화번호는 당첨 연락에 필요한 정보입니다. 주민등록번호·계좌 비밀번호·신분증 사진을 요구하면 응모하지 마세요."
-    )
+        checks.append(f"참여 링크는 {host}로 열립니다. 주최 기관의 공식 도메인인지 확인하세요.")
     note = item.get("deadlineNote") or ""
     if "발표" in note or "당첨" in note:
         checks.append(f"{note}. 발표일이 지나도 연락이 없으면 기관 공지를 확인하세요.")
-    elif not base.is_expired(item.get("deadline"), now):
-        checks.append("당첨자는 개별 연락이나 기관 홈페이지 공지로 발표됩니다. 응모 뒤에도 공지를 한 번 확인해 두세요.")
-    return '<ol class="detail-checks">' + "".join(f"<li>{esc(text)}</li>" for text in checks) + "</ol>"
+    return (
+        '<ol class="detail-checks">'
+        + "".join(f"<li>{esc(text)}</li>" for text in checks)
+        + "</ol>"
+        + '<p class="note detail-check-note">이름·휴대전화번호는 당첨 연락에 필요한 정보입니다. '
+        "주민등록번호·계좌 비밀번호·신분증 사진을 요구하는 폼은 응모하지 마세요. "
+        '<a href="../about.html#entry-check">응모 전 공통 확인 사항</a></p>'
+    )
 
 
 def section(title: str, body_html: str) -> str:
@@ -474,11 +480,11 @@ def page_html(item: dict, items: list[dict], head: dict, now) -> str:
         else "주최 기관의 공식 페이지가 새 창에서 열립니다. 마감·경품 조건은 공지가 우선합니다."
     )
 
+    # 예전에는 106개 페이지가 같은 300자 설명을 반복했다. 전체 설명은 허브(events/index.html)의
+    # ‘표시 기준’ 한 곳에만 두고, 각 페이지에는 한 줄과 링크만 남긴다.
     indicator_note = (
-        "당첨확률은 공고에 적힌 당첨 인원을 100명 이상·20~99명·20명 미만으로 나눈 참고 표시입니다"
-        "(응모자 수는 공개되지 않아 확률을 계산하지 않습니다). 소요 시간은 문항 수와 단계로, "
-        "참여 난이도는 로그인·자격 확인·첨부 여부로 나눈 참고 표시입니다. 개인정보는 공고와 응답 폼에 적힌 수집 항목만 적었고, "
-        "적혀 있지 않으면 ‘공고 참조’로 두었습니다."
+        '<span>당첨확률·소요 시간·난이도·개인정보는 공고 기재만으로 매긴 참고 표시입니다.</span> '
+        '<a href="index.html#indicators">표시 기준 보기</a>'
     )
 
     return f"""{head_html(item, head, now)}
@@ -496,12 +502,7 @@ def page_html(item: dict, items: list[dict], head: dict, now) -> str:
 
   {facts_html(item, now)}
 
-  <p class="indicator-note">{esc(indicator_note)}</p>
-
-  <div class="ad-zone" data-ad-zone>
-    <span class="ad-label">광고</span>
-    <ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins>
-  </div>
+  <p class="indicator-note">{indicator_note}</p>
 
   {section('이런 조사입니다', f'<p>{esc(summary)}</p>')}
   {section('참여 조건', eligibility_html)}
@@ -561,7 +562,7 @@ def hub_html(items: list[dict], head: dict, now) -> str:
         )
 
     return f"""<!DOCTYPE html>
-<html lang="ko" data-ads-client="{ADS_CLIENT}" data-ads-slot="0000000000">
+<html lang="ko" data-ads-client="{ADS_CLIENT}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -613,6 +614,20 @@ def hub_html(items: list[dict], head: dict, now) -> str:
   <div class="wrap hub">
     {''.join(groups)}
   </div>
+  <section class="wrap hub-notes" id="indicators">
+    <h2>표시 기준</h2>
+    <p>
+      당짐확률은 공고에 적힌 당짐 인원을 100명 이상·20~99명·20명 미만으로 나는 참고 표시입니다.
+      응모자 수는 공개되지 않으므로 확률을 계산하지 않습니다. 소요 시간은 문항 수와 단계로,
+      참여 난이도는 로그인·자격 확인·첨부 여부로 나는 참고 표시이고, 개인정보 항목은 공고와 응답 폼에 적힌 것만 적었으며
+      적혀 있지 않으면 ‘공고 참조’로 둘니다.
+    </p>
+    <p class="hub-notes-links">
+      <a href="../about.html#entry-check">응모 전 공통 확인 사항</a>
+      <span aria-hidden="true">·</span>
+      <a href="../about.html">선별·검수 기준</a>
+    </p>
+  </section>
 </main>
 {footer_html(head)}"""
 
@@ -624,6 +639,11 @@ def hub_html(items: list[dict], head: dict, now) -> str:
 def build(check_only: bool = False, only: int | None = None) -> int:
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     items = data.get("items", [])
+    # 데이터에 사이트가 모르는 category 값이 들어오면(예: 'survey') 허브 목록에서 빠져
+    # 고아 페이지가 된다. 이벤트 페이지·허브에서는 설문·투표로 붙인다.
+    for item in items:
+        if item.get("category") not in CATEGORY_LABEL:
+            item["category"] = "vote"
     head = read_head_parts()
     now = dt.datetime.now(base.KST)
     OUT_DIR.mkdir(parents=True, exist_ok=True)

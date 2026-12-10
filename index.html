@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-ads-client="ca-pub-1010841568199131" data-ads-slot="0000000000">
+<html lang="ko" data-ads-client="ca-pub-1010841568199131">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -48,7 +48,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/style.css?v=20261208s">
+<link rel="stylesheet" href="css/style.css?v=20261210c">
 <style>
   /* 매거진 글이 14편으로 늘어 스트립을 데스크톱에서 4열·여러 줄로 배치 */
   @media (min-width: 861px) {
@@ -62,14 +62,12 @@
   ========================================================================
   구글 애드센스
   ========================================================================
-  <html> 태그의 data-ads-client / data-ads-slot 값이 광고 단위 값으로
-  채워지면 js/ads.js 가 광고 영역(ins.adsbygoogle)을 초기화합니다.
-  data-ads-slot 이 "0000000000"(자리표시자)인 동안에는 빈 광고칸이 보이지
-  않도록 광고 영역을 숨깁니다. 승인 뒤 광고 단위 ID를 발급받아 넣으면
-  그대로 광고가 게재됩니다.
+  승인 전에는 채워지지 않은 광고 자리를 HTML에 두지 않습니다. 심사 크롤러가
+  빈 광고 영역을 보지 않도록, 광고는 아래 로더가 불러오는 자동 광고로만 게재합니다.
 
-  아래 adsbygoogle.js 로더는 다른 페이지와 동일하게 <head>에 둡니다.
-  (ads.js 는 이 태그가 이미 있으면 중복으로 삽입하지 않습니다.)
+  나중에 광고 단위를 직접 배치하려면 html 태그에 슬롯 ID를 넣고 본문에
+  ads.js 가 초기화할 광고 영역을 추가합니다. 아래 로더는 모든 페이지와 동일하게
+  head 에 둡니다(ads.js 는 이 태그가 이미 있으면 중복으로 삽입하지 않습니다).
   ========================================================================
 -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
@@ -162,7 +160,7 @@
           "name": "이 사이트에 광고나 제휴 링크가 있나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "구글 애드센스를 통한 광고가 표시될 수 있으며, 광고 영역은 ‘광고’ 표시와 함께 본문과 분리해 배치합니다. 설문 참여 링크에는 제휴·추적 파라미터를 붙이지 않고 주최 측 원본 주소를 그대로 연결합니다."
+            "text": "구글 애드센스를 통해 광고가 표시되며, 광고임을 알아볼 수 있게 표시합니다. 쿠키와 맞춤 광고를 거부하는 방법은 개인정보처리방침에 있습니다. 설문 참여 링크에는 제휴·추적 파라미터를 붙이지 않고 주최 측 원본 주소를 그대로 연결합니다."
           }
         },
         {
@@ -262,12 +260,6 @@
       </button>
     </div>
   </section>
-
-  <!-- 본문 상단 광고 (애드센스 ID 설정 시 자동 표시) -->
-  <div class="ad-zone" data-ad-zone>
-    <span class="ad-label">광고</span>
-    <ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins>
-  </div>
 
   <div class="toolbar" id="toolbar">
     <div class="toolbar-inner">
@@ -449,12 +441,6 @@
     </ul>
   </section>
 
-  <!-- 목록 하단 광고 -->
-  <div class="ad-zone" data-ad-zone>
-    <span class="ad-label">광고</span>
-    <ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins>
-  </div>
-
   <article class="article wrap">
     <section id="guide">
       <h2>이 목록은 이렇게 골랐습니다</h2>
@@ -526,7 +512,7 @@
         </details>
         <details>
           <summary>이 사이트에 광고나 제휴 링크가 있나요?</summary>
-          <div class="answer"><p>구글 애드센스를 통한 광고가 표시될 수 있으며, 광고 영역은 ‘광고’ 표시와 함께 본문과 분리해 배치합니다. 설문 참여 링크에는 제휴·추적 파라미터를 붙이지 않고 주최 측 원본 주소를 그대로 연결합니다.</p></div>
+          <div class="answer"><p>구글 애드센스를 통해 광고가 표시되며, 광고임을 알아볼 수 있게 표시합니다. 쿠키와 맞춤 광고를 거부하는 방법은 개인정보처리방침에 있습니다. 설문 참여 링크에는 제휴·추적 파라미터를 붙이지 않고 주최 측 원본 주소를 그대로 연결합니다.</p></div>
         </details>
         <details>
           <summary>회원가입이나 로그인이 필요한가요?</summary>
@@ -572,7 +558,7 @@
     </nav>
     <p class="footer-legal">
       © 2026 앤서픽. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
-      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고 영역은 본문과 분리해 표시합니다.
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
     </p>
   </div>
 </footer>
@@ -585,7 +571,7 @@
   </div>
 </noscript>
 
-<script src="js/ads.js?v=20261208f" defer></script>
-<script src="js/app.js?v=20261208s" defer></script>
+<script src="js/ads.js?v=20261210c" defer></script>
+<script src="js/app.js?v=20261210c" defer></script>
 </body>
 </html>
