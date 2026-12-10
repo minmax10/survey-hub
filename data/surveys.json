@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 01:30",
+  "updated": "2026-12-11 03:11",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,47 @@
     }
   ],
   "items": [
+    {
+      "id": "korad-homepage-survey-2026h2",
+      "title": "2026년 2차 한국원자력환경공단 누리집(홈페이지) 만족도 조사",
+      "organizer": "한국원자력환경공단(KORAD)",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "투썸플레이스 아메리카노 기프티콘",
+      "winners": "100명",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "deadlineNote": "2026-12-07 10:00 ~ 12-18 · 네이버폼으로 응모",
+      "estimatedMinutes": 7,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "성명·연락처·주소",
+        "level": "wide",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처",
+          "주소"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "한국원자력환경공단 누리집(홈페이지)을 이용해 본 사람이면 참여 가능(공고 기준 '누리집 이용자')",
+        "연령대·방문 빈도·주로 쓰는 기기·방문 목적·도움이 되는 메뉴를 고르고 만족도 문항에 응답",
+        "성명·휴대전화 번호와 개인정보 수집·제3자 제공 동의가 필요하며 로그인·주소 입력은 없음"
+      ],
+      "summary": "한국원자력환경공단이 누리집 서비스를 개선하려고 12월 7일부터 18일까지 여는 2차 만족도 조사입니다. 열 문항 남짓으로 방문 주기, 쓰는 기기, 방문 목적, 도움이 되는 메뉴와 만족도를 묻고 이름과 휴대전화 번호를 남기면 응모됩니다. 추첨으로 100명에게 투썸플레이스 아메리카노 기프티콘을 줍니다.",
+      "tip": "공고의 QR 주소(naver.me/58qKhGaL)가 네이버폼으로 바로 이어지고 로그인·보안문자 없이 끝납니다. 방문 빈도 문항에는 '연 1회 이상'이 가장 낮은 선택지라, 사이트를 실제로 써 본 적이 없다면 방문 목적을 '기타'로 두고 만족도는 경험한 만큼만 답하는 편이 좋습니다. 경품 발송은 라온팩토리에 위탁되며 당첨자는 개별 연락을 받습니다.",
+      "url": "https://form.naver.com/response/F4WAPuqiNFq"
+    },
     {
       "id": "kimst-insight-4th-survey-2026",
       "title": "2026년 <KIMST INSIGHT> 4차 만족도 조사",
@@ -231,47 +272,6 @@
       "summary": "국무조정실이 운영하는 정책소통K가 한 해 정책 소통 사례를 국민 투표로 고르는 심사입니다. 48개 중앙행정기관 사례 가운데 전문가 심사를 거친 10개 부처 사례가 후보로 올라와 있고, 장관급과 차관급 부문에서 하나씩 고르면 응모가 끝납니다. 참여자에게는 갤럭시 워치9과 버즈4 프로, 아이스 아메리카노를 추첨으로 줍니다.",
       "tip": "사례 상세 페이지의 '국민 심사하러 가기'를 누르면 네이버 폼이 열리고 2분이면 끝납니다. 참여자가 5,000명을 넘으면 아메리카노가 700명에서 1,000명으로 늘어나니 기간 안에 참여하면 됩니다. 5만 원 이상 경품은 제세공과금을 당첨자가 부담합니다.",
       "url": "https://form.naver.com/response/4xuXAnzHhCB"
-    },
-    {
-      "id": "gwangmyeong-top10-news-2026",
-      "title": "2026년 광명시 10대 뉴스 선정 설문조사",
-      "organizer": "광명시",
-      "category": "gift",
-      "tag": "설문",
-      "reward": "커피 기프티콘",
-      "winners": "500명",
-      "deadline": "2026-12-10T23:30:00+09:00",
-      "deadlineNote": "2026-12-04 ~ 12-10 23:30 · 당첨자 발표 12-16(개별 문자)",
-      "estimatedMinutes": 5,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "500명",
-        "count": 500
-      },
-      "privacy": {
-        "label": "성명·연락처·성별",
-        "level": "wide",
-        "login": false,
-        "fields": [
-          "성명",
-          "연락처",
-          "성별"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "전 국민 누구나(거주지 선택란에 '광명시 외' 있음)",
-        "뉴스 27건마다 공감 정도를 1~5점으로 선택",
-        "성별·연령대·거주지·성명·휴대전화 입력(주소 없음)"
-      ],
-      "summary": "광명시가 한 해 시정 성과를 시민과 함께 정리하려고 올린 10대 뉴스 선정 설문입니다. 시가 내놓은 27개 뉴스 목록을 보고 항목마다 공감 지수(1~5점)를 매기면 응모가 끝나고, 참여자 500명에게 커피 기프티콘을 줍니다.",
-      "tip": "뉴스마다 점수를 매기는 방식이라 5~10분이면 끝납니다. 27문항을 모두 응답해야 제출되니 중간에 창을 닫지 마세요.",
-      "url": "https://form.naver.com/response/E07Gy1p5sBE"
     },
     {
       "id": "incheon-public-design-survey-2026",
@@ -544,46 +544,6 @@
       "summary": "대한상공회의소의 정책 참여 플랫폼 '소플'이 여는 12월 소플투표입니다. 아세안·인도·중동·라틴아메리카·아프리카 가운데 앞으로 가장 기대되는 K-수출 시장을 고르는 한 문항짜리 투표로, 공고상 참여자 전원에게 네이버페이를 준다고 표기돼 있습니다.",
       "tip": "슈퍼투데이 공고에는 '참여자 전원'으로 적혀 있지만 실제 지급은 소플 계정 포인트·네이버페이 교환 방식일 수 있으니 투표 전 소플의 지급 안내를 한 번 확인하세요. 마감은 12월 23일 오후 6시입니다.",
       "url": "https://sople.me/survey/355262?boardType=ISSUE_PICK_VOTE"
-    },
-    {
-      "id": "mmca-mukeulli-survey-2026",
-      "title": "뉴스레터 《뮤클리》 2026 설문조사",
-      "organizer": "국립현대미술관",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "아티제 모바일금액권 1만원권",
-      "winners": "63명 추첨",
-      "deadline": "2026-12-10T23:59:00+09:00",
-      "deadlineNote": "2026-11-27 ~ 12-10 (공고 기준) · 발표 12-14 · 경품 발송 12-16",
-      "estimatedMinutes": 5,
-      "winChance": {
-        "level": "mid",
-        "label": "보통",
-        "note": "63명 추첨",
-        "count": 63
-      },
-      "privacy": {
-        "label": "성명·연락처",
-        "level": "contact",
-        "login": false,
-        "fields": [
-          "성명",
-          "연락처"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "대한민국 누구나(공고 기준 '누구나')",
-        "뉴스레터를 구독하지 않아도 폼은 열리지만, 문항 대부분이 구독 경험을 전제로 함",
-        "경품 지급용 이름·휴대전화번호 입력"
-      ],
-      "summary": "국립현대미술관이 발행하는 뉴스레터 《뮤클리》의 2026년 하반기 만족도 조사입니다. 구독 경로, 가장 재미있게 본 콘텐츠, 개선점을 묻는 네이버 폼으로 5분 안팎이면 끝나고, 추첨으로 아티제 1만원권 63명에게 경품을 줍니다.",
-      "tip": "문항 대부분이 '뉴스레터를 실제로 받아 본 사람'을 전제로 구성돼 있어, 구독 중이 아니면 답하기 어려운 문항이 나옵니다. 뮤클리를 받아 보고 있다면 받은 편지함에서 최근 호를 한 번 열어 두고 응답하면 자연스럽게 답할 수 있습니다. 마감이 12월 10일이라 하루 남았습니다.",
-      "url": "https://form.naver.com/response/9V12TYkBCm7"
     },
     {
       "id": "gov-sns-digital-survey-2026",
@@ -1355,88 +1315,6 @@
       "summary": "국민권익위원회가 대표 홈페이지를 찾는 사람들이 어떤 정보를 찾고 무엇이 불편한지 확인하려고 진행하는 만족도 조사입니다. 방문 빈도와 주로 보는 메뉴, 접속 속도·디자인·메뉴 구성, 정책정보의 신속성과 정확성, 전반 만족도를 묻고 50명에게 모바일 상품권 5,000원을 줍니다.",
       "tip": "보도자료·민원 안내처럼 실제로 확인한 메뉴를 골라 답하면 설문이 빨리 끝납니다. 마지막 자유의견은 첫 화면에서 원하는 정보를 찾기 어려웠던 점 하나를 적으면 충분합니다.",
       "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006"
-    },
-    {
-      "id": "keiti-website-satisfaction-2026",
-      "title": "2026년 한국환경산업기술원 홈페이지 사용자 만족도 조사",
-      "organizer": "한국환경산업기술원",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "샴푸+클렌징바 세트",
-      "winners": "160명",
-      "deadline": "2026-12-10T23:59:00+09:00",
-      "deadlineNote": "2026-12-01 ~ 12-10(공고 기준), 당첨 발표 12-14 개별 문자",
-      "estimatedMinutes": 6,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "160명",
-        "count": 160
-      },
-      "privacy": {
-        "label": "성명·연락처·주소",
-        "level": "wide",
-        "login": true,
-        "fields": [
-          "성명",
-          "연락처",
-          "주소"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "로그인 후 참여"
-      },
-      "eligibility": [
-        "홈페이지를 이용하는 국민 누구나",
-        "구글 계정 로그인 필요",
-        "성명·휴대전화·주소 입력(경품 발송용)"
-      ],
-      "summary": "한국환경산업기술원이 홈페이지 사용 만족도와 불편 사항을 확인하려고 진행하는 조사입니다. 8페이지 분량으로 사이트 이용 경험, 정보 탐색의 편의성, 개선이 필요한 부분을 묻고 참여자 160명에게 샴푸·클렌징바 세트를 보냅니다.",
-      "tip": "경품이 실제로 배송되는 조사라 주소 입력란이 필수입니다. 사이트를 한 번 둘러본 뒤 메뉴 구성과 정보 찾기 경험을 구체적으로 적으면 설문이 훨씬 수월합니다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform"
-    },
-    {
-      "id": "busan-env-sns-satisfaction-2026",
-      "title": "2026 부산환경공단 SNS 만족도 조사 이벤트",
-      "organizer": "부산환경공단",
-      "category": "gift",
-      "tag": "SNS",
-      "reward": "배달의민족 1만원",
-      "winners": "40명",
-      "deadline": "2026-12-10T23:59:00+09:00",
-      "deadlineNote": "2026-12-01 ~ 12-10(공고 기준)",
-      "estimatedMinutes": 3,
-      "winChance": {
-        "level": "mid",
-        "label": "보통",
-        "note": "40명",
-        "count": 40
-      },
-      "privacy": {
-        "label": "연락처·SNS 아이디",
-        "level": "contact",
-        "login": true,
-        "fields": [
-          "연락처",
-          "SNS 아이디"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "로그인 후 참여"
-      },
-      "eligibility": [
-        "공단 SNS를 처음 접한 사람도 참여 가능",
-        "구글 계정 로그인 필요",
-        "인스타그램 ID·휴대전화 입력"
-      ],
-      "summary": "부산환경공단이 운영하는 SNS 채널의 콘텐츠 만족도를 확인하려고 진행하는 이벤트입니다. 채널을 알게 된 경로, 만족도, 기억에 남는 콘텐츠, 어려웠던 내용, 보고 싶은 콘텐츠와 형식을 묻고 40명에게 배달의민족 상품권을 줍니다.",
-      "tip": "공단 채널을 처음 봤다면 '이번 이벤트로 처음 봄'을 골라도 참여됩니다. 마지막에 인스타그램 ID와 휴대전화를 적고 개인정보 동의를 체크해야 응모됩니다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA/viewform",
-      "thumb": "assets/thumbs/busan-env.jpg"
     },
     {
       "id": "lti-website-satisfaction-2026h2",
@@ -2384,84 +2262,6 @@
       "url": "https://campaign.daum-kg.net/shineyouth/"
     },
     {
-      "id": "kape-pr-satisfaction-2026",
-      "title": "2026년 축산물품질평가원 홍보 만족도 조사",
-      "organizer": "축산물품질평가원",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "투썸플레이스 5천원권",
-      "winners": "40명",
-      "deadline": "2026-12-10T23:59:00+09:00",
-      "deadlineNote": "2026-12-01 ~ 12-10, 당첨 발표 12-11",
-      "estimatedMinutes": 4,
-      "winChance": {
-        "level": "mid",
-        "label": "보통",
-        "note": "40명",
-        "count": 40
-      },
-      "privacy": {
-        "label": "연락처",
-        "level": "contact",
-        "login": false,
-        "fields": [
-          "연락처"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "누구나 참여(연령·지역 제한 없음)",
-        "구글폼 응모, 로그인 불필요",
-        "휴대전화 번호만 수집"
-      ],
-      "summary": "축산물품질평가원이 기관 홍보(등급제·이력제 콘텐츠 등)에 대한 인지도와 만족도를 묻는 12문항 조사입니다. 응답자 중 40명에게 투썸플레이스 5천원권을 줍니다.",
-      "tip": "기관 인지도·콘텐츠 접한 경로를 묻고, 마지막에 개선 요청을 주관식으로 받습니다. 응답은 4분이면 끝나고 로그인 없이 제출됩니다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform"
-    },
-    {
-      "id": "mapo-citizen-paper-2026h2",
-      "title": "2026년 하반기 구정소식지 「내고장마포」 만족도 조사",
-      "organizer": "서울특별시 마포구",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "모바일상품권",
-      "winners": "50명",
-      "deadline": "2026-12-10T23:59:00+09:00",
-      "deadlineNote": "2026-11-18 ~ 12-10",
-      "estimatedMinutes": 4,
-      "winChance": {
-        "level": "mid",
-        "label": "보통",
-        "note": "50명",
-        "count": 50
-      },
-      "privacy": {
-        "label": "연락처",
-        "level": "contact",
-        "login": false,
-        "fields": [
-          "연락처"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "누구나 참여(거주지 선택에 '타 지역' 항목 있음)",
-        "누리집 설문, 로그인 불필요",
-        "경품 발송용 성명·휴대전화 입력"
-      ],
-      "summary": "마포구가 매달 발행하는 구정소식지 「내고장마포」의 내용과 디자인 만족도를 묻는 조사입니다. 12문항에 답하면 50명을 추첨해 모바일상품권을 줍니다.",
-      "tip": "소식지의 어떤 코너가 유익했는지, 어떤 정보를 더 알고 싶은지를 고르는 문항이 있습니다. 자유의견에 웹진 전환·생활 밀착 정보 코너 같은 제안을 적으면 성실 응답으로 평가되기 쉽습니다.",
-      "url": "https://mapo.go.kr/site/main/survey/survey_view?smtIdx=2305"
-    },
-    {
       "id": "seoul-healinggarden-open-event-2026",
       "title": "정원문화힐링센터 누리집 둘러보기 인증 이벤트",
       "organizer": "서울특별시",
@@ -2652,79 +2452,6 @@
       "summary": "청렴·인권 상식을 묻는 10문항 퀴즈입니다. 세계 반부패의 날과 세계 인권의 날 유래, 공직자의 이해충돌 방지법, 청탁금지법, 국가인권위원회 진정 절차를 다룹니다.",
       "tip": "정답은 공단·기관 안내문에 나오는 기본 상식 수준이라 5분이면 끝납니다. 마지막 단계에서 개인정보 동의와 휴대전화번호만 입력하면 응모가 완료됩니다.",
       "url": "https://form.naver.com/response/75y8lf0jjrb"
-    },
-    {
-      "id": "kgonggam-satisfaction-2026",
-      "title": "2026 K-공감 누리집 만족도 조사",
-      "organizer": "문화체육관광부",
-      "category": "vote",
-      "tag": "설문",
-      "reward": "배달의민족 3만원·커피·상품권",
-      "winners": "180명",
-      "deadline": "2026-12-10T23:59:00+09:00",
-      "deadlineNote": "당첨 발표 12/16",
-      "estimatedMinutes": 5,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "180명",
-        "count": 180
-      },
-      "privacy": {
-        "label": "로그인 불필요",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "설문 응답"
-      },
-      "eligibility": [
-        "누구나 참여(연령·지역 제한 없음)",
-        "K-공감 누리집 이용자"
-      ],
-      "summary": "정책주간지 K-공감 누리집의 콘텐츠·디자인·이용 편의를 4단계에 걸쳐 묻는 만족도 조사입니다. 응답자 중 170명에게 1만원 상당, 10명에게 배달의민족 3만원권을 줍니다.",
-      "tip": "K-공감 홈페이지(gonggam.korea.kr)에 뜨는 '2026 K-공감 이벤트(만족도조사)' 팝업 배너로 들어가면 바로 응모 폼이 열립니다. 로그인 없이 응답할 수 있고, 마지막 단계의 자유의견은 선택 사항입니다.",
-      "url": "https://form.naver.com/response/JHhdZ41OxC8"
-    },
-    {
-      "id": "kbedu-juvenile-ox",
-      "title": "소년보호기관 응원 OX퀴즈 이벤트",
-      "organizer": "교보교육재단",
-      "category": "gift",
-      "tag": "퀴즈",
-      "reward": "모바일 커피 상품권 1만원",
-      "winners": "300명",
-      "deadline": "2026-12-10T23:59:00+09:00",
-      "deadlineNote": "당첨 발표 12/15",
-      "estimatedMinutes": 3,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "300명",
-        "count": 300
-      },
-      "privacy": {
-        "label": "연락처",
-        "level": "contact",
-        "login": false,
-        "fields": [
-          "연락처"
-        ]
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "짧은 문항"
-      },
-      "eligibility": [
-        "누구나 참여(1인 1회)"
-      ],
-      "summary": "소년원·소년보호교육에 관한 OX 퀴즈 7문항을 풀고 교직원에게 응원 메시지를 남기는 이벤트입니다.",
-      "tip": "정답은 퀴즈 화면 안내문에서 확인할 수 있습니다. 마지막 단계에서 100자 이내 응원 메시지와 휴대전화번호를 입력해야 응모로 인정됩니다.",
-      "url": "https://www.kbedu.or.kr/event/2026/juvenile-support/index.html"
     },
     {
       "id": "nifs-survey-2026",
@@ -3910,25 +3637,21 @@
       "estimatedMinutes": null,
       "winChance": {
         "level": "unknown",
-        "label": "참여 시 지급",
-        "note": "스터디·설문에 참여하면 지급 (적격자·선착순 한정)"
+        "label": "공고 참조",
+        "note": "상시 모집"
       },
       "privacy": {
-        "label": "계정·신분증·PayPal",
-        "level": "unknown",
-        "login": true,
+        "label": "연락처",
+        "level": "contact",
+        "login": false,
         "fields": [
-          "이름",
-          "생년월일",
-          "거주 국가",
-          "신분증",
-          "PayPal 계정"
+          "연락처"
         ]
       },
       "difficulty": {
-        "level": "hard",
-        "label": "까다로움",
-        "note": "자격·스크리닝 확인"
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
       },
       "eligibility": [
         "만 18세 이상",
@@ -3954,25 +3677,19 @@
       "estimatedMinutes": null,
       "winChance": {
         "level": "unknown",
-        "label": "참여 시 지급",
-        "note": "스터디·설문에 참여하면 지급 (적격자·선착순 한정)"
+        "label": "공고 참조",
+        "note": "상시 모집"
       },
       "privacy": {
-        "label": "계정·신분증·PayPal",
+        "label": "공고 참조",
         "level": "unknown",
-        "login": true,
-        "fields": [
-          "이름",
-          "생년월일",
-          "거주 국가",
-          "신분증",
-          "PayPal 계정"
-        ]
+        "login": false,
+        "fields": []
       },
       "difficulty": {
-        "level": "hard",
-        "label": "까다로움",
-        "note": "자격·스크리닝 확인"
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
       },
       "eligibility": [
         "한국어 페이지 지원",
@@ -3996,25 +3713,19 @@
       "estimatedMinutes": null,
       "winChance": {
         "level": "unknown",
-        "label": "참여 시 지급",
-        "note": "스터디·설문에 참여하면 지급 (적격자·선착순 한정)"
+        "label": "공고 참조",
+        "note": "상시 모집"
       },
       "privacy": {
-        "label": "계정·신분증·PayPal",
+        "label": "공고 참조",
         "level": "unknown",
-        "login": true,
-        "fields": [
-          "이름",
-          "생년월일",
-          "거주 국가",
-          "신분증",
-          "PayPal 계정"
-        ]
+        "login": false,
+        "fields": []
       },
       "difficulty": {
         "level": "hard",
         "label": "까다로움",
-        "note": "자격·스크리닝 확인"
+        "note": "자격 확인·제출 절차 있음"
       },
       "eligibility": [
         "100개국 이상에서 이용 가능",
