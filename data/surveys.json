@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 03:11",
+  "updated": "2026-12-11 07:40",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -3735,6 +3735,513 @@
       "summary": "2008년부터 운영된 대형 리워드 플랫폼으로, 설문과 쇼핑 캐시백·오퍼를 함께 제공합니다. 설문만으로는 시간당 $3~8 수준이라 캐시백과 함께 써야 의미가 있습니다. 기프트카드는 $3부터, PayPal은 그보다 높은 금액부터 출금할 수 있습니다.",
       "tip": "설문만으로는 시간당 보상이 낮으니 캐시백과 함께 쓰는 편이 낫습니다. 스크리닝에서 떨어지는 설문도 많으니, 맞는 설문이 뜰 때까지 기다리는 시간이 필요합니다.",
       "url": "https://www.swagbucks.com/"
+    },
+    {
+      "id": "bpa-top10-vote-2026",
+      "title": "2026년 부산항 10대 성과 대국민 투표",
+      "organizer": "부산항만공사(BPA)",
+      "category": "vote",
+      "tag": "투표",
+      "reward": "커피 상품권",
+      "winners": "100명",
+      "deadline": "2026-12-16T23:59:00+09:00",
+      "deadlineNote": "2026-12-07 ~ 12-16 · 마감 시각은 보도자료에 없어 23:59로 표기, 공고 참조",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "국민 누구나 참여 가능(보도자료 기준)",
+        "15개 주요 성과 후보 중 가장 우수하다고 생각하는 성과 3가지 선택"
+      ],
+      "summary": "부산항만공사가 올해 부산항의 주요 성과 15개 가운데 국민이 뽑는 10대 성과를 정하려고 여는 온라인 투표입니다. 후보 중 가장 우수하다고 생각하는 성과 3개를 고르면 참여가 끝납니다. 참여자 100명을 추첨해 커피 상품권을 줍니다.",
+      "tip": "12월 16일 마감이라 시간은 있지만, BPA 누리집 투표 페이지는 공고에서 직접 확인하고 들어가는 편이 좋습니다.",
+      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322304-2dd799e6&go=2",
+      "sourceNote": "부산항만공사 보도자료(노컷뉴스·아시아경제·파이낸셜뉴스 등 2026-12-07 보도)로 기간·방식·경품·인원을 확인. 참여 링크는 수집기 경유(이벤트하우스) 링크이며, BPA 누리집 투표 페이지를 공고에서 재확인할 것."
+    },
+    {
+      "id": "geps-innovation-survey-2026",
+      "title": "2026년 공무원연금공단 혁신진단지수 설문조사",
+      "organizer": "공무원연금공단",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "소상품",
+      "winners": "20명",
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "deadlineNote": "2026-12-07 ~ 12-14 · 마감 시각은 공고에 없어 23:59로 표기, 공고 참조",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "외부 이해관계자 대상 설문(공단 공지 기준)",
+        "네이버폼 QR코드로 참여"
+      ],
+      "summary": "공무원연금공단이 경영혁신 체감 수준을 진단하려고 여는 외부 이해관계자 설문입니다. 네이버폼 QR코드로 설문에 응답하면 참여가 끝나고, 응답자 20명을 추첨해 소상품을 줍니다.",
+      "tip": "공단 혁신활동에 대한 체감 문항이라, 공단과 접점이 없는 응답자는 문항이 생소할 수 있습니다.",
+      "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322291-4cd0cfcb&go=2",
+      "sourceNote": "공단 공지사항(2026-12-07, 글 3541) 및 공단 공식 인스타그램 포스터로 기간·방식·인원 확인. 경품은 포스터 '소상품', 이벤트하우스 목록 '생활용품'으로 표기됨. 참여 링크는 수집기 경유 링크이며, 공지 속 QR코드 폼을 재확인할 것."
+    },
+    {
+      "id": "seoul-lightrail-name-survey-2026",
+      "title": "서울특별시 경전철 노선명 체계 설문조사",
+      "organizer": "서울특별시",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "5천 원 상당 기프티콘",
+      "winners": "20명",
+      "deadline": "2026-12-11T23:59:00+09:00",
+      "deadlineNote": "2026-12-07 ~ 12-11 · 마감 시각은 공고에 없어 23:59로 표기, 공고 참조 — 오늘 마감",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "로그인 후 참여"
+      },
+      "eligibility": [
+        "누구나 참여 가능(강동구청 공지 기준)",
+        "엠보팅(mvoting) 로그인·휴대전화 인증 필요"
+      ],
+      "summary": "서울시가 늘어나는 경전철 노선을 알아보기 쉽게 부르려고 노선명 선호도를 묻는 설문입니다. 엠보팅에서 선호하는 노선명 체계를 고르면 참여가 끝나고, 20명을 추첨해 5천 원 상당 기프티콘을 줍니다.",
+      "tip": "오늘(12월 11일) 마감입니다. 엠보팅 로그인·휴대전화 인증이 필요하니 미리 열어 두는 편이 좋습니다.",
+      "url": "https://mvoting.seoul.go.kr/99663",
+      "sourceNote": "강동구청 공지(2026-12-07/08)로 기간·보상·링크 확인. 로그인 필요 여부는 2차 정리(ssalmeok.net) 기준이며, 폼에서 직접 재확인할 것."
+    },
+    {
+      "id": "surveoo-paid-surveys",
+      "title": "Surveoo — 해외 유료 설문 (상시 모집)",
+      "organizer": "Surveoo",
+      "category": "overseas",
+      "tag": "유료 설문",
+      "reward": "설문 1건 보통 $0.5~$1.5 · 최대 표기 $11",
+      "winners": "상시 모집",
+      "deadline": null,
+      "deadlineNote": "상시 모집 · 마감 없음",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "상시 모집"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "한국 포함 197개국에서 참여 가능(공식 사이트 기준)",
+        "18세 이상(공식 가입 기준은 사이트에서 확인)",
+        "PayPal 계정 필요"
+      ],
+      "summary": "Surveoo는 197개국에서 참여할 수 있는 유료 설문 플랫폼입니다. 설문에 응답하면 보상이 쌓이고 PayPal이나 기프트카드로 받을 수 있습니다. 한국은 리뷰 기준 상위권 패널 국가이며, 최소 출금은 국가별로 달라 한국 기준 $20으로 안내됩니다. 출금까지 최대 7일이 걸릴 수 있습니다.",
+      "tip": "최소 출금 $20이 높아서, 출금까지 시간이 걸립니다. 공식 사이트에 단일 최소 출금액이 적혀 있지 않으니 가입 뒤 내 대시보드에서 한국 기준 금액을 먼저 확인하는 편이 좋습니다.",
+      "url": "https://www.surveoo.com/",
+      "sourceNote": "공식 사이트(surveoo.com): 197개국, PayPal·SEPA·SWIFT·아마존·기프트카드 지급. 최소 출금 $20·한국 패널 여부는 리뷰(2026-11 재검증) 기준이며, 공식 사이트는 국가별 상이를 안내함."
+    },
+    {
+      "id": "heycash-paid-surveys",
+      "title": "HeyCash — 해외 유료 설문·GPT (상시 모집)",
+      "organizer": "HeyCash (Hey Cash AB)",
+      "category": "overseas",
+      "tag": "유료 설문",
+      "reward": "설문·미션 보상 · 금액은 설문마다 다름",
+      "winners": "상시 모집",
+      "deadline": null,
+      "deadlineNote": "상시 모집 · 마감 없음",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "상시 모집"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "한국 포함 다수 국가에서 참여 가능(리뷰 기준 한국 목록 포함)",
+        "PayPal 계정 필요"
+      ],
+      "summary": "HeyCash는 설문과 미션으로 보상을 쌓는 GPT 플랫폼입니다. PayPal 최소 출금은 $5로 안내되며, 일부 수단은 $1부터 가능합니다. 지급은 보통 몇 분 안에 이뤄진다고 안내됩니다.",
+      "tip": "설문마다 자격이 갈려서, 맞는 설문을 찾는 데 시간이 걸릴 수 있습니다. 출금 수단은 가입 뒤 내 계정에서 확인하는 편이 좋습니다.",
+      "url": "https://heycash.com/",
+      "sourceNote": "한국 목록 포함 여부는 리뷰(2026-11) 기준. PayPal $5·수 분 내 지급은 리뷰 기준이며, 공식 사이트(heycash.com) 및 Google Play 개발자 정보(Hey Cash AB)로 플랫폼 실재 확인. 가입 뒤 한국 기준 조건을 재확인할 것."
+    },
+    {
+      "id": "surveyeah-paid-surveys",
+      "title": "Surveyeah — 해외 유료 설문 (상시 모집)",
+      "organizer": "Surveyeah",
+      "category": "overseas",
+      "tag": "유료 설문",
+      "reward": "설문 보상 · 금액은 설문마다 다름",
+      "winners": "상시 모집",
+      "deadline": null,
+      "deadlineNote": "상시 모집 · 마감 없음",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "상시 모집"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "한국 패널 존재(리뷰 기준 Surveyeah South Korea)",
+        "PayPal 계정 필요"
+      ],
+      "summary": "Surveyeah는 국가별 패널을 운영하는 유료 설문 사이트입니다. 한국 패널이 있고, PayPal 출금 최소액은 $10으로 안내됩니다. Western Union·MoneyGram은 최소액이 $50까지 올라가니 PayPal이 유리합니다.",
+      "tip": "PayPal 최소 출금 $10입니다. 다른 출금 수단은 최소액이 더 높으니, PayPal로 받는 편이 좋습니다.",
+      "url": "https://www.surveyeah.com/",
+      "sourceNote": "한국 패널·PayPal $10은 리뷰 기준. 공식 사이트(surveyeah.com)에서 플랫폼 실재 확인. 가입 뒤 한국 기준 조건을 재확인할 것."
+    },
+    {
+      "id": "ri-transport-card-fgd",
+      "title": "교통카드 이용 관련 좌담회 참여자 모집",
+      "organizer": "리서치 전문 패널",
+      "category": "research",
+      "tag": "좌담회",
+      "reward": "사례비 5만원",
+      "winners": "모집 인원 공고 참조",
+      "deadline": "2026-12-16T23:59:00+09:00",
+      "deadlineNote": "신청 폼 표기 12/16 마감",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "모집 인원 공고 참조"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "hard",
+        "label": "까다로움",
+        "note": "자격·스크리닝 확인"
+      },
+      "eligibility": [
+        "만19~49세 서울·경기·인천 거주 남녀",
+        "대중교통·선불교통카드 이용자"
+      ],
+      "summary": "12/15~17 좌담회, 2호선 방배역 인근 대면 진행. 자세한 일정·장소는 선착순으로 안내됩니다.",
+      "tip": "신청 폼에서 대중교통 이용 빈도, 선불교통카드 이용 수단·빈도·브랜드(이즐/티머니 등), 충전 방법, 최근 3개월 교통카드 결제 경험, 월평균 소득 구간을 묻습니다. 신청: https://ops.researchi.co.kr/research/47895/apply",
+      "url": "https://researchi.co.kr/newjob/30175"
+    },
+    {
+      "id": "ri-smartphone-fgd",
+      "title": "스마트폰 사용자 좌담회 참여자 모집",
+      "organizer": "리서치 전문 패널",
+      "category": "research",
+      "tag": "좌담회",
+      "reward": "사례비 7만원",
+      "winners": "모집 인원 공고 참조",
+      "deadline": null,
+      "deadlineNote": "진행 12/21~22 · 마감 미표기(진행 전 신청 필요)",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "모집 인원 공고 참조"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "hard",
+        "label": "까다로움",
+        "note": "자격·스크리닝 확인"
+      },
+      "eligibility": [
+        "만20~39세 남녀",
+        "본인 명의 스마트폰 1년 이내 구매자",
+        "안드로이드·갤럭시 스마트폰 사용자",
+        "최근 1년 이내 AI 기능 사용 경험자"
+      ],
+      "summary": "12/21~22 좌담회(약 2시간), 2호선 홍대입구역 인근 대면 진행. 모집 마감일은 상세 페이지와 신청 설문 첫 화면에 표기되어 있지 않습니다.",
+      "tip": "신청은 외부 설문(esurvey, 26H019)으로 연결됩니다. 갤럭시·AI 기능 사용 조건을 먼저 확인하세요.",
+      "url": "https://researchi.co.kr/newjob/30173"
+    },
+    {
+      "id": "ri-ev-evaluation",
+      "title": "전기차 자동차 품평회 참여자 모집",
+      "organizer": "리서치 전문 패널",
+      "category": "research",
+      "tag": "인터뷰",
+      "reward": "사례비 10만~23만원",
+      "winners": "모집 인원 공고 참조",
+      "deadline": "2027-01-27T23:59:00+09:00",
+      "deadlineNote": "신청 폼 표기 1/27 마감",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "모집 인원 공고 참조"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "hard",
+        "label": "까다로움",
+        "note": "자격·스크리닝 확인"
+      },
+      "eligibility": [
+        "만20~65세 남녀",
+        "대상1: 경승용 또는 소형 SUV 전기차 보유자(2024년 11월~2026년 10월 구매)",
+        "대상2: 향후 6~18개월 이내 경승용 전기차 구매 의향자"
+      ],
+      "summary": "2027년 1/28~31 중 1회 방문, 2호선·3호선 교대역 14번 출구 인근 대면. 설문조사 약 2시간, 설문조사+좌담회 약 4시간. 대상1 설문 13만원·설문+좌담회 23만원, 대상2 설문 10만원·설문+좌담회 20만원. 참석 시 신분증·차량등록증 지참.",
+      "tip": "좌담회 참여 대상자는 설문조사 완료 후 확인됩니다. 신청: https://ops.researchi.co.kr/research/47904/apply",
+      "url": "https://researchi.co.kr/newjob/30206"
+    },
+    {
+      "id": "ri-skin-moisture-test",
+      "title": "모이스처 피부개선 효과 테스트 참여자 모집",
+      "organizer": "리서치 전문 패널",
+      "category": "research",
+      "tag": "체험단",
+      "reward": "사례비 12만원",
+      "winners": "모집 인원 공고 참조",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "신청 폼 표기 1/10 마감",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "모집 인원 공고 참조"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "선정 후 활동"
+      },
+      "eligibility": [
+        "18~32세 성인 남녀 25명",
+        "피부가 건조하고 붉은기가 있는 분"
+      ],
+      "summary": "총 4회 방문(12/16·12/17·12/30·1/13), 8호선 문정역 인근 대면. 방문 가능 시간 오전 9시·오후 1시·3시. 안면·양쪽 전완 부위 평가. 12월 16일 측정 이후부터 12월 17일 방문 시까지 팔 부위 세정 금지.",
+      "tip": "신청양식 미준수 시 선정 불가, 최종 선정 시 확정문자 별도 발송(무응답 시 선정 제외). 신청: https://ops.researchi.co.kr/research/47901/apply",
+      "url": "https://researchi.co.kr/newjob/30200"
+    },
+    {
+      "id": "ri-skin-film-mask-test",
+      "title": "필마스크 피부개선 효과 테스트 참여자 모집",
+      "organizer": "리서치 전문 패널",
+      "category": "research",
+      "tag": "체험단",
+      "reward": "사례비 10만원",
+      "winners": "모집 인원 공고 참조",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "신청 폼 표기 1/10 마감",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "모집 인원 공고 참조"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "선정 후 활동"
+      },
+      "eligibility": [
+        "18~32세 성인 남녀 25명",
+        "피부에 윤기가 없고 건조하며 모공이 있는 분"
+      ],
+      "summary": "총 3회 방문(12/16·12/30·1/13), 8호선 문정역 인근 대면. 방문 가능 시간 오전 9시 30분·오후 1시 30분·3시 30분, 방문당 2시간. 안면 부위 평가.",
+      "tip": "신청양식 미준수 시 선정 불가, 최종 선정 시 확정문자 별도 발송(무응답 시 선정 제외). 신청: https://ops.researchi.co.kr/research/47900/apply",
+      "url": "https://researchi.co.kr/newjob/30198"
+    },
+    {
+      "id": "ri-skin-cosmetics-test",
+      "title": "화장품 피부개선 효과 테스트 참여자 모집",
+      "organizer": "리서치 전문 패널",
+      "category": "research",
+      "tag": "체험단",
+      "reward": "사례비 14만원",
+      "winners": "모집 인원 공고 참조",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "신청 폼 표기 1/10 마감",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "모집 인원 공고 참조"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "선정 후 활동"
+      },
+      "eligibility": [
+        "18~32세 성인 남녀 25명",
+        "모공이 있는 분, 피부가 건조하고 잡티와 붉은기가 있는 분"
+      ],
+      "summary": "총 5회 방문(12/16·12/18·12/21·12/30·1/13), 8호선 문정역 인근 대면. 방문 가능 시간 오전 10시·오후 2시·4시. 안면 부위 평가.",
+      "tip": "신청양식 미준수 시 선정 불가, 최종 선정 시 확정문자 별도 발송(무응답 시 선정 제외). 신청: https://ops.researchi.co.kr/research/47899/apply",
+      "url": "https://researchi.co.kr/newjob/30196"
+    },
+    {
+      "id": "teamblind-ai-ut",
+      "title": "[서울대입구/5만원] 업무용 AI 서비스 사용성 테스트(UT) 참가자 모집",
+      "organizer": "팀블라인드 직접 홍보",
+      "category": "research",
+      "tag": "인터뷰",
+      "reward": "사례비 5만원(네이버페이 또는 올리브영 상품권)",
+      "winners": "모집 인원 공고 참조",
+      "deadline": "2026-12-11T23:59:00+09:00",
+      "deadlineNote": "오늘 마감(D-0) · 11/30~12/11 중 조율",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "모집 인원 공고 참조"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "hard",
+        "label": "까다로움",
+        "note": "자격·스크리닝 확인"
+      },
+      "eligibility": [
+        "만 19세 이상 직장인",
+        "최근 2주 이내 회의 내용을 기록하거나 다시 확인한 경험"
+      ],
+      "summary": "업무용 AI 서비스를 직접 사용해 보고 의견을 말하는 사용성 테스트. 약 60분, 서울대입구역 인근 대면, 오전 11시~오후 8시 중 조율. 총 8명 모집.",
+      "tip": "신청은 Calendly(https://calendly.com/jeonghee-yi-actionpower/ai)에서 시간 선택. 사용 화면과 대화는 리서치 목적으로 녹화되며 외부 공개 없이 6개월 후 폐기됩니다.",
+      "url": "https://www.teamblind.com/kr/post/[%EC%84%9C%EC%9A%B8%EB%8C%80%EC%9E%85%EA%B5%AC5%EB%A7%8C%EC%9B%90]-%EC%97%85%EB%AC%B4%EC%9A%A9-AI-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%82%AC%EC%9A%A9%EC%84%B1-%ED%85%8C%EC%8A%A4%ED%8A%B8UT-%EC%B0%B8%EA%B0%80%EC%9E%90-%EB%AA%A8%EC%A7%91-5gd8tfd5"
+    },
+    {
+      "id": "cleverx-paid-research",
+      "title": "CleverX — 해외 전문가 유료 리서치 (상시 모집)",
+      "organizer": "CleverX",
+      "category": "overseas",
+      "tag": "유료 리서치",
+      "reward": "전문가 스터디 시간당 $25~$1,000+ (전문가별 상이)",
+      "winners": "상시 모집",
+      "deadline": null,
+      "deadlineNote": "상시 모집 · 스터디별 마감 상이",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "상시 모집"
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "한국 포함 150개국 이상에서 참여 가능(공식 사이트 기준)",
+        "전문가 프로필·직종·경력 기준 스터디 매칭",
+        "PayPal·은행이체·기프트카드 지급(Tremendous 경유)"
+      ],
+      "summary": "전문가 네트워크형 해외 유료 리서치 플랫폼입니다. 한국 패널을 보유하고 있으며(공식 APAC 가이드 기준 서울 B2B 패널), 스터디마다 직종·경력 조건으로 매칭합니다. 일반 소비자 대상 스터디도 있습니다. 수익을 보장하지 않습니다.",
+      "tip": "현재 열린 한국 대상 스터디 중 확인된 건은 이커머스·소셜광고 마케팅 전문가 대상($34/20분, 12/11 마감)으로, 사용자 분야와 맞지 않아 별도 등재하지 않았습니다. 가입 전 프로필·지급 조건을 공식 도움말에서 확인하세요.",
+      "url": "https://cleverx.com/",
+      "sourceNote": "공식 사이트(cleverx.com): APAC 가이드 한국 패널·150개국 이상. 공식 도움말(help.cleverx.com): Tremendous 경유 PayPal·은행이체·기프트카드·Visa 지급, 200개국 이상."
     }
   ]
 }
