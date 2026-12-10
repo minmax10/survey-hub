@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 18:40",
+  "updated": "2026-12-11 01:30",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -24,6 +24,11 @@
       "id": "research",
       "label": "고단가 리서치",
       "desc": "좌담회·인터뷰·패널 모집처럼 사례금이 큰 항목"
+    },
+    {
+      "id": "overseas",
+      "label": "해외 유료 리서치",
+      "desc": "한국에서도 참여할 수 있는 해외 유료 설문·리서치 패널. 상시 모집이라 마감일이 없습니다"
     }
   ],
   "items": [
@@ -3891,6 +3896,134 @@
       "summary": "생성형 AI 사용 경험자를 대상으로 한 커뮤니티 모집입니다.",
       "tip": "AI를 업무에 쓰는 사람을 주로 찾습니다. 사용 도구와 빈도를 미리 정리해 두세요.",
       "url": "https://aded.co.kr/panel/view.php?id=64024"
+    },
+    {
+      "id": "prolific-paid-research",
+      "title": "Prolific — 해외 유료 리서치 참여 (상시 모집)",
+      "organizer": "Prolific",
+      "category": "overseas",
+      "tag": "유료 리서치",
+      "reward": "시간당 최소 £6 또는 $8 (권장 £9/$12)",
+      "winners": "상시 모집",
+      "deadline": null,
+      "deadlineNote": "상시 모집 · 마감일 없음",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "참여 시 지급",
+        "note": "스터디·설문에 참여하면 지급 (적격자·선착순 한정)"
+      },
+      "privacy": {
+        "label": "계정·신분증·PayPal",
+        "level": "unknown",
+        "login": true,
+        "fields": [
+          "이름",
+          "생년월일",
+          "거주 국가",
+          "신분증",
+          "PayPal 계정"
+        ]
+      },
+      "difficulty": {
+        "level": "hard",
+        "label": "까다로움",
+        "note": "자격·스크리닝 확인"
+      },
+      "eligibility": [
+        "만 18세 이상",
+        "한국 포함 50개국 거주자",
+        "신분증·휴대전화 인증 필요",
+        "본인 명의 PayPal 계정 필요",
+        "대기자 명단 등록 후 초대받아야 참여 가능"
+      ],
+      "summary": "대학·연구기관의 연구 스터디에 참여하고 PayPal로 받는 해외 유료 리서치 플랫폼입니다. 스터디는 참여자 조건에 따라 개인별로 다르게 뜨기 때문에 공개 마감일이 없습니다. 최소 출금은 £6/$6이고, 연구자는 시간당 최소 £6 또는 $8을 지급해야 합니다.",
+      "tip": "대기자 명단에 오르면 초대가 올 때까지 기다려야 합니다. 프로필(About You)을 자세히 채울수록 맞는 스터디가 뜹니다. 거주 국가가 아닌 곳에서 VPN으로 접속하면 계정이 정지될 수 있으니 한국에서만 접속하세요.",
+      "url": "https://www.prolific.com/"
+    },
+    {
+      "id": "prime-opinion-paid-surveys",
+      "title": "Prime Opinion — 해외 유료 설문 (상시 모집)",
+      "organizer": "Prime Opinion (Prime Insights Group LLC)",
+      "category": "overseas",
+      "tag": "유료 설문",
+      "reward": "설문 1건 수십 원~3달러 · 1,000원 내외가 많음",
+      "winners": "상시 모집",
+      "deadline": null,
+      "deadlineNote": "상시 모집 · 마감일 없음",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "참여 시 지급",
+        "note": "스터디·설문에 참여하면 지급 (적격자·선착순 한정)"
+      },
+      "privacy": {
+        "label": "계정·신분증·PayPal",
+        "level": "unknown",
+        "login": true,
+        "fields": [
+          "이름",
+          "생년월일",
+          "거주 국가",
+          "신분증",
+          "PayPal 계정"
+        ]
+      },
+      "difficulty": {
+        "level": "hard",
+        "label": "까다로움",
+        "note": "자격·스크리닝 확인"
+      },
+      "eligibility": [
+        "한국어 페이지 지원",
+        "본인 명의 PayPal 계정 필요",
+        "최소 500포인트($5)부터 PayPal 출금 가능"
+      ],
+      "summary": "미국 Prime Insights Group이 운영하는 해외 유료 설문 플랫폼입니다. 자체 설문 라우터로 설문을 연결해 주고, 레벨업·업적·게임 등 설문 외 추가 적립 방법도 있습니다. 보상은 포인트로 쌓이며 1포인트는 1센트입니다.",
+      "tip": "포인트는 1포인트=1센트라서 500포인트가 5달러입니다. 설문에서 탈락해도 소액 보상이 나오는 경우가 있습니다. 단가는 예전보다 낮아졌다는 이용 후기가 있으니 큰 수익을 기대하긴 어렵습니다.",
+      "url": "https://www.primeopinion.com/"
+    },
+    {
+      "id": "swagbucks-paid-surveys",
+      "title": "Swagbucks — 해외 설문·캐시백 (상시 모집)",
+      "organizer": "Swagbucks",
+      "category": "overseas",
+      "tag": "유료 설문",
+      "reward": "설문만으로 시간당 $3~8 · 캐시백 병행 시 추가",
+      "winners": "상시 모집",
+      "deadline": null,
+      "deadlineNote": "상시 모집 · 마감일 없음",
+      "estimatedMinutes": null,
+      "winChance": {
+        "level": "unknown",
+        "label": "참여 시 지급",
+        "note": "스터디·설문에 참여하면 지급 (적격자·선착순 한정)"
+      },
+      "privacy": {
+        "label": "계정·신분증·PayPal",
+        "level": "unknown",
+        "login": true,
+        "fields": [
+          "이름",
+          "생년월일",
+          "거주 국가",
+          "신분증",
+          "PayPal 계정"
+        ]
+      },
+      "difficulty": {
+        "level": "hard",
+        "label": "까다로움",
+        "note": "자격·스크리닝 확인"
+      },
+      "eligibility": [
+        "100개국 이상에서 이용 가능",
+        "PayPal 또는 기프트카드로 지급",
+        "설문 외 쇼핑 캐시백·오퍼·동영상으로 추가 적립 가능"
+      ],
+      "summary": "2008년부터 운영된 대형 리워드 플랫폼으로, 설문과 쇼핑 캐시백·오퍼를 함께 제공합니다. 설문만으로는 시간당 $3~8 수준이라 캐시백과 함께 써야 의미가 있습니다. 기프트카드는 $3부터, PayPal은 그보다 높은 금액부터 출금할 수 있습니다.",
+      "tip": "설문만으로는 시간당 보상이 낮으니 캐시백과 함께 쓰는 편이 낫습니다. 스크리닝에서 떨어지는 설문도 많으니, 맞는 설문이 뜰 때까지 기다리는 시간이 필요합니다.",
+      "url": "https://www.swagbucks.com/"
     }
   ]
 }

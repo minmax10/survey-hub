@@ -50,6 +50,10 @@
     research: [
       { href: 'guides/focus-group-screening.html', kicker: '3편 · 좌담회', title: '비대면 좌담회, 스크리닝에서 안 떨어지는 법' },
       { href: 'guides/privacy-line.html', kicker: '2편 · 개인정보', title: '개인정보 지키면서 경품 챙기는 현실적인 선' }
+    ],
+    overseas: [
+      { href: 'guides/overseas-paid-surveys.html', kicker: '19편 · 해외 유료 리서치', title: '해외 유료 설문, 한국에서 받을 수 있는 곳만 골랐습니다' },
+      { href: 'guides/privacy-line.html', kicker: '2편 · 개인정보', title: '개인정보 지키면서 경품 챙기는 현실적인 선' }
     ]
   };
 
@@ -1478,7 +1482,7 @@
         state.items = Array.isArray(data.items) ? data.items : [];
         // 데이터에 사이트가 모르는 category 값이 들어오면(예: 'survey') 카드가 필터에서 사라진다.
         // 알 수 없는 값은 설문·투표로 붙여 목록에서 빠지지 않게 한다.
-        var KNOWN = { vote: 1, gift: 1, research: 1 };
+        var KNOWN = { vote: 1, gift: 1, research: 1, overseas: 1 };
         state.items.forEach(function (item) {
           if (!KNOWN[item.category]) item.category = 'vote';
         });
