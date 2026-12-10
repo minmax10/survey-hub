@@ -385,7 +385,7 @@ def checks_html(item: dict, now) -> str:
         checks.append(f"참여 링크는 {host}로 열립니다. 주최 기관의 공식 도메인인지 확인하세요.")
     note = item.get("deadlineNote") or ""
     if "발표" in note or "당첨" in note:
-        checks.append(f"{note}. 발표일이 지나도 연락이 없으면 기관 공지를 확인하세요.")
+        checks.append(f"공고 기간은 {note}. 발표일이 지나도 연락이 없으면 기관 공지를 확인하세요.")
     return (
         '<ol class="detail-checks">'
         + "".join(f"<li>{esc(text)}</li>" for text in checks)
