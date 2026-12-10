@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
-<link rel="stylesheet" href="style.css?v=20261210o">
+<link rel="stylesheet" href="style.css?v=20261211a">
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
 
@@ -129,11 +129,17 @@
       <span class="mark-name">MINMAX10</span>
       <span class="mark-tag">EN / TOOLS</span>
     </a>
-    <nav class="top-nav" aria-label="Site">
-      <a href="#tool">The calculator</a>
-      <a href="#method">Method</a>
-      <a href="/" lang="ko" hreflang="ko">한국어</a>
-    </nav>
+    <div class="masthead-right">
+      <nav class="tool-switch" aria-label="English tools">
+        <a class="ts is-current" href="/en/" aria-current="page" data-short="Wage"><span class="ts-num">01</span><span class="ts-txt">Real wage</span></a>
+        <a class="ts" href="/en/subscription-bleed.html" data-short="Subs"><span class="ts-num">02</span><span class="ts-txt">Subscriptions</span></a>
+      </nav>
+      <nav class="top-nav" aria-label="Site">
+        <a href="#tool">The calculator</a>
+        <a href="#method">Method</a>
+        <a href="/" lang="ko" hreflang="ko">한국어</a>
+      </nav>
+    </div>
   </div>
 </header>
 
@@ -572,6 +578,13 @@
     <h2 id="also-title">Also on this site</h2>
     <ul class="also-list">
       <li>
+        <a href="/en/subscription-bleed.html">
+          <span class="also-kicker">English tool 02</span>
+          <span class="also-title">Subscription bleed receipt</span>
+          <span class="also-desc">What a year of renewals costs, the working days it takes to earn it, and what five years of the same money would be worth invested instead.</span>
+        </a>
+      </li>
+      <li>
         <a href="/">
           <span class="also-kicker">Korean, daily</span>
           <span class="also-title">Public surveys &amp; research essays</span>
@@ -598,8 +611,16 @@
 
 <footer class="site-foot">
   <div class="wrap foot-in">
-    <p class="foot-mark">MINMAX10 · AnswerPick</p>
-    <p class="foot-copy">An independent site in Seoul. Numbers run in your browser; this page stores nothing about you.</p>
+    <div class="foot-left">
+      <p class="foot-mark">MINMAX10 · AnswerPick</p>
+      <p class="foot-copy">An independent site in Seoul. Numbers run in your browser; this page stores nothing about you.</p>
+    </div>
+    <nav class="foot-tools" aria-label="English tools">
+      <a href="/en/" aria-current="page">
+        <span>01</span>Real hourly wage
+      </a>
+      <a href="/en/subscription-bleed.html"><span>02</span>Subscription bleed</a>
+    </nav>
     <nav class="foot-nav" aria-label="Footer">
       <a href="/" lang="ko" hreflang="ko">한국어 메인</a>
       <a href="/about.html" lang="ko" hreflang="ko">About</a>
