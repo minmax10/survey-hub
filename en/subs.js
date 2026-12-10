@@ -908,6 +908,16 @@
   }
 
   /* ---------- canvas receipt --------------------------------- */
+  function splitMoney(str) {
+    var s = String(str);
+    var sign = '';
+    if (s.charAt(0) === '\u2212' || s.charAt(0) === '-') { sign = '\u2212'; s = s.slice(1); }
+    var m = s.match(/^[^\d.,]+/);
+    var sym = '';
+    if (m) { sym = m[0]; s = s.slice(sym.length); }
+    return { sign: sign, sym: sym.trim(), body: s };
+  }
+
   function drawReceipt() {
     var p = LAST.p;
     var dec = state.cur === 'KRW' ? 0 : 2;
@@ -988,14 +998,54 @@
       ctx.stroke();
       ctx.restore();
     }
+    var inkCache = {};
+    /* The won sign is drawn wider than its monospace cell, so its ink can run
+       into the first digit. Measure the actual ink and reserve that instead. */
+    function inkWidth(str, size, weight) {
+      var key = str + '|' + size + '|' + (weight || 400);
+      if (inkCache[key]) return inkCache[key];
+      var c = document.createElement('canvas');
+      c.width = Math.ceil(size * 2);
+      c.height = Math.ceil(size * 2);
+      var x = c.getContext('2d');
+      x.font = (weight || 400) + ' ' + size + 'px "IBM Plex Mono", ui-monospace, Menlo, monospace';
+      x.textBaseline = 'alphabetic';
+      x.fillStyle = '#000';
+      x.fillText(str, size * 0.5, size * 1.4);
+      var data = x.getImageData(0, 0, c.width, c.height).data;
+      var maxX = -1, minX = c.width;
+      for (var py = 0; py < c.height; py++) {
+        for (var px = 0; px < c.width; px++) {
+          if (data[(py * c.width + px) * 4 + 3] > 0) {
+            if (px > maxX) maxX = px;
+            if (px < minX) minX = px;
+          }
+        }
+      }
+      var w = maxX >= 0 ? maxX - minX + 1 : Math.round(size * 0.6);
+      inkCache[key] = w;
+      return w;
+    }
     function money(str, x0, y, size, color, align, weight) {
-      /* One string at one size: letting the mono face place its own currency
-         sign is the only way a wide glyph such as ₩ never touches the digits. */
-      mono(size, weight || 500);
+      var parts = splitMoney(str);
+      var w = weight || 500;
+      var symSize = Math.round(size * 0.86);
+      mono(size, w);
       ctx.fillStyle = color;
-      var total = ctx.measureText(str).width;
+      var symW = 0;
+      if (parts.sym) {
+        var ink = inkWidth(parts.sym, symSize, 400);
+        symW = Math.max(ctx.measureText(parts.sym).width, ink) + Math.round(size * 0.05);
+      }
+      var bodyW = ctx.measureText(parts.sign + parts.body).width;
+      var total = symW + bodyW;
       var startX = align === 'right' ? x0 - total : x0;
-      ctx.fillText(str, startX, y);
+      if (parts.sym) {
+        mono(symSize, 400);
+        ctx.fillText(parts.sym, startX, y);
+        mono(size, w);
+      }
+      ctx.fillText(parts.sign + parts.body, startX + symW, y);
       return total;
     }
     function fit(str, max, size, weight) {
