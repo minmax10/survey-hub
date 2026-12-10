@@ -1002,13 +1002,13 @@
       var parts = splitMoney(str);
       var w = weight || 500;
       var symW = 0;
-      var symSize = Math.round(size * 0.86);
+      var symSize = Math.round(size * 0.82);
       ctx.fillStyle = color;
       mono(size, w);
+      /* measure the sign at full size, then draw it a little smaller inside that
+         advance, so a wide glyph such as ₩ can never run into the first digit */
       if (parts.sym) {
-        mono(symSize, 400);
-        symW = ctx.measureText(parts.sym).width + Math.round(size * 0.14);
-        mono(size, w);
+        symW = ctx.measureText(parts.sym).width + Math.round(size * 0.06);
       }
       var bodyW = ctx.measureText(parts.sign + parts.body).width;
       var total = symW + bodyW;
