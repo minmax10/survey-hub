@@ -34,8 +34,8 @@
 <meta name="twitter:description" content="What the monthly price hides: a year of renewals, the working days it takes to earn them, and five years of it invested. Everything runs in your browser.">
 <meta name="twitter:image" content="https://minmax10.com/en/og-subs.png">
 
-<meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#12110d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4eedc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181425" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
 <meta name="format-detection" content="telephone=no">
 
@@ -43,9 +43,8 @@
 <link rel="apple-touch-icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
-<link rel="stylesheet" href="style.css?v=20261211g">
-<link rel="stylesheet" href="subs.css?v=20261211g">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap">
+<link rel="stylesheet" href="subs.css?v=20261211h">
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
@@ -65,7 +64,7 @@
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "publisher": { "@type": "Organization", "name": "AnswerPick", "url": "https://minmax10.com/" },
-      "description": "Adds up recurring subscriptions into a yearly total, converts it into working hours and days at the user's own pay rate, and estimates what five years of the same money would be worth if invested instead. Prints the result as a receipt image."
+      "description": "Adds up recurring subscriptions into a yearly total, converts it into working hours and days at the user's own pay rate, and estimates what five years of the same money would be worth if invested instead. Prints the result as a pixel-art receipt image."
     },
     {
       "@type": "FAQPage",
@@ -75,7 +74,7 @@
           "name": "How is the yearly subscription total calculated?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Every row you keep is converted to a monthly figure — a monthly price as entered, an annual price divided by twelve — and added up. The sum is multiplied by twelve for the year. Rows you untick are left out of every total on the receipt, so cancelling one shows immediately what it gives back."
+            "text": "Every row you keep is converted to a monthly figure — a monthly price as entered, an annual price divided by twelve — and added up. The sum is multiplied by twelve for the year. Rows you switch off are left out of every total on the receipt, so cancelling one shows immediately what it gives back."
           }
         },
         {
@@ -143,489 +142,359 @@
 <body>
 <a class="skip" href="#tool">Skip to the calculator</a>
 
-<header class="masthead">
-  <div class="wrap masthead-in">
-    <a class="mark" href="/en/">
-      <span class="mark-name">MINMAX10</span>
-      <span class="mark-tag">EN / TOOLS</span>
-    </a>
-    <div class="masthead-right">
-      <nav class="tool-switch" aria-label="English tools">
-        <a class="ts" href="/en/" data-short="Wage"><span class="ts-num">01</span><span class="ts-txt">Real wage</span></a>
-        <a class="ts is-current" href="/en/subscription-bleed.html" aria-current="page" data-short="Subs"><span class="ts-num">02</span><span class="ts-txt">Subscriptions</span></a>
+<header class="arcade">
+  <div class="arcade-in">
+    <div class="arcade-l">
+      <a class="brand" href="/en/" aria-label="MINMAX10 English tools">
+        <span class="brand-b" aria-hidden="true"></span>
+        <span class="brand-t">MINMAX10</span>
+      </a>
+      <nav class="switch" aria-label="English tools">
+        <a class="sw" href="/en/"><span class="sw-n">01</span><span class="sw-t">REAL WAGE</span></a>
+        <a class="sw is-on" href="/en/subscription-bleed.html" aria-current="page"><span class="sw-n">02</span><span class="sw-t">BLEED.EXE</span></a>
       </nav>
-      <nav class="top-nav" aria-label="Page">
-        <a href="#tool">The calculator</a>
-        <a href="#method">Method</a>
-        <a href="/" lang="ko" hreflang="ko">한국어</a>
-      </nav>
+    </div>
+
+    <div class="arcade-r">
+      <div class="curgrp" role="group" aria-label="Currency">
+        <span class="arcade-lbl" aria-hidden="true">FX</span>
+        <button type="button" class="cur-b is-on" data-cur="USD" aria-pressed="true" aria-label="US dollar">$</button>
+        <button type="button" class="cur-b" data-cur="EUR" aria-pressed="false" aria-label="Euro">€</button>
+        <button type="button" class="cur-b" data-cur="GBP" aria-pressed="false" aria-label="Pound sterling">£</button>
+        <button type="button" class="cur-b" data-cur="KRW" aria-pressed="false" aria-label="Korean won">₩</button>
+      </div>
+
+      <button type="button" class="tg" id="btnSfx" aria-pressed="true" aria-label="Sound effects on">
+        <span class="tg-k">SFX</span><span class="tg-v" id="sfxTxt">ON</span>
+      </button>
+      <button type="button" class="tg" id="btnTheme" aria-pressed="false" aria-label="Switch to the cream paper theme">
+        <span class="tg-k">THEME</span><span class="tg-v" id="themeTxt">PICO</span>
+      </button>
+      <button type="button" class="tg tg--gold" id="btnGuide" aria-haspopup="dialog" aria-controls="guide">
+        <span class="tg-k">?</span><span class="tg-v">GUIDE / FAQ</span>
+      </button>
     </div>
   </div>
 </header>
 
-<section class="controlbar" aria-label="Quick settings">
-  <div class="wrap controlbar-in">
-    <div class="ctl ctl-presets">
-      <p class="ctl-label" id="payPresetLabel">Your pay</p>
-      <div class="chips" role="group" aria-labelledby="payPresetLabel">
-        <button type="button" class="chip" data-pay="us">
-          <span class="chip-ico" aria-hidden="true">US</span>
-          <span class="chip-txt"><span class="chip-name">US salaried</span><span class="chip-val">$85k</span></span>
-        </button>
-        <button type="button" class="chip" data-pay="uk">
-          <span class="chip-ico" aria-hidden="true">UK</span>
-          <span class="chip-txt"><span class="chip-name">UK salaried</span><span class="chip-val">£45k</span></span>
-        </button>
-        <button type="button" class="chip" data-pay="eu">
-          <span class="chip-ico" aria-hidden="true">EU</span>
-          <span class="chip-txt"><span class="chip-name">EU salaried</span><span class="chip-val">€52k</span></span>
-        </button>
-        <button type="button" class="chip" data-pay="kr">
-          <span class="chip-ico" aria-hidden="true">KR</span>
-          <span class="chip-txt"><span class="chip-name">Seoul</span><span class="chip-val">₩55M</span></span>
-        </button>
+<main class="console" id="tool">
+  <section class="panel panel-l" aria-labelledby="hudTitle">
+    <div class="brief">
+      <h1 id="hudTitle">SUBSCRIPTION BLEED</h1>
+      <p class="brief-sub">Every renewal, priced in hours of your life. Switch one off and watch what comes back.</p>
+    </div>
+
+    <div class="module module-stats">
+      <div class="module-bar">
+        <span class="tag">STATS</span>
+        <span class="module-note" id="payHint">40 h × 52 weeks → $40.87 /h</span>
       </div>
-    </div>
-
-    <div class="ctl-row">
-    <div class="ctl">
-      <p class="ctl-label" id="curLabel">Currency</p>
-      <div class="seg seg-currency" role="group" aria-labelledby="curLabel">
-        <button type="button" class="seg-btn is-on" data-cur="USD" aria-pressed="true" aria-label="US dollar">$<span class="seg-txt" aria-hidden="true">USD</span></button>
-        <button type="button" class="seg-btn" data-cur="EUR" aria-pressed="false" aria-label="Euro">€<span class="seg-txt" aria-hidden="true">EUR</span></button>
-        <button type="button" class="seg-btn" data-cur="GBP" aria-pressed="false" aria-label="Pound sterling">£<span class="seg-txt" aria-hidden="true">GBP</span></button>
-        <button type="button" class="seg-btn" data-cur="KRW" aria-pressed="false" aria-label="Korean won">₩<span class="seg-txt" aria-hidden="true">KRW</span></button>
-      </div>
-    </div>
-
-    <div class="ctl">
-      <p class="ctl-label" id="themeLabel">Theme</p>
-      <div class="seg seg-theme" role="group" aria-labelledby="themeLabel">
-        <button type="button" class="seg-btn th-btn" data-theme="light" aria-pressed="false" aria-label="Light theme">
-          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.4M8 13.4v1.4M1.2 8h1.4M13.4 8h1.4M3.2 3.2l1 1M11.8 11.8l1 1M12.8 3.2l-1 1M4.2 11.8l-1 1"/></svg>
-          <span class="seg-txt" aria-hidden="true">Light</span>
-        </button>
-        <button type="button" class="seg-btn th-btn" data-theme="dark" aria-pressed="false" aria-label="Dark theme">
-          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.2 10.1A5.6 5.6 0 0 1 5.9 2.8a5.6 5.6 0 1 0 7.3 7.3Z"/></svg>
-          <span class="seg-txt" aria-hidden="true">Dark</span>
-        </button>
-        <button type="button" class="seg-btn th-btn" data-theme="system" aria-pressed="true" aria-label="Match system theme">
-          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="2.6" width="12.4" height="8.6" rx="1.3"/><path d="M5.6 13.9h4.8M8 11.4v2.5"/></svg>
-          <span class="seg-txt" aria-hidden="true">System</span>
-        </button>
-      </div>
-    </div>
-    </div>
-  </div>
-</section>
-
-<main id="main">
-  <section class="hero wrap">
-    <p class="kicker">Micro-tool 02 · No sign-up · Nothing leaves your browser</p>
-    <h1>Small every month. <br>Never small <br><em>in a year.</em></h1>
-    <p class="lede">Fourteen ninety-nine is easy to agree to, and it renews twelve times whether or not you opened the app. Put every charge in one place, set your own hourly rate against it, and the number changes character: the days you spend at work to keep them running, and what five years of the same habit would have been worth if it had gone somewhere else.</p>
-  </section>
-
-  <section class="band wrap" aria-labelledby="band-title">
-    <div class="band-head">
-      <div class="band-head-txt">
-        <p class="step"><span>Live</span> One year of renewals</p>
-        <h2 id="band-title">The part the monthly price leaves out.</h2>
-      </div>
-      <p class="band-quote">
-        <span class="cur-mark" id="bAnnualMark"></span><span class="band-num" id="bAnnual">$1,265.52</span>
-        <span class="band-cap" id="bAnnualCap">a year, renewed automatically</span>
-      </p>
-    </div>
-
-    <div class="stack" id="catStack" role="img" aria-label="The yearly subscription total split by category">
-      <span class="sg" data-seg="stream" style="width:26%"></span>
-      <span class="sg" data-seg="ai" style="width:19%"></span>
-      <span class="sg" data-seg="cloud" style="width:3%"></span>
-      <span class="sg" data-seg="fit" style="width:43%"></span>
-      <span class="sg" data-seg="deliv" style="width:9%"></span>
-      <span class="sg" data-seg="other" style="width:0%"></span>
-    </div>
-
-    <ul class="stack-key" id="catKey">
-      <li data-seg="stream">
-        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>Streaming &amp; music</span>
-        <span class="k-amt" id="kStream">$329.76</span>
-        <span class="k-pct" id="kStreamPct">26.1%</span>
-      </li>
-      <li data-seg="ai">
-        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>AI tools</span>
-        <span class="k-amt" id="kAi">$240.00</span>
-        <span class="k-pct" id="kAiPct">19.0%</span>
-      </li>
-      <li data-seg="cloud">
-        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>Cloud &amp; storage</span>
-        <span class="k-amt" id="kCloud">$35.88</span>
-        <span class="k-pct" id="kCloudPct">2.8%</span>
-      </li>
-      <li data-seg="fit">
-        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>Fitness &amp; health</span>
-        <span class="k-amt" id="kFit">$540.00</span>
-        <span class="k-pct" id="kFitPct">42.7%</span>
-      </li>
-      <li data-seg="deliv">
-        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>Delivery &amp; memberships</span>
-        <span class="k-amt" id="kDeliv">$119.88</span>
-        <span class="k-pct" id="kDelivPct">9.5%</span>
-      </li>
-      <li data-seg="other">
-        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>Everything else</span>
-        <span class="k-amt" id="kOther">$0.00</span>
-        <span class="k-pct" id="kOtherPct">0.0%</span>
-      </li>
-    </ul>
-
-    <p class="leak-note" id="bandNote">Paying for six services costs <b>$1,265.52</b> a year, which is <b>31 hours</b> of your working life. Two of them, unticked, would give back $X.</p>
-  </section>
-
-  <section class="tool wrap" id="tool" aria-labelledby="tool-title">
-    <h2 class="visually-hidden" id="tool-title">Subscription cost, working hours and five-year opportunity cost calculator</h2>
-
-    <div class="col-a">
-      <div class="block">
-        <div class="block-head">
-          <p class="step"><span>Step 01</span> The renewals</p>
-          <h3 class="block-title">Everything that renews without asking.</h3>
-          <p class="block-lede">Start with the obvious ones, then open your bank statement and add what you forgot. The prices below are typical, not yours — overwrite them.</p>
-        </div>
-
-        <div class="add-block">
-          <p class="label" id="addLabel">Add in one tap</p>
-          <div class="chips add-chips" role="group" aria-labelledby="addLabel">
-            <button type="button" class="chip add-chip" data-add="tv">
-              <span class="chip-ico" aria-hidden="true">TV</span>
-              <span class="chip-txt"><span class="chip-name">Streaming</span><span class="chip-val">$15.49 /mo</span></span>
-            </button>
-            <button type="button" class="chip add-chip" data-add="music">
-              <span class="chip-ico" aria-hidden="true">MUS</span>
-              <span class="chip-txt"><span class="chip-name">Music</span><span class="chip-val">$11.99 /mo</span></span>
-            </button>
-            <button type="button" class="chip add-chip" data-add="ai">
-              <span class="chip-ico" aria-hidden="true">AI</span>
-              <span class="chip-txt"><span class="chip-name">AI tools</span><span class="chip-val">$20.00 /mo</span></span>
-            </button>
-            <button type="button" class="chip add-chip" data-add="cloud">
-              <span class="chip-ico" aria-hidden="true">CLD</span>
-              <span class="chip-txt"><span class="chip-name">Cloud storage</span><span class="chip-val">$2.99 /mo</span></span>
-            </button>
-            <button type="button" class="chip add-chip" data-add="fitness">
-              <span class="chip-ico" aria-hidden="true">FIT</span>
-              <span class="chip-txt"><span class="chip-name">Gym</span><span class="chip-val">$45.00 /mo</span></span>
-            </button>
-            <button type="button" class="chip add-chip" data-add="delivery">
-              <span class="chip-ico" aria-hidden="true">DEL</span>
-              <span class="chip-txt"><span class="chip-name">Delivery pass</span><span class="chip-val">$9.99 /mo</span></span>
-            </button>
-            <button type="button" class="chip add-chip" data-add="saas">
-              <span class="chip-ico" aria-hidden="true">SWS</span>
-              <span class="chip-txt"><span class="chip-name">SaaS / work</span><span class="chip-val">$12.00 /mo</span></span>
-            </button>
-            <button type="button" class="chip add-chip" data-add="news">
-              <span class="chip-ico" aria-hidden="true">NEWS</span>
-              <span class="chip-txt"><span class="chip-name">News</span><span class="chip-val">$8.00 /mo</span></span>
-            </button>
-          </div>
-        </div>
-
-        <div class="list-head" aria-hidden="true">
-          <span>Keep</span>
-          <span>Service</span>
-          <span class="list-head-amt">Price</span>
-          <span class="list-head-per">Billed</span>
-          <span></span>
-        </div>
-
-        <ul class="sub-list" id="subList" aria-label="Your subscriptions"></ul>
-
-        <div class="list-foot">
-          <button type="button" class="btn btn-quiet" id="btnAddRow">
-            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.2v9.6M3.2 8h9.6"/></svg>
-            Add a subscription
-          </button>
-          <p class="list-total">
-            <span class="list-total-k" id="listTotalK">6 renewing</span>
-            <span class="list-total-v"><span class="cur-mark" id="listMonthMark"></span><span id="listMonth">$105.46</span><span class="per">/mo</span></span>
-          </p>
-        </div>
-
-        <p class="hint">The tick means “still paying”. Untick one to see the year shrink — the receipt follows, so nothing is lost while you work out what to keep.</p>
-      </div>
-    </div>
-
-    <div class="col-b">
-      <div class="block">
-        <div class="block-head">
-          <p class="step"><span>Step 02</span> The work behind it</p>
-          <h3 class="block-title">What an hour of your work buys back.</h3>
-        </div>
-
-        <fieldset class="field">
-          <legend class="label">Your pay is quoted</legend>
-          <div class="segment" role="group" aria-label="Pay basis">
-            <button type="button" class="seg-btn" data-basis="hourly" aria-pressed="false">Per hour</button>
-            <button type="button" class="seg-btn is-on" data-basis="salary" aria-pressed="true">Per year</button>
-          </div>
-        </fieldset>
-
-        <div class="field field-pay">
-          <div class="field-head">
-            <label class="label" for="fPay" id="payLabel">Gross yearly salary</label>
-            <div class="num-box">
-              <span class="cur" id="paySym" aria-hidden="true">$</span>
-              <input id="fPay" class="num" type="number" inputmode="decimal" min="0" max="100000000" step="100" value="85000" autocomplete="off">
-            </div>
-          </div>
-          <input id="fPayRange" class="range" type="range" min="0" max="200000" step="500" value="85000" aria-label="Gross pay, slider">
-          <div class="scale" aria-hidden="true"><span id="payScaleMin">$0</span><span id="payScaleMax">$200k</span></div>
-          <p class="hint" id="payHint">Before tax. 40 h × 52 weeks makes this <b>$40.87</b> an hour.</p>
-        </div>
-
-        <div class="grid-2 grid-stack">
-          <div class="field">
-            <div class="field-head">
-              <label class="label" for="fHours">Paid hours a week</label>
-              <div class="num-box num-box-sm">
-                <input id="fHours" class="num" type="number" inputmode="decimal" min="1" max="100" step="0.5" value="40">
-                <span class="unit">h</span>
-              </div>
-            </div>
-            <p class="hint">Contracted, lunch excluded.</p>
-          </div>
-          <div class="field">
-            <div class="field-head">
-              <label class="label" for="fDays">Workdays a week</label>
-              <div class="num-box num-box-sm">
-                <input id="fDays" class="num" type="number" inputmode="decimal" min="1" max="7" step="1" value="5">
-                <span class="unit">days</span>
-              </div>
-            </div>
-            <p class="hint">This sets the length of a working day.</p>
-          </div>
-        </div>
-
-        <div class="subhead">
-          <p class="label" id="rateLabel">If the money went somewhere else instead</p>
-          <p class="hint">A fixed yearly return, compounded monthly for five years. Change it to match your own expectation — or set it to zero to count only what you paid in.</p>
-        </div>
-
-        <div class="field">
-          <div class="field-head">
-            <label class="label" for="fRate">Assumed return, a year</label>
-            <div class="num-box num-box-sm">
-              <input id="fRate" class="num" type="number" inputmode="decimal" min="0" max="30" step="0.5" value="7">
-              <span class="unit">%</span>
-            </div>
-          </div>
-          <input id="fRateRange" class="range" type="range" min="0" max="15" step="0.5" value="7" aria-label="Assumed yearly return, slider">
-          <div class="scale" aria-hidden="true"><span>0%</span><span>5%</span><span>10%</span><span>15%</span></div>
-        </div>
-
-        <p class="note-inline">Five years is the length used here, not a recommendation. The same arithmetic works for three or ten if you change the total by hand — the page keeps to one number so the receipt stays readable.</p>
-      </div>
-    </div>
-
-    <div class="col-r">
-      <div class="receipt-col">
-        <article class="receipt" id="receipt" aria-label="Your subscription bleed statement">
-          <span class="punch punch-l" aria-hidden="true"></span>
-          <span class="punch punch-r" aria-hidden="true"></span>
-
-          <div class="r-head">
-            <span class="r-brand">AnswerPick / bleed statement</span>
-            <span class="r-date" id="rDate">—</span>
-          </div>
-
-          <div class="r-title-row">
-            <p class="r-title">Your year of renewals.</p>
-            <span class="stamp" id="stamp" aria-hidden="true">
-              <span class="stamp-pct" id="stampH">31 h</span>
-              <span class="stamp-cap">of work, a year</span>
+      <div class="stat-row">
+        <div class="stat stat-pay">
+          <label class="stat-l" for="fPay" id="payLabel">PAY / YR</label>
+          <div class="stat-f">
+            <span class="stat-cur" id="paySym" aria-hidden="true">$</span>
+            <input id="fPay" class="numin" type="number" inputmode="decimal" min="0" max="100000000" step="100" value="85000" autocomplete="off">
+            <span class="basis" role="group" aria-label="Pay basis">
+              <button type="button" class="basis-b" data-basis="hourly" aria-pressed="false" aria-label="Pay per hour">H</button>
+              <button type="button" class="basis-b is-on" data-basis="salary" aria-pressed="true" aria-label="Pay per year">Y</button>
             </span>
           </div>
-
-          <dl class="lines">
-            <div class="ln"><dt>Subscriptions renewing</dt><span class="lead"></span><dd id="oCount">6</dd></div>
-            <div class="ln"><dt>Per month</dt><span class="lead"></span><dd><span class="cur-mark" id="oMonthMark"></span><span id="oMonth">$105.46</span></dd></div>
-            <div class="ln"><dt>Per year, automatically</dt><span class="lead"></span><dd><span class="cur-mark" id="oYearMark"></span><span id="oYear">$1,265.52</span></dd></div>
-          </dl>
-
-          <div class="r-big">
-            <p class="r-big-label">A year of them, in working time</p>
-            <p class="r-big-value"><span id="oDays">3.9</span><span class="per">days</span></p>
-            <p class="r-big-sub"><span id="oHours">31.0 hours</span> at <span id="oRate">$40.87</span> an hour</p>
-          </div>
-
-          <div class="bar" aria-hidden="true">
-            <span class="bar-subs" id="barSubs"></span>
-          </div>
-          <p class="bar-key"><span><i class="k k-subs"></i>Subscriptions <b id="barSubsTxt">31 h</b></span><span><i class="k k-rest"></i>Rest of your working year <b id="barRestTxt">2,080 h</b></span></p>
-
-          <div class="tear" aria-hidden="true"><span class="notch notch-l"></span><span class="notch notch-r"></span></div>
-
-          <p class="r-sec">Five years of the same money</p>
-          <dl class="lines">
-            <div class="ln"><dt>Paid in over five years</dt><span class="lead"></span><dd><span class="cur-mark" id="oPaidMark"></span><span id="oPaid">$6,328</span></dd></div>
-            <div class="ln"><dt>At <span id="oRateLabel">7.0</span>% a year, compounded</dt><span class="lead"></span><dd><span class="cur-mark" id="oWorthMark"></span><span id="oWorth">$7,550</span></dd></div>
-            <div class="ln"><dt>Growth you would not earn</dt><span class="lead"></span><dd class="neg">−<span class="cur-mark" id="oGrowthMark"></span><span id="oGrowth">$1,223</span></dd></div>
-          </dl>
-
-          <div class="burn-grid">
-            <div class="burn"><p class="burn-k">A day</p><p class="burn-v"><span class="cur-mark" id="oDayMark"></span><span id="oDay">$3.47</span></p></div>
-            <div class="burn"><p class="burn-k">A week</p><p class="burn-v"><span class="cur-mark" id="oWeekMark"></span><span id="oWeek">$24.34</span></p></div>
-            <div class="burn"><p class="burn-k">Five years, invested</p><p class="burn-v burn-v-lg"><span class="cur-mark" id="oFiveMark"></span><span id="oFive">$7,550</span></p></div>
-            <div class="burn"><p class="burn-k">Of your working year</p><p class="burn-v"><span id="oShare">1.5%</span></p></div>
-          </div>
-
-          <p class="cap-line" id="cutLine">Tick off the ones you would cancel and this line counts what comes back.</p>
-
-          <div class="buys">
-            <p class="r-sec">Five years of it, priced in things</p>
-            <ul class="buy-list" id="oBuys"></ul>
-          </div>
-
-          <p class="r-foot"><span>minmax10.com/en</span><span>Estimates, not advice</span></p>
-          <span class="teeth" aria-hidden="true"></span>
-        </article>
-
-        <div class="actions" role="group" aria-label="Share this result">
-          <button type="button" class="btn btn-primary" id="btnImage">
-            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8v8.4M4.6 6.8 8 10.2l3.4-3.4M2.2 13.6h11.6"/></svg>
-            Download receipt PNG
-          </button>
-          <button type="button" class="btn" id="btnCopyPost">
-            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.2" y="2.2" width="8.6" height="8.6" rx="1.4"/><path d="M10.8 12.4v.4a1.4 1.4 0 0 1-1.4 1.4H3.6a1.4 1.4 0 0 1-1.4-1.4V6.6a1.4 1.4 0 0 1 1.4-1.4h.4"/></svg>
-            Copy for Reddit / X
-          </button>
-          <button type="button" class="btn" id="btnShare">
-            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.6 9.4a2.9 2.9 0 0 0 4.1 0l2-2a2.9 2.9 0 0 0-4.1-4.1l-1 1"/><path d="M9.4 6.6a2.9 2.9 0 0 0-4.1 0l-2 2a2.9 2.9 0 0 0 4.1 4.1l1-1"/></svg>
-            Copy share link
-          </button>
         </div>
-        <p class="actions-note">Nothing is uploaded. A copied link carries your list and figures inside its address.</p>
+        <div class="stat">
+          <label class="stat-l" for="fHours">HRS / WK</label>
+          <div class="stat-f">
+            <input id="fHours" class="numin" type="number" inputmode="decimal" min="1" max="100" step="0.5" value="40" autocomplete="off">
+          </div>
+        </div>
+        <div class="stat">
+          <label class="stat-l" for="fDays">DAYS / WK</label>
+          <div class="stat-f">
+            <input id="fDays" class="numin" type="number" inputmode="decimal" min="1" max="7" step="1" value="5" autocomplete="off">
+          </div>
+        </div>
+        <div class="stat">
+          <label class="stat-l" for="fRate">RETURN %</label>
+          <div class="stat-f">
+            <input id="fRate" class="numin" type="number" inputmode="decimal" min="0" max="30" step="0.5" value="7" autocomplete="off">
+          </div>
+        </div>
+      </div>
+      <div class="presets" role="group" aria-label="Starting points">
+        <button type="button" class="pz" data-pay="us">US $85K</button>
+        <button type="button" class="pz" data-pay="uk">UK £45K</button>
+        <button type="button" class="pz" data-pay="eu">EU €52K</button>
+        <button type="button" class="pz" data-pay="kr">KR ₩55M</button>
+      </div>
+    </div>
+
+    <div class="module module-carts">
+      <div class="module-bar">
+        <span class="tag">CARTRIDGES</span>
+        <span class="module-note">one tap to slot in</span>
+      </div>
+      <div class="carts">
+        <button type="button" class="cart" data-add="tv" aria-label="Add streaming TV, about 15 dollars 49 a month">
+          <span class="cart-ic" data-ico="tv"></span>
+          <span class="cart-t"><span class="cart-n">STREAM</span><span class="cart-v">$15.49</span></span>
+        </button>
+        <button type="button" class="cart" data-add="music" aria-label="Add music streaming, about 11 dollars 99 a month">
+          <span class="cart-ic" data-ico="music"></span>
+          <span class="cart-t"><span class="cart-n">MUSIC</span><span class="cart-v">$11.99</span></span>
+        </button>
+        <button type="button" class="cart" data-add="ai" aria-label="Add an AI assistant, about 20 dollars a month">
+          <span class="cart-ic" data-ico="ai"></span>
+          <span class="cart-t"><span class="cart-n">AI</span><span class="cart-v">$20.00</span></span>
+        </button>
+        <button type="button" class="cart" data-add="cloud" aria-label="Add cloud storage, about 2 dollars 99 a month">
+          <span class="cart-ic" data-ico="cloud"></span>
+          <span class="cart-t"><span class="cart-n">CLOUD</span><span class="cart-v">$2.99</span></span>
+        </button>
+        <button type="button" class="cart" data-add="fitness" aria-label="Add a gym, about 45 dollars a month">
+          <span class="cart-ic" data-ico="gym"></span>
+          <span class="cart-t"><span class="cart-n">GYM</span><span class="cart-v">$45.00</span></span>
+        </button>
+        <button type="button" class="cart" data-add="delivery" aria-label="Add a delivery pass, about 9 dollars 99 a month">
+          <span class="cart-ic" data-ico="delivery"></span>
+          <span class="cart-t"><span class="cart-n">DELIVERY</span><span class="cart-v">$9.99</span></span>
+        </button>
+        <button type="button" class="cart" data-add="saas" aria-label="Add work software, about 12 dollars a month">
+          <span class="cart-ic" data-ico="saas"></span>
+          <span class="cart-t"><span class="cart-n">SAAS</span><span class="cart-v">$12.00</span></span>
+        </button>
+        <button type="button" class="cart" data-add="news" aria-label="Add a news subscription, about 8 dollars a month">
+          <span class="cart-ic" data-ico="news"></span>
+          <span class="cart-t"><span class="cart-n">NEWS</span><span class="cart-v">$8.00</span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="module module-inv">
+      <div class="module-bar">
+        <span class="tag">INVENTORY</span>
+        <span class="module-note"><b id="invCount">6</b> SLOTTED · <span id="invCut">0</span> OFF</span>
+      </div>
+      <div class="inv-head" aria-hidden="true">
+        <span>ON</span><span>SERVICE</span><span>PRICE</span><span>BILL</span><span></span>
+      </div>
+      <ul class="inv" id="subList" aria-label="Your subscriptions"></ul>
+      <div class="inv-foot">
+        <button type="button" class="btn btn-ghost" id="btnAddRow">
+          <span class="btn-plus" aria-hidden="true">+</span> ADD SUBSCRIPTION
+        </button>
+        <p class="inv-total">
+          <span class="inv-total-k" id="listTotalK">6 ON</span>
+          <span class="inv-total-v"><span class="cur" id="listMonthMark"></span><span id="listMonth">$105.46</span><span class="per">/mo</span></span>
+        </p>
       </div>
     </div>
   </section>
 
-  <section class="method wrap" id="method" aria-labelledby="method-title">
-    <p class="step"><span>Method</span> Four sums and an assumption</p>
-    <h2 id="method-title">A year is where the small price goes.</h2>
-
-    <div class="method-grid">
-      <div class="m-item">
-        <p class="m-num">i.</p>
-        <h3>A monthly price becomes a year</h3>
-        <p>Monthly charges are added as entered; a yearly charge is divided by twelve so it sits in the same column. The sum is multiplied by twelve. Every row has its own billing switch because annual plans behave differently in a bank statement than in a memory.</p>
+  <section class="col-r" aria-label="Live HUD and receipt">
+    <div class="panel hud" id="hpPanel">
+      <div class="hp-top">
+        <span class="hp-tag">HP</span>
+        <span class="hp-num" id="hpNum">61</span>
+        <span class="hp-max">/100</span>
+        <span class="hp-state" id="hpState">BLEEDING</span>
+        <span class="hp-bleed" id="hpBleed">−3.9 d / YR</span>
       </div>
-      <div class="m-item">
-        <p class="m-num">ii.</p>
-        <h3>The year becomes hours</h3>
-        <p>A salary is divided by paid hours across 52 weeks, gross. The yearly total is divided by that hourly figure, then by your own hours per workday — a 37.5-hour week over five days is a 7.5-hour day, not eight.</p>
+      <div class="hp-bar" id="hpBar" role="img" aria-label="Health: 61 out of 100. Subscriptions take 3.9 working days a year.">
+        <span class="hp-fill" id="hpFill"></span>
+        <span class="hp-trail" id="hpTrail" aria-hidden="true"></span>
+        <span class="hp-grid" aria-hidden="true"></span>
       </div>
-      <div class="m-item">
-        <p class="m-num">iii.</p>
-        <h3>Five years become a number</h3>
-        <p>The same monthly total is paid monthly into an investment at the rate on the page, compounded monthly, for sixty months. The receipt shows what went in, what it would be worth and the difference, because a large number that ignores growth is not a fair comparison.</p>
-      </div>
+      <p class="hp-note">HP is the working time of a year you keep. The scale is ten working days: spend all ten and it flatlines.</p>
+      <div class="pops" id="pops" aria-hidden="true"></div>
     </div>
 
-    <p class="formula"><span>hours of work</span> = yearly subscriptions ÷ gross hourly pay &nbsp;·&nbsp; <span>five-year value</span> = monthly × ((1 + r/12)<sup>60</sup> − 1) ÷ (r/12)</p>
+    <article class="panel receipt" id="receipt" aria-label="Your subscription bleed receipt">
+      <div class="rc-head">
+        <div class="rc-top">
+          <span class="rc-brand">MINMAX10 // EN</span>
+          <span class="rc-date" id="rDate">DEC 11 2026</span>
+        </div>
+        <h2 class="rc-title"><span class="rc-title-n">02</span> BLEED RECEIPT</h2>
+        <p class="rc-lbl">RENEWS A YEAR, WITHOUT ASKING</p>
+        <p class="rc-big"><span class="cur" id="oYearMark"></span><span id="oYear">$1,265.52</span></p>
+        <p class="rc-sub"><b id="oCount">6</b> RENEWING · <span class="cur" id="oMonthMark"></span><span id="oMonth">$105.46</span> / MO</p>
+      </div>
 
-    <div class="notes">
-      <div>
-        <h3>What this is</h3>
-        <p>A second look at a number you already agreed to. Subscription pricing is built to be read one month at a time; your bank reads it in years. The useful moment for this page is before a free trial ends, before a price rise, and before the seventh service joins six you already pay for — not as a rule that every subscription is waste.</p>
+      <div class="rc-dash" aria-hidden="true"></div>
+
+      <dl class="rc-rows">
+        <div>
+          <dt><span>IN WORKING TIME</span><i aria-hidden="true"></i></dt>
+          <dd><b id="oDays">3.9</b> d · <span id="oHours">31 h</span></dd>
+        </div>
+        <div>
+          <dt><span>AN HOUR OF YOUR WORK</span><i aria-hidden="true"></i></dt>
+          <dd id="oRate">$40.87</dd>
+        </div>
+        <div>
+          <dt><span>5 YEARS AT <span id="oRateLabel">7.0</span>%</span><i aria-hidden="true"></i></dt>
+          <dd><span class="cur" id="oWorthMark"></span><span id="oWorth">$7,550</span></dd>
+        </div>
+        <div>
+          <dt><span>OF THAT, GROWTH</span><i aria-hidden="true"></i></dt>
+          <dd class="neg"><span class="cur" id="oGrowthMark"></span><span id="oGrowth">+$1,223</span></dd>
+        </div>
+      </dl>
+
+      <div class="rc-dash" aria-hidden="true"></div>
+
+      <div class="rc-items">
+        <p class="rc-sec">5 YEARS OF IT, PRICED IN THINGS</p>
+        <ul class="rc-buys" id="oBuys"></ul>
+
+        <p class="rc-cut" id="cutLine">Nothing switched off. Switch a row off and this line counts what cancelling it gives back.</p>
+
+        <div class="rc-burn">
+          <div class="burn"><span class="burn-k">A DAY</span><b class="burn-v"><span class="cur" id="oDayMark"></span><span id="oDay">$3.47</span></b></div>
+          <div class="burn"><span class="burn-k">A WEEK</span><b class="burn-v"><span class="cur" id="oWeekMark"></span><span id="oWeek">$24.34</span></b></div>
+          <div class="burn"><span class="burn-k">CHARGES / YR</span><b class="burn-v" id="oCharges">72</b></div>
+        </div>
       </div>
-      <div>
-        <h3>What this is not</h3>
-        <p>Not financial advice, and not a claim that the return on the page is available to you. It is a fixed rate applied to arithmetic; real markets fall, fees bite and tax follows. Some of these subscriptions are the cheapest good things in a week. The only argument here is that the yearly figure and the hours behind it are real, and that you are the one who should decide whether they are worth it.</p>
+
+      <div class="rc-cats">
+        <p class="rc-sec">WHERE THE BLEED COMES FROM</p>
+        <div class="cat-bar" id="catStack" role="img" aria-label="Yearly subscription total split by category">
+          <span class="sg" data-seg="stream"></span>
+          <span class="sg" data-seg="ai"></span>
+          <span class="sg" data-seg="cloud"></span>
+          <span class="sg" data-seg="fit"></span>
+          <span class="sg" data-seg="deliv"></span>
+          <span class="sg" data-seg="other"></span>
+        </div>
+        <p class="cat-legend" id="catLegend">STREAM 26% · AI 19% · GYM 43% · OTHER 12%</p>
       </div>
+
+      <div class="rc-foot">
+        <span>MINMAX10.COM/EN</span>
+        <span>ESTIMATES, NOT ADVICE</span>
+      </div>
+      <span class="rc-teeth" aria-hidden="true"></span>
+    </article>
+
+    <div class="acts" role="group" aria-label="Share this receipt">
+      <button type="button" class="btn btn-primary" id="btnImage">
+        <span class="btn-ic" data-ico="receipt" aria-hidden="true"></span> SAVE PNG
+      </button>
+      <button type="button" class="btn" id="btnCopyPost">
+        <span class="btn-ic" data-ico="post" aria-hidden="true"></span> COPY REDDIT / X
+      </button>
+      <button type="button" class="btn" id="btnShare">
+        <span class="btn-ic" data-ico="link" aria-hidden="true"></span> COPY LINK
+      </button>
     </div>
-  </section>
-
-  <section class="faq wrap" aria-labelledby="faq-title">
-    <h2 id="faq-title">Questions worth asking</h2>
-
-    <details>
-      <summary>How is the yearly total calculated?</summary>
-      <p>Each row you keep is turned into a monthly figure — monthly price as entered, yearly price divided by twelve — and added up, then multiplied by twelve. Rows you untick are left out of every total, so the receipt shows what you would still be paying rather than what you used to pay.</p>
-    </details>
-    <details>
-      <summary>How do the hours and days come out?</summary>
-      <p>A salary is divided by paid hours across 52 weeks for a gross hourly rate; hourly pay is used as given. The year's subscriptions are divided by that rate for hours, and by your hours per workday for days. If the number looks small, it is because it is only the hours you are paid for — the commute and the recovery are not in it.</p>
-    </details>
-    <details>
-      <summary>What exactly is the five-year opportunity cost?</summary>
-      <p>The same monthly total, invested every month at the rate you set and compounded monthly for sixty months. At 0% it is simply five years of payments. The figure is the arithmetic of a fixed rate, not a promise: no investment pays the same return every year, and fees and tax are excluded.</p>
-    </details>
-    <details>
-      <summary>Should I use gross or take-home pay?</summary>
-      <p>Gross, because that is what the calculator asks for. Using net pay would produce longer, not shorter, hours — tax leaves your account before the money arrives, so the work behind a subscription is always more than the gross figure suggests.</p>
-    </details>
-    <details>
-      <summary>Some of my subscriptions bill once a year.</summary>
-      <p>Switch that row from mo to yr and enter the annual charge. It is counted in full for the year and divided by twelve for the monthly line. Annual plans are often cheaper per month, but they are also the ones that hurt once and then get forgotten.</p>
-    </details>
-    <details>
-      <summary>Are the preset prices accurate?</summary>
-      <p>They are typical figures for common plans, put there so the receipt looks like a real one the moment the page opens. Prices vary by country, plan and bundle, and they change. Overwrite every row with what your statement says; the point is your total, not ours.</p>
-    </details>
-    <details>
-      <summary>Where does my list go when I close the page?</summary>
-      <p>Nowhere. Everything runs in your browser and nothing is saved. The receipt image is drawn on your own device. A share link carries the subscription names and figures in the address itself, and that address leaves your device only when you send it to someone.</p>
-    </details>
-  </section>
-
-  <section class="also wrap" aria-labelledby="also-title">
-    <h2 id="also-title">Also on this site</h2>
-    <ul class="also-list">
-      <li>
-        <a href="/en/">
-          <span class="also-kicker">English tool 01</span>
-          <span class="also-title">Real hourly wage &amp; screen-time cost</span>
-          <span class="also-desc">What an hour of your life actually earns once the commute, the prep and the recovery are counted — then what your phone costs at that rate.</span>
-        </a>
-      </li>
-      <li>
-        <a href="/" hreflang="ko">
-          <span class="also-kicker">Korean, daily</span>
-          <span class="also-title">Public surveys &amp; research essays</span>
-          <span class="also-desc">AnswerPick collects open public-sector surveys and paid research in Korea, with deadlines, odds and privacy requirements laid out before you sign up.</span>
-        </a>
-      </li>
-      <li>
-        <a href="/guides/" hreflang="ko">
-          <span class="also-kicker">Long reads, Korean</span>
-          <span class="also-title">Essays and guides</span>
-          <span class="also-desc">Long reads on survey design, reward schemes, form platforms and the arithmetic of small money.</span>
-        </a>
-      </li>
-    </ul>
+    <p class="acts-note">Nothing is uploaded. A copied link carries your list and figures inside its address.</p>
   </section>
 </main>
 
-<footer class="site-foot">
-  <div class="wrap foot-in">
-    <div class="foot-left">
-      <p class="foot-mark">MINMAX10 · AnswerPick</p>
-      <p class="foot-copy">An independent site in Seoul. Numbers run in your browser; this page stores nothing about you.</p>
+<div class="modal" id="guide" hidden>
+  <div class="modal-scrim" data-close></div>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="guideTitle" aria-describedby="guideDesc">
+    <div class="dialog-bar">
+      <span class="dialog-npc" aria-hidden="true" data-ico="chip"></span>
+      <h2 id="guideTitle">GUIDE / FAQ</h2>
+      <button type="button" class="dialog-x" data-close aria-label="Close the guide">✕</button>
     </div>
-    <nav class="foot-tools" aria-label="English tools">
-      <a href="/en/"><span>01</span>Real hourly wage</a>
-      <a href="/en/subscription-bleed.html" aria-current="page"><span>02</span>Subscription bleed</a>
-    </nav>
-    <nav class="foot-nav" aria-label="Footer">
-      <a href="/" lang="ko" hreflang="ko">한국어 메인</a>
-      <a href="/about.html" lang="ko" hreflang="ko">About</a>
-      <a href="/privacy.html" lang="ko" hreflang="ko">Privacy</a>
-      <a href="/sitemap.xml">Sitemap</a>
-    </nav>
+    <div class="dialog-body" id="guideDesc">
+      <p class="dialog-lede">Four sums and one assumption. Set your pay, list what renews, and the console prices the year in working time. Nothing leaves your browser. <span class="dialog-caret" aria-hidden="true">▼</span></p>
+
+      <section class="guide-sec" aria-labelledby="methodTitle">
+        <h3 id="methodTitle">METHOD — A YEAR IS WHERE THE SMALL PRICE GOES</h3>
+
+        <div class="m-item">
+          <p class="m-num">i.</p>
+          <div>
+            <h4>A monthly price becomes a year</h4>
+            <p>Monthly charges are added as entered; a yearly charge is divided by twelve so it sits in the same column. The sum is multiplied by twelve. Every row has its own billing switch because annual plans behave differently in a bank statement than in a memory.</p>
+          </div>
+        </div>
+
+        <div class="m-item">
+          <p class="m-num">ii.</p>
+          <div>
+            <h4>The year becomes hours</h4>
+            <p>A salary is divided by paid hours across 52 weeks, gross. The yearly total is divided by that hourly figure, then by your own hours per workday — a 37.5-hour week over five days is a 7.5-hour day, not eight.</p>
+          </div>
+        </div>
+
+        <div class="m-item">
+          <p class="m-num">iii.</p>
+          <div>
+            <h4>Five years become a number</h4>
+            <p>The same monthly total is paid monthly into an investment at the rate on the page, compounded monthly, for sixty months. The receipt shows what went in, what it would be worth and the difference, because a large number that ignores growth is not a fair comparison.</p>
+          </div>
+        </div>
+
+        <div class="m-item">
+          <p class="m-num">iv.</p>
+          <div>
+            <h4>The HP gauge</h4>
+            <p>Nothing renewing is 100 HP. The gauge spends ten points for each working day a year of subscriptions: ten days is a flatline. It is a scale for reading the number at a glance, not a health claim — switch a row off and the bar heals with the hours it gives back.</p>
+          </div>
+        </div>
+
+        <p class="formula"><span>hours of work</span> = yearly subscriptions ÷ gross hourly pay</p>
+        <p class="formula"><span>five-year value</span> = monthly × ((1 + r/12)<sup>60</sup> − 1) ÷ (r/12)</p>
+
+        <div class="guide-notes">
+          <div>
+            <h4>What this is</h4>
+            <p>A second look at a number you already agreed to. Subscription pricing is built to be read one month at a time; your bank reads it in years. The useful moment for this page is before a free trial ends, before a price rise, and before the seventh service joins six you already pay for — not as a rule that every subscription is waste.</p>
+          </div>
+          <div>
+            <h4>What this is not</h4>
+            <p>Not financial advice, and not a claim that the return on the page is available to you. It is a fixed rate applied to arithmetic; real markets fall, fees bite and tax follows. Some of these subscriptions are the cheapest good things in a week. The only argument here is that the yearly figure and the hours behind it are real, and that you are the one who should decide whether they are worth it.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="guide-sec faq" aria-labelledby="faqTitle">
+        <h3 id="faqTitle">FAQ — QUESTIONS WORTH ASKING</h3>
+
+        <details>
+          <summary>How is the yearly total calculated?</summary>
+          <p>Every row you keep is converted to a monthly figure — a monthly price as entered, an annual price divided by twelve — and added up. The sum is multiplied by twelve for the year. Rows you switch off are left out of every total, so cancelling one shows immediately what it gives back.</p>
+        </details>
+        <details>
+          <summary>How do the hours and days come out?</summary>
+          <p>A salary is divided by paid hours across 52 weeks for a gross hourly rate; hourly pay is used as given. The year's subscriptions are divided by that rate for hours, then by your hours per workday for days. If the number looks small, it is because it is only the hours you are paid for — the commute and the recovery are not in it.</p>
+        </details>
+        <details>
+          <summary>What exactly is the five-year opportunity cost?</summary>
+          <p>The same monthly total, invested every month at the rate you set and compounded monthly for sixty months. At 0% it is simply five years of payments. The figure is the arithmetic of a fixed rate, not a promise: no investment pays the same return every year, and fees and tax are excluded.</p>
+        </details>
+        <details>
+          <summary>Should I use gross or take-home pay?</summary>
+          <p>Gross, because that is what the calculator asks for. Using net pay would produce longer, not shorter, hours — tax leaves your account before the money arrives, so the work behind a subscription is always more than the gross figure suggests.</p>
+        </details>
+        <details>
+          <summary>Some of my subscriptions bill once a year.</summary>
+          <p>Switch that row from mo to yr and enter the annual charge. It is counted in full for the year and divided by twelve for the monthly line. Annual plans are often cheaper per month, but they are also the ones that hurt once and then get forgotten.</p>
+        </details>
+        <details>
+          <summary>Are the preset prices accurate?</summary>
+          <p>They are typical figures for common plans, put there so the receipt looks like a real one the moment the page opens. Prices vary by country, plan and bundle, and they change. Overwrite every row with what your statement says; the point is your total, not ours.</p>
+        </details>
+        <details>
+          <summary>Where does my list go when I close the page?</summary>
+          <p>Nowhere. Everything runs in your browser and nothing is saved. The receipt image is drawn on your own device. A share link carries the subscription names and figures in the address itself, and that address leaves your device only when you send it to someone.</p>
+        </details>
+      </section>
+
+      <p class="dialog-foot">
+        <a href="/en/">01 Real hourly wage</a>
+        <a href="/" lang="ko" hreflang="ko">한국어</a>
+        <a href="/about.html">About</a>
+        <a href="/privacy.html">Privacy</a>
+        <span>MINMAX10 · SEOUL</span>
+      </p>
+    </div>
   </div>
-</footer>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite">
   <span class="toast-dot" aria-hidden="true"></span>
@@ -633,11 +502,11 @@
 </div>
 
 <noscript>
-  <div class="noscript wrap"><p>The calculator needs JavaScript, and it runs only in your browser. Nothing is sent to a server either way.</p></div>
+  <div class="noscript"><p>The calculator needs JavaScript, and it runs only in your browser. Nothing is sent to a server either way.</p></div>
 </noscript>
 
-<p class="visually-hidden" id="srSummary" aria-live="polite"></p>
+<p class="sr-only" id="srSummary" aria-live="polite"></p>
 
-<script src="subs.js?v=20261211g" defer></script>
+<script src="subs.js?v=20261211h" defer></script>
 </body>
 </html>
