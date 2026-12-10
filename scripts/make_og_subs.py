@@ -110,7 +110,7 @@ def main():
 
     d.line((bx, top + 412, pright, top + 412), fill=RULE, width=2)
     d.text((bx, top + 422), "FIVE YEARS, INVESTED", font=f(MONO, 11), fill=INK3)
-    d.text((bx, top + 436), "$7,549", font=f(MONO_B, 34), fill=INK)
+    d.text((bx, top + 436), "$7,550", font=f(MONO_B, 34), fill=INK)
     d.text((bx, top + 478), "on $6,328 paid in", font=f(MONO, 13), fill=GREEN)
 
     # foot

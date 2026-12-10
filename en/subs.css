@@ -104,7 +104,7 @@ li[data-seg="other"] .k-dot { background: var(--c-other); }
 /* 4) subscription list ------------------------------------------ */
 .list-head {
   display: grid;
-  grid-template-columns: 30px minmax(0, 1fr) 86px 58px 28px;
+  grid-template-columns: 30px minmax(0, 1fr) auto 58px 28px;
   gap: 8px; align-items: center;
   padding: 0 2px 5px;
   border-bottom: 1px solid var(--ink);
@@ -118,7 +118,7 @@ li[data-seg="other"] .k-dot { background: var(--c-other); }
 }
 .sub {
   display: grid;
-  grid-template-columns: 30px minmax(0, 1fr) 86px 58px 28px;
+  grid-template-columns: 30px minmax(0, 1fr) auto 58px 28px;
   gap: 8px; align-items: center;
   padding: 8px 2px;
   border-bottom: 1px solid var(--rule);
@@ -165,7 +165,7 @@ input.sub-name {
 input.sub-name:hover { border-bottom-color: var(--rule-2); }
 input.sub-name:focus { border-bottom-color: var(--ink); }
 
-.sub .num-box { height: 34px; min-width: 0; width: auto; padding: 0 8px; justify-content: flex-end; }
+.sub .num-box { height: 34px; min-width: 0; width: auto; padding: 0 9px; justify-content: flex-end; justify-self: end; }
 .sub .num-box input.num { width: 5.2ch; font-size: 13px; }
 .sub.is-cut .num-box { color: var(--ink-3); }
 
@@ -280,4 +280,10 @@ input.sub-name:focus { border-bottom-color: var(--ink); }
 /* 7) print ------------------------------------------------------ */
 @media print {
   .band, .add-block, .list-foot, .controlbar { display: none; }
+}
+
+/* The receipt is taller than most laptop viewports; a sticky column would hide
+   its lower half, so it only sticks on tall screens. */
+@media (min-width: 1001px) and (max-height: 1120px) {
+  .receipt-col { position: static; }
 }
