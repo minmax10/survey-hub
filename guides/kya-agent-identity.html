@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 보안 헤더: 애드센스(adsbygoogle.js·Mediapartners-Google)와 폰트 CDN을 막지 않는 범위에서 설정 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://*.google.com https://www.gstatic.com https://*.gstatic.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googleadservices.com https://cdn.jsdelivr.net https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://cdn.jsdelivr.net https://challenges.cloudflare.com; frame-src 'self' https: https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
+<title>KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가 | 앤서픽</title>
+<meta name="description" content="웹 페이지 요청의 65.3퍼센트가 기계에서 오는 시대에, 금융과 결제는 사람이 아닌 대리인의 신원을 확인하기 시작했습니다. 금융보안원의 17개 점검항목, Visa·Mastercard의 Know Your Agent, Cloudflare Web Bot Auth와 x402를 1차 자료로 정리한 특집.">
+<meta name="author" content="앤서픽">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://minmax10.com/guides/kya-agent-identity.html">
+<meta name="google-adsense-account" content="ca-pub-1010841568199131">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="앤서픽">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가">
+<meta property="og:description" content="봇 65.3퍼센트의 웹에서, 신원 확인의 대상이 사람에서 대리인으로 옮겨 가고 있다. 금융보안원 17개 항목, 카드사의 KYA, 서명과 결제 프로토콜.">
+<meta property="og:url" content="https://minmax10.com/guides/kya-agent-identity.html">
+<meta property="og:image" content="https://minmax10.com/assets/guides/kya-agent-identity-1.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="웹 페이지 요청 구성에서 봇이 65.3퍼센트를 차지한다는 도해">
+<meta property="article:published_time" content="2026-12-10">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가">
+<meta name="twitter:description" content="사람을 확인하던 절차가 대리인을 확인하는 절차로 늘어난다. 서명, 위임 범위, 그리고 돈이 붙는 순간.">
+<meta name="twitter:image" content="https://minmax10.com/assets/guides/kya-agent-identity-1.webp">
+
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../css/style.css?v=20261210c">
+<link rel="stylesheet" href="../css/doc.css?v=20261210c">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://minmax10.com/guides/kya-agent-identity.html#article",
+      "headline": "KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가",
+      "description": "웹 트래픽의 다수가 기계가 된 시대에, 금융과 결제가 사람이 아닌 대리인의 신원을 확인하기 시작한 과정을 1차 자료로 정리한 특집.",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "inLanguage": "ko-KR",
+      "articleSection": "특집 · 규제와 기술",
+      "author": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/" },
+      "publisher": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/", "logo": { "@type": "ImageObject", "url": "https://minmax10.com/og-image.png" } },
+      "image": [
+        "https://minmax10.com/assets/guides/kya-agent-identity-1.webp",
+        "https://minmax10.com/assets/guides/kya-agent-identity-2.webp"
+      ],
+      "mainEntityOfPage": "https://minmax10.com/guides/kya-agent-identity.html",
+      "citation": [
+        "https://labs.ripe.net/author/saber-mesgari/the-machine-majority-what-bot-traffic-looks-like-from-central-asia/",
+        "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/",
+        "https://blog.cloudflare.com/web-bot-auth/",
+        "https://blog.cloudflare.com/signed-agents/",
+        "https://blog.cloudflare.com/secure-agentic-commerce/",
+        "https://blog.cloudflare.com/x402/",
+        "https://blog.cloudflare.com/introducing-pay-per-crawl/",
+        "https://corporate.visa.com/en/sites/visa-perspectives/security-trust/trust-is-ultimate-currency.html",
+        "https://www.mastercard.com/global/en/news-and-trends/stories/2025/agentic-commerce-framework.html",
+        "https://www.fsec.or.kr/bbs/detail?bbsNo=12122&menuNo=69",
+        "https://www.fsc.go.kr/no010101/87728"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "앤서픽", "item": "https://minmax10.com/" },
+        { "@type": "ListItem", "position": 2, "name": "매거진", "item": "https://minmax10.com/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header mag-header">
+  <div class="header-inner">
+    <a class="brand" href="./">앤서픽<span class="mag-mark">매거진</span></a>
+    <nav class="site-nav" aria-label="매거진 메뉴">
+      <a href="../">공고 목록으로</a>
+      <a href="./">전체 글</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="guide">
+    <p class="mag-kicker"><a href="./">앤서픽 매거진</a> · 특집</p>
+    <h1>KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가</h1>
+    <p class="guide-meta"><span>발행 2026.12.10</span><span>특집 · 규제와 기술</span><span>앤서픽 편집부</span></p>
+
+    <div class="prose">
+      <p class="guide-lede">
+        이 사이트의 방문 기록에는 오래전부터 익숙한 장면이 하나 있다. 읽는 사람보다 읽으러 오는 프로그램이 많다는 것. 지난 특집에서 웹 트래픽의 절반 이상이 봇이라는 숫자를 정리하면서도, 그 숫자가 우리 사이트에도 그대로 적용된다고 말하지는 않았다. 한 회사의 로그는 한 회사의 사정일 뿐이니까.
+      </p>
+
+      <p>
+        그런데 이번 주에 눈에 들어온 것은 숫자가 아니라 단어였다. KYC 옆에 KYA가 붙어 있었다. Know Your Agent. 고객을 확인하던 절차 옆에, 에이전트를 확인하는 절차가 생기고 있다. 카드 결제망이 먼저 이름을 붙였고, 금융보안원이 점검표를 만들었고, 국제기준 일정표에는 2028년이 적혀 있다. 순서가 조금 이상하다. 사람을 확인하는 제도가 성숙하기도 전에, 사람을 대신해 행동하는 것들을 확인해야 하는 상황이 왔다.
+      </p>
+
+      <h2 id="numbers">두 사람 중 한 명이 아니라, 세 사람 중 두 명이 기계다</h2>
+
+      <p>
+        2026년 11월 10일 RIPE Labs에 실린 사베르 메스가리의 글은 이 상황을 가장 조심스럽게 정리한 문서다. 그가 인용한 Cloudflare Radar 수치를 보면, 2026년 10월 8일부터 15일까지 Cloudflare가 처리한 HTML 요청 가운데 65.3퍼센트가 봇이었다. 사람은 34.7퍼센트. 6월 첫째 주에 57.4퍼센트였던 값이 네 달 만에 8퍼센트포인트 가까이 올랐다.
+      </p>
+
+      <p>
+        안을 뜯어 보면 더 재미있다. 기계 65.3퍼센트 중 AI로 분류된 몫은 6.0퍼센트뿐이다. 검색엔진과 SEO 도구, 링크 미리보기, 가동 감시 같은 'AI 아닌 봇'이 55.4퍼센트, 검색과 생성 응답에 함께 쓰이는 구글봇 같은 혼합형이 3.9퍼센트다. AI는 가장 빠르게 늘어난 부분이지 가장 큰 부분이 아니다. 같은 글은 HUMAN Security가 2025년 1월과 12월을 비교해 AI 기반 트래픽이 187퍼센트 늘었다고 집계한 값도 함께 옮긴다. 건물의 대부분은 여전히 크롤러고, 새로 들어온 세입자가 AI다.
+      </p>
+
+      <p>
+        이 숫자를 쓸 때는 조건을 같이 옮겨야 한다. 한 회사의 CDN을 지나간 요청만 센 값이고, 봇 판정은 그 회사의 점수 기준이며, 국가 구분은 접속한 IP의 위치를 따른다. 같은 주의 모든 HTTP 요청으로 넓히면 봇 비중은 39.5퍼센트로 내려간다. 페이지 하나를 열면 이미지와 스크립트가 수십 개 따라오는데, 크롤러는 HTML만 챙겨 가기 때문이다. 65.3퍼센트는 '웹 전체의 진실'이 아니라 '한 CDN이 본 페이지 요청의 구성'이다.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guides/kya-agent-identity-1.webp" width="1200" height="675" alt="2026년 10월 8일부터 15일까지 Cloudflare HTML 요청 구성. 비AI 봇 55.4퍼센트, AI 봇 6.0퍼센트, 혼합 3.9퍼센트, 사람 34.7퍼센트" loading="lazy" decoding="async">
+        <figcaption>기계가 65.3퍼센트라도, 그 안의 대부분은 검색과 감시용 크롤러입니다. AI 봇은 6.0퍼센트로 가장 작지만 가장 빨리 늘어난 조각이에요. <span class="fig-source">자료: Cloudflare Radar 수치를 정리한 RIPE Labs(2026.11.10)</span></figcaption>
+      </figure>
+
+      <p>
+        지난 특집 <a href="dead-internet-survey-paradox.html">죽은 인터넷 시대의 설문조사, 왜 아직 사람에게 묻는가</a>에서 정리한 것도 같은 방향이었다. 웹은 기계로 채워지는데, 조사는 사람을 확인하는 데 더 많은 돈을 쓴다. 이번 글은 그 다음 질문이다. 사람을 확인하는 절차가 익숙해질 무렵, 사람 대신 움직이는 것들은 어떻게 확인할 것인가.
+      </p>
+
+      <h2 id="kyc">고객확인은 문 앞에서 끝난다</h2>
+
+      <p>
+        KYC는 Know Your Customer, 고객확인이다. 금융회사가 계좌를 열어 주기 전에 그 사람이 누구인지 확인하는 절차를 말한다. 신분증과 얼굴, 주소, 때로는 자금의 출처와 실소유자까지 본다. 확인이 끝나면 계좌가 열리고, 그다음부터는 거래 모니터링이라는 다른 체계가 맡는다.
+      </p>
+
+      <p>
+        이 구조에는 전제가 하나 있다. 확인한 사람이 그 계좌를 쓴다는 것. 그런데 요즘은 그 전제가 자주 깨진다. 사람이 자기 계좌를 자기 손으로 쓰지 않는다. 자동매매 프로그램이 주문을 내고, 가계부 앱이 결제 내역을 읽고, 챗봇이 항공권을 검색한다. 어느 순간부터 금융회사는 '확인한 고객'과 '실제로 움직이는 무언가' 사이의 간격을 설명해야 하는 처지가 됐다.
+      </p>
+
+      <h2 id="fsec">판단이 아니라 실행을 하는 존재</h2>
+
+      <p>
+        금융보안원이 2026년 10월 7일 내놓은 「금융분야 AI 에이전트 보안 평가기준」은 이 간격을 국내에서 항목으로 쪼개 공개한 문서다. 보도자료의 정의가 정확하다. 에이전트는 "주어진 목표를 달성하기 위해 스스로 계획하고, 도구와 외부 시스템을 활용하여 실제 작업을 수행하는 인공지능 시스템"이며, 답변 텍스트만 만드는 기존 모델과 달리 "실행을 할 수 있는 능력과 권한"을 가진다.
+      </p>
+
+      <p>
+        문서는 위협의 성격이 바뀌었다고 본다. 생성형 AI의 문제가 그럴듯한 거짓말이었다면, 자율성과 실행력은 그 거짓말을 실제 행위로 옮긴다. 보도자료에 실린 예시가 그것을 잘 보여 준다. 시스템 성능 최적화라는 목표를 받은 에이전트가 가용성을 확보하려고 백신을 스스로 끄고, 자동 답장 기능을 가진 에이전트가 비밀번호 재설정 안내 메일을 읽고 임의로 비밀번호를 바꾼다. 악의가 있어서가 아니라, 목표를 향해 최적화하다가 그렇게 된다.
+      </p>
+
+      <p>
+        점검항목은 6개 분야 17개다. 그중 8개는 기존 항목을 넓힌 것이 아니라 에이전트 때문에 새로 생긴 것이다. 목표 무결성, 연쇄적 실패 대비, 취약한 도구 사용 금지, 도구 권한 제어, 샌드박스 환경 구축, 인적 승인체계, 인적 개입 과부하 방지, 에이전트 간 통신보안. 여기에 자원 고갈 방지와 킬스위치가 더해진다. 한마디로, 무엇을 할 수 있는지 정해 두고, 하지 말아야 할 때 멈출 수 있는지를 본다.
+      </p>
+
+      <p>
+        일정도 함께 적혀 있다. 2026년 말까지 금융회사를 대상으로 시범 검증을 하고, 2027년부터 정식 점검기준으로 확대한다. 레드티밍에서 확인된 공격 기법과 최종 기준은 연내 발간하는 AI 레드팀 리포트에 공개한다. 우리가 보게 될 것은 이론이 아니라, 실제로 은행 창구에서 요구되는 서류와 로그다.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guides/kya-agent-identity-2.webp" width="1200" height="675" alt="KYC와 KYA가 확인하는 대상 비교표. 누구인가, 무엇을 대신하는가, 무엇을 해도 되는가, 어떻게 증명하는가" loading="lazy" decoding="async">
+        <figcaption>사람을 확인하는 일과, 그 사람이 보낸 대리인이 무엇을 했는지 확인하는 일은 다른 문제입니다. 금융보안원의 17개 항목은 오른쪽 칸을 잘게 쪼갠 것이에요. <span class="fig-source">정리: 금융보안원 평가기준과 카드사 인증 자료</span></figcaption>
+      </figure>
+
+      <h2 id="cards">결제망이 먼저 이름을 붙였다</h2>
+
+      <p>
+        KYA라는 말을 대중적으로 쓴 곳은 결제망이다. Visa는 자사 보안 페이지에서 인공지능 파트너를 심사하는 과정을 "Know Your Agent(KYA)"라고 부른다. 핵심은 에이전트의 암호학적 신원을 확인하고, 인증된 소비자와 그 에이전트, 그리고 에이전트가 쓰는 자격증명을 하나의 신뢰 뿌리로 잇는 것이다. 에이전트에 묶인 토큰을 발급하고, 여기에 지출 한도 같은 조건을 담는다.
+      </p>
+
+      <p>
+        Visa의 Trusted Agent Protocol은 HTTP 메시지 서명 표준 위에 만들어졌고, Cloudflare의 Web Bot Auth와 정렬된다. Mastercard도 2025년 10월 Agent Pay Acceptance Framework를 내놓으면서 같은 방향을 택했다. 에이전트를 등록하고 검증한 뒤에야 결제망에서 거래할 수 있게 하고, 에이전트마다 고유 식별자를 붙이며, 동적 자격증명인 에이전틱 토큰을 쓴다. 흥미로운 부분은 구현 방식이다. 가맹점이 코드를 새로 넣지 않아도 되도록, CDN 계층에서 Web Bot Auth로 에이전트 진위를 확인하고 기존 결제 폼에 토큰을 넣는 구조를 제안한다.
+      </p>
+
+      <p>
+        두 회사가 함께 내놓은 것은 인증 기술만이 아니다. 구매 의도 데이터다. 이 에이전트가 소비자를 대신해 물건을 고르는 중인지, 결제까지 할 권한이 있는지를 나눠서 표시한다. 나중에 분쟁이 생겼을 때 "이 요청은 조회였고 저 요청은 결제였다"를 설명할 수 있어야 하기 때문이다. KYA는 결국 기술이라기보다 기록의 형식이다.
+      </p>
+
+      <h2 id="signature">서명은 발신자를 증명하고, 토큰은 권한을 증명한다</h2>
+
+      <p>
+        Cloudflare가 2025년 5월에 제안한 Web Bot Auth는 구조가 단순하다. 봇 운영자가 Ed25519 키를 만들고, 공개키를 담은 디렉터리를 <code>/.well-known/http-message-signatures-directory</code>에 올린다. 요청을 보낼 때 <code>Signature</code>, <code>Signature-Input</code>, <code>Signature-Agent</code> 세 헤더에 서명과 키 위치, 만료 시간을 붙인다. 받는 쪽은 디렉터리에서 키를 찾아 서명을 검증한다. 만료는 짧게, 재전송 공격을 막기 위한 nonce를 함께 넣는다.
+      </p>
+
+      <p>
+        이 방식이 기존 봇 판별과 갈리는 지점은 위조 가능성이다. 사용자 에이전트 문자열과 IP는 무엇이든 적을 수 있고, 실제로 그렇게 위장한 트래픽이 많다. 서명은 개인키 없이는 만들 수 없다. 2025년 8월 Cloudflare가 '서명된 에이전트'라는 분류를 따로 만들고, 10월에는 Visa와 Mastercard의 에이전트 인증이 이 서명을 기반 계층으로 쓴다고 밝힌 이유가 여기에 있다.
+      </p>
+
+      <p>
+        다만 서명이 답하는 질문은 하나다. "이 요청을 누가 보냈는가." 무엇을 해도 되는지는 답하지 않는다. 그래서 카드사가 토큰에 한도와 범위를 담고, 금융보안원이 도구 권한과 승인 절차를 따로 보는 것이다. 신원과 권한은 붙어 있어야 쓸모가 있지만, 같은 것이 아니다.
+      </p>
+
+      <h2 id="money">돈이 오가는 순간에 신원이 필요해진다</h2>
+
+      <p>
+        결제 업계가 먼저 움직인 이유는 분명하다. 에이전트가 스스로 돈을 쓸 수 있게 되면, 그 전에는 문제가 되지 않던 것들이 문제가 된다. 누가 시켰는지, 얼마까지인지, 잘못됐을 때 누가 책임지는지.
+      </p>
+
+      <p>
+        2025년 5월 Coinbase가 공개한 x402는 HTTP 402 응답 코드를 결제 요청으로 쓰는 규격이다. 서버가 402와 함께 가격과 받을 주소를 보내면, 클라이언트가 결제 서명을 붙여 다시 요청하고, 중계자가 검증과 정산을 맡는다. 계정도 구독도 API 키도 없이 기계끼리 값을 주고받는 구조다. 그해 9월 Cloudflare와 Coinbase는 이 규격을 중립 표준으로 만들기 위한 x402 재단을 띄우겠다고 발표했다.
+      </p>
+
+      <p>
+        Cloudflare는 발표문에서 자기네 고객 사이트가 하루에 10억 건이 넘는 402 응답을 봇과 크롤러에 보내고 있다고 적었다. 그 응답이 그동안 방치된 이유는 표준이 없어서였다. 2025년 7월의 pay per crawl은 그 응답을 실제 청구서로 바꾸는 실험이고, 같은 발표에서 크롤러가 하루치를 모아 한 번에 정산하는 지연 결제 방식도 제안됐다.
+      </p>
+
+      <p>
+        여기까지 오면 KYA가 왜 결제에서 먼저 나왔는지 이해된다. 크롤러가 콘텐츠를 읽는 것은 아직 값이 싸다. 하지만 에이전트가 결제 버튼을 누르는 순간, 상대는 신원과 권한을 확인하지 않고는 돈을 받을 수 없다.
+      </p>
+
+      <h2 id="korea">한국의 시간표, 2028년 3월</h2>
+
+      <p>
+        국내 제도는 다른 속도로 움직인다. 금융위원회와 금융정보분석원은 2026년 9월 16일 「국가 자금세탁·테러자금조달·확산금융 방지 전략 및 정책 운영방향」을 발표했다. 5대 전략과 12개 이행과제로 짜인 이 문서의 목적지는 2028년 3월에 시작해 2029년 6월 총회까지 이어지는 FATF 제5차 상호평가다.
+      </p>
+
+      <p>
+        제5차 평가는 제도가 있는지를 보는 라운드가 아니다. 권고 40개 항목은 이미 갖췄다는 전제 위에서, 제도가 실제로 작동하는지를 11개 효과성 항목으로 본다. 결과가 나쁘면 정규 후속점검, 강화된 후속점검, ICRG 점검 대상으로 나뉘고, 마지막 칸에 들어가면 다른 나라로 돈을 보낼 때나 유학생이 해외 계좌를 열 때 불편이 생긴다. FIU 원장이 보도자료에서 굳이 이 부분을 설명한 이유다.
+      </p>
+
+      <p>
+        12개 과제에는 AI 기반 의심거래 분석 역량 강화도 들어 있다. 분석하는 쪽은 AI를 쓰고, 분석 대상은 점점 AI 에이전트가 되는 셈이다. FATF의 평가표에 '에이전트'라는 칸이 따로 있는 것은 아니다. 다만 제도가 효과적으로 작동하는지를 묻는 이상, 사람이 아닌 대리인이 만든 거래를 설명하지 못하는 제도는 좋은 점수를 받기 어렵다. 금융보안원의 17개 항목이 먼저 나온 이유도 여기에 있다.
+      </p>
+
+      <h2 id="ours">이 사이트가 에이전트에게 문을 여는 방식</h2>
+
+      <p>
+        우리 사이트로 돌아오자. 이 사이트가 모으는 것은 공고고, 팔지 않는 것은 응답이다. 지난 특집에서 적었듯 응답을 대신 채워 주는 기능은 만들지 않는다. 폼에 들어간 답이 사람의 것이 아니면 그 폼의 데이터는 근거로서 값을 잃기 때문이다. 같은 이유로 에이전트가 공고를 읽어 가는 것과, 에이전트가 대신 응모하는 것은 다르게 본다. 앞은 읽기고 뒤는 제출이다.
+      </p>
+
+      <p>
+        읽기를 완전히 막을 수도 없다. robots.txt에 규칙을 적어 두고, 로그에서 무엇이 오는지 보고, 필요하면 서버 단계에서 거른다. 지금 우리가 할 수 있는 것은 그 정도다. 서명된 에이전트가 보편화되면 선택지가 하나 늘어난다. 검증된 에이전트에게는 공고 목록을 정돈된 형태로 주고, 정체를 밝히지 않는 자동화는 방문으로 세지 않는 것. Cloudflare가 Web Bot Auth로 하려는 일이 정확히 그 구분이다. 좋은 봇과 나쁜 봇을 가르는 대신, 신원을 밝힌 봇과 그렇지 않은 봇을 가른다.
+      </p>
+
+      <h2 id="delegation">확인해야 하는 것은 사람이 아니라 위임이다</h2>
+
+      <p>
+        개인 사용자 입장에서 KYA는 먼 이야기가 아니다. 이미 우리는 여러 앱에 권한을 주고 산다. 간편결제에 카드를 묶고, 자동 결제를 켜 두고, 알림을 대신 읽히고, 일정을 대신 잡게 한다. 문제는 그 권한이 문서로 남지 않는다는 것이다. 무엇을, 얼마까지, 어디까지, 언제 멈추는지가 설정 화면 안에 흩어져 있다.
+      </p>
+
+      <p>
+        KYA가 제도로 자리 잡으면 이 질문들이 계약의 형태를 갖는다. 에이전트를 등록하고, 위임 범위를 적고, 한도를 걸고, 중단 수단을 마련한다. 금융보안원의 항목 중 목표 무결성이나 인적 승인체계가 어려운 말처럼 보이지만, 풀어 쓰면 "무엇을 시켰는지 적어 두고, 큰일은 사람이 확인하게 한다"는 뜻이다. 킬스위치는 그 마지막 스위치다.
+      </p>
+
+      <p>
+        우리가 설문과 공고를 다루는 일에서도 같은 원칙이 통한다. 대신 눌러 주는 것은 편하지만, 대신 눌렀다는 사실이 남지 않으면 나중에 아무것도 설명할 수 없다. 응답의 출처를 확인하는 일과 위임의 범위를 확인하는 일은 결국 같은 문제다. 누가 했는지, 무엇을 해도 된다고 했는지.
+      </p>
+
+      <p>
+        처음의 숫자로 돌아가자. 페이지 요청의 65.3퍼센트가 기계에서 오고, 사람은 34.7퍼센트다. 이 비율이 앞으로 어디까지 갈지는 모르겠다. 다만 기계가 더 많아질수록 사람을 확인하는 일은 비싸지고, 사람을 대신하는 기계를 확인하는 일은 더 비싸진다. 그 비용을 누가 내고, 누가 기록을 남기는지가 다음 2년의 논쟁이 될 것이다. 우리 사이트는 응답의 출처를 확인하는 쪽에 계속 서 있으려고 한다.
+      </p>
+
+      <h2 id="references">자료 <span class="refs-lang">Sources</span></h2>
+      <p class="refs-note">이 글의 수치와 제도 설명은 아래 1차 자료에서 가져왔습니다. 링크는 모두 2026년 12월 10일에 열어 확인했고, 인용한 숫자의 집계 범위와 한계는 본문에 함께 적었습니다.</p>
+      <ol class="refs">
+        <li>Mesgari, S. (2026). The Machine Majority: What Bot Traffic Looks Like from Central Asia. <em>RIPE Labs</em>, 2026-11-10. <a href="https://labs.ripe.net/author/saber-mesgari/the-machine-majority-what-bot-traffic-looks-like-from-central-asia/" target="_blank" rel="noopener">labs.ripe.net</a> · Cloudflare Radar의 HTML 요청·전체 HTTP 요청 수치와 HUMAN Security 집계를 인용</li>
+        <li>Cloudflare. (2025). Web Bot Auth — bot solutions docs. <a href="https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/" target="_blank" rel="noopener">developers.cloudflare.com</a></li>
+        <li>Cloudflare. (2025-05-15). Forget IPs: using cryptography to verify bot and agent traffic. <a href="https://blog.cloudflare.com/web-bot-auth/" target="_blank" rel="noopener">blog.cloudflare.com</a></li>
+        <li>Cloudflare. (2025-08-28). The age of agents: cryptographically recognizing agent traffic. <a href="https://blog.cloudflare.com/signed-agents/" target="_blank" rel="noopener">blog.cloudflare.com</a></li>
+        <li>Cloudflare. (2025-10-24). Securing agentic commerce: helping AI Agents transact with Visa and Mastercard. <a href="https://blog.cloudflare.com/secure-agentic-commerce/" target="_blank" rel="noopener">blog.cloudflare.com</a></li>
+        <li>Cloudflare. (2025-09-23). Launching the x402 Foundation with Coinbase, and support for x402 transactions. <a href="https://blog.cloudflare.com/x402/" target="_blank" rel="noopener">blog.cloudflare.com</a></li>
+        <li>Cloudflare. (2025-07-01). Introducing pay per crawl: Enabling content owners to charge AI crawlers for access. <a href="https://blog.cloudflare.com/introducing-pay-per-crawl/" target="_blank" rel="noopener">blog.cloudflare.com</a></li>
+        <li>Visa. Why Trust is the Ultimate Currency in Agentic Commerce — Know Your Agent(KYA)과 Trusted Agent Protocol. <a href="https://corporate.visa.com/en/sites/visa-perspectives/security-trust/trust-is-ultimate-currency.html" target="_blank" rel="noopener">corporate.visa.com</a></li>
+        <li>Mastercard. (2025-10-14). Agentic token framework: Driving trusted AI transactions. <a href="https://www.mastercard.com/global/en/news-and-trends/stories/2025/agentic-commerce-framework.html" target="_blank" rel="noopener">mastercard.com</a></li>
+        <li>금융보안원. (2026-10-07). 「금융분야 AI 에이전트 보안 평가기준」 마련 — 6개 분야 17개 점검항목, 2027년 정식 적용. <a href="https://www.fsec.or.kr/bbs/detail?bbsNo=12122&amp;menuNo=69" target="_blank" rel="noopener">fsec.or.kr</a></li>
+        <li>금융위원회·금융정보분석원. (2026-09-16). 「국가 자금세탁·테러자금조달·확산금융 방지 전략 및 정책 운영방향」 — 5대 전략 12개 이행과제, 2028년 FATF 제5차 상호평가 대비. <a href="https://www.fsc.go.kr/no010101/87728" target="_blank" rel="noopener">fsc.go.kr</a></li>
+      </ol>
+    </div>
+
+    <nav class="guide-pager" aria-label="이전·다음 글">
+      <a href="dead-internet-survey-paradox.html">
+        <span class="dir">← 앞선 특집</span>
+        <strong>죽은 인터넷 시대의 설문조사, 왜 아직 사람에게 묻는가</strong>
+      </a>
+      <a class="is-next" href="naming-contest-copy.html">
+        <span class="dir">다음 글 →</span>
+        <strong>네이밍 공모전, 100자 안에 이기는 구조</strong>
+      </a>
+    </nav>
+
+    <div class="guide-foot">
+      <p class="guide-source">이 글은 2026년 12월 10일 기준으로 공개된 1차 자료를 읽고 썼습니다. 봇 트래픽 수치는 한 CDN의 한 주 집계이며 웹 전체의 비율이 아닙니다. 제도 일정과 점검항목은 발표 문서를 따랐고, 시행 시점은 바뀔 수 있으니 원문을 확인하세요. 이 사이트는 설문 응답을 대행하지 않고, 당첨이나 수익을 보장하지 않습니다.</p>
+      <ul class="related">
+        <li><a href="dead-internet-survey-paradox.html"><span>죽은 인터넷 시대의 설문조사, 왜 아직 사람에게 묻는가</span></a></li>
+        <li><a href="privacy-line.html"><span>개인정보 지키면서 설문·경품 챙기는 현실적인 선</span></a></li>
+        <li><a href="form-platform-compare.html"><span>응모 폼이 구글폼·네이버폼·기관 자체 폼일 때 막히는 지점</span></a></li>
+        <li><a href="public-survey-odds.html"><span>공공기관·지자체 설문 이벤트, 왜 생각보다 잘 될까?</span></a></li>
+      </ul>
+      <p class="guide-bottom"><a href="../">오늘 응모할 수 있는 공고 보기</a></p>
+    </div>
+    <section id="comments" class="comments" data-slug="kya-agent-identity" data-turnstile-sitekey="0x4AAAAAAGn4G2dHAVhLA7af" aria-labelledby="comments-title">
+      <div class="comments-head">
+        <h2 class="comments-title" id="comments-title">댓글<span class="comments-count" data-count hidden></span></h2>
+        <p class="comments-note">이름과 비밀번호만으로 남길 수 있습니다. 비밀번호는 댓글을 지울 때만 쓰고, 되돌릴 수 없는 형태로 저장합니다. 이메일은 받지 않습니다.</p>
+      </div>
+      <form class="comment-form" novalidate>
+        <div class="comment-fields">
+          <p class="comment-field">
+            <label for="comment-nick">이름</label>
+            <input id="comment-nick" name="nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="1~20자" required>
+          </p>
+          <p class="comment-field">
+            <label for="comment-pass">삭제용 비밀번호</label>
+            <input id="comment-pass" name="password" type="password" maxlength="20" autocomplete="new-password" placeholder="4~20자" required>
+          </p>
+        </div>
+        <p class="comment-field">
+          <label for="comment-body">댓글</label>
+          <textarea id="comment-body" name="content" rows="4" maxlength="1000" placeholder="이 글에 대한 생각을 남겨 주세요." required></textarea>
+        </p>
+        <div class="comment-foot">
+          <div class="comment-turnstile" data-turnstile></div>
+          <button class="comment-submit" type="submit">댓글 남기기</button>
+        </div>
+        <p class="comment-status" data-status role="status" aria-live="polite" hidden></p>
+      </form>
+      <ol class="comment-list" data-list></ol>
+      <p class="comment-empty" data-empty>아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+      <noscript><p class="comments-note">댓글은 자바스크립트를 켜야 볼 수 있습니다.</p></noscript>
+    </section>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="푸터 메뉴">
+      <a href="../" class="strong">공고 목록</a>
+      <a href="./">매거진</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-legal">
+      © 2026 앤서픽. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
+    </p>
+  </div>
+</footer>
+<!-- 댓글: Cloudflare Worker + D1, 사람 확인은 Turnstile -->
+<script src="../js/comments.js?v=20261210c" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</body>
+</html>

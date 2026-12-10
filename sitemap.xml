@@ -679,7 +679,19 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://minmax10.com/guides/kya-agent-identity.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://minmax10.com/guides/monthly-ledger-review.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/guides/naming-contest-copy.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -698,6 +710,12 @@
   </url>
   <url>
     <loc>https://minmax10.com/guides/privacy-line.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/guides/prize-tax-22-percent.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
