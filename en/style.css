@@ -1148,8 +1148,9 @@ input.big-num:focus { border-bottom-color: var(--ink); }
   color: var(--ink-3);
 }
 .foot-tools a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-.foot-tools a.is-current { color: var(--ink); font-weight: 500; }
-.foot-tools a.is-current::after {
+.foot-tools a.is-current, .foot-tools a[aria-current] { color: var(--ink); font-weight: 500; }
+.foot-tools a.is-current::after,
+.foot-tools a[aria-current]::after {
   content: ""; width: 5px; height: 5px; border-radius: 50%;
   background: var(--accent); transform: translateY(-2px);
 }
