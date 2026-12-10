@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
-<link rel="stylesheet" href="style.css?v=20261210g">
+<link rel="stylesheet" href="style.css?v=20261210n">
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
 
@@ -98,6 +98,14 @@
             "@type": "Answer",
             "text": "No. Every calculation runs in your browser and nothing is saved. If you press Share, the numbers travel in the link's address, which only leaves your device when you send it to someone."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "What do the preset chips change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each preset is a realistic starting point, not a claim about you: it fills the currency, pay basis, pay, paid hours, deductions, work spending, commuting and switching-off time with plausible figures for that situation. Everything stays editable, and moving any control clears the preset mark so you know the numbers are yours."
+          }
         }
       ]
     },
@@ -129,6 +137,62 @@
   </div>
 </header>
 
+<section class="controlbar" aria-label="Quick settings">
+  <div class="wrap controlbar-in">
+    <div class="ctl ctl-presets">
+      <p class="ctl-label" id="presetLabel">Start from</p>
+      <div class="chips" role="group" aria-labelledby="presetLabel">
+        <button type="button" class="chip" data-preset="us-tech" aria-pressed="false">
+          <span class="chip-ico" aria-hidden="true">US</span>
+          <span class="chip-txt"><span class="chip-name">US tech</span><span class="chip-val">$110k</span></span>
+        </button>
+        <button type="button" class="chip" data-preset="london" aria-pressed="false">
+          <span class="chip-ico" aria-hidden="true">UK</span>
+          <span class="chip-txt"><span class="chip-name">London</span><span class="chip-val">£48k</span></span>
+        </button>
+        <button type="button" class="chip" data-preset="seoul" aria-pressed="false">
+          <span class="chip-ico" aria-hidden="true">KR</span>
+          <span class="chip-txt"><span class="chip-name">Seoul</span><span class="chip-val">₩55M</span></span>
+        </button>
+        <button type="button" class="chip" data-preset="entry" aria-pressed="false">
+          <span class="chip-ico" aria-hidden="true">ENT</span>
+          <span class="chip-txt"><span class="chip-name">Entry level</span><span class="chip-val">$45k</span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="ctl-row">
+    <div class="ctl">
+      <p class="ctl-label" id="curLabel">Currency</p>
+      <div class="seg seg-currency" role="group" aria-labelledby="curLabel">
+        <button type="button" class="seg-btn is-on" data-cur="USD" aria-pressed="true" aria-label="US dollar">$<span class="seg-txt" aria-hidden="true">USD</span></button>
+        <button type="button" class="seg-btn" data-cur="EUR" aria-pressed="false" aria-label="Euro">€<span class="seg-txt" aria-hidden="true">EUR</span></button>
+        <button type="button" class="seg-btn" data-cur="GBP" aria-pressed="false" aria-label="Pound sterling">£<span class="seg-txt" aria-hidden="true">GBP</span></button>
+        <button type="button" class="seg-btn" data-cur="KRW" aria-pressed="false" aria-label="Korean won">₩<span class="seg-txt" aria-hidden="true">KRW</span></button>
+      </div>
+    </div>
+
+    <div class="ctl">
+      <p class="ctl-label" id="themeLabel">Theme</p>
+      <div class="seg seg-theme" role="group" aria-labelledby="themeLabel">
+        <button type="button" class="seg-btn th-btn" data-theme="light" aria-pressed="false" aria-label="Light theme">
+          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.4M8 13.4v1.4M1.2 8h1.4M13.4 8h1.4M3.2 3.2l1 1M11.8 11.8l1 1M12.8 3.2l-1 1M4.2 11.8l-1 1"/></svg>
+          <span class="seg-txt" aria-hidden="true">Light</span>
+        </button>
+        <button type="button" class="seg-btn th-btn" data-theme="dark" aria-pressed="false" aria-label="Dark theme">
+          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.2 10.1A5.6 5.6 0 0 1 5.9 2.8a5.6 5.6 0 1 0 7.3 7.3Z"/></svg>
+          <span class="seg-txt" aria-hidden="true">Dark</span>
+        </button>
+        <button type="button" class="seg-btn th-btn" data-theme="system" aria-pressed="true" aria-label="Match system theme">
+          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="2.6" width="12.4" height="8.6" rx="1.3"/><path d="M5.6 13.9h4.8M8 11.4v2.5"/></svg>
+          <span class="seg-txt" aria-hidden="true">System</span>
+        </button>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
 <main id="main">
   <section class="hero wrap">
     <p class="kicker">Micro-tool 01 · No sign-up · Nothing leaves your browser</p>
@@ -136,112 +200,203 @@
     <p class="lede">A job pays for the hours on the clock and charges you for the ones around it — the commute, the getting ready, the unpaid break, the hour it takes to be a person again. Find what an hour of your life actually earns. Then price your phone at that rate.</p>
   </section>
 
+  <section class="leak wrap" aria-labelledby="leak-title">
+    <div class="leak-head">
+      <div class="leak-head-txt">
+        <p class="step"><span>Live</span> One quoted hour, spent</p>
+        <h2 id="leak-title">Where the money goes before it reaches you.</h2>
+      </div>
+      <p class="leak-quote">
+        <span class="cur-mark" id="lNominalMark"></span><span class="leak-quote-num" id="lNominal">$32.00</span>
+        <span class="leak-quote-cap">quoted, per hour</span>
+      </p>
+    </div>
+
+    <div class="stack" id="stack" role="img" aria-label="Quoted pay split into deductions, work spending, commute, prep and switch-off time, and what is left">
+      <span class="sg" data-seg="tax" style="width:22%"></span>
+      <span class="sg" data-seg="cost" style="width:3.3%"></span>
+      <span class="sg" data-seg="commute" style="width:5.6%"></span>
+      <span class="sg" data-seg="prep" style="width:9.3%"></span>
+      <span class="sg" data-seg="keep" style="width:59.8%"></span>
+    </div>
+
+    <ul class="stack-key">
+      <li data-seg="tax">
+        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>Tax &amp; contributions</span>
+        <span class="k-amt" id="kTax">$7.04</span>
+        <span class="k-pct" id="kTaxPct">22.0%</span>
+      </li>
+      <li data-seg="cost">
+        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>Work spending</span>
+        <span class="k-amt" id="kCost">$1.04</span>
+        <span class="k-pct" id="kCostPct">3.2%</span>
+      </li>
+      <li data-seg="commute">
+        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>Commute</span>
+        <span class="k-amt" id="kCommute">$1.79</span>
+        <span class="k-pct" id="kCommutePct">5.6%</span>
+      </li>
+      <li data-seg="prep">
+        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>Prep &amp; switch-off</span>
+        <span class="k-amt" id="kPrep">$2.99</span>
+        <span class="k-pct" id="kPrepPct">9.3%</span>
+      </li>
+      <li data-seg="keep" class="k-keep">
+        <span class="k-name"><i class="k-dot" aria-hidden="true"></i>Left for an hour of life</span>
+        <span class="k-amt" id="kKeep">$19.14</span>
+        <span class="k-pct" id="kKeepPct">59.8%</span>
+      </li>
+    </ul>
+
+    <p class="leak-note" id="leakNote">$12.86 of every $32.00 quoted never reaches an hour of your life — tax, the job's own costs and the unpaid time around it.</p>
+  </section>
+
   <section class="tool wrap" id="tool" aria-labelledby="tool-title">
     <h2 class="visually-hidden" id="tool-title">Real hourly wage and screen-time cost calculator</h2>
 
     <div class="col-a">
       <div class="block">
-        <p class="step"><span>Step 01</span> The hours you give</p>
-        <h3 class="block-title">Start with what the contract says.</h3>
+        <div class="block-head">
+          <p class="step"><span>Step 01</span> The hours you give</p>
+          <h3 class="block-title">Start with what the contract says.</h3>
+        </div>
 
         <fieldset class="field">
           <legend class="label">Your pay is quoted</legend>
           <div class="segment" role="group" aria-label="Pay basis">
-            <button type="button" class="seg is-on" data-basis="hourly" aria-pressed="true">Per hour</button>
-            <button type="button" class="seg" data-basis="salary" aria-pressed="false">Per month</button>
+            <button type="button" class="seg-btn is-on" data-basis="hourly" aria-pressed="true">Per hour</button>
+            <button type="button" class="seg-btn" data-basis="salary" aria-pressed="false">Per month</button>
           </div>
         </fieldset>
 
-        <div class="row-2">
-          <div class="field">
+        <div class="field field-pay">
+          <div class="field-head">
             <label class="label" for="fAmount" id="amountLabel">Gross hourly rate</label>
-            <div class="money-field">
+            <div class="num-box">
               <span class="cur" id="curSym" aria-hidden="true">$</span>
               <input id="fAmount" class="num" type="number" inputmode="decimal" min="0" max="10000000" step="0.01" value="32" autocomplete="off">
             </div>
           </div>
-          <div class="field">
-            <label class="label" for="fCurrency">Currency</label>
-            <select id="fCurrency" class="num select">
-              <option value="USD" selected>USD — US dollar</option>
-              <option value="EUR">EUR — euro</option>
-              <option value="GBP">GBP — pound</option>
-              <option value="KRW">KRW — won</option>
-            </select>
-            <p class="hint">Fixed indicative rates, no live FX.</p>
-          </div>
+          <input id="fAmountRange" class="range" type="range" min="0" max="120" step="1" value="32" aria-label="Gross pay, slider">
+          <div class="scale" aria-hidden="true"><span id="payScaleMin">$0</span><span id="payScaleMax">$120</span></div>
         </div>
 
-        <div class="row-2">
+        <div class="grid-2 grid-stack">
           <div class="field">
-            <label class="label" for="fHours">Paid hours per week</label>
-            <div class="unit-field">
-              <input id="fHours" class="num" type="number" inputmode="decimal" min="1" max="100" step="0.5" value="40">
-              <span class="unit">h</span>
+            <div class="field-head">
+              <label class="label" for="fHours">Paid hours a week</label>
+              <div class="num-box num-box-sm">
+                <input id="fHours" class="num" type="number" inputmode="decimal" min="1" max="100" step="0.5" value="40">
+                <span class="unit">h</span>
+              </div>
             </div>
             <p class="hint">Contracted, lunch excluded.</p>
           </div>
           <div class="field">
-            <label class="label" for="fDays">Workdays per week</label>
-            <div class="unit-field">
-              <input id="fDays" class="num" type="number" inputmode="decimal" min="1" max="7" step="1" value="5">
-              <span class="unit">days</span>
+            <div class="field-head">
+              <label class="label" for="fDays">Workdays a week</label>
+              <div class="num-box num-box-sm">
+                <input id="fDays" class="num" type="number" inputmode="decimal" min="1" max="7" step="1" value="5">
+                <span class="unit">days</span>
+              </div>
             </div>
+            <p class="hint">Days the commute actually happens.</p>
           </div>
         </div>
 
-        <div class="row-2">
+        <div class="grid-2 grid-stack">
           <div class="field">
-            <label class="label" for="fTax">Deductions</label>
-            <div class="unit-field">
-              <input id="fTax" class="num" type="number" inputmode="decimal" min="0" max="80" step="0.5" value="22">
-              <span class="unit">%</span>
+            <div class="field-head">
+              <label class="label" for="fTax">Deductions</label>
+              <div class="num-box num-box-sm">
+                <input id="fTax" class="num" type="number" inputmode="decimal" min="0" max="80" step="0.5" value="22">
+                <span class="unit">%</span>
+              </div>
             </div>
             <p class="hint">Income tax and social contributions.</p>
           </div>
           <div class="field">
-            <label class="label" for="fCosts">Work spending per month</label>
-            <div class="unit-field">
-              <span class="unit unit-pre" id="costSym" aria-hidden="true">$</span>
-              <input id="fCosts" class="num" type="number" inputmode="decimal" min="0" max="1000000" step="1" value="180">
+            <div class="field-head">
+              <label class="label" for="fCosts">Work spending, per month</label>
+              <div class="num-box num-box-sm">
+                <span class="unit unit-pre" id="costSym" aria-hidden="true">$</span>
+                <input id="fCosts" class="num" type="number" inputmode="decimal" min="0" max="1000000" step="1" value="180">
+              </div>
             </div>
             <p class="hint">Transit, extra meals, clothes, childcare.</p>
           </div>
         </div>
 
-        <div class="field">
+        <div class="subhead">
           <p class="label" id="hiddenLabel">Time the job takes without paying for it</p>
-          <div class="hidden-grid" role="group" aria-labelledby="hiddenLabel">
-            <label class="mini" for="fCommute">
-              <span>Commute, both ways</span>
-              <span class="unit-field"><input id="fCommute" class="num" type="number" inputmode="numeric" min="0" max="600" step="5" value="45"><span class="unit">min</span></span>
-            </label>
-            <label class="mini" for="fPrep">
-              <span>Getting ready</span>
-              <span class="unit-field"><input id="fPrep" class="num" type="number" inputmode="numeric" min="0" max="600" step="5" value="25"><span class="unit">min</span></span>
-            </label>
-            <label class="mini" for="fBreak">
-              <span>Unpaid break, waiting</span>
-              <span class="unit-field"><input id="fBreak" class="num" type="number" inputmode="numeric" min="0" max="600" step="5" value="20"><span class="unit">min</span></span>
-            </label>
-            <label class="mini" for="fRecover">
-              <span>Switching off after</span>
-              <span class="unit-field"><input id="fRecover" class="num" type="number" inputmode="numeric" min="0" max="600" step="5" value="30"><span class="unit">min</span></span>
-            </label>
-          </div>
-          <p class="hint hint-sum"><span id="hiddenSum">2 h a workday</span> · <span id="hiddenSumWeek">10 h a week</span></p>
+          <p class="hint">Slide, or type the real number. The bar at the top of the page moves with every minute.</p>
         </div>
+
+        <div class="grid-2 grid-time" role="group" aria-labelledby="hiddenLabel">
+          <div class="slide">
+            <div class="field-head">
+              <label class="label" for="fCommute">Commute, both ways</label>
+              <div class="num-box num-box-xs">
+                <input id="fCommute" class="num" type="number" inputmode="numeric" min="0" max="600" step="5" value="45">
+                <span class="unit">min</span>
+              </div>
+            </div>
+            <input id="fCommuteRange" class="range" type="range" min="0" max="180" step="5" value="45" aria-label="Commute, both ways, slider">
+          </div>
+          <div class="slide">
+            <div class="field-head">
+              <label class="label" for="fPrep">Getting ready</label>
+              <div class="num-box num-box-xs">
+                <input id="fPrep" class="num" type="number" inputmode="numeric" min="0" max="600" step="5" value="25">
+                <span class="unit">min</span>
+              </div>
+            </div>
+            <input id="fPrepRange" class="range" type="range" min="0" max="120" step="5" value="25" aria-label="Getting ready, slider">
+          </div>
+          <div class="slide">
+            <div class="field-head">
+              <label class="label" for="fBreak">Unpaid break, waiting</label>
+              <div class="num-box num-box-xs">
+                <input id="fBreak" class="num" type="number" inputmode="numeric" min="0" max="600" step="5" value="20">
+                <span class="unit">min</span>
+              </div>
+            </div>
+            <input id="fBreakRange" class="range" type="range" min="0" max="120" step="5" value="20" aria-label="Unpaid break, slider">
+          </div>
+          <div class="slide">
+            <div class="field-head">
+              <label class="label" for="fRecover">Switching off after</label>
+              <div class="num-box num-box-xs">
+                <input id="fRecover" class="num" type="number" inputmode="numeric" min="0" max="600" step="5" value="30">
+                <span class="unit">min</span>
+              </div>
+            </div>
+            <input id="fRecoverRange" class="range" type="range" min="0" max="180" step="5" value="30" aria-label="Switching off after work, slider">
+          </div>
+        </div>
+
+        <p class="hint hint-sum"><span id="hiddenSum">2 h a workday</span> · <span id="hiddenSumWeek">10 h a week</span></p>
       </div>
     </div>
 
     <div class="col-r">
       <div class="receipt-col">
         <article class="receipt" id="receipt" aria-label="Your wage and screen-time statement">
+          <span class="punch punch-l" aria-hidden="true"></span>
+          <span class="punch punch-r" aria-hidden="true"></span>
+
           <div class="r-head">
             <span class="r-brand">AnswerPick / statement</span>
             <span class="r-date" id="rDate">—</span>
           </div>
-          <p class="r-title">Your hour, itemised</p>
+
+          <div class="r-title-row">
+            <p class="r-title">Your hour, itemised.</p>
+            <span class="stamp" id="stamp" aria-hidden="true">
+              <span class="stamp-pct" id="stampPct">−40%</span>
+              <span class="stamp-cap">off the quote</span>
+            </span>
+          </div>
 
           <dl class="lines">
             <div class="ln"><dt>Gross, per paid hour</dt><span class="lead"></span><dd><span class="cur-mark" id="oNominalMark"></span><span id="oNominal">—</span></dd></div>
@@ -285,28 +440,43 @@
           </div>
 
           <p class="r-foot"><span>minmax10.com/en</span><span>Estimates, not advice</span></p>
+          <span class="teeth" aria-hidden="true"></span>
         </article>
 
-        <div class="actions">
-          <button type="button" class="btn" id="btnCopy">Copy the text</button>
-          <button type="button" class="btn" id="btnImage">Save as image</button>
-          <button type="button" class="btn" id="btnShare">Copy a link</button>
+        <div class="actions" role="group" aria-label="Share this result">
+          <button type="button" class="btn btn-primary" id="btnImage">
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8v8.4M4.6 6.8 8 10.2l3.4-3.4M2.2 13.6h11.6"/></svg>
+            Download receipt PNG
+          </button>
+          <button type="button" class="btn" id="btnCopyPost">
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.2" y="2.2" width="8.6" height="8.6" rx="1.4"/><path d="M10.8 12.4v.4a1.4 1.4 0 0 1-1.4 1.4H3.6a1.4 1.4 0 0 1-1.4-1.4V6.6a1.4 1.4 0 0 1 1.4-1.4h.4"/></svg>
+            Copy for Reddit / X
+          </button>
+          <button type="button" class="btn" id="btnShare">
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.6 9.4a2.9 2.9 0 0 0 4.1 0l2-2a2.9 2.9 0 0 0-4.1-4.1l-1 1"/><path d="M9.4 6.6a2.9 2.9 0 0 0-4.1 0l-2 2a2.9 2.9 0 0 0 4.1 4.1l1-1"/></svg>
+            Copy share link
+          </button>
         </div>
-        <p class="actions-note" id="actionNote" role="status" aria-live="polite">Nothing is uploaded. A link you copy carries only these numbers.</p>
+        <p class="actions-note">Nothing is uploaded. A copied link carries only these numbers.</p>
       </div>
     </div>
 
     <div class="col-b">
       <div class="block">
-        <p class="step"><span>Step 02</span> The hours you give away</p>
-        <h3 class="block-title">Then there is the phone.</h3>
+        <div class="block-head">
+          <p class="step"><span>Step 02</span> The hours you give away</p>
+          <h3 class="block-title">Then there is the phone.</h3>
+        </div>
         <p class="block-lede">Short-form video is built to keep the next hour. Move the slider to what your screen-time report actually says — not what you would admit to.</p>
 
         <div class="field">
           <label class="label" for="fScreen">Phone and short-form video, per day</label>
-          <p class="screen-read"><span id="oScreenSlider">3.0</span><span class="unit">h</span></p>
-          <input id="fScreen" class="range" type="range" min="0" max="12" step="0.1" value="3" aria-describedby="screenHint">
-          <p class="hint" id="screenHint">Check Screen Time on iPhone, Digital Wellbeing on Android, or your TikTok watch history.</p>
+          <p class="big-read">
+            <input id="fScreen" class="num big-num" type="number" inputmode="decimal" min="0" max="24" step="0.1" value="3" aria-describedby="screenHint">
+            <span class="unit">h</span>
+          </p>
+          <input id="fScreenRange" class="range range-lg" type="range" min="0" max="12" step="0.1" value="3" aria-label="Daily screen time, slider">
+          <div class="scale" aria-hidden="true"><span>0</span><span>4</span><span>8</span><span>12 h</span></div>
           <div class="presets" role="group" aria-label="Screen time presets">
             <button type="button" class="preset" data-h="1">1 h</button>
             <button type="button" class="preset" data-h="2">2 h</button>
@@ -314,12 +484,15 @@
             <button type="button" class="preset" data-h="5">5 h</button>
             <button type="button" class="preset" data-h="8">8 h</button>
           </div>
+          <p class="hint" id="screenHint">Check Screen Time on iPhone, Digital Wellbeing on Android, or your TikTok watch history.</p>
         </div>
 
         <div class="field">
-          <label class="label" for="fCap">What if you capped it?</label>
+          <div class="field-head">
+            <label class="label" for="fCap">What if you capped it?</label>
+          </div>
           <p class="cap-read">At <b id="oCap">1.0</b> h a day, the year keeps <b id="oCapSave2">—</b>.</p>
-          <input id="fCap" class="range range-2" type="range" min="0" max="12" step="0.1" value="1">
+          <input id="fCap" class="range range-2" type="range" min="0" max="12" step="0.1" value="1" aria-label="Daily screen-time cap, slider">
           <p class="hint">Not a lecture — just the arithmetic of one hour less.</p>
         </div>
       </div>
@@ -357,7 +530,7 @@
     <div class="notes">
       <div>
         <h3>What this is</h3>
-        <p>An estimate of what an hour of your week costs you, so that “just one more video” has a number attached. Useful for comparing two jobs, a raise against a longer commute, or a side project against your evenings.</p>
+        <p>An estimate of what an hour of your week costs you, so that “just one more video” has a number attached. The bar at the top splits one quoted hour into what tax takes, what the job costs, what the unpaid time is worth at your real rate, and what is left. Useful for comparing two jobs, a raise against a longer commute, or a side project against your evenings.</p>
       </div>
       <div>
         <h3>What this is not</h3>
@@ -392,6 +565,10 @@
     <details>
       <summary>Where do the “things” prices come from?</summary>
       <p>Rough retail prices in US dollars, converted at the same fixed rates: a games console, a laptop, a short-haul return flight, a month of rent in a mid-sized city, a used car, a week away. They are there to make a large number legible, not to be exact.</p>
+    </details>
+    <details>
+      <summary>What do the preset chips change?</summary>
+      <p>Each preset is a realistic starting point, not a claim about you: it fills the currency, pay basis, pay, paid hours, deductions, work spending and the time around the job with plausible figures for that situation. Everything stays editable, and moving any control clears the preset mark so you know the numbers are yours.</p>
     </details>
   </section>
 
@@ -436,6 +613,11 @@
   </div>
 </footer>
 
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="toast-dot" aria-hidden="true"></span>
+  <span id="toastMsg"></span>
+</div>
+
 <noscript>
   <div class="noscript wrap"><p>The calculator needs JavaScript, and it runs only in your browser. Nothing is sent to a server either way.</p></div>
 </noscript>
@@ -443,6 +625,6 @@
 <p class="visually-hidden" id="srSummary" aria-live="polite"></p>
 
 <script src="/js/ads.js"></script>
-<script src="app.js?v=20261210g" defer></script>
+<script src="app.js?v=20261210n" defer></script>
 </body>
 </html>
