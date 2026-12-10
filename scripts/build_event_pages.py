@@ -35,6 +35,13 @@ HEAD_SOURCE = ROOT / "guides" / "index.html"
 SITE_URL = "https://minmax10.com/"
 SITE_NAME = "앤서픽"
 ADS_CLIENT = "ca-pub-1010841568199131"
+GA_ID = "G-4FF2WR5F5H"
+# events/ 아래 페이지용 GA4 로더(경로는 events/ 기준). CSP 때문에 인라인 대신 외부 js/ga.js 를 쓴다.
+GA_HEAD = (
+    f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+    '<!-- GA4: CSP 때문에 인라인 대신 외부 파일로 큐를 채운다 -->\n'
+    '<script src="../js/ga.js"></script>'
+)
 
 CATEGORY_LABEL = {"vote": "설문·투표", "gift": "기프티콘·이벤트", "research": "고단가 리서치"}
 
@@ -89,6 +96,8 @@ def read_head_parts() -> dict:
         ]
         if not match
     ]
+    if GA_ID not in index_html:
+        print(f"경고: index.html 에 GA4({GA_ID}) 로더가 없습니다(생성 페이지에는 템플릿 값으로 들어감)")
     if missing:
         raise SystemExit(f"head 원본에서 찾지 못했습니다: {', '.join(missing)}")
 
@@ -268,6 +277,7 @@ def head_html(item: dict, head: dict, now) -> str:
 <link rel="canonical" href="{url}">
 <meta name="google-adsense-account" content="{ADS_CLIENT}">
 {head['ads_loader']}
+{GA_HEAD}
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{SITE_NAME}">
@@ -576,6 +586,7 @@ def hub_html(items: list[dict], head: dict, now) -> str:
 <link rel="canonical" href="{url}">
 <meta name="google-adsense-account" content="{ADS_CLIENT}">
 {head['ads_loader']}
+{GA_HEAD}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:title" content="전체 공고 목록 | {SITE_NAME}">

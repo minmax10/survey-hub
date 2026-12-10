@@ -12,7 +12,8 @@ CSP = (
     "https://www.gstatic.com https://*.gstatic.com "
     "https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google "
     "https://fundingchoicesmessages.google.com https://www.googleadservices.com "
-    "https://cdn.jsdelivr.net; "
+    "https://cdn.jsdelivr.net "
+    "https://www.googletagmanager.com; "  # GA4(gtag.js)
     "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; "
     "font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; "
     "img-src 'self' data: https:; "
@@ -21,7 +22,9 @@ CSP = (
     "https://googleads.g.doubleclick.net https://*.doubleclick.net "
     "https://www.google.com https://*.google.com "
     "https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google "
-    "https://fundingchoicesmessages.google.com https://cdn.jsdelivr.net; "
+    "https://fundingchoicesmessages.google.com https://cdn.jsdelivr.net "
+    "https://www.google-analytics.com https://*.google-analytics.com "
+    "https://*.analytics.google.com https://www.googletagmanager.com; "  # GA4 수집
     "frame-src 'self' https:; "
     "media-src 'self'; "
     "manifest-src 'self'; "
