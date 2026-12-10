@@ -111,6 +111,10 @@
     return isFinite(v) ? v : fallback;
   }
   function round2(v) { return Math.round(v * 100) / 100; }
+  function convAmount(usd) {
+    var v = usd * RATES[state.cur];
+    return state.cur === 'KRW' ? Math.round(v / 100) * 100 : round2(v);
+  }
   function roundNice(v, c, kind) {
     if (!isFinite(v) || v <= 0) return 0;
     var step;
@@ -403,7 +407,7 @@
     state.subs.push({
       id: key,
       name: p.name,
-      amount: round2(p.usd * RATES[state.cur]),
+      amount: convAmount(p.usd),
       period: 'mo',
       cat: p.cat,
       keep: true
@@ -414,10 +418,14 @@
   }
 
   function markChips() {
+    var f = moneyFormatter(state.cur, state.cur === 'KRW' ? 0 : 2);
     document.querySelectorAll('.add-chip').forEach(function (chip) {
       var key = chip.getAttribute('data-add');
       var on = state.subs.some(function (s) { return s.id === key && s.keep; });
       chip.classList.toggle('is-added', on);
+      var preset = ADD[key];
+      var val = chip.querySelector('.chip-val');
+      if (preset && val) val.textContent = f(convAmount(preset.usd)) + ' /mo';
     });
   }
 
@@ -437,7 +445,7 @@
     /* pay hint */
     el.paySym.textContent = sym;
     el.payLabel.textContent = state.basis === 'hourly' ? 'Gross hourly rate' : 'Gross yearly salary';
-    var money = moneyFormatter(state.cur, 2);
+    var money = moneyFormatter(state.cur, dec);
     el.payHint.textContent = '';
     if (state.basis === 'hourly') {
       el.payHint.textContent = 'Before tax. A working day is ' + fmtNum(state.hours / (state.days || 1), 1) + ' h at this schedule.';
@@ -502,7 +510,7 @@
 
   function renderCats(p, dec) {
     var total = p.year;
-    var m2 = moneyFormatter(state.cur, 2);
+    var m2 = moneyFormatter(state.cur, dec);
     var any = 0;
 
     CATS.forEach(function (c) {
@@ -1347,7 +1355,7 @@
   function seed() {
     state.subs = DEFAULT_SUBS.map(function (s) {
       return {
-        id: s.id, name: s.name, amount: s.usd, period: s.period, cat: s.cat, keep: s.keep
+        id: s.id, name: s.name, amount: convAmount(s.usd), period: s.period, cat: s.cat, keep: s.keep
       };
     });
   }
