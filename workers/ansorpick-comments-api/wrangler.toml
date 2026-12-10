@@ -1,0 +1,13 @@
+name = "ansorpick-comments-api"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# minmax10.com/api/comments* 로 들어오는 요청을 이 Worker가 처리한다.
+routes = [
+  { pattern = "minmax10.com/api/comments*", zone_name = "minmax10.com" }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ansorpick-comments"
+database_id = "4f1bcc17-d8aa-40fe-be5f-011aae4619dc"
