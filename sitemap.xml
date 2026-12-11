@@ -25,12 +25,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://minmax10.com/events/tongyeong-seafood-survey-2026.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://minmax10.com/events/kimst-insight-4th-survey-2026.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
@@ -548,6 +542,12 @@
   </url>
   <url>
     <loc>https://minmax10.com/events/seoul-council-crossword-2026-12.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/nowonarts-customer-satisfaction-2026.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
