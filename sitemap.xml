@@ -25,18 +25,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://minmax10.com/events/kimst-insight-4th-survey-2026.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://minmax10.com/events/nifs-survey-2026.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://minmax10.com/events/incheon-labor-safety-wordsearch-2026-12.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
@@ -536,6 +524,12 @@
   </url>
   <url>
     <loc>https://minmax10.com/events/donghak-december-quiz-2026.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/songpa-sns-user-survey-2026.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
