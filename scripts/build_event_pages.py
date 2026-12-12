@@ -469,6 +469,7 @@ def header_html() -> str:
       <a href="../">공고 목록</a>
       <a href="index.html">전체 공고</a>
       <a href="../guides/">매거진</a>
+      <a href="../indie/">인디 랩</a>
       <a href="../about.html">소개</a>
     </nav>
   </div>
@@ -823,6 +824,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
       <a href="../">공고 목록</a>
       <a href="index.html" aria-current="page">전체 공고</a>
       <a href="../guides/">매거진</a>
+      <a href="../indie/">인디 랩</a>
       <a href="../about.html">소개</a>
     </nav>
   </div>

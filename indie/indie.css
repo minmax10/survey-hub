@@ -1,0 +1,144 @@
+/* =====================================================================
+   /indie/ — 인디 랩 (허브)
+   앤서픽 기본 팔레트(css/style.css 변수)만 쓴다.
+   ===================================================================== */
+
+.lab-head { padding-top: 36px; padding-bottom: 8px; }
+.lab-kicker {
+  margin: 0 0 12px;
+  color: var(--ink-3);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.lab-head h1 {
+  margin: 0;
+  max-width: 720px;
+  font-size: clamp(25px, 3.6vw, 36px);
+  line-height: 1.3;
+  letter-spacing: -0.024em;
+  font-weight: 700;
+  text-wrap: balance;
+}
+.lab-head .lede {
+  margin: 16px 0 0;
+  max-width: 700px;
+  color: var(--ink-2);
+  font-size: 15px;
+  line-height: 1.78;
+}
+
+/* ---------- 목록 ---------- */
+.lab-list {
+  margin: 30px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.lab-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 28px;
+  align-items: start;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+.lab-body { min-width: 0; }
+.lab-k {
+  margin: 0 0 8px;
+  color: var(--ink-3);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+}
+.lab-k .num { margin-right: 7px; font-weight: 700; color: var(--ink); }
+.lab-body h2 {
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.42;
+  letter-spacing: -0.018em;
+  font-weight: 650;
+}
+.lab-body h2 a { color: var(--ink); text-decoration: none; }
+.lab-body h2 a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.lab-desc {
+  margin: 10px 0 0;
+  max-width: 620px;
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.75;
+}
+.lab-meta {
+  margin: 12px 0 0;
+  max-width: 620px;
+  color: var(--ink-3);
+  font-size: 12px;
+  line-height: 1.7;
+}
+.lab-go {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 2px;
+}
+.lab-go:hover { color: var(--urgent); border-bottom-color: var(--urgent); }
+.lab-fig {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--bg-soft);
+}
+.lab-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+}
+.lab-fig:hover { border-color: var(--line-strong); }
+
+/* ---------- 원칙 ---------- */
+.lab-rules {
+  margin: 34px 0 0;
+  padding-top: 26px;
+  padding-bottom: 34px;
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 10px 34px;
+  border-top: 1px solid var(--line);
+}
+.lab-rules h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.lab-rules ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+.lab-rules li {
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.72;
+}
+.lab-rules b { color: var(--ink); font-weight: 650; }
+
+@media (max-width: 860px) {
+  .lab-row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .lab-fig { order: -1; max-width: 100%; }
+  .lab-body h2 { font-size: 18.5px; }
+  .lab-rules { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 520px) {
+  .lab-head { padding-top: 26px; }
+  .lab-row { padding: 22px 0; }
+}

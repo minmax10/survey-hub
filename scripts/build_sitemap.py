@@ -47,7 +47,10 @@ def main() -> int:
     entries = [
         url_entry(SITE_URL, today, "daily", "1.0"),
         url_entry(SITE_URL + "events/", today, "daily", "0.8"),
+        url_entry(SITE_URL + "indie/", today, "weekly", "0.7"),
+        url_entry(SITE_URL + "cases/", today, "weekly", "0.7"),
         url_entry(SITE_URL + "en/", today, "weekly", "0.7"),
+        url_entry(SITE_URL + "en/burn-receipt.html", today, "weekly", "0.7"),
         url_entry(SITE_URL + "en/subscription-bleed.html", today, "weekly", "0.7"),
     ]
     for item in open_items:

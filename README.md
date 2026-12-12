@@ -18,6 +18,11 @@ GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애�
 ├── about.html            # 사이트 소개·선별 기준·문의 (심사 시 신뢰도에 도움)
 ├── 404.html              # GitHub Pages 오류 페이지
 ├── guides/               # 설문참여 꿀팁(매거진) — index.html 허브 + 글 25편
+├── indie/                # 인디 랩 — 영문 도구 2종과 해외 인디 사례 허브
+├── cases/                # 해외 인디 사례 28건 (cases.json + 검색·필터 app.js)
+│   ├── cases.json        # ★ 원본은 work/indie-case-translator/cases_data.py — build_cases_json.py 로 굽는다
+│   └── og-cases.png      # 공유 미리보기 이미지
+├── en/                   # 영문 단일 목적 도구(/en/ 허브 · real wage · BLEED.EXE · burn-receipt)
 ├── css/
 │   ├── style.css         # 디자인 토큰·레이아웃·목록 카드·상세 뷰·반응형·다크모드
 │   └── doc.css           # 문서형 페이지(방침·소개·404) + 매거진(글 읽기) 공통
@@ -34,6 +39,8 @@ GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애�
 │   ├── enrich_metadata.py      # 모든 공고에 당첨확률·소요시간·개인정보·난이도 채우기
 │   ├── build_event_pages.py    # events/<id>.html 생성 + 마감 페이지 유지(아카이브)
 │   ├── build_sitemap.py        # sitemap.xml 재생성(공고 페이지 자동 반영)
+│   ├── build_cases_json.py     # 인디 사례 원본 → cases/cases.json (주제 묶음 매핑)
+│   ├── build_cases_page.py     # cases.json → cases/index.html (JSON-LD·noscript 목록 포함)
 │   ├── build_jsonld.py         # JSON → index.html ItemList 구조화 데이터 재생성
 │   └── make_og_image.py        # og-image.png / favicon.png 재생성
 ├── robots.txt

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko" data-ads-client="ca-pub-1010841568199131">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 보안 헤더: 애드센스(adsbygoogle.js·Mediapartners-Google)와 폰트 CDN을 막지 않는 범위에서 설정 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://*.google.com https://www.gstatic.com https://*.gstatic.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googleadservices.com https://cdn.jsdelivr.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://cdn.jsdelivr.net https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'self' https:; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
+<title>인디 랩 — 혼자 만든 도구와, 그 도구가 남긴 숫자 | 앤서픽</title>
+<meta name="description" content="스크린타임을 돈으로 인쇄하는 영문 팩폭 영수증, 구독 누수 영수증 BLEED.EXE, 그리고 레딧·인디해커가 직접 남긴 해외 인디 사례 28건. 로그인 없이 브라우저에서 바로 쓰는 도구와 사례 기록을 한곳에 모았습니다.">
+<meta name="keywords" content="인디 랩, 인디해커, 사이드 프로젝트, 스크린타임 계산기, 구독 계산기, 마이크로SaaS 사례, 부수입 도구">
+<meta name="author" content="앤서픽">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="google-adsense-account" content="ca-pub-1010841568199131">
+<link rel="canonical" href="https://minmax10.com/indie/">
+<link rel="alternate" hreflang="ko" href="https://minmax10.com/indie/">
+<link rel="alternate" hreflang="x-default" href="https://minmax10.com/indie/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="앤서픽">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="인디 랩 — 혼자 만든 도구와, 그 도구가 남긴 숫자">
+<meta property="og:description" content="스크린타임을 돈으로 인쇄하는 영수증 두 장, 그리고 레딧·인디해커가 남긴 해외 인디 사례 28건.">
+<meta property="og:url" content="https://minmax10.com/indie/">
+<meta property="og:image" content="https://minmax10.com/en/og-burn.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="감열지 영수증에 인쇄된 스크린타임 손실 내역">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="인디 랩 — 혼자 만든 도구와, 그 도구가 남긴 숫자">
+<meta name="twitter:description" content="영문 팩폭 영수증, BLEED.EXE, 해외 인디 사례 28건.">
+<meta name="twitter:image" content="https://minmax10.com/en/og-burn.png">
+
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../css/style.css?v=20261212f">
+<link rel="stylesheet" href="indie.css?v=20261213a">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
+<!-- GA4: CSP 때문에 인라인 대신 외부 파일로 큐를 채운다 -->
+<script src="../js/ga.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://minmax10.com/indie/#page",
+      "url": "https://minmax10.com/indie/",
+      "name": "인디 랩",
+      "description": "혼자 만든 브라우저 도구 두 가지와, 레딧·인디해커가 직접 남긴 해외 인디 사례 28건을 모은 앤서픽의 인디 카테고리.",
+      "inLanguage": "ko-KR",
+      "isPartOf": { "@id": "https://minmax10.com/#website" },
+      "publisher": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/" },
+      "hasPart": [
+        { "@type": "SoftwareApplication", "name": "Screen Time Burn Receipt", "url": "https://minmax10.com/en/burn-receipt.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+        { "@type": "SoftwareApplication", "name": "BLEED.EXE — Subscription Bleed Receipt", "url": "https://minmax10.com/en/subscription-bleed.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+        { "@type": "CollectionPage", "name": "해외 인디 사례 28건", "url": "https://minmax10.com/cases/" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "앤서픽", "item": "https://minmax10.com/" },
+        { "@type": "ListItem", "position": 2, "name": "인디 랩", "item": "https://minmax10.com/indie/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../">앤서픽</a>
+    <span class="brand-tag">인디 툴 · 해외 사례</span>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../">목록</a>
+      <a href="../guides/">매거진</a>
+      <a href="./" aria-current="page">인디 랩</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="lab-head">
+    <p class="lab-kicker">인디 랩</p>
+    <h1>혼자 만든 도구와, 그 도구가 남긴 숫자</h1>
+    <p class="lede">
+      로그인도 설치도 없이 브라우저에서 바로 돌아가는 계산기 두 가지와,
+      해외에서 실제로 팔린 물건들이 어떻게 만들어졌는지 남긴 기록 28건을 모았습니다.
+      도구는 숫자만 계산하고 아무것도 저장하지 않으며, 사례의 수치는 모두 원문에 적힌 값 그대로입니다.
+    </p>
+  </section>
+
+  <ul class="lab-list">
+    <li>
+      <article class="lab-row">
+        <div class="lab-body">
+          <p class="lab-k"><span class="num">01</span>영문 도구 · 스크린타임</p>
+          <h2><a href="../en/burn-receipt.html">팩폭 영수증 — 오늘 본 시간을 돈으로 인쇄한다</a></h2>
+          <p class="lab-desc">
+            세후 시급을 넣으면 스크린타임이 커피 몇 잔, 월세 며칠, 1년에 사라진 며칠로 바뀝니다.
+            숏폼·영상·SNS·기타로 시간을 나눠 넣고, 깨어있는 시간에서 화면이 차지하는 비율까지 계산합니다.
+          </p>
+          <p class="lab-meta">
+            통화 4종(USD·KRW·EUR·GBP) · 급여 3종 + 실효세율 · 앱별 분배 · 매일 기록과 월별 캘린더 · 1080×1350 PNG 저장 · X 공유
+          </p>
+          <a class="lab-go" href="../en/burn-receipt.html">영수증 만들기 →</a>
+        </div>
+        <a class="lab-fig" href="../en/burn-receipt.html" aria-label="팩폭 영수증 열기">
+          <img src="../en/og-burn.png" alt="감열지 영수증에 인쇄된 스크린타임 손실 내역 화면" width="1200" height="630" loading="lazy">
+        </a>
+      </article>
+    </li>
+    <li>
+      <article class="lab-row">
+        <div class="lab-body">
+          <p class="lab-k"><span class="num">02</span>영문 도구 · 구독</p>
+          <h2><a href="../en/subscription-bleed.html">BLEED.EXE — 매달 조용히 빠져나가는 돈</a></h2>
+          <p class="lab-desc">
+            갱신되는 구독을 전부 더해 1년치로 바꾸고, 그 돈을 벌기 위해 일해야 하는 날짜와
+            5년 뒤의 금액까지 계산합니다. 월 구독료가 작아 보이는 이유를 영수증 한 장으로 보여 줍니다.
+          </p>
+          <p class="lab-meta">
+            구독 항목별 입력 · 연간 합계와 근무일 환산 · 5년 기회비용 · 픽셀 영수증 이미지 저장
+          </p>
+          <a class="lab-go" href="../en/subscription-bleed.html">BLEED.EXE 열기 →</a>
+        </div>
+        <a class="lab-fig" href="../en/subscription-bleed.html" aria-label="BLEED.EXE 열기">
+          <img src="../en/og-subs.png" alt="1년치 구독 갱신 내역을 인쇄한 영수증 이미지" width="1200" height="630" loading="lazy">
+        </a>
+      </article>
+    </li>
+    <li>
+      <article class="lab-row">
+        <div class="lab-body">
+          <p class="lab-k"><span class="num">03</span>큐레이션 · 해외 사례</p>
+          <h2><a href="../cases/">해외 인디 사례 28건 — 문제, 해결, 성과</a></h2>
+          <p class="lab-desc">
+            레딧 r/SideProject·r/SaaS·r/indiehackers 게시물 22건과 인디해커 본인 블로그 6건에서
+            직접 확인한 사례를 ① 겪은 문제 ② 해결 방법 ③ 검증 성과로 정리했습니다.
+            실패를 그대로 남긴 기록 4건도 함께 있습니다.
+          </p>
+          <p class="lab-meta">
+            로그인 없는 키워드 검색 · 주제 필터 8종 · 출처 필터 · 각 카드에서 원문 링크로 바로 이동
+          </p>
+          <a class="lab-go" href="../cases/">사례 28건 보기 →</a>
+        </div>
+        <a class="lab-fig" href="../cases/" aria-label="해외 인디 사례 열기">
+          <img src="../cases/og-cases.png" alt="해외 인디 사례 카드 목록 화면" width="1200" height="630" loading="lazy">
+        </a>
+      </article>
+    </li>
+  </ul>
+
+  <section class="lab-rules" aria-labelledby="rules-title">
+    <h2 id="rules-title">이 랩이 지키는 것</h2>
+    <ol>
+      <li><b>도구는 브라우저에서만 돕니다.</b> 입력한 급여와 기록은 서버로 가지 않고, 매일 기록은 그 브라우저의 저장소에만 남습니다. 계정도 없습니다.</li>
+      <li><b>숫자는 원문 그대로.</b> 사례의 매출·사용자 수는 작성자가 공개한 표기를 그대로 옮겼고, 확인하지 못한 수치는 싣지 않았습니다.</li>
+      <li><b>실패도 같이 남깁니다.</b> 잘된 것만 모으면 다음 사람이 같은 곳에서 넘어집니다. 28건 중 4건은 실패를 그대로 쓴 기록입니다.</li>
+      <li><b>영문 도구를 따로 두는 이유.</b> 스크린타임·구독 계산기는 영어권에서 검색되는 양이 훨씬 많습니다. 그래서 도구는 <a href="../en/">/en/</a>에 두고, 한국어로는 이 랩에서 소개만 합니다.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="푸터 메뉴">
+      <a href="../" class="strong">설문 목록</a>
+      <a href="../guides/">매거진</a>
+      <a href="./">인디 랩</a>
+      <a href="../cases/">해외 인디 사례</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-legal">
+      © 2026 앤서픽. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
+    </p>
+  </div>
+</footer>
+</body>
+</html>

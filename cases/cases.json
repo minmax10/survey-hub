@@ -1,0 +1,791 @@
+{
+ "generated_from": "indie-case-translator/cases_data.py",
+ "total": 28,
+ "source_counts": {
+  "reddit": 22,
+  "indie": 6
+ },
+ "groups": [
+  {
+   "key": "saas",
+   "label": "마이크로SaaS·1인",
+   "count": 12
+  },
+  {
+   "key": "seo",
+   "label": "SEO·검색 유입",
+   "count": 9
+  },
+  {
+   "key": "launch",
+   "label": "런치·검증",
+   "count": 9
+  },
+  {
+   "key": "outreach",
+   "label": "커뮤니티·영업",
+   "count": 13
+  },
+  {
+   "key": "price",
+   "label": "가격·결제",
+   "count": 10
+  },
+  {
+   "key": "ai",
+   "label": "AI·자동화",
+   "count": 10
+  },
+  {
+   "key": "product",
+   "label": "제품·도구 설계",
+   "count": 11
+  },
+  {
+   "key": "fail",
+   "label": "실패·교훈",
+   "count": 4
+  }
+ ],
+ "cases": [
+  {
+   "no": 1,
+   "id": "reddit-1wn05d1",
+   "source": "reddit",
+   "venue": "r/SideProject",
+   "author": "u/One_Progress_1044",
+   "title_en": "My side project went from 500 to 15,000 users a day and I had no idea where they were coming from",
+   "title_ko": "하루 500명이던 평면도 도구가 15,000명이 된 이유 — 가입·결제 장벽을 없앴다",
+   "problem_ko": "평면도 도구마다 계정 생성, 페이월, 앱 설치, 복잡한 UI를 요구해서 벽 몇 개 그리려다 포기하게 된다.",
+   "solution_ko": "가입·설치 없이 브라우저에서 바로 그리는 spaceplanner.co를 만들고, 매주 피드백을 받아 고치며 구글 검색 유입을 쌓았다.",
+   "proof_ko": "일 방문자 500명 → 15,000명. 어느 날 갑자기 인도네시아·싱가포르에서 유입이 폭증했고 GA4로 첫 파도를 추적했다.",
+   "proof": "15K/일",
+   "url": "https://www.reddit.com/r/SideProject/comments/1wn05d1/",
+   "points": 178,
+   "comments": 92,
+   "tags": [
+    "노가입",
+    "SEO",
+    "마이크로SaaS",
+    "브라우저"
+   ],
+   "groups": [
+    "product",
+    "seo",
+    "saas"
+   ]
+  },
+  {
+   "no": 2,
+   "id": "reddit-1uulwv5",
+   "source": "reddit",
+   "venue": "r/SideProject",
+   "author": "u/Jonathan_Geiger",
+   "title_en": "My 2 API products make 5K/m combined. What actually grew them",
+   "title_ko": "API 제품 2개로 월 $5,000 — 성장을 만든 건 '검색 수요를 그대로 받는 페이지'였다",
+   "problem_ko": "API 인프라 제품은 광고가 통하지 않고, 새 제품마다 고객을 처음부터 다시 모아야 하는 것이 병목이었다.",
+   "solution_ko": "6번째 제품까지 같은 플레이북을 반복: 첫날부터 SEO, 주 1~2편 블로그, 기능별 랜딩페이지, 경쟁사 대안 페이지, 고객이 검색할 문장을 그대로 따라 검색해 글을 만든다.",
+   "proof_ko": "SocialKit 18,500명 사용·월 $3,300, PostPeer 3개월에 MRR $1,700. 앞서 만든 CaptureKit은 $15,000, LectureKit은 $7,000에 매각.",
+   "proof": "$5K/월",
+   "url": "https://www.reddit.com/r/SideProject/comments/1uulwv5/",
+   "points": 88,
+   "comments": 41,
+   "tags": [
+    "SEO/키워드",
+    "API",
+    "마이크로SaaS",
+    "랜딩페이지"
+   ],
+   "groups": [
+    "seo",
+    "ai",
+    "saas"
+   ]
+  },
+  {
+   "no": 3,
+   "id": "reddit-1uotxvs",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/8borane8",
+   "title_en": "My SaaS generated €20,000+ in restaurant orders in under 30 days. Here's what I learned.",
+   "title_ko": "레스토랑 주문 €20,000을 30일 안에 — 배달앱 30% 수수료를 없애는 도구",
+   "problem_ko": "독립 레스토랑은 이미 홈페이지가 있지만 손님이 우버이츠·딜리버루로 빠져나가 주문액의 최대 30%를 수수료로 잃는다.",
+   "solution_ko": "레스토랑 홈페이지에 자체 주문 시스템(Takeasy)을 붙여 수수료 없이 직접 주문을 받게 했다.",
+   "proof_ko": "첫 레스토랑들과 런치한 지 한 달 안에 자체 주문으로 €20,000 이상 발생. 사장님들이 묻는 건 기술이 아니라 '돈이 줄어드나'였다.",
+   "proof": "€20K/30일",
+   "url": "https://www.reddit.com/r/SaaS/comments/1uotxvs/",
+   "points": 85,
+   "comments": 50,
+   "tags": [
+    "B2B",
+    "자동화",
+    "결제",
+    "레스토랑"
+   ],
+   "groups": [
+    "outreach",
+    "ai",
+    "price"
+   ]
+  },
+  {
+   "no": 4,
+   "id": "reddit-1uoxpax",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/Desperate-Fill1226",
+   "title_en": "$2.5k mrr in 4 months from one lead magnet, and the demo trick that closed 90% of my deals",
+   "title_ko": "리드 마그넷 하나로 4개월에 MRR $2.5K, 데모 클로징 90%를 만든 구조",
+   "problem_ko": "콜드 아웃리치 도구 시장에서 낯선 제품을 바로 결제하게 만들 신뢰가 없었다.",
+   "solution_ko": "영업 담당자가 당장 쓸 수 있는 무료 자료(리드 스코어링 프레임, 아웃리치 프롬프트, 자격 검증 템플릿)를 만들고, 그 아래에 '같은 일을 자동화하면 이렇게 된다'는 한 줄만 붙였다.",
+   "proof_ko": "4개월 만에 MRR $2.5K, 데모 콜로 거의 모든 딜을 클로징(90%). 리드 마그넷 자체보다 '어디로 보내는지'가 핵심이었다.",
+   "proof": "$2.5K MRR",
+   "url": "https://www.reddit.com/r/SaaS/comments/1uoxpax/",
+   "points": 56,
+   "comments": 17,
+   "tags": [
+    "리드마그넷",
+    "B2B",
+    "자동화",
+    "세일즈"
+   ],
+   "groups": [
+    "outreach",
+    "ai"
+   ]
+  },
+  {
+   "no": 5,
+   "id": "reddit-1v4e31m",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/jarothelightfeather",
+   "title_en": "Crossed 4K+ in 2.5 months",
+   "title_ko": "2.5개월에 $4,000 — 직접 홍보 대신 '비교 글'로 레딧을 뚫은 방법",
+   "problem_ko": "첫 20일에 $1,000을 레딧·링크드인으로 넘겼지만, 건강 문제와 서브레딧 차단, 초기 이탈로 성장 엔진이 멈췄다.",
+   "solution_ko": "성장 대신 제품·리텐션을 고치고, 레딧에서는 자기 제품을 홍보하는 대신 인기 도구들을 비교하는 글에 자기 제품을 한 선택지로 넣었다.",
+   "proof_ko": "2.5개월 만에 누적 $4,000 돌파. 가장 큰 채널이던 레딧이 막혀도 비교 콘텐츠로 채널을 다시 세웠다.",
+   "proof": "$4K/2.5개월",
+   "url": "https://www.reddit.com/r/SaaS/comments/1v4e31m/",
+   "points": 55,
+   "comments": 9,
+   "tags": [
+    "레딧",
+    "리텐션",
+    "비교콘텐츠",
+    "마이크로SaaS"
+   ],
+   "groups": [
+    "outreach",
+    "seo",
+    "saas"
+   ]
+  },
+  {
+   "no": 6,
+   "id": "reddit-1wh07fz",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/AsejereDaDeje",
+   "title_en": "30k visitors, 5k users, $0 marketing spend",
+   "title_ko": "광고비 0원으로 방문자 3만·사용자 5천 — 무료 포토샵 대체제의 유통 실험",
+   "problem_ko": "유료 구독형 이미지 편집 도구가 부담스러운 사용자에게는 오프라인에서도 돌아가는 대안이 없었다.",
+   "solution_ko": "무료 오프라인 포토샵 대체제를 만들어 r/SaaS에 먼저 올리고, 반응이 좋자 r/vibecoding에 배운 점과 다운로드 링크를 함께 다시 올렸다.",
+   "proof_ko": "트위터 재게시 100회, 조회 500만 회 이상, 방문자 3만·사용자 5,000명. 광고비는 0원.",
+   "proof": "5K 사용자",
+   "url": "https://www.reddit.com/r/SaaS/comments/1wh07fz/",
+   "points": 97,
+   "comments": 34,
+   "tags": [
+    "무료도구",
+    "레딧",
+    "바이럴",
+    "유통"
+   ],
+   "groups": [
+    "product",
+    "outreach"
+   ]
+  },
+  {
+   "no": 7,
+   "id": "reddit-1wv57i1",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/adgrow",
+   "title_en": "I MADE $492 TODAY!! (I'm solo founder)",
+   "title_ko": "1인 창업 B2B SaaS, 콜드 이메일로 하루 $492",
+   "problem_ko": "기능은 완성됐지만 결제로 이어지는 첫 고객이 없었다.",
+   "solution_ko": "콜드 이메일 아웃리치를 직접 돌려 잠재 고객에게 먼저 말을 걸었다(제품 getle.ad).",
+   "proof_ko": "하루 매출 $492. 다음 목표는 하루 $1,000.",
+   "proof": "$492/일",
+   "url": "https://www.reddit.com/r/SaaS/comments/1wv57i1/",
+   "points": 132,
+   "comments": 77,
+   "tags": [
+    "콜드이메일",
+    "B2B",
+    "1인창업"
+   ],
+   "groups": [
+    "outreach",
+    "saas"
+   ]
+  },
+  {
+   "no": 8,
+   "id": "reddit-1vtgg8t",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/remzi_dev",
+   "title_en": "8 months, 50k downloads, and $276",
+   "title_ko": "다운로드 5만인데 28일 매출 $276 — B2C 결제 전환의 현실",
+   "problem_ko": "1년 반 동안 혼자 만든 생산성 앱이 스토어에서 8개월간 5만 번 내려받혔지만, 무료 사용자를 유료로 바꾸는 게 전혀 다른 문제였다.",
+   "solution_ko": "가격을 계속 실험하고 UI·버그를 고치며 전환율을 조금씩 올리는 방식으로 버텼다.",
+   "proof_ko": "누적 다운로드 50,000, 최근 28일 매출 $276. 다음 목표는 이 숫자를 두 배로 만드는 것.",
+   "proof": "$276/28일",
+   "url": "https://www.reddit.com/r/SaaS/comments/1vtgg8t/",
+   "points": 82,
+   "comments": 54,
+   "tags": [
+    "B2C",
+    "가격실험",
+    "앱스토어"
+   ],
+   "groups": [
+    "price",
+    "product"
+   ]
+  },
+  {
+   "no": 9,
+   "id": "reddit-1uxyvol",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/sharanoth",
+   "title_en": "I just got two 200USD monthly subs today",
+   "title_ko": "월 $200 구독자 2명 — 마케팅 0원, 입소문만으로 만든 첫 고액 결제",
+   "problem_ko": "광고비 없이, 법인도 없이 1인 사업으로 유료 고객을 만들 방법이 없어 보였다.",
+   "solution_ko": "하위 요금제 충성 사용자 30명을 쌓고 입소문으로 상위 요금제 전환을 기다렸다.",
+   "proof_ko": "하루에 월 $200 구독 2건 체결. 마케팅 비용 0원.",
+   "proof": "$200/mo ×2",
+   "url": "https://www.reddit.com/r/SaaS/comments/1uxyvol/",
+   "points": 73,
+   "comments": 59,
+   "tags": [
+    "입소문",
+    "가격",
+    "1인창업"
+   ],
+   "groups": [
+    "outreach",
+    "price",
+    "saas"
+   ]
+  },
+  {
+   "no": 10,
+   "id": "reddit-1wuvtq2",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/luis_411",
+   "title_en": "After one year of GRINDING... I finally hit 2k in earnings!",
+   "title_ko": "1년 만에 $2,000 — 최소 기능 제품을 계속 공개하고 피드백을 반영하는 루프",
+   "problem_ko": "완성도 높은 제품을 먼저 만들려다 아무것도 내놓지 못하는 상태였다.",
+   "solution_ko": "최소 기능만 있는 MVP와 도메인만 사서 공개하고, 레딧에 올려 댓글 단 사람과 직접 연락해 피드백을 바로 반영하는 사이클을 반복했다.",
+   "proof_ko": "1년 뒤 누적 수익 $2,000. 제품이 좋아지자 기능에 돈을 받는 것이 이상하지 않게 됐다.",
+   "proof": "$2K/1년",
+   "url": "https://www.reddit.com/r/SaaS/comments/1wuvtq2/",
+   "points": 61,
+   "comments": 20,
+   "tags": [
+    "MVP",
+    "피드백루프",
+    "레딧"
+   ],
+   "groups": [
+    "saas",
+    "launch",
+    "outreach"
+   ]
+  },
+  {
+   "no": 11,
+   "id": "reddit-1ulbwia",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/redrigez",
+   "title_en": "Product Hunt was a complete waste of time for us",
+   "title_ko": "프로덕트 헌트 런치는 고객 0명 — 남은 건 영업 스팸 메일뿐",
+   "problem_ko": "런치 채널로 프로덕트 헌트를 골랐지만 실제 고객을 만날 수 있을지 검증하지 않았다.",
+   "solution_ko": "런치 후 남은 데이터를 그대로 공개: 대행사·SEO·백링크 영업 메일만 쏟아지고 결제 고객은 없었다.",
+   "proof_ko": "런치로 얻은 고객 0명. 메일함은 스팸으로 채워짐.",
+   "proof": "고객 0명",
+   "url": "https://www.reddit.com/r/SaaS/comments/1ulbwia/",
+   "points": 133,
+   "comments": 118,
+   "tags": [
+    "런치",
+    "실패사례",
+    "프로덕트헌트"
+   ],
+   "groups": [
+    "launch",
+    "fail",
+    "saas"
+   ]
+  },
+  {
+   "no": 12,
+   "id": "reddit-1vhuunh",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/NoKnowledge1503",
+   "title_en": "I wasted months building a SaaS that failed. Here's what I'd do differently.",
+   "title_ko": "몇 달 만에 실패한 첫 SaaS — '모르는 업종'을 골랐던 것이 원인",
+   "problem_ko": "부동산 중개인용 도구를 만들면서 집을 한 번도 팔아본 적이 없었다. 문제를 안다고 착각했을 뿐이었다.",
+   "solution_ko": "다시 한다면 업종 사람들을 일주일간 인터뷰하고, Stripe·팀 계정까지 붙인 완성품 대신 가장 멍청한 버전부터 낸다.",
+   "proof_ko": "첫 제품은 사용자 0명·매출 0으로 종료.",
+   "proof": "0명",
+   "url": "https://www.reddit.com/r/SaaS/comments/1vhuunh/",
+   "points": 42,
+   "comments": 32,
+   "tags": [
+    "실패사례",
+    "고객검증",
+    "MVP"
+   ],
+   "groups": [
+    "fail",
+    "launch",
+    "saas"
+   ]
+  },
+  {
+   "no": 13,
+   "id": "reddit-1wutezo",
+   "source": "reddit",
+   "venue": "r/SideProject",
+   "author": "u/ankumo87",
+   "title_en": "I spent ~500 on ads for my first app. Here's what 50+ Reddit comments taught me",
+   "title_ko": "광고 $500로 배운 것 — 설치당 $0.35인데 가입당 $19가 나온 이유",
+   "problem_ko": "첫 앱에 구글·애플·메타·틱톡·X로 약 $500을 썼지만 설치만 늘고 실제 사용자는 남지 않았다.",
+   "solution_ko": "설치 최적화가 아니라 가입·행동 이벤트를 기준으로 입찰해야 한다는 것을 데이터로 확인하고, 비정상적으로 좋은 CTR(12.5%)은 경고 신호로 읽었다.",
+   "proof_ko": "설치당 비용 $0.35 vs 실제 가입당 비용 약 $19. 설치 수백 건, 실제 사용자는 거의 없음.",
+   "proof": "CPI $0.35 vs $19",
+   "url": "https://www.reddit.com/r/SideProject/comments/1wutezo/",
+   "points": 42,
+   "comments": 40,
+   "tags": [
+    "광고",
+    "실패사례",
+    "전환"
+   ],
+   "groups": [
+    "fail",
+    "price"
+   ]
+  },
+  {
+   "no": 14,
+   "id": "reddit-1vte8oy",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/Worldly-Sprinkles-76",
+   "title_en": "Just got my first paying customer that I was building for the last 4 months",
+   "title_ko": "4개월 개발 끝 첫 유료 고객 1명 — 가입자 214명 중에서",
+   "problem_ko": "마케팅 예산 없이 가입자만 쌓이고 결제로 이어지지 않았다.",
+   "solution_ko": "4개월간 만든 제품을 공개하고 모든 유입을 유기적으로만 만들어 가입자 214명을 확보했다.",
+   "proof_ko": "가입자 214명 → 첫 유료 고객 1명. 다음 과제는 개선점을 찾아 더 많은 고객을 만드는 것.",
+   "proof": "214 → 1명",
+   "url": "https://www.reddit.com/r/SaaS/comments/1vte8oy/",
+   "points": 162,
+   "comments": 83,
+   "tags": [
+    "첫결제",
+    "유기유입",
+    "검증"
+   ],
+   "groups": [
+    "price",
+    "seo",
+    "launch"
+   ]
+  },
+  {
+   "no": 15,
+   "id": "reddit-1vi45rk",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/kartik_kaushik",
+   "title_en": "My software is finally making money",
+   "title_ko": "대학생이 만든 소프트웨어가 돈이 되기까지 — 광고 없이 6개 채널",
+   "problem_ko": "사용자 33명까지는 왔지만 대부분 무료·비활성이었고, 유료 전환을 어떻게 늘릴지 몰랐다.",
+   "solution_ko": "대학 단체방, 길거리 대화, 직장 동료, 릴스·쇼츠·틱톡, SEO를 동시에 돌렸고 광고는 아직 두려워 시작하지 않았다.",
+   "proof_ko": "사용자 33명 중 일부가 유료 전환. 처음으로 내가 만든 소프트웨어에 돈을 내는 사람이 생겼다.",
+   "proof": "33명",
+   "url": "https://www.reddit.com/r/SaaS/comments/1vi45rk/",
+   "points": 129,
+   "comments": 66,
+   "tags": [
+    "SEO/키워드",
+    "숏폼",
+    "유기유입"
+   ],
+   "groups": [
+    "seo",
+    "product"
+   ]
+  },
+  {
+   "no": 16,
+   "id": "reddit-1uu7bk5",
+   "source": "reddit",
+   "venue": "r/SideProject",
+   "author": "u/bishwasbhn",
+   "title_en": "After 6 years and 28,000 users, I'm shutting down the website that gave me my entire career.",
+   "title_ko": "6년·가입자 28,188명을 만든 사이트를 닫으며 — 유료 전환 0명의 기록",
+   "problem_ko": "고3 때 손으로 남의 사이트를 검사해 주던 일이 감당이 안 됐다(애드센스 자격 심사 대행).",
+   "solution_ko": "장고를 3주 배워 3주 만에 자동 검사 도구를 만들어 cPanel에 올렸고, 그게 6년간 서비스를 지탱했다.",
+   "proof_ko": "누적 가입 28,188명. 그러나 최근 90일간 유료 자동화 버전을 본 928명 중 구매 클릭 1명, 완료 0명 → 서비스 종료.",
+   "proof": "28,188명 → 유료 0",
+   "url": "https://www.reddit.com/r/SideProject/comments/1uu7bk5/",
+   "points": 156,
+   "comments": 39,
+   "tags": [
+    "자동화",
+    "유료전환",
+    "실패사례",
+    "SEO"
+   ],
+   "groups": [
+    "ai",
+    "price",
+    "fail",
+    "seo"
+   ]
+  },
+  {
+   "no": 17,
+   "id": "reddit-1vhtt8q",
+   "source": "reddit",
+   "venue": "r/SideProject",
+   "author": "u/Artistic-Yam8045",
+   "title_en": "Update: I posted my prototype here, then the finished product. We launched 10 days ago and it is not going how I expected.",
+   "title_ko": "조회 730만 회·웨이트리스트 3,000명, 그런데 킥스타터 후원자는 17명",
+   "problem_ko": "제품을 내기 전에 관심을 모으는 것과 실제로 돈을 내게 하는 것은 다른 문제였다.",
+   "solution_ko": "틱톡·유튜브·인스타·링크드인에 3개월간 유기 콘텐츠를 올려 730만 회 조회와 웨이트리스트 3,000명을 만든 뒤 킥스타터를 열었다.",
+   "proof_ko": "인스타 30일 조회 730만(광고비 0), 웨이트리스트 3,000명 → 런치 10일 후 후원자 17명. 퍼널의 어디가 끊겼는지가 핵심 교훈.",
+   "proof": "730만 → 후원 17명",
+   "url": "https://www.reddit.com/r/SideProject/comments/1vhtt8q/",
+   "points": 638,
+   "comments": 201,
+   "tags": [
+    "프리런치",
+    "크라우드펀딩",
+    "퍼널",
+    "숏폼"
+   ],
+   "groups": [
+    "launch",
+    "price",
+    "product"
+   ]
+  },
+  {
+   "no": 18,
+   "id": "reddit-1ulk650",
+   "source": "reddit",
+   "venue": "r/SideProject",
+   "author": "u/hicaseywolf",
+   "title_en": "I am generating 70,000 free audiobooks, funded by leftover TTS credits",
+   "title_ko": "남는 TTS 크레딧을 모아 무료 오디오북 7만 권 — 버려지는 자원을 재고로 바꾼 사례",
+   "problem_ko": "고전 문학을 오디오로 듣고 싶은 사람은 많지만 낭독 제작 비용이 크고, 사용자들은 매달 TTS 크레딧을 남겨 버린다.",
+   "solution_ko": "일레븐랩스 사용자가 남은 월 크레딧을 API 키로 자발적으로 기부하면, 그 크레딧으로 무료 오디오북을 제작하는 Project Gutentag를 만들었다.",
+   "proof_ko": "이미 1,000만 단어를 처리해 무료 오디오북으로 전환. 목표는 다국어 공개 오디오북 도서관.",
+   "proof": "1,000만 단어",
+   "url": "https://www.reddit.com/r/SideProject/comments/1ulk650/",
+   "points": 74,
+   "comments": 33,
+   "tags": [
+    "자동화",
+    "TTS",
+    "무료도구",
+    "오디오"
+   ],
+   "groups": [
+    "ai",
+    "product"
+   ]
+  },
+  {
+   "no": 19,
+   "id": "reddit-1wi0f2p",
+   "source": "reddit",
+   "venue": "r/indiehackers",
+   "author": "u/madleodk",
+   "title_en": "We beat a YC-backed company in a launch battle with a fraction of their audience.",
+   "title_ko": "YC 지원사 대기업과 런치 배틀에서 이긴 소규모 팀 — 무기는 '매일 나오는 사람들'",
+   "problem_ko": "팔로워 수가 몇 배 많은 경쟁사와 같은 날 런치를 하면 노출에서 밀릴 수밖에 없다.",
+   "solution_ko": "도달이 아니라 따뜻한 관계로 승부했다. 매일 반응하는 서로의 런치를 도와주는 인디 창업자 네트워크(Kaijubeam)를 제품으로 만들었다.",
+   "proof_ko": "적은 오디언스로 YC 지원사와의 런치 배틀에서 승리. 이후 8명의 심사위원과 스폰서가 붙은 런치 위크로 확장.",
+   "proof": "런치 배틀 승",
+   "url": "https://www.reddit.com/r/indiehackers/comments/1wi0f2p/",
+   "points": 41,
+   "comments": 141,
+   "tags": [
+    "런치",
+    "커뮤니티",
+    "유통"
+   ],
+   "groups": [
+    "launch",
+    "outreach",
+    "product"
+   ]
+  },
+  {
+   "no": 20,
+   "id": "reddit-1w9rh4t",
+   "source": "reddit",
+   "venue": "r/SaaS",
+   "author": "u/Accurate_Classroom56",
+   "title_en": "Just got laid off form an agentic ai startup, So giving away my 3 years worth of LinkedIn content marketing sauce",
+   "title_ko": "링크드인 5개월 74만 노출 — 3년치 B2B 콘텐츠 운영 방식 공개",
+   "problem_ko": "B2B SaaS 창업자는 제품은 있어도 콘텐츠로 신뢰와 리드를 만드는 방법을 모른다.",
+   "solution_ko": "창업자 링크드인·블로그·SEO를 한 사람이 끝까지 운영하며 만든 실제 플레이북(무료 공개)을 정리했다.",
+   "proof_ko": "AI 엔지니어링 기업 5개월 741,000 노출(월 20만 이상), 창업자 팔로워 3,000 → 13만, 게시물 1건으로 리드 3,000건·반응 10만.",
+   "proof": "74만 노출/5개월",
+   "url": "https://www.reddit.com/r/SaaS/comments/1w9rh4t/",
+   "points": 267,
+   "comments": 111,
+   "tags": [
+    "링크드인",
+    "콘텐츠",
+    "B2B",
+    "SEO/키워드"
+   ],
+   "groups": [
+    "outreach",
+    "seo"
+   ]
+  },
+  {
+   "no": 21,
+   "id": "reddit-1v494ao",
+   "source": "reddit",
+   "venue": "r/startups",
+   "author": "u/akeeeeel",
+   "title_en": "We launched 20 days ago. Today we crossed 30,000 users",
+   "title_ko": "런치 20일 만에 사용자 3만 — 광고비 0원, 2인 팀의 매일 배포",
+   "problem_ko": "마케팅 예산도, 런치 전략도 없이 제품만 있던 상태였다.",
+   "solution_ko": "비개발 창업자와 2인 팀으로 매일 버그를 고치고 기능을 배포하며 초기 사용자 피드백을 제품에 바로 반영했다.",
+   "proof_ko": "20일 만에 사용자 30,000명. 첫 며칠은 느렸고 이후 대시보드가 실시간으로 치솟았다.",
+   "proof": "30K/20일",
+   "url": "https://www.reddit.com/r/startups/comments/1v494ao/",
+   "points": 47,
+   "comments": 114,
+   "tags": [
+    "런치",
+    "제품주도",
+    "유기유입"
+   ],
+   "groups": [
+    "launch",
+    "product",
+    "seo"
+   ]
+  },
+  {
+   "no": 22,
+   "id": "reddit-1ulupcc",
+   "source": "reddit",
+   "venue": "r/SideProject",
+   "author": "u/GoodMacAuth",
+   "title_en": "We built a Reddit alternative and it has taken off way faster than we had planned",
+   "title_ko": "레딧 대안을 만들었더니 예상보다 빨리 퍼졌다 — 주제 중심 구조와 사전 웨이트리스트",
+   "problem_ko": "레딧은 같은 주제가 r/gaming·r/games·r/gamers로 쪼개지고, 자원봉사 모더레이션 편차와 공개 추천수 경쟁이 문제였다.",
+   "solution_ko": "주제 우선 구조(하나의 주제, 계층형 토픽), 전역 일관 모더레이션, 공개 좋아요 수 제거, 사유가 필요한 비추천을 설계하고 런치 전 웨이트리스트를 모았다.",
+   "proof_ko": "런치 후 가입이 꾸준히 증가(수치 비공개), iOS 앱 출시·안드로이드 심사 대기. 런치 전 레딧 논쟁이 오히려 화제를 만들었다.",
+   "proof": "가입 지속 증가",
+   "url": "https://www.reddit.com/r/SideProject/comments/1ulupcc/",
+   "points": 169,
+   "comments": 51,
+   "tags": [
+    "커뮤니티",
+    "웨이트리스트",
+    "제품설계"
+   ],
+   "groups": [
+    "outreach",
+    "launch",
+    "product"
+   ]
+  },
+  {
+   "no": 23,
+   "id": "indie-gummysearch",
+   "source": "indie",
+   "venue": "Indie Hackers",
+   "author": "Fed (GummySearch)",
+   "title_en": "I Built A Reddit Search Engine That Generated $60K In Its First Year",
+   "title_ko": "레딧 검색엔진으로 첫해 $60K — 마케팅 도구가 리서치 도구로 바뀐 순간",
+   "problem_ko": "Fed는 자기 커뮤니티 디렉터리를 홍보하려고 레딧에서 '이런 모임 없나요' 글을 찾아야 했지만, 레딧 검색으로는 반복 업무가 너무 컸다.",
+   "solution_ko": "로그인 없는 단순 검색 화면 + 백엔드 스크립트로 레딧 공개 글을 긁어 ①문제 ②해결 요구 ③고객 반응으로 정리했다. 처음엔 본인용 내부 도구였고, 검증 인터뷰 참가자들이 첫 사용자가 됐다.",
+   "proof_ko": "첫해 매출 $60K, 사용자 1만·유료 고객 400명(2023년 인터뷰 기준 MRR 약 $3K). 라이프타임딜 2개월에 $50K. 2025년 11월 레딧 API 상용 라이선스 미체결로 신규 판매 종료.",
+   "proof": "$60K 첫해",
+   "url": "https://www.starterstory.com/stories/gummysearch",
+   "points": null,
+   "comments": null,
+   "tags": [
+    "레딧",
+    "리서치",
+    "노가입",
+    "API",
+    "B2B"
+   ],
+   "groups": [
+    "outreach",
+    "product",
+    "ai"
+   ]
+  },
+  {
+   "no": 24,
+   "id": "indie-superpower",
+   "source": "indie",
+   "venue": "Indie Hackers",
+   "author": "Saeed Ezzati",
+   "title_en": "Building a free Chrome extension in 3 days and turning it into a 5-figure-MRR ecosystem",
+   "title_ko": "주말 3일 만든 크롬 확장이 다운로드 42만·월 5자리 MRR이 된 과정",
+   "problem_ko": "ChatGPT는 강력했지만 대화가 묻히고, 검색·폴더·내보내기가 없어 매일 쓰기 불편했다.",
+   "solution_ko": "자기 불편을 없애는 확장 프로그램을 주말에 만들어 크롬 스토어에 올렸다. 9~10개월은 전 기능 무료로 사용자를 모으고, 그 뒤 새 기능에만 유료를 붙였다.",
+   "proof_ko": "다운로드 42만, 주간 활성 15만, 함께 만든 뉴스레터 구독자 35만, 사업 전체 5자리 MRR. 광고 없이 레딧·구전·리뷰 글만으로 성장.",
+   "proof": "MRR 5자리",
+   "url": "https://www.indiehackers.com/post/tech/building-a-free-chrome-extension-in-3-days-and-turning-it-into-a-5-figure-mrr-ecosystem-3rIbjigZxiFsrgqJjJYp",
+   "points": null,
+   "comments": null,
+   "tags": [
+    "크롬확장",
+    "뉴스레터",
+    "무료전략",
+    "AI"
+   ],
+   "groups": [
+    "product",
+    "outreach",
+    "ai"
+   ]
+  },
+  {
+   "no": 25,
+   "id": "indie-datafast",
+   "source": "indie",
+   "venue": "Marc Lou",
+   "author": "Marc Lou",
+   "title_en": "I grew a SaaS to $1M",
+   "title_ko": "분석 도구에 '수익 귀속'이라는 이름을 붙여 512일 만에 MRR $20K",
+   "problem_ko": "방문자 수와 매출을 각각 보여주는 도구는 많았지만, '어느 유입이 돈을 벌었나'를 알려주는 도구는 없었다.",
+   "solution_ko": "트래픽 분석에 Stripe 매출을 붙여 수익 귀속을 핵심 지표로 만든 DataFast를 만들고, '또 하나의 분석 도구'가 아니라 '수익 귀속 도구'로 포지셔닝했다.",
+   "proof_ko": "초기 사용자 4명 → 4개월에 MRR $1K → 512일 만에 MRR $20K(월 10% 성장이 쌓인 결과), 유료 1,200명·이탈 7% 수준.",
+   "proof": "MRR $20K",
+   "url": "https://marclou.com/p/i-grew-a-saas-to-1m",
+   "points": null,
+   "comments": null,
+   "tags": [
+    "포지셔닝",
+    "분석",
+    "마이크로SaaS",
+    "Stripe"
+   ],
+   "groups": [
+    "ai",
+    "saas",
+    "price"
+   ]
+  },
+  {
+   "no": 26,
+   "id": "indie-trustmrr",
+   "source": "indie",
+   "venue": "Marc Lou",
+   "author": "Marc Lou",
+   "title_en": "I made $1,032,000 in 2025",
+   "title_ko": "24시간 만에 만든 사이드 프로젝트가 나흘 만에 MRR $25K — '검증된 매출'을 팔았다",
+   "problem_ko": "인디 씬에서 MRR 스크린샷은 위조가 쉬워 아무도 믿지 않는다. 매출을 증명할 공통 장부가 없었다.",
+   "solution_ko": "Stripe 읽기 전용 키를 받아 매출을 자동 검증·공개하는 TrustMRR을 24시간 만에 만들고, 공개 페이지에 백링크를 붙여 창업자들이 스스로 숫자를 공개하게 유도했다.",
+   "proof_ko": "런치 나흘 만에 MRR $25K, 2026년 10월 한 달 $42,531, 누적 $443,457(본인 공개 수치).",
+   "proof": "MRR $25K/4일",
+   "url": "https://marclou.com/p/i-made-1-032-000-in-2025",
+   "points": null,
+   "comments": null,
+   "tags": [
+    "마이크로SaaS",
+    "검증",
+    "백링크",
+    "수익공개"
+   ],
+   "groups": [
+    "saas",
+    "launch",
+    "seo"
+   ]
+  },
+  {
+   "no": 27,
+   "id": "indie-typingmind",
+   "source": "indie",
+   "venue": "Tony Dinh",
+   "author": "Tony Dinh",
+   "title_en": "Oct 2025 Updates: Code, Money, and Travel",
+   "title_ko": "주말 프로젝트가 월 $130K~160K — 광고는 실패하고 입소문만 남았다",
+   "problem_ko": "여러 LLM을 오가며 쓰는 사람에게 기존 채팅 UI는 불편했고, 기업은 사내 AI 플랫폼의 앞단이 필요했다.",
+   "solution_ko": "ChatGPT API가 열린 직후 일주일 만에 TypingMind를 만들어 개인용은 1회 구매, 기업용은 팀 구독으로 팔았다. 광고는 접고 제품과 구전에 집중했다.",
+   "proof_ko": "런치 첫 주 $22K, 20개월에 연매출 $1M, 2025년 10월 월 $130K~160K(B2B 구독이 절반 이상), 2025년 12월 $210K 기록. 유료 광고 $600로 전환 2건.",
+   "proof": "$137K/월",
+   "url": "https://news.tonydinh.com/p/oct-2025-updates-code-money-and-travel",
+   "points": null,
+   "comments": null,
+   "tags": [
+    "AI",
+    "B2B",
+    "구독",
+    "1인창업"
+   ],
+   "groups": [
+    "ai",
+    "outreach",
+    "price",
+    "saas"
+   ]
+  },
+  {
+   "no": 28,
+   "id": "indie-photoai",
+   "source": "indie",
+   "venue": "Pieter Levels",
+   "author": "Pieter Levels",
+   "title_en": "Photoai.com is a 40,870 line index.php making 105,000/mo revenue and 80,000/mo profit",
+   "title_ko": "PHP 파일 하나로 월 $105K 매출·$80K 이익 — AI 사진 서비스의 실제 구조",
+   "problem_ko": "전문 사진 촬영은 비싸고 느리지만, 사람들은 자기 사진이 필요한 순간이 계속 생긴다.",
+   "solution_ko": "단일 index.php(4만 줄)에 결제·생성·배포를 모두 넣어 운영 인력을 0에 가깝게 유지하고, 원가의 대부분인 이미지 모델 비용을 40%→20% 수준으로 낮추는 모델 교체를 반복했다.",
+   "proof_ko": "2026년 3월 기준 월 매출 $105,000·이익 $80,000(마진 약 76%), 2026년 9월 기록 $150,000/월. 2026년 12월 기준 X 바이오 표기는 월 $68,000.",
+   "proof": "$105K/월",
+   "url": "https://levels.io/photoai-40870-line-index-php-105k-mo-revenue",
+   "points": null,
+   "comments": null,
+   "tags": [
+    "AI",
+    "1인창업",
+    "마진",
+    "결제"
+   ],
+   "groups": [
+    "ai",
+    "saas",
+    "price"
+   ]
+  }
+ ]
+}
