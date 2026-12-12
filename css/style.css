@@ -540,7 +540,8 @@ img, svg { max-width: 100%; }
 .tabs {
   display: flex;
   align-items: stretch;
-  gap: 24px;
+  /* 1040px 컨테이너에서 필터 탭 5개 + 매거진 탭이 한 줄에 다 들어오도록 간격을 잡는다. */
+  gap: 20px;
   min-width: 0;
   overflow-x: auto;
   scrollbar-width: none;
@@ -609,7 +610,8 @@ a.tab.is-magazine::before {
 .search-field {
   position: relative;
   flex: 0 0 auto;
-  width: 260px;
+  /* 탭 줄이 한 줄에 다 들어가도록 260px에서 30px 줄였다(≤900px은 200px). */
+  width: 230px;
 }
 @media (max-width: 900px) {
   .search-field { width: 200px; }
