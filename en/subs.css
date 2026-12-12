@@ -1079,11 +1079,10 @@ a { color: inherit; }
 /* 10) actions -------------------------------------------------------------- */
 .acts {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 6px;
 }
 .acts .btn { min-height: 30px; font-size: 8px; padding: 0 6px; }
-.acts .btn-primary { grid-column: 1 / -1; }
 .acts-note {
   font-size: 9.5px;
   line-height: 1.3;
