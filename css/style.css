@@ -1761,7 +1761,8 @@ img, svg { max-width: 100%; }
 
 /* 13) 오늘 마감 하이라이트 · 빠른 필터 ---------------------------- */
 .today-spotlight {
-  padding: 4px 0 26px;
+  padding-top: 4px;
+  padding-bottom: 26px;
 }
 .spot-head {
   display: flex;
@@ -1858,7 +1859,7 @@ img, svg { max-width: 100%; }
 }
 
 .filter-bar {
-  padding: 2px 0 0;
+  padding-top: 2px;
 }
 .filter-row {
   display: flex;
