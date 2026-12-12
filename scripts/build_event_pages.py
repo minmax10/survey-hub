@@ -484,6 +484,7 @@ def footer_html(head: dict) -> str:
       <a href="../" class="strong">공고 목록</a>
       <a href="index.html">전체 공고</a>
       <a href="../guides/">매거진</a>
+      <a href="../indie/">인디 랩</a>
       <a href="../about.html">사이트 소개</a>
       <a href="../privacy.html">개인정보처리방침</a>
     </nav>
