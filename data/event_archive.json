@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:09:34+09:00",
+ "updated": "2026-12-13T00:20:26+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -1288,7 +1288,8 @@
     "level": "basic",
     "login": false,
     "fields": [
-     "인스타그램 아이디"
+     "인스타그램 아이디",
+     "인증 캡처"
     ]
    },
    "difficulty": {
@@ -2132,7 +2133,7 @@
    "winChance": {
     "level": "low",
     "label": "낮음",
-    "note": "10명 · 약 68:1",
+    "note": "10명",
     "count": 10
    },
    "privacy": {
@@ -2144,7 +2145,7 @@
    "difficulty": {
     "level": "easy",
     "label": "쉬움",
-    "note": "팔로우 + 댓글 한 줄"
+    "note": "짧은 문항"
    },
    "eligibility": [
     "나이·지역 제한 없이 누구나 참여할 수 있습니다",
@@ -2255,11 +2256,10 @@
     "count": 10
    },
    "privacy": {
-    "label": "생년월일·SNS 아이디",
+    "label": "SNS 아이디",
     "level": "basic",
     "login": false,
     "fields": [
-     "생년월일",
      "SNS 아이디"
     ]
    },
@@ -2924,6 +2924,48 @@
    "url": "https://form.naver.com/response/LHr6TKmacam"
   },
   {
+   "id": "gangbuk-youtube-sns-survey-2026",
+   "title": "[강북구청] 2026년 강북구 유튜브·SNS 만족도 조사",
+   "organizer": "서울특별시 강북구",
+   "category": "vote",
+   "tag": "설문",
+   "reward": "모바일 상품권 1만원",
+   "winners": "200명",
+   "deadline": "2026-12-14T23:30:00+09:00",
+   "deadlineNote": "2026-12-07 ~ 12-14 23:30 · 발표 12-16 강북구 블로그",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "200명",
+    "count": 200
+   },
+   "privacy": {
+    "label": "성명·연락처·거주동",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처",
+     "거주동"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "eligibility": [
+    "전국 어디서나 참여할 수 있고 1인 1회만 응모됩니다",
+    "강북구 공식 인스타그램(gangbuk_official) 팔로우나 유튜브·블로그 등 채널 1개 이상 구독이 조건입니다",
+    "설문에 이름·휴대전화번호·거주동을 적고 채널 이용 경험과 만족도를 답하면 응모됩니다",
+    "당첨자는 12월 16일 강북구 블로그에 게시됩니다"
+   ],
+   "summary": "서울 강북구가 공식 유튜브와 SNS 채널을 점검하기 위해 12월 14일까지 만족도 조사를 진행합니다. 유튜브 영상 시청 경험, 선호 주제, 영상 길이, SNS 채널 만족도 등을 묻는 3분짜리 설문이며 강북구 주민이 아니어도 참여할 수 있습니다. 추첨으로 200명에게 모바일 상품권 1만원을 줍니다.",
+   "tip": "채널을 한 번도 본 적이 없어도 '본 적 없다·잘 모르겠다'를 고르면 끝까지 진행됩니다. 다만 자유 서술 두 칸(다뤘으면 하는 주제·개선 의견)은 필수이니 한두 문장은 적어야 합니다. 참여 전에 강북구 인스타그램 팔로우를 먼저 눌러두면 조건이 채워집니다.",
+   "url": "https://form.naver.com/response/CYiHuJ1pbYW"
+  },
+  {
    "id": "gknu-medical-quiz-2026",
    "title": "국립경국대학교 의과대학 신설 기념 퀴즈 이벤트 〈경북 의과대학이 생긴다고? 어느 대학에〉",
    "organizer": "국립경국대학교",
@@ -2962,6 +3004,46 @@
    "summary": "국립경국대학교가 의과대학 설립 확정을 기념해 여는 퀴즈 이벤트입니다. 홍보영상과 힌트를 본 뒤 빈칸 7글자 정답을 맞히고 이름과 휴대전화 번호를 넣으면 응모됩니다. 아이패드 에어 11, 닌텐도 스위치2부터 피자·치킨·커피 기프티콘까지 총 240명에게 경품을 줍니다.",
    "tip": "정답은 학교 이름 그대로 ‘국립경국대학교’입니다. 힌트에 전국 최초 국·공립 통합대학, 글로컬대학 지정, 전공선택권 보장 같은 표현이 나오고, 정답을 맞히면 학교 강점 안내 창이 뜬 뒤 ‘이벤트 참여 정보 입력하기’로 응모 폼이 열립니다. 인스타 팔로우·유튜브 구독은 당첨확률을 높이는 선택 조건입니다.",
    "url": "https://onlinepage.co.kr/2026_gknu_medical/"
+  },
+  {
+   "id": "incheon-dementia-survey-2026",
+   "title": "[인천광역치매센터] 치매인식개선사업 활성화 설문조사",
+   "organizer": "인천광역치매센터",
+   "category": "vote",
+   "tag": "설문",
+   "reward": "모바일 상품권 5,000원",
+   "winners": "30명",
+   "deadline": "2026-12-14T12:00:00+09:00",
+   "deadlineNote": "2026-12-12 ~ 12-14 12:00 · 발표 12-21",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "30명",
+    "count": 30
+   },
+   "privacy": {
+    "label": "연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "eligibility": [
+    "나이·지역 제한 없이 참여할 수 있지만, 공지에 온라인 홍보채널 이용 경험이 없는 경우 참여가 제한된다는 안내가 있습니다",
+    "인천광역치매센터 홈페이지·SNS 등 채널 이용 경험과 만족도, 선호 콘텐츠를 묻습니다",
+    "마지막에 휴대전화번호를 남기면 응모됩니다",
+    "1인 1회만 참여할 수 있습니다"
+   ],
+   "summary": "인천광역치매센터가 치매인식개선사업 홍보채널을 점검하기 위해 12월 14일 정오까지 설문을 받습니다. 채널 이용 경험에 따라 문항이 갈리는 구글 폼 설문이고, 휴대전화번호만 남기면 응모됩니다. 추첨으로 30명에게 모바일 상품권 5,000원을 주고 12월 21일에 발표합니다.",
+   "tip": "'홈페이지·SNS를 이용해 본 적이 없다'를 고르면 문항이 크게 줄어 2~3분이면 끝납니다. 다만 공지에 이용 경험이 없는 경우 참여가 제한된다는 문구가 있어, 센터 홈페이지나 인스타그램을 한 번 살펴본 뒤 응답하면 안전합니다.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA/viewform"
   },
   {
    "id": "anyang-top10-news-vote-2026",
@@ -3771,6 +3853,87 @@
    "url": "https://www.grtc.co.kr/subway/poll/poll121"
   },
   {
+   "id": "ksoc-sns-survey-2026",
+   "title": "[대한체육회] SNS 만족도 설문 이벤트",
+   "organizer": "대한체육회",
+   "category": "vote",
+   "tag": "설문",
+   "reward": "로얄밀크티 모바일 기프티콘",
+   "winners": "200명",
+   "deadline": "2026-12-13T23:59:00+09:00",
+   "deadlineNote": "2026-11-27 ~ 12-13 · 발표 개별 안내",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "200명",
+    "count": 200
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": true,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
+   },
+   "eligibility": [
+    "대한체육회 SNS를 팔로우한 뒤 설문에 참여하는 방식입니다",
+    "응모 폼이 네이버 폼이라 네이버 로그인이 필요합니다",
+    "채널 이용 경험과 만족도를 답하고 이름·연락처를 남기면 응모됩니다"
+   ],
+   "summary": "대한체육회가 공식 SNS 채널 만족도 설문 이벤트를 12월 13일까지 진행합니다. 대한체육회 SNS를 팔로우하고 설문에 응답하면 추첨으로 200명에게 로얄밀크티 모바일 기프티콘을 줍니다.",
+   "tip": "응모 폼이 네이버 로그인을 요구하니 네이버 계정으로 먼저 로그인해 두세요. 팔로우가 확인되지 않으면 추첨에서 빠질 수 있어 설문 전에 팔로우부터 누르는 편이 안전합니다.",
+   "url": "https://naver.me/GKIA3bkU"
+  },
+  {
+   "id": "prime-ministry-communication-survey-2026",
+   "title": "[국무조정실 국무총리비서실] 2026 소통채널 만족도 조사",
+   "organizer": "국무조정실 국무총리비서실",
+   "category": "vote",
+   "tag": "설문",
+   "reward": "네이버페이 포인트 1만원",
+   "winners": "550명",
+   "deadline": "2026-12-13T23:59:00+09:00",
+   "deadlineNote": "2026-12-04 ~ 12-13 23:59 · 발표 12-15",
+   "estimatedMinutes": 5,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "550명",
+    "count": 550
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "eligibility": [
+    "나이·지역 제한 없이 누구나 참여할 수 있습니다",
+    "국무총리실 홈페이지·인스타그램 등 소통채널 이용 경험을 묻는 문항이 있고, 이용한 적이 없어도 '이용하지 않음'으로 응답해 끝까지 참여할 수 있습니다",
+    "이름과 휴대전화번호, 개인정보 수집·이용 및 제3자 제공 동의를 남기면 응모됩니다",
+    "12월 13일 23시 59분 이전 응답만 응모로 인정되고 중복 참여는 불가능합니다"
+   ],
+   "summary": "국무조정실 국무총리비서실이 2026년 소통채널 만족도 조사를 12월 13일까지 진행합니다. 홈페이지와 유튜브·인스타그램·블로그 등 채널별 이용 빈도와 만족도, 콘텐츠 선호도를 묻는 10단계 설문이고, 네이버 로그인 없이 응답할 수 있습니다. 참여자 중 550명에게 네이버페이 포인트 1만원을 주고 12월 15일에 발표합니다.",
+   "tip": "문항이 많지만 대부분 5점 척도라 5분 안에 끝납니다. 홈페이지·SNS 이용 경험이 없어도 '이용하지 않음'을 골라 진행할 수 있으니 중간에 포기하지 마세요. 마지막 서술형 두 칸은 짧게라도 채워야 불성실 응답으로 빠지지 않습니다.",
+   "url": "https://form.naver.com/response/AOMyFsxvyFC"
+  },
+  {
    "id": "nier-homepage-survey-2026",
    "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사",
    "organizer": "국립환경과학원",
@@ -3844,7 +4007,8 @@
    ],
    "summary": "방문 경로와 이용 목적, 콘텐츠·디자인·시스템 만족도를 묻는 14문항 설문입니다.",
    "tip": "회원가입 없이 누리집 설문 목록에서 바로 응답할 수 있습니다. 경품은 추첨 후 문자로 발송됩니다.",
-   "url": "https://suma.suwon.go.kr/news/survey_list.do"
+   "url": "https://suma.suwon.go.kr/news/survey_list.do",
+   "archivedAt": "2026-12-13T00:20:21+09:00"
   },
   {
    "id": "ftc-consumer24",
@@ -3882,7 +4046,8 @@
    ],
    "summary": "소비자24 서비스 이용 만족도, 18문항 조사입니다.",
    "tip": "마지막에 보안문자(캡차)가 나옵니다. 응답을 모두 마친 뒤 화면을 닫지 마세요.",
-   "url": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5425.do"
+   "url": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5425.do",
+   "archivedAt": "2026-12-13T00:20:21+09:00"
   },
   {
    "id": "kto-contentlab",
