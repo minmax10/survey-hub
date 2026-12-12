@@ -158,6 +158,7 @@
   /** 경품 유형: 포인트 · 상품권 · 기프티콘 · 현금(사례비) · 물건 */
   function rewardTypeOf(item) {
     var reward = String(item.reward || '');
+    if (item.category === 'overseas') return 'cash';
     if (item.category === 'research') return 'cash';
     if (/포인트|네이버페이|페이|캐시|적립/.test(reward)) return 'point';
     if (/상품권|금액권|온누리|문화상품권/.test(reward)) return 'voucher';
@@ -293,7 +294,7 @@
   }
 
   function countByCategory(items) {
-    var counts = { all: items.length, vote: 0, gift: 0, research: 0 };
+    var counts = { all: items.length, vote: 0, gift: 0, research: 0, overseas: 0 };
     items.forEach(function (item) {
       if (Object.prototype.hasOwnProperty.call(counts, item.category)) counts[item.category] += 1;
     });
