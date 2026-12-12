@@ -1,0 +1,23 @@
+/* /en/meeting-cost-calculator — additions on top of style.css */
+.m-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; }
+@media (max-width: 760px) { .m-grid { grid-template-columns: 1fr; } }
+.unit-cur { font-family: var(--mono); margin-right: 2px; }
+.meter {
+  margin-top: 26px; padding: 18px 0 4px;
+  border-top: 1px solid var(--rule);
+}
+.meter-clock {
+  font-family: var(--mono); font-size: clamp(40px, 6vw, 58px);
+  line-height: 1.05; letter-spacing: -.03em;
+  font-variant-numeric: tabular-nums; margin-top: 8px;
+}
+.meter-burn {
+  font-family: var(--mono); font-size: clamp(20px, 3vw, 26px);
+  color: var(--accent); font-variant-numeric: tabular-nums; margin-top: 2px;
+}
+.meter-cap { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.meter-btns { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 10px; }
+.meter-btns .btn { min-height: 42px; padding: 0 18px; }
+.meter-btns .btn:active { transform: translateY(1px); }
+#fPay { width: min(11ch, 72vw); font-size: clamp(30px, 4.4vw, 42px); }
+.big-read { flex-wrap: wrap; }

@@ -47,11 +47,9 @@ def main() -> int:
     entries = [
         url_entry(SITE_URL, today, "daily", "1.0"),
         url_entry(SITE_URL + "events/", today, "daily", "0.8"),
-        url_entry(SITE_URL + "indie/", today, "weekly", "0.7"),
-        url_entry(SITE_URL + "cases/", today, "weekly", "0.7"),
         url_entry(SITE_URL + "en/", today, "weekly", "0.7"),
-        url_entry(SITE_URL + "en/burn-receipt.html", today, "weekly", "0.7"),
         url_entry(SITE_URL + "en/subscription-bleed.html", today, "weekly", "0.7"),
+        url_entry(SITE_URL + "en/meeting-cost-calculator.html", today, "weekly", "0.7"),
     ]
     for item in open_items:
         entries.append(url_entry(f"{SITE_URL}events/{item['id']}.html", today, "daily", "0.7"))
@@ -63,8 +61,6 @@ def main() -> int:
 
     entries.append(url_entry(SITE_URL + "about.html", today, "monthly", "0.4"))
     entries.append(url_entry(SITE_URL + "privacy.html", today, "monthly", "0.3"))
-    # BurnGuard 크롬 확장 개인정보처리방침(Chrome 웹스토어 제출용 공개 주소)
-    entries.append(url_entry(SITE_URL + "burnguard/privacy.html", today, "yearly", "0.2"))
 
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
