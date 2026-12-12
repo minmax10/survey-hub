@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
-<link rel="stylesheet" href="style.css?v=20261211g">
+<link rel="stylesheet" href="style.css?v=20261212a">
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
@@ -106,7 +106,7 @@
           "name": "What do the preset chips change?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Each preset is a realistic starting point, not a claim about you: it fills the currency, pay basis, pay, paid hours, deductions, work spending, commuting and switching-off time with plausible figures for that situation. Everything stays editable, and moving any control clears the preset mark so you know the numbers are yours."
+            "text": "Each preset is a realistic starting point, not a claim about you: it fills the currency, pay basis, pay, paid hours, deductions, work spending, commuting, switching-off time and a plausible daily screen time for that situation. Everything stays editable, and moving any control clears the preset mark so you know the numbers are yours."
           }
         }
       ]
@@ -150,21 +150,21 @@
     <div class="ctl ctl-presets">
       <p class="ctl-label" id="presetLabel">Start from</p>
       <div class="chips" role="group" aria-labelledby="presetLabel">
-        <button type="button" class="chip" data-preset="us-tech" aria-pressed="false">
-          <span class="chip-ico" aria-hidden="true">US</span>
-          <span class="chip-txt"><span class="chip-name">US tech</span><span class="chip-val">$110k</span></span>
+        <button type="button" class="chip" data-preset="nyc" aria-pressed="false">
+          <span class="chip-ico" aria-hidden="true">NYC</span>
+          <span class="chip-txt"><span class="chip-name">NYC commuter</span><span class="chip-val">$85k</span></span>
         </button>
-        <button type="button" class="chip" data-preset="london" aria-pressed="false">
-          <span class="chip-ico" aria-hidden="true">UK</span>
-          <span class="chip-txt"><span class="chip-name">London</span><span class="chip-val">£48k</span></span>
+        <button type="button" class="chip" data-preset="remote" aria-pressed="false">
+          <span class="chip-ico" aria-hidden="true">REM</span>
+          <span class="chip-txt"><span class="chip-name">Remote dev</span><span class="chip-val">$120k</span></span>
         </button>
-        <button type="button" class="chip" data-preset="seoul" aria-pressed="false">
-          <span class="chip-ico" aria-hidden="true">KR</span>
-          <span class="chip-txt"><span class="chip-name">Seoul</span><span class="chip-val">₩55M</span></span>
+        <button type="button" class="chip" data-preset="barista" aria-pressed="false">
+          <span class="chip-ico" aria-hidden="true">BAR</span>
+          <span class="chip-txt"><span class="chip-name">Barista / retail</span><span class="chip-val">$18/hr</span></span>
         </button>
-        <button type="button" class="chip" data-preset="entry" aria-pressed="false">
-          <span class="chip-ico" aria-hidden="true">ENT</span>
-          <span class="chip-txt"><span class="chip-name">Entry level</span><span class="chip-val">$45k</span></span>
+        <button type="button" class="chip" data-preset="grad" aria-pressed="false">
+          <span class="chip-ico" aria-hidden="true">NEW</span>
+          <span class="chip-txt"><span class="chip-name">Grad / intern</span><span class="chip-val">$48k</span></span>
         </button>
       </div>
     </div>
@@ -452,20 +452,24 @@
         </article>
 
         <div class="actions" role="group" aria-label="Share this result">
-          <button type="button" class="btn btn-primary" id="btnImage">
+          <a class="btn btn-primary btn-x" id="btnShareX" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener noreferrer" title="Share this receipt on X">
+            <svg class="ico ico-x" viewBox="0 0 16 16" aria-hidden="true"><path d="M12.4 1.4h2.2l-4.8 5.5 5.7 7.5h-4.5L7.4 9.7l-4.1 4.7H1.1l5.2-5.9L.9 1.4h4.6l3.2 4.2z"/></svg>
+            Share receipt on X
+          </a>
+          <button type="button" class="btn" id="btnImage">
             <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8v8.4M4.6 6.8 8 10.2l3.4-3.4M2.2 13.6h11.6"/></svg>
-            Download receipt PNG
+            Save receipt PNG
           </button>
           <button type="button" class="btn" id="btnCopyPost">
             <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.2" y="2.2" width="8.6" height="8.6" rx="1.4"/><path d="M10.8 12.4v.4a1.4 1.4 0 0 1-1.4 1.4H3.6a1.4 1.4 0 0 1-1.4-1.4V6.6a1.4 1.4 0 0 1 1.4-1.4h.4"/></svg>
-            Copy for Reddit / X
+            Copy post text
           </button>
-          <button type="button" class="btn" id="btnShare">
+          <button type="button" class="btn btn-quiet" id="btnShare">
             <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.6 9.4a2.9 2.9 0 0 0 4.1 0l2-2a2.9 2.9 0 0 0-4.1-4.1l-1 1"/><path d="M9.4 6.6a2.9 2.9 0 0 0-4.1 0l-2 2a2.9 2.9 0 0 0 4.1 4.1l1-1"/></svg>
-            Copy share link
+            Copy link only
           </button>
         </div>
-        <p class="actions-note">Nothing is uploaded. A copied link carries only these numbers.</p>
+        <p class="actions-note">Nothing is uploaded. The post text and the link carry only these numbers.</p>
       </div>
     </div>
 
@@ -505,6 +509,18 @@
         </div>
       </div>
     </div>
+  </section>
+
+  <section class="bridge wrap" aria-labelledby="bridge-title">
+    <a class="bridge-card" href="/en/subscription-bleed.html">
+      <span class="bridge-num" aria-hidden="true">02</span>
+      <span class="bridge-body">
+        <span class="bridge-kicker">Next statement · Subscription bleed</span>
+        <span class="bridge-title" id="bridge-title">Now the half that renews without asking.</span>
+        <span class="bridge-desc">Six subscriptions become $1,265 a year, 3.9 working days at that desk, and five years of money you could have kept. BLEED.EXE prints the year as a pixel receipt.</span>
+      </span>
+      <span class="bridge-go">Open BLEED.EXE<span class="bridge-arrow" aria-hidden="true">→</span></span>
+    </a>
   </section>
 
   <section class="method wrap" id="method" aria-labelledby="method-title">
@@ -572,7 +588,7 @@
     </details>
     <details>
       <summary>What do the preset chips change?</summary>
-      <p>Each preset is a realistic starting point, not a claim about you: it fills the currency, pay basis, pay, paid hours, deductions, work spending and the time around the job with plausible figures for that situation. Everything stays editable, and moving any control clears the preset mark so you know the numbers are yours.</p>
+      <p>Each preset is a realistic starting point, not a claim about you: one tap fills the currency, pay basis, pay, paid hours, deductions, work spending, the time around the job and a plausible daily screen time, and the receipt prints at once. Everything stays editable, and moving any control clears the preset mark so you know the numbers are yours.</p>
     </details>
   </section>
 
@@ -644,6 +660,6 @@
 <p class="visually-hidden" id="srSummary" aria-live="polite"></p>
 
 <script src="/js/ads.js"></script>
-<script src="app.js?v=20261210o" defer></script>
+<script src="app.js?v=20261212a" defer></script>
 </body>
 </html>

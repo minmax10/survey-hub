@@ -624,6 +624,7 @@ input.big-num:focus { border-bottom-color: var(--ink); }
 
 .receipt {
   position: relative;
+  scroll-margin-top: 112px;
   background: var(--card);
   border: 1px solid var(--rule);
   border-bottom: 0;
@@ -871,6 +872,17 @@ input.big-num:focus { border-bottom-color: var(--ink); }
   font-size: 10.5px; line-height: 1.45; color: var(--ink-3);
 }
 
+.btn-x .ico-x { fill: currentColor; stroke: none; width: 12px; height: 12px; }
+.btn-quiet {
+  grid-column: 1 / -1;
+  min-height: 40px;
+  background: transparent;
+  border-style: dashed;
+  color: var(--ink-2);
+  font-size: 12px;
+}
+.btn-quiet:hover { background: transparent; border-style: solid; }
+
 .toast {
   position: fixed; left: 50%; bottom: 26px; z-index: 80;
   display: flex; align-items: center; gap: 9px;
@@ -1012,6 +1024,43 @@ input.big-num:focus { border-bottom-color: var(--ink); }
   display: block; font-size: 12.5px; line-height: 1.55; color: var(--ink-2);
 }
 
+/* 14) bridge to the next statement ---------------------------- */
+.bridge { margin-top: clamp(26px, 4vw, 40px); }
+.bridge-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(14px, 2.4vw, 26px);
+  padding: clamp(16px, 2vw, 22px) clamp(16px, 2.4vw, 26px);
+  border: 1px solid var(--rule-2);
+  border-radius: 8px;
+  background: var(--card);
+  transition: border-color .16s ease, background-color .16s ease;
+}
+.bridge-card:hover { border-color: var(--ink); background: var(--tint); }
+.bridge-num {
+  font-family: var(--mono); font-size: 11px; letter-spacing: .1em;
+  color: var(--accent); border: 1px solid currentColor; border-radius: 4px;
+  padding: 3px 6px;
+}
+.bridge-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.bridge-kicker {
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--ink-3);
+}
+.bridge-title {
+  font-family: var(--serif); font-weight: 400;
+  font-size: clamp(19px, 2.1vw, 24px); line-height: 1.2; letter-spacing: -.01em;
+}
+.bridge-desc { font-size: 12.8px; line-height: 1.55; color: var(--ink-2); max-width: 62ch; }
+.bridge-go {
+  display: inline-flex; align-items: center; gap: 7px; white-space: nowrap;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase;
+  border-bottom: 1px solid currentColor; padding-bottom: 2px;
+}
+.bridge-arrow { transition: transform .16s ease; }
+.bridge-card:hover .bridge-arrow { transform: translateX(3px); }
+
 /* 15) footer --------------------------------------------------- */
 .site-foot {
   margin-top: clamp(44px, 7vw, 72px);
@@ -1054,6 +1103,8 @@ input.big-num:focus { border-bottom-color: var(--ink); }
 
 @media (max-width: 760px) {
   body { font-size: 16px; }
+  .bridge-card { grid-template-columns: auto minmax(0, 1fr); }
+  .bridge-go { grid-column: 1 / -1; justify-self: start; }
   .hero h1 { max-width: 13ch; }
   .leak-quote { justify-items: start; text-align: left; }
   .stack-key { grid-template-columns: 1fr 1fr; gap: 8px 18px; }

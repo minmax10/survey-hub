@@ -44,7 +44,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap">
-<link rel="stylesheet" href="subs.css?v=20261211h">
+<link rel="stylesheet" href="subs.css?v=20261212a">
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
@@ -107,6 +107,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "They are typical figures for common plans, included so that the list looks like a real one on arrival. Prices differ by country, plan and bundle, and they change often. Every row is editable, so replace them with what your bank statement says."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do the loadout buttons do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A loadout replaces the list with a typical stack — streaming and AI, productivity, fitness and wellness, or a minimal set — priced at common plan rates, so a finished receipt exists in one press. Every row stays editable, switchable and deletable, and the cartridges above add a single service instead."
           }
         },
         {
@@ -231,7 +239,14 @@
     <div class="module module-carts">
       <div class="module-bar">
         <span class="tag">CARTRIDGES</span>
-        <span class="module-note">one tap to slot in</span>
+        <span class="module-note">slot in one, or load a stack</span>
+      </div>
+      <div class="loadouts" role="group" aria-label="Subscription loadouts">
+        <span class="loadouts-k" aria-hidden="true">LOAD</span>
+        <button type="button" class="lo" data-lo="stream-ai" aria-pressed="false" aria-label="Load a streaming and AI stack: streaming TV, music, AI assistant and cloud storage">STREAM+AI</button>
+        <button type="button" class="lo" data-lo="work" aria-pressed="false" aria-label="Load a productivity stack: AI assistant, work software, cloud storage and news">PRODUCTIVITY</button>
+        <button type="button" class="lo" data-lo="wellness" aria-pressed="false" aria-label="Load a fitness and wellness stack: gym, meditation app and music">WELLNESS</button>
+        <button type="button" class="lo" data-lo="minimal" aria-pressed="false" aria-label="Load a minimal stack: music and cloud storage only">MINIMAL</button>
       </div>
       <div class="carts">
         <button type="button" class="cart" data-add="tv" aria-label="Add streaming TV, about 15 dollars 49 a month">
@@ -288,6 +303,12 @@
         </p>
       </div>
     </div>
+
+    <a class="xstage" href="/en/" aria-label="Open tool 01, the real hourly wage receipt">
+      <span class="xstage-n">01</span>
+      <span class="xstage-t">REAL WAGE — WHAT AN HOUR OF YOUR LIFE ACTUALLY PAYS</span>
+      <span class="xstage-go" aria-hidden="true">&#9658;</span>
+    </a>
   </section>
 
   <section class="col-r" aria-label="Live HUD and receipt">
@@ -377,17 +398,20 @@
     </article>
 
     <div class="acts" role="group" aria-label="Share this receipt">
-      <button type="button" class="btn btn-primary" id="btnImage">
+      <a class="btn btn-primary btn-x" id="btnShareX" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener noreferrer" title="Share this receipt on X">
+        <span class="btn-ic" data-ico="x" aria-hidden="true"></span> SHARE ON X
+      </a>
+      <button type="button" class="btn" id="btnImage">
         <span class="btn-ic" data-ico="receipt" aria-hidden="true"></span> SAVE PNG
       </button>
       <button type="button" class="btn" id="btnCopyPost">
-        <span class="btn-ic" data-ico="post" aria-hidden="true"></span> COPY REDDIT / X
+        <span class="btn-ic" data-ico="post" aria-hidden="true"></span> COPY POST
       </button>
       <button type="button" class="btn" id="btnShare">
         <span class="btn-ic" data-ico="link" aria-hidden="true"></span> COPY LINK
       </button>
     </div>
-    <p class="acts-note">Nothing is uploaded. A copied link carries your list and figures inside its address.</p>
+    <p class="acts-note">Nothing is uploaded. The link carries your list and figures inside its address.</p>
   </section>
 </main>
 
@@ -480,6 +504,10 @@
           <p>They are typical figures for common plans, put there so the receipt looks like a real one the moment the page opens. Prices vary by country, plan and bundle, and they change. Overwrite every row with what your statement says; the point is your total, not ours.</p>
         </details>
         <details>
+          <summary>What do the loadout buttons do?</summary>
+          <p>A loadout replaces the list with a typical stack — streaming and AI, productivity, fitness and wellness, or a minimal set — at common plan rates, so the receipt is finished on the first press. Every row it loads stays editable, switchable and deletable, and the cartridges above are for adding a single service.</p>
+        </details>
+        <details>
           <summary>Where does my list go when I close the page?</summary>
           <p>Nowhere. Everything runs in your browser and nothing is saved. The receipt image is drawn on your own device. A share link carries the subscription names and figures in the address itself, and that address leaves your device only when you send it to someone.</p>
         </details>
@@ -507,6 +535,6 @@
 
 <p class="sr-only" id="srSummary" aria-live="polite"></p>
 
-<script src="subs.js?v=20261211h" defer></script>
+<script src="subs.js?v=20261212a" defer></script>
 </body>
 </html>

@@ -24,23 +24,33 @@
   var DAYS_YEAR = 365;
   var WEEKS_MONTH = 52 / 12;
 
-  /* Realistic starting points, not claims about anyone. */
+  /* Realistic starting points, not claims about anyone. One tap fills every
+     field, screen time included, so a finished receipt exists before the first
+     slider is touched. Everything stays editable afterwards. */
   var PRESETS = {
-    'us-tech': {
-      cur: 'USD', basis: 'salary', amount: 9167, hours: 40, days: 5,
-      tax: 28, costs: 220, commute: 40, prep: 20, brk: 30, recover: 20
+    nyc: {
+      label: 'NYC commuter',
+      cur: 'USD', basis: 'salary', amount: 7083, hours: 40, days: 5,
+      tax: 30, costs: 320, commute: 70, prep: 25, brk: 30, recover: 25,
+      screen: 3.5
     },
-    london: {
-      cur: 'GBP', basis: 'salary', amount: 4000, hours: 37.5, days: 5,
-      tax: 25, costs: 180, commute: 50, prep: 25, brk: 30, recover: 25
+    remote: {
+      label: 'Remote dev',
+      cur: 'USD', basis: 'salary', amount: 10000, hours: 40, days: 5,
+      tax: 30, costs: 120, commute: 0, prep: 10, brk: 20, recover: 25,
+      screen: 4
     },
-    seoul: {
-      cur: 'KRW', basis: 'salary', amount: 4580000, hours: 40, days: 5,
-      tax: 12, costs: 250000, commute: 60, prep: 30, brk: 30, recover: 40
+    barista: {
+      label: 'Barista / retail',
+      cur: 'USD', basis: 'hourly', amount: 18, hours: 32, days: 5,
+      tax: 14, costs: 70, commute: 30, prep: 20, brk: 15, recover: 20,
+      screen: 3
     },
-    entry: {
-      cur: 'USD', basis: 'salary', amount: 3750, hours: 40, days: 5,
-      tax: 18, costs: 120, commute: 35, prep: 20, brk: 30, recover: 15
+    grad: {
+      label: 'Grad / intern',
+      cur: 'USD', basis: 'salary', amount: 4000, hours: 40, days: 5,
+      tax: 20, costs: 150, commute: 45, prep: 25, brk: 30, recover: 20,
+      screen: 4.5
     }
   };
 
@@ -80,6 +90,7 @@
     leakNote: $('leakNote'),
     payScaleMin: $('payScaleMin'), payScaleMax: $('payScaleMax'),
     btnImage: $('btnImage'), btnCopyPost: $('btnCopyPost'), btnShare: $('btnShare'),
+    btnShareX: $('btnShareX'),
     toast: $('toast'), toastMsg: $('toastMsg'), sr: $('srSummary')
   };
 
@@ -328,6 +339,7 @@
 
     queueSummary(p, m2, m0);
     queueUrl();
+    updateShareX();
   }
 
   function fmtHoursValue(v) {    var r = Math.round(v * 10) / 10;
@@ -640,9 +652,29 @@
     el.prep.value = String(p.prep);
     el.brk.value = String(p.brk);
     el.recover.value = String(p.recover);
+    el.screen.value = String(p.screen);
+    el.cap.value = '1';
 
     preset = id;
     render();
+    toast((p.label || 'Preset') + ' loaded \u2014 every number stays editable.');
+    revealReceipt();
+  }
+
+  /* On a phone the receipt sits below the form, so a preset press scrolls it
+     into view; on a wide screen it is already there and nothing moves. */
+  function revealReceipt() {
+    var node = document.getElementById('receipt');
+    if (!node || !node.getBoundingClientRect) return;
+    var r = node.getBoundingClientRect();
+    var vh = window.innerHeight || document.documentElement.clientHeight || 0;
+    if (r.top > vh * 0.55 || r.bottom < 80) {
+      try {
+        node.scrollIntoView({ behavior: REDUCE ? 'auto' : 'smooth', block: 'start' });
+      } catch (e) {
+        node.scrollIntoView();
+      }
+    }
   }
 
   /* ---------- theme ------------------------------------------ */
@@ -726,6 +758,36 @@
       (p.screen % 1 === 0 ? p.screen.toFixed(0) : p.screen.toFixed(1)) +
       'h of phone a day = ' + m0(p.burnYear) + ' a year at that rate.\n\n' +
       'minmax10.com/en';
+  }
+
+  /* The one line someone would actually post: their own numbers, no pitch. */
+  function xPostText() {
+    var p = STORAGE;
+    if (!p || !(p.nominal > 0)) {
+      return 'What an hour of your life actually earns, once the tax, the commute and the phone are counted.';
+    }
+    var dec = p.cur === 'KRW' ? 0 : 2;
+    var m2 = moneyFormatter(p.cur, dec);
+    var m0 = moneyFormatter(p.cur, 0);
+    var sh = p.screen;
+    var shTxt = (sh % 1 === 0 ? sh.toFixed(0) : sh.toFixed(1));
+    return 'My contract says ' + m2(p.nominal) + '/hr. After tax, commute & prep my real wage is ' +
+      m2(p.real) + '/hr \u2014 and ' + shTxt + 'h of phone a day costs me ' +
+      m0(p.burnYear) + ' a year of my life.';
+  }
+
+  function shareUrl() {
+    return location.origin + location.pathname + '?' + currentParams().toString();
+  }
+
+  /* The button is an anchor, so the link opens without a popup blocker and the
+     phone can hand it to the X app. Its address is rebuilt with every render. */
+  function updateShareX() {
+    if (!el.btnShareX) return;
+    var text = xPostText();
+    el.btnShareX.href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) +
+      '&url=' + encodeURIComponent(shareUrl());
+    el.btnShareX.title = text;
   }
 
   /* ---------- clipboard -------------------------------------- */
@@ -1167,6 +1229,14 @@
     copyText(url, 'Link copied — it carries only these numbers.');
     flash(el.btnShare);
   });
+
+  if (el.btnShareX) {
+    el.btnShareX.addEventListener('click', function () {
+      if (typeof window.gtag === 'function') {
+        try { window.gtag('event', 'share_x', { method: 'x_intent', item_id: 'en_wage_receipt' }); } catch (e) { /* no analytics */ }
+      }
+    });
+  }
 
   /* number inputs: strip leading zeros and empty values on blur */
   var allNums = [el.amount, el.hours, el.days, el.tax, el.costs,

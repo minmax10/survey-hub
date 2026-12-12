@@ -55,6 +55,45 @@
     kr: { cur: 'KRW', basis: 'salary', pay: 55000000, hours: 40, days: 5 }
   };
 
+  /* Whole stacks, priced at typical plan rates in US dollars. Not a claim about
+     anyone: a loadout is a starting list that makes a real receipt appear in one
+     press, and every row it loads stays editable. */
+  var LOADOUTS = {
+    'stream-ai': {
+      label: 'Streaming + AI stack',
+      subs: [
+        { id: 'tv', name: 'Streaming TV', usd: 15.49, cat: 'stream' },
+        { id: 'music', name: 'Music streaming', usd: 11.99, cat: 'stream' },
+        { id: 'ai', name: 'AI assistant', usd: 20.00, cat: 'ai' },
+        { id: 'cloud', name: 'Cloud storage', usd: 2.99, cat: 'cloud' }
+      ]
+    },
+    work: {
+      label: 'Productivity bro',
+      subs: [
+        { id: 'ai', name: 'AI assistant', usd: 20.00, cat: 'ai' },
+        { id: 'saas', name: 'Work software', usd: 12.00, cat: 'other' },
+        { id: 'cloud', name: 'Cloud storage', usd: 2.99, cat: 'cloud' },
+        { id: 'news', name: 'News subscription', usd: 8.00, cat: 'other' }
+      ]
+    },
+    wellness: {
+      label: 'Fitness & wellness',
+      subs: [
+        { id: 'fitness', name: 'Gym / fitness', usd: 45.00, cat: 'fit' },
+        { id: 'mind', name: 'Meditation app', usd: 12.99, cat: 'fit' },
+        { id: 'music', name: 'Music streaming', usd: 11.99, cat: 'stream' }
+      ]
+    },
+    minimal: {
+      label: 'Minimalist',
+      subs: [
+        { id: 'music', name: 'Music streaming', usd: 11.99, cat: 'stream' },
+        { id: 'cloud', name: 'Cloud storage', usd: 2.99, cat: 'cloud' }
+      ]
+    }
+  };
+
   var ITEMS = [
     { name: 'A laptop', usd: 999, ico: 'laptop' },
     { name: 'A games console', usd: 499, ico: 'console' },
@@ -372,6 +411,24 @@
       '................',
       '................',
       '................',
+      '................'
+    ],
+    x: [
+      '................',
+      '................',
+      '..aa........aa..',
+      '..aaa......aaa..',
+      '..aaaa....aaaa..',
+      '...aaaa..aaaa...',
+      '....aaaaaaaa....',
+      '.....aaaaaa.....',
+      '......aaaa......',
+      '.....aaaaaa.....',
+      '....aaaaaaaa....',
+      '...aaaa..aaaa...',
+      '..aaaa....aaaa..',
+      '..aaa......aaa..',
+      '..aa........aa..',
       '................'
     ]
   };
@@ -832,8 +889,10 @@
     }).toUpperCase();
 
     markChips();
+    markLoadouts();
     queueSummary(p);
     queueUrl();
+    updateShareX();
   }
 
   function renderCut(p, money) {
@@ -990,6 +1049,42 @@
       default:
         tone(220, 45, 'square', 0, 0.035, 330);
     }
+  }
+
+  /* ------------------------------------------------ 7b) loadouts */
+  function applyLoadout(key) {
+    var lo = LOADOUTS[key];
+    if (!lo) return;
+    state.subs = lo.subs.map(function (s) {
+      return {
+        id: s.id,
+        name: s.name,
+        amount: convAmount(s.usd),
+        period: 'mo',
+        cat: s.cat,
+        keep: true
+      };
+    });
+    renderList();
+    refresh();
+    sfx('mount');
+    hitBar();
+    var m0 = moneyFormatter(state.cur, 0);
+    toast(lo.label + ' loaded \u2014 ' + m0(LAST.p.year) + ' a year. Edit any row.');
+    queueUrl();
+  }
+
+  /* A loadout reads as on only while its exact stack is what is listed. */
+  function markLoadouts() {
+    var live = state.subs.filter(function (s) { return s.keep; })
+      .map(function (s) { return s.id; }).sort().join(',');
+    Array.prototype.forEach.call(document.querySelectorAll('.lo'), function (btn) {
+      var lo = LOADOUTS[btn.getAttribute('data-lo')];
+      var want = lo ? lo.subs.map(function (s) { return s.id; }).sort().join(',') : null;
+      var on = !!want && want === live && state.subs.length === lo.subs.length;
+      btn.classList.toggle('is-on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
   }
 
   /* ------------------------------------------------ 7) currency, basis, presets */
@@ -1215,6 +1310,31 @@
       : '';
 
     return first + second + third + cutLine + '\n\nIt prints a pixel receipt: ' + link;
+  }
+
+  /* One line someone would actually post, built from their own list. */
+  function xText() {
+    var p = LAST.p;
+    if (p.year <= 0) {
+      return 'I audited my subscriptions and found nothing renewing. Either impressive or a lie.';
+    }
+    var m0 = moneyFormatter(state.cur, 0);
+    return 'My subscriptions cost ' + m0(p.year) + '/yr \u2014 that is ' + fmtDays(p.days) +
+      ' full working days gone every year. Five years of the same money: ' + m0(p.worth5) + '.';
+  }
+
+  function shareUrl() {
+    return location.origin + location.pathname + '?' + params().toString();
+  }
+
+  /* An anchor rather than a popup, so it opens without a blocked window and the
+     phone can hand the post to the X app. Rebuilt with every render. */
+  function updateShareX() {
+    if (!el.btnShareX) return;
+    var text = xText();
+    el.btnShareX.href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) +
+      '&url=' + encodeURIComponent(shareUrl());
+    el.btnShareX.title = text;
   }
 
   function copyText(text, done) {
@@ -1586,6 +1706,7 @@
     oCharges: $('oCharges'),
     catStack: $('catStack'), catLegend: $('catLegend'),
     btnImage: $('btnImage'), btnCopyPost: $('btnCopyPost'), btnShare: $('btnShare'),
+    btnShareX: $('btnShareX'),
     btnSfx: $('btnSfx'), sfxTxt: $('sfxTxt'), btnTheme: $('btnTheme'), themeTxt: $('themeTxt'),
     btnGuide: $('btnGuide'), guide: $('guide'),
     toast: $('toast'), toastMsg: $('toastMsg'), sr: $('srSummary')
@@ -1645,6 +1766,9 @@
   Array.prototype.forEach.call(document.querySelectorAll('.cart'), function (chip) {
     chip.addEventListener('click', function () { addSub(chip.getAttribute('data-add')); });
   });
+  Array.prototype.forEach.call(document.querySelectorAll('.lo'), function (btn) {
+    btn.addEventListener('click', function () { applyLoadout(btn.getAttribute('data-lo')); });
+  });
 
   el.addRow.addEventListener('click', function () {
     state.subs.push({
@@ -1692,6 +1816,14 @@
     copyText(url, 'Link copied — it carries your list and figures.');
     flash(el.btnShare);
   });
+
+  if (el.btnShareX) {
+    el.btnShareX.addEventListener('click', function () {
+      if (typeof window.gtag === 'function') {
+        try { window.gtag('event', 'share_x', { method: 'x_intent', item_id: 'en_bleed_receipt' }); } catch (e) { /* no analytics */ }
+      }
+    });
+  }
 
   /* guide modal */
   var lastFocus = null;
