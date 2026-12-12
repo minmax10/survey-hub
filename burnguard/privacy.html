@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <title>BurnGuard 개인정보처리방침 · Privacy policy | 앤서픽</title>
+  <meta name="description" content="BurnGuard 크롬 확장의 개인정보처리방침. 시청 시간·설정·시급은 내 컴퓨터의 확장 저장소에만 남고, 계정·광고·분석 도구 없이 어떤 데이터도 외부로 보내지 않습니다.">
+  <meta name="robots" content="index,follow">
+  <meta name="author" content="앤서픽">
+  <meta name="google-adsense-account" content="ca-pub-1010841568199131">
+  <link rel="canonical" href="https://minmax10.com/burnguard/privacy.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="앤서픽">
+  <meta property="og:title" content="BurnGuard 개인정보처리방침">
+  <meta property="og:description" content="계정·광고·분석 없음. 시청 시간과 설정은 내 브라우저 저장소에만 남습니다.">
+  <meta property="og:url" content="https://minmax10.com/burnguard/privacy.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --paper: #f7f1e7; --ink: #171310; --muted: #6f6458; --line: #e2d6c3; --accent: #c7442a;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #141110; --ink: #f3eadf; --muted: #a5947f; --line: #352c23; --accent: #f2a03d; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--paper); color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", Roboto, sans-serif;
+      line-height: 1.65; font-size: 15px;
+    }
+    main { max-width: 700px; margin: 0 auto; padding: 56px 22px 80px; }
+    header { display: flex; align-items: center; gap: 12px; margin-bottom: 34px; }
+    header img { width: 40px; height: 40px; border-radius: 11px; border: 1px solid var(--line); }
+    .brand { font-weight: 700; letter-spacing: -0.02em; }
+    .brand small { display: block; font-weight: 500; color: var(--muted); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
+    h1 { font-size: 30px; line-height: 1.15; letter-spacing: -0.03em; margin: 0 0 8px; }
+    .date { color: var(--muted); font-size: 12px; font-family: ui-monospace, Menlo, monospace; letter-spacing: 0.06em; text-transform: uppercase; }
+    h2 { font-size: 16px; margin: 34px 0 8px; letter-spacing: -0.01em; }
+    p, li { color: var(--ink); }
+    .lead { color: var(--muted); }
+    ul { padding-left: 20px; }
+    li { margin: 4px 0; }
+    .card {
+      border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin: 22px 0;
+      background: color-mix(in srgb, var(--paper) 70%, var(--ink) 4%);
+    }
+    code { font-family: ui-monospace, Menlo, monospace; font-size: 13px; background: color-mix(in srgb, var(--ink) 7%, transparent); padding: 1px 5px; border-radius: 5px; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    hr { border: 0; border-top: 1px dashed var(--line); margin: 34px 0; }
+    .ko { color: var(--muted); }
+    footer { margin-top: 40px; color: var(--muted); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icon128.png" alt="BurnGuard icon" width="40" height="40">
+      <div class="brand">BurnGuard<small>Screen time wage &amp; block</small></div>
+    </header>
+
+    <h1>Privacy policy</h1>
+    <p class="date">Last updated 2026-12-13 · v1.0.0</p>
+
+    <p class="lead">BurnGuard exists to show you a number on your own screen. It is built so that number never leaves your device.</p>
+
+    <div class="card">
+      <strong>The short version</strong>
+      <ul>
+        <li>No account, no sign-in, no analytics, no ads, no third-party scripts.</li>
+        <li>Watch time, settings and your hourly rate are stored in <code>chrome.storage.local</code> on your computer.</li>
+        <li>We do not collect, transmit, sell or share any personal data.</li>
+        <li>No page content, keystrokes, passwords, messages, browsing history or video titles are read or stored.</li>
+      </ul>
+    </div>
+
+    <h2>What is stored, and where</h2>
+    <p>All values below live only in your browser's local extension storage, on this device:</p>
+    <ul>
+      <li><strong>Watch ledger</strong> — per-day, per-site seconds on YouTube Shorts, Instagram Reels and X, plus how many times the gate appeared and how many times you left. Kept for 60 days, then pruned automatically.</li>
+      <li><strong>Settings</strong> — currency, hourly rate, monthly pay (if you use the converter), break length, per-site switches, language, Pro status.</li>
+      <li><strong>Pro key</strong> — if you activate one, the key you typed is stored locally.</li>
+    </ul>
+    <p>Nothing is synced to <code>chrome.storage.sync</code> or to any server. Uninstalling BurnGuard deletes all of it.</p>
+
+    <h2>What is not done</h2>
+    <ul>
+      <li>No reading of the content of pages — the extension only looks at the current URL path (for example <code>/shorts/</code>) to know which surface is open, and counts seconds while the tab is visible.</li>
+      <li>No network requests. The extension contains no remote code and loads no external fonts or scripts.</li>
+      <li>No tracking pixels, no fingerprinting, no advertising identifiers.</li>
+      <li>No access to other tabs, downloads, history, clipboard or the camera/microphone.</li>
+    </ul>
+
+    <h2>Permissions and why</h2>
+    <ul>
+      <li><code>storage</code> — keep the local ledger and your settings.</li>
+      <li><code>alarms</code> — refresh the toolbar badge and prune old days.</li>
+      <li><strong>Site access</strong> to <code>youtube.com</code>, <code>instagram.com</code>, <code>x.com</code>, <code>twitter.com</code> — inject the 3-second gate and count watch time on those pages only.</li>
+    </ul>
+
+    <h2>Payments</h2>
+    <p>Pro is sold through a third-party checkout page (for example Gumroad, Lemon Squeezy or a Stripe payment link). If you buy Pro, that provider handles your payment details under its own privacy policy; BurnGuard only stores the licence key you paste back in. BurnGuard never sees a card number.</p>
+
+    <h2>Children</h2>
+    <p>BurnGuard is not directed at children under 13 and collects no data from anyone.</p>
+
+    <h2>Changes</h2>
+    <p>If a future version ever adds an optional online feature (for example licence verification), this page will say exactly what is sent, before that version ships, and the change will be listed in the extension's release notes.</p>
+
+    <h2>Contact</h2>
+    <p>Support: the email address on the BurnGuard Chrome Web Store listing · <a href="https://minmax10.com">minmax10.com</a></p>
+
+    <hr>
+
+    <h2>한국어 요약</h2>
+    <p class="ko">BurnGuard는 오늘 날린 돈을 화면에 보여주는 것까지만 합니다. 계정·로그인·광고·분석 도구가 없고, 시청 시간과 설정은 <strong>내 컴퓨터의 브라우저 저장소</strong>에만 남습니다. 페이지 내용·비밀번호·메시지·방문 기록은 읽지 않으며, 어떤 데이터도 외부로 보내지 않습니다. 확장을 삭제하면 기록도 함께 사라집니다. Pro 결제는 외부 결제 페이지에서 이뤄지고, BurnGuard는 카드 정보를 보지 않습니다. 문의: Chrome 웹스토어 등록정보에 기재된 지원 이메일</p>
+
+    <footer>© 2026 BurnGuard · <a href="https://minmax10.com/">minmax10.com</a> · <a href="https://minmax10.com/indie/" lang="ko">인디 랩</a></footer>
+  </main>
+</body>
+</html>

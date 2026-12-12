@@ -63,6 +63,8 @@ def main() -> int:
 
     entries.append(url_entry(SITE_URL + "about.html", today, "monthly", "0.4"))
     entries.append(url_entry(SITE_URL + "privacy.html", today, "monthly", "0.3"))
+    # BurnGuard 크롬 확장 개인정보처리방침(Chrome 웹스토어 제출용 공개 주소)
+    entries.append(url_entry(SITE_URL + "burnguard/privacy.html", today, "yearly", "0.2"))
 
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
