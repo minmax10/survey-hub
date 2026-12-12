@@ -817,7 +817,19 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://minmax10.com/guides/public-survey-winning-tips.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://minmax10.com/guides/quiz-answer-guide.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/guides/quiz-answer-speed.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

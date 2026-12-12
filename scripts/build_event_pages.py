@@ -10,8 +10,10 @@
   → guides/index.html 의 헤더를 그대로 읽어 와 사이트 전체가 같은 값을 쓰게 한다.
 - 애드센스 <head> 로더(ca-pub-1010841568199131), OG/Twitter/canonical, JSON-LD
 - 당첨확률·소요시간·개인정보·난이도 요약, 공고 상세·참여 팁·공식 링크(rel="noopener noreferrer")
-- 같은 분류의 다른 공고 링크
-- `events/index.html`: 전체 공고를 마감순으로 모은 목록(내부 링크용)
+- 지금 참여 가능한 비슷한 이벤트 카드 4개 + 실전 가이드 카드 2편(내부 순환)
+- 마감돼 `surveys.json` 에서 빠진 공고도 `data/event_archive.json` 에 남겨 페이지를 404로
+  날리지 않고 "⏰ 마감된 이벤트" 배너 + 대체 공고 4건으로 다시 그린다(SEO 자산 보존)
+- `events/index.html`: 전체 공고를 마감순으로 모은 목록 + 마감된 공고 30건(내부 링크용)
 """
 from __future__ import annotations
 
@@ -29,6 +31,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from collectors import base  # noqa: E402
 
 DATA_PATH = ROOT / "data" / "surveys.json"
+# 마감돼 surveys.json 에서 빠진 공고도 페이지를 지우지 않고 여기에 남긴다(SEO 자산 보존).
+ARCHIVE_PATH = ROOT / "data" / "event_archive.json"
 OUT_DIR = ROOT / "events"
 INDEX_PATH = ROOT / "index.html"
 HEAD_SOURCE = ROOT / "guides" / "index.html"
@@ -47,16 +51,16 @@ CATEGORY_LABEL = {"vote": "설문·투표", "gift": "기프티콘·이벤트", "
 
 CATEGORY_GUIDE = {
     "vote": [
-        ("guides/public-survey-odds.html", "공공기관 설문, 왜 생각보다 잘 될까", "경쟁률"),
-        ("guides/privacy-line.html", "개인정보 지키면서 응모하는 선", "개인정보"),
+        ("guides/public-survey-winning-tips.html", "공공기관 설문, 당첨 확률 높이는 실전 팁", "25편 · 설문"),
+        ("guides/public-survey-odds.html", "공공기관 설문, 왜 생각보다 잘 될까", "1편 · 경쟁률"),
     ],
     "gift": [
-        ("guides/quiz-answer-guide.html", "공공기관 퀴즈 정답 찾는 법", "퀴즈"),
-        ("guides/winning-check-routine.html", "당첨 문자·기프티콘 확인 루틴", "당첨 확인"),
+        ("guides/quiz-answer-speed.html", "초성·OX 퀴즈 정답 빨리 확인하는 법", "24편 · 퀴즈"),
+        ("guides/winning-check-routine.html", "당첨 문자·기프티콘 확인 루틴", "5편 · 당첨 확인"),
     ],
     "research": [
-        ("guides/focus-group-screening.html", "좌담회·인터뷰 스크리닝 통과법", "리서치"),
-        ("guides/privacy-line.html", "개인정보 지키면서 응모하는 선", "개인정보"),
+        ("guides/focus-group-screening.html", "좌담회·인터뷰 스크리닝 통과법", "3편 · 리서치"),
+        ("guides/privacy-line.html", "개인정보 지키면서 응모하는 선", "2편 · 개인정보"),
     ],
 }
 
@@ -159,7 +163,7 @@ def dday_label(value, now) -> tuple[str, str]:
     if days < 0:
         return f"D+{-days}", "past"
     if days == 0:
-        return "D-0", "today"
+        return "D-DAY", "today"
     if days <= 7:
         return f"D-{days}", "soon"
     return f"D-{days}", "none"
@@ -178,7 +182,147 @@ def range_start(note: str, now) -> str | None:
     return iso
 
 
+MONEY_RE = re.compile(r"(\d[\d,]*\s*(?:만\s*(?:\d+\s*천)?|천)?\s*원)")
+# 경품 문구에서 브랜드만 남길 때 같이 지우는 군더더기
+GENERIC_REWARD_WORDS = {
+    "모바일", "금액권", "상품권", "기프티콘", "쿠폰", "상당", "추첨", "증정", "제공",
+    "아이스", "세트", "정", "명", "외", "등", "및", "또는", "권", "개", "매",
+}
+
+
+def price_token(text: str) -> str:
+    """경품 문구에서 눈에 띄는 금액 표기 하나를 뽑는다('5,000원', '1만원')."""
+    match = MONEY_RE.search(text or "")
+    return re.sub(r"\s+", "", match.group(1)) if match else ""
+
+
+def reward_headline(item: dict) -> str:
+    """스니펫용 짧은 경품 표기. '다이소 5,000원', '네이버페이 5천원', '커피'처럼."""
+    reward = re.sub(r"\s+", " ", (item.get("reward") or "")).strip()
+    money = price_token(reward)
+    brand = MONEY_RE.sub(" ", reward)
+    words = [w.strip("()[]·,+%") for w in re.split(r"[\s,·/]+", brand) if w.strip("()[]·,+%")]
+    keep: list[str] = []
+    for word in words:
+        if len(word) < 2 or word in GENERIC_REWARD_WORDS:
+            continue
+        keep.append(word[:8])
+        if len(keep) == 2:
+            break
+    head = " ".join(keep).strip()
+    if len(head) > 10 and len(keep) > 1:
+        head = keep[0]
+    head = head[:12].strip()
+    if head and money:
+        return f"{head} {money}"
+    if money:
+        return money
+    if head:
+        return head
+    return reward[:10].strip()
+
+
+def value_line(item: dict, now, core: str = "") -> str:
+    """제목 뒤에 붙는 한 줄 — 무엇을 얼마에 언제까지."""
+    parts = []
+    head = reward_headline(item)
+    # 제목에 이미 있는 브랜드를 한 번 더 반복하지 않는다.
+    if head and core and head.split(" ")[0] in core:
+        head = price_token(item.get("reward") or "")
+    if head:
+        parts.append(head)
+    winners = re.sub(r"\s+", "", item.get("winners") or "")
+    if winners and len(winners) <= 8:
+        parts.append(winners)
+    moment = parse_dt(item.get("deadline"))
+    if moment:
+        moment = moment.astimezone(base.KST)
+        label, urgency = dday_label(item.get("deadline"), now)
+        parts.append("오늘 마감" if urgency == "today" else f"{moment.month}/{moment.day} 마감")
+    else:
+        parts.append("상시")
+    line = "·".join(part for part in parts if part)
+    if len(line) > 26 and len(parts) > 2:
+        line = "·".join([parts[0], parts[-1]])
+    return line
+
+
+def clean_core_title(item: dict) -> str:
+    """스니펫에서 잘리지 않게 앞의 [기관] 머리와 끝의 '이벤트'를 덜어 낸다.
+
+    다만 기관 이름이 제목에서 통째로 사라지면 검색에서 불리하므로, 남는 제목에 기관명이
+    들어 있을 때만 머리를 덜어 낸다.
+    """
+    core = re.sub(r"\s+", " ", item.get("title") or "").strip()
+    organizer = (item.get("organizer") or "").strip()
+    match = re.match(r"^\[([^\]]+)\]\s*(.+)$", core)
+    if match and organizer and (match.group(1) in organizer or organizer in match.group(1)):
+        rest = match.group(2).strip()
+        key = organizer[:6]
+        if rest and key and key in rest:
+            core = rest
+    core = re.sub(r"\s*(이벤트|EVENT)$", "", core, flags=re.IGNORECASE).strip()
+    if len(core) > 40:
+        # 긴 제목은 영문 괄호 안 부연을 덜어 스니펫에서 잘리는 폭을 줄인다.
+        core = re.sub(r"\s*\([^)]*[A-Za-z][^)]*\)", "", core)
+        core = re.sub(r"\s+", " ", core).strip()
+    return core or item.get("title") or ""
+
+
+def seo_title(item: dict, now) -> str:
+    """검색결과에서 바로 눌러 볼 수 있게 '무엇 · 얼마 · 언제까지'를 제목에 넣는다."""
+    override = (item.get("seoTitle") or "").strip()
+    if override:
+        return override
+    core = clean_core_title(item)
+    value = value_line(item, now, core)
+    if not value:
+        return f"{core} | {SITE_NAME}"
+    if len(core) <= 34:
+        return f"{core} — {value}"
+    return f"{value} — {core}"
+
+
+def seo_description(item: dict, now) -> str:
+    """경품·당첨 인원·마감을 앞세우고, 남는 자리에 요약을 채운다."""
+    override = (item.get("seoDescription") or "").strip()
+    if override:
+        return override
+    bits = []
+    reward = re.sub(r"\s+", " ", (item.get("reward") or "")).strip()
+    winners = re.sub(r"\s+", "", item.get("winners") or "")
+    if reward and winners:
+        bits.append(f"{reward}, {winners} 추첨")
+    elif reward:
+        bits.append(reward)
+    elif winners:
+        bits.append(f"{winners} 추첨")
+    moment = parse_dt(item.get("deadline"))
+    if moment:
+        moment = moment.astimezone(base.KST)
+        label, urgency = dday_label(item.get("deadline"), now)
+        closing = f"{moment.month}월 {moment.day}일 마감"
+        bits.append(f"{closing} ({'오늘' if urgency == 'today' else label})")
+    else:
+        bits.append("상시 모집")
+    if item.get("estimatedMinutes"):
+        bits.append(f"약 {item['estimatedMinutes']}분")
+    difficulty = (item.get("difficulty") or {}).get("label")
+    if difficulty:
+        bits.append(f"난이도 {difficulty}")
+    lead = " · ".join(bits)
+    summary = re.sub(r"\s+", " ", (item.get("summary") or "")).strip()
+    room = 154 - len(lead) - 2
+    if summary and room > 24:
+        body = summary
+        if len(body) > room:
+            body = body[: room - 1].rsplit(" ", 1)[0] + "…"
+        return f"{lead}. {body}"
+    return lead[:155]
+
+
 def description_of(item: dict) -> str:
+    """(구) 한 줄 요약 — 다른 스크립트가 참고할 수 있어 남겨 둔다."""
     text = item.get("summary") or item.get("title", "")
     text = re.sub(r"\s+", " ", text).strip()
     if len(text) > 150:
@@ -192,9 +336,10 @@ def description_of(item: dict) -> str:
 
 def head_html(item: dict, head: dict, now) -> str:
     url = f"{SITE_URL}events/{item['id']}.html"
-    title = f"{item['title']} | {SITE_NAME}"
-    desc = description_of(item)
+    title = seo_title(item, now)
+    desc = seo_description(item, now)
     image = SITE_URL + "og-image.png"
+    expired = base.is_expired(item.get("deadline"), now)
     thumb = item.get("thumb") or ""
     if thumb.startswith("http"):
         image = thumb
@@ -236,7 +381,7 @@ def head_html(item: dict, head: dict, now) -> str:
     }
 
     start = range_start(item.get("deadlineNote", ""), now)
-    if item.get("deadline") and start and start < item["deadline"]:
+    if not expired and item.get("deadline") and start and start < item["deadline"]:
         ld["@graph"].append(
             {
                 "@type": "Event",
@@ -282,7 +427,7 @@ def head_html(item: dict, head: dict, now) -> str:
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="{esc(item['title'])}">
+<meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{esc(image)}">
@@ -290,7 +435,7 @@ def head_html(item: dict, head: dict, now) -> str:
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(item['title'])} — {SITE_NAME}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{esc(item['title'])}">
+<meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{esc(image)}">
 
@@ -354,8 +499,10 @@ def footer_html(head: dict) -> str:
 """
 
 
-def facts_html(item: dict, now) -> str:
+def facts_html(item: dict, now, closed: bool = False) -> str:
     days_label, urgency = dday_label(item.get("deadline"), now)
+    if closed:
+        days_label, urgency = "마감", "past"
     deadline_value = format_deadline(item.get("deadline")) if item.get("deadline") else "상시"
     chance = item.get("winChance") or {}
     privacy = item.get("privacy") or {}
@@ -378,7 +525,7 @@ def facts_html(item: dict, now) -> str:
     return '<dl class="detail-facts">' + "".join(rows) + "</dl>"
 
 
-def checks_html(item: dict, now) -> str:
+def checks_html(item: dict, now, closed: bool = False) -> str:
     """이 공고에만 해당하는 확인 사항 1~2줄.
 
     예전에는 106개 페이지가 거의 같은 4줄을 반복했는데(마감·도메인·개인정보·당첨 발표),
@@ -386,7 +533,9 @@ def checks_html(item: dict, now) -> str:
     여기에는 마감 시각·참여 도메인처럼 이 공고에서만 달라지는 값만 남긴다.
     """
     checks = []
-    if item.get("deadline"):
+    if item.get("deadline") and closed:
+        checks.append(f"공고상 마감 시각은 {format_deadline(item['deadline'])}입니다. 이미 지나 참여할 수 없습니다.")
+    elif item.get("deadline"):
         checks.append(f"마감은 {format_deadline(item['deadline'])}입니다. 마감 직전에는 폼이 닫히기도 하니 미리 응모하세요.")
     else:
         checks.append("마감일이 따로 적히지 않은 상시 모집 공고입니다. 공식 페이지에서 현재 모집 여부를 확인하세요.")
@@ -410,7 +559,8 @@ def section(title: str, body_html: str) -> str:
     return f'<section class="detail-section"><h2>{esc(title)}</h2>{body_html}</section>'
 
 
-def related_html(item: dict, items: list[dict], now, limit: int = 5) -> str:
+def related_choice(item: dict, items: list[dict], now, limit: int = 4) -> list[dict]:
+    """같은 분류의 마감 임박 공고를 먼저, 모자라면 다른 분류로 채운다."""
     pool = [
         other
         for other in items
@@ -422,46 +572,79 @@ def related_html(item: dict, items: list[dict], now, limit: int = 5) -> str:
     def by_deadline(group):
         return sorted(group, key=lambda other: (other.get("deadline") is None, other.get("deadline") or ""))
 
-    chosen = (by_deadline(same) + by_deadline(rest))[:limit]
-    if not chosen:
-        return ""
-    rows = []
+    return (by_deadline(same) + by_deadline(rest))[:limit]
+
+
+def event_cards_html(chosen: list[dict], now, compact: bool = False) -> str:
+    cards = []
     for other in chosen:
         label, urgency = dday_label(other.get("deadline"), now)
-        chance = (other.get("winChance") or {}).get("label", "")
-        rows.append(
-            f'<li><a href="{esc(other["id"])}.html">'
-            f'<span class="rel-title">{esc(other["title"])}</span>'
-            f'<span class="rel-meta">{esc(other.get("organizer", ""))} · 당첨확률 {esc(chance)}'
-            f'<span class="dday-inline" data-urgency="{urgency}">{esc(label)}</span></span>'
+        moment = parse_dt(other.get("deadline"))
+        date = f"{moment.month}.{moment.day:02d}" if moment else "상시"
+        reward = (other.get("reward") or "경품 공고").strip()
+        cards.append(
+            f'<li class="ev-card"><a href="{esc(other["id"])}.html">'
+            f'<span class="ev-cat">{esc(CATEGORY_LABEL.get(other["category"], "공고"))} · {esc(other.get("organizer", ""))}</span>'
+            f'<strong class="ev-title">{esc(other["title"])}</strong>'
+            f'<span class="ev-foot"><span class="ev-reward">{esc(reward)}</span>'
+            f'<span class="dday" data-urgency="{urgency}"><span class="num">{esc(label)}</span>'
+            f'<span class="date">{esc(date)}</span></span></span>'
             f"</a></li>"
         )
+    return f'<ul class="ev-cards{" is-compact" if compact else ""}">' + "".join(cards) + "</ul>"
+
+
+def related_html(item: dict, items: list[dict], now, limit: int = 4) -> str:
+    chosen = related_choice(item, items, now, limit)
+    if not chosen:
+        return ""
     return (
-        '<section class="detail-more"><h2>마감이 가까운 다른 공고</h2>'
-        '<ul class="rel-list">' + "".join(rows) + "</ul>"
-        '<p class="detail-backline"><a href="index.html">전체 공고 목록 보기 →</a></p></section>'
+        '<section class="detail-more"><h2>지금 참여 가능한 비슷한 이벤트</h2>'
+        + event_cards_html(chosen, now)
+        + '<p class="detail-backline"><a href="index.html">전체 공고 목록 보기 →</a></p></section>'
     )
 
 
 def guide_html(item: dict) -> str:
     guides = CATEGORY_GUIDE.get(item["category"], CATEGORY_GUIDE["vote"])
-    rows = "".join(
-        f'<li><a href="../{esc(path)}"><span>{esc(title)}</span><span class="kicker">{esc(kicker)}</span></a></li>'
+    cards = "".join(
+        f'<li class="guide-mini"><a href="../{esc(path)}">'
+        f'<span class="guide-mini-kicker">{esc(kicker)}</span>'
+        f'<strong>{esc(title)}</strong>'
+        f'<span class="guide-mini-more">읽기 →</span></a></li>'
         for path, title, kicker in guides
     )
-    rows += '<li><a href="../guides/"><span>설문참여 꿀팁 전체 보기</span><span class="kicker">전체</span></a></li>'
-    return f'<section class="detail-guides"><h2>함께 읽으면 좋은 글</h2><ul class="detail-link-list">{rows}</ul></section>'
+    return (
+        '<section class="detail-guides"><h2>함께 읽으면 좋은 실전 가이드</h2>'
+        f'<ul class="guide-mini-cards">{cards}</ul>'
+        '<p class="detail-backline"><a href="../guides/">매거진 전체 보기 →</a></p></section>'
+    )
 
 
-def page_html(item: dict, items: list[dict], head: dict, now) -> str:
-    expired = base.is_expired(item.get("deadline"), now)
+def closed_banner_html(item: dict, items: list[dict], now) -> str:
+    """마감 페이지 상단 — 404 대신 상태를 알리고 대체 공고로 보낸다."""
+    chosen = related_choice(item, items, now, 4)
+    picks = event_cards_html(chosen, now, compact=True) if chosen else ""
+    deadline = format_deadline(item.get("deadline")) if item.get("deadline") else "마감일 미기재"
+    return (
+        '<div class="closed-banner" role="status">'
+        '<p class="closed-mark">⏰ 마감된 이벤트입니다</p>'
+        f'<p class="closed-text">공고상 마감은 <strong>{esc(deadline)}</strong>였습니다. 이 페이지는 검색으로 들어온 분을 위해 남겨 두었고, '
+        '지금은 접수할 수 없습니다. 아래는 오늘 접수 중인 비슷한 공고입니다.</p>'
+        + (f'<p class="closed-sub">지금 참여 가능한 대체 공고 {len(chosen)}건</p>{picks}' if chosen else '')
+        + '</div>'
+    )
+
+
+def page_html(item: dict, items: list[dict], head: dict, now, closed: bool = False) -> str:
+    expired = closed or base.is_expired(item.get("deadline"), now)
     cta_url = item.get("url") or ""
     badges = [f'<span class="badge is-cat">{esc(CATEGORY_LABEL.get(item["category"], "공고"))}</span>']
     host = host_of(cta_url)
     if host:
         badges.append(f'<span class="badge is-source">출처 · {esc(host)}</span>')
     if expired:
-        badges.append('<span class="badge">마감</span>')
+        badges.append('<span class="badge is-closed">마감</span>')
 
     summary = item.get("summary") or (
         item["title"] + " 공고입니다. 자세한 내용과 참여 방법은 주최 기관의 공식 페이지에서 확인하세요."
@@ -478,17 +661,22 @@ def page_html(item: dict, items: list[dict], head: dict, now) -> str:
 
     tip_html = section("이렇게 참여하면 빠릅니다", f"<p>{esc(item['tip'])}</p>") if item.get("tip") else ""
 
-    cta = (
-        f'<a class="detail-cta{" is-past" if expired else ""}" href="{esc(cta_url)}" target="_blank" '
-        f'rel="noopener noreferrer">{esc("공식 페이지 열어보기" if expired else "공식 페이지에서 참여하기")}</a>'
-        if cta_url
-        else '<span class="detail-cta is-past">공식 페이지 주소를 확인할 수 없습니다</span>'
-    )
-    cta_note = (
-        "마감 시각이 지난 공고입니다. 주최 기관의 공지로 다시 열렸는지 확인해 보세요."
-        if expired
-        else "주최 기관의 공식 페이지가 새 창에서 열립니다. 마감·경품 조건은 공지가 우선합니다."
-    )
+    if expired:
+        cta = '<a class="detail-cta" href="../">지금 참여 가능한 이벤트 보기</a>'
+        cta_note = (
+            f"{item.get('organizer', '주최 기관')} 공지에서 다시 열렸는지 확인하려면 "
+            f'<a href="{esc(cta_url)}" target="_blank" rel="noopener noreferrer">공식 페이지</a>를 열어보세요.'
+            if cta_url
+            else "주최 기관 공지에서 같은 이벤트가 다시 열리는지 확인해 보세요."
+        )
+    else:
+        cta = (
+            f'<a class="detail-cta" href="{esc(cta_url)}" target="_blank" '
+            f'rel="noopener noreferrer">공식 페이지에서 참여하기</a>'
+            if cta_url
+            else '<span class="detail-cta is-past">공식 페이지 주소를 확인할 수 없습니다</span>'
+        )
+        cta_note = "주최 기관의 공식 페이지가 새 창에서 열립니다. 마감·경품 조건은 공지가 우선합니다."
 
     # 예전에는 106개 페이지가 같은 300자 설명을 반복했다. 전체 설명은 허브(events/index.html)의
     # ‘표시 기준’ 한 곳에만 두고, 각 페이지에는 한 줄과 링크만 남긴다.
@@ -496,6 +684,9 @@ def page_html(item: dict, items: list[dict], head: dict, now) -> str:
         '<span>당첨확률·소요 시간·난이도·개인정보는 공고 기재만으로 매긴 참고 표시입니다.</span> '
         '<a href="index.html#indicators">표시 기준 보기</a>'
     )
+
+    closed_note = closed_banner_html(item, items, now) if expired else ""
+    tail = "" if expired else related_html(item, items, now)
 
     return f"""{head_html(item, head, now)}
 {header_html()}
@@ -510,33 +701,53 @@ def page_html(item: dict, items: list[dict], head: dict, now) -> str:
   <h1 class="detail-title">{esc(item['title'])}</h1>
   <p class="detail-org">주최 {esc(item.get('organizer', '정보 없음'))}{(' · ' + esc(item['tag'])) if item.get('tag') else ''}</p>
 
-  {facts_html(item, now)}
+  {closed_note}
+  {facts_html(item, now, expired)}
 
   <p class="indicator-note">{indicator_note}</p>
 
   {section('이런 조사입니다', f'<p>{esc(summary)}</p>')}
   {section('참여 조건', eligibility_html)}
   {tip_html}
-  {section('참여 전에 확인할 것', checks_html(item, now))}
+  {section('참여 전에 확인할 것', checks_html(item, now, expired))}
 
   <div class="detail-cta-block">
     {cta}
-    <p class="detail-cta-note">{esc(cta_note)}</p>
+    <p class="detail-cta-note">{cta_note}</p>
   </div>
 
   {guide_html(item)}
-  {related_html(item, items, now)}
+  {tail}
 </div>
 </main>
 
 {footer_html(head)}"""
 
 
-def hub_html(items: list[dict], head: dict, now) -> str:
+def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None = None) -> str:
     url = SITE_URL + "events/"
     open_items = [item for item in items if not base.is_expired(item.get("deadline"), now)]
     open_items.sort(key=lambda item: (item.get("deadline") is None, item.get("deadline") or ""))
-    expired_count = len(items) - len(open_items)
+    closed_items = closed_items or []
+    expired_count = len(items) - len(open_items) + len(closed_items)
+    archive_html = ""
+    if closed_items:
+        rows = []
+        for entry in closed_items[:30]:
+            moment = parse_dt(entry.get("deadline"))
+            when = f"{moment.year}.{moment.month:02d}.{moment.day:02d} 마감" if moment else "기간 종료"
+            rows.append(
+                f'<li class="archive-row"><a href="{esc(entry["id"])}.html">'
+                f'<span class="archive-title">{esc(entry.get("title", ""))}</span>'
+                f'<span class="archive-meta">{esc(entry.get("organizer", ""))} · {esc(when)}</span></a></li>'
+            )
+        archive_html = (
+            '<section class="hub-group hub-archive" id="closed"><h2>마감된 공고 <span class="hub-count">'
+            f'{len(closed_items)}</span></h2>'
+            '<p class="note">마감된 공고도 검색으로 들어오는 경우가 있어 페이지를 지우지 않고 남겨 둡니다. '
+            '최근 것부터 30건만 보여 줍니다.</p>'
+            f'<ul class="archive-list">{"".join(rows)}</ul></section>'
+        )
 
     groups = []
     for category, label in CATEGORY_LABEL.items():
@@ -624,6 +835,7 @@ def hub_html(items: list[dict], head: dict, now) -> str:
   </section>
   <div class="wrap hub">
     {''.join(groups)}
+    {archive_html}
   </div>
   <section class="wrap hub-notes" id="indicators">
     <h2>표시 기준</h2>
@@ -647,6 +859,31 @@ def hub_html(items: list[dict], head: dict, now) -> str:
 # 실행
 # ---------------------------------------------------------------------------
 
+def archive_sort_key(item: dict) -> str:
+    return item.get("deadline") or "0000"
+
+
+def load_archive() -> dict:
+    if not ARCHIVE_PATH.exists():
+        return {"items": []}
+    try:
+        data = json.loads(ARCHIVE_PATH.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        print("경고: data/event_archive.json 을 읽지 못해 빈 기록으로 시작합니다")
+        return {"items": []}
+    return data if isinstance(data, dict) else {"items": []}
+
+
+def save_archive(entries: dict[str, dict], now) -> None:
+    ordered = sorted(entries.values(), key=archive_sort_key, reverse=True)
+    payload = {
+        "updated": now.isoformat(timespec="seconds"),
+        "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
+        "items": ordered,
+    }
+    ARCHIVE_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def build(check_only: bool = False, only: int | None = None) -> int:
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     items = data.get("items", [])
@@ -659,7 +896,26 @@ def build(check_only: bool = False, only: int | None = None) -> int:
     now = dt.datetime.now(base.KST)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
+    # 아카이브: 지금 목록 + 지난 빌드에서 살아 있던 공고. 마감으로 빠져도 페이지는 남긴다.
+    archive = {
+        entry["id"]: entry
+        for entry in load_archive().get("items", [])
+        if isinstance(entry, dict) and entry.get("id")
+    }
+    live_ids = set()
+    for item in items:
+        live_ids.add(item["id"])
+        item.pop("archivedAt", None)
+        archive[item["id"]] = item
+    closed_items = [
+        entry for key, entry in archive.items() if key not in live_ids
+    ]
+    closed_items.sort(key=archive_sort_key, reverse=True)
+    for entry in closed_items:
+        entry.setdefault("archivedAt", now.isoformat(timespec="seconds"))
+
     written = 0
+    closed_written = 0
     stale = 0
     for item in items if only is None else items[:only]:
         target = OUT_DIR / f"{item['id']}.html"
@@ -675,27 +931,45 @@ def build(check_only: bool = False, only: int | None = None) -> int:
         target.write_text(markup, encoding="utf-8")
         written += 1
 
+    # 마감 페이지: 404 대신 상태 배너 + 대체 공고 4건으로 다시 그린다.
+    if only is None:
+        for entry in closed_items:
+            target = OUT_DIR / f"{entry['id']}.html"
+            markup = page_html(entry, items, head, now, closed=True)
+            if check_only:
+                if not target.exists():
+                    print(f"  없음(마감): {target.name}")
+                    stale += 1
+                elif target.read_text(encoding="utf-8") != markup:
+                    print(f"  갱신 필요(마감): {target.name}")
+                    stale += 1
+                continue
+            target.write_text(markup, encoding="utf-8")
+            closed_written += 1
+
     hub_target = OUT_DIR / "index.html"
-    hub = hub_html(items, head, now)
+    hub = hub_html(items, head, now, closed_items)
     if check_only:
         if not hub_target.exists():
             print("  없음: events/index.html")
             stale += 1
+        elif hub_target.read_text(encoding="utf-8") != hub:
+            print("  갱신 필요: events/index.html")
+            stale += 1
         return 1 if stale else 0
 
     hub_target.write_text(hub, encoding="utf-8")
+    save_archive(archive, now)
 
-    # 목록에 없는 이벤트 페이지 정리(공고가 내려간 경우).
-    known = {f"{item['id']}.html" for item in items} | {"index.html"}
-    removed = 0
-    for path in OUT_DIR.glob("*.html"):
-        if path.name not in known:
-            path.unlink()
-            removed += 1
+    # 마감된 페이지는 지우지 않는다. 아카이브에도 데이터에도 없는 파일만 알려 둔다.
+    known = {f"{entry['id']}.html" for entry in archive.values()} | {"index.html"}
+    unknown = sorted(path.name for path in OUT_DIR.glob("*.html") if path.name not in known)
 
-    print(f"이벤트 페이지 {written}건 + 목록 1건 생성 → {OUT_DIR.relative_to(ROOT)}/")
-    if removed:
-        print(f"목록에 없는 페이지 {removed}건 삭제")
+    print(f"이벤트 페이지 {written}건 + 마감 페이지 {closed_written}건 + 목록 1건 생성 → {OUT_DIR.relative_to(ROOT)}/")
+    if closed_items:
+        print(f"마감 공고 페이지 {len(closed_items)}건 유지(404 방지)")
+    if unknown:
+        print(f"경고: 데이터에 없는 페이지 {len(unknown)}건 — 지우지 않고 그대로 둡니다: {', '.join(unknown[:5])}")
     return 0
 
 

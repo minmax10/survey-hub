@@ -17,7 +17,7 @@
   var DATA_URL = 'data/surveys.json';
   var DAY_MS = 86400000;
   var KST_OFFSET_MS = 9 * 60 * 60 * 1000;
-  var SOON_DAYS = 1;
+  var SOON_DAYS = 2;
   var WEEK_DAYS = 7;
   var SEARCH_DEBOUNCE_MS = 140;
   var ALL = 'all';
@@ -26,6 +26,8 @@
     items: [],
     categories: [],
     category: ALL,
+    rewardType: 'all',
+    method: 'all',
     query: '',
     sort: 'deadline',
     includeExpired: false,
@@ -95,7 +97,7 @@
   function ddayLabel(days) {
     if (days === null) return '상시';
     if (days < 0) return '마감';
-    if (days === 0) return 'D-0';
+    if (days === 0) return 'D-DAY';
     return 'D-' + days;
   }
 
@@ -153,9 +155,31 @@
     return normalize(searchableText(item)).indexOf(needle) !== -1;
   }
 
+  /** 경품 유형: 포인트 · 상품권 · 기프티콘 · 현금(사례비) · 물건 */
+  function rewardTypeOf(item) {
+    var reward = String(item.reward || '');
+    if (item.category === 'research') return 'cash';
+    if (/포인트|네이버페이|페이|캐시|적립/.test(reward)) return 'point';
+    if (/상품권|금액권|온누리|문화상품권/.test(reward)) return 'voucher';
+    if (/기프티콘|쿠폰|교환권|커피|아메리카노|치킨|피자|케이크|아이스|음료|베이커리|디저트/.test(reward)) return 'gift';
+    if (/원|권|상품|박스|제품|화장품|세트/.test(reward)) return 'gift';
+    return 'goods';
+  }
+
+  /** 참여 방식: 초간단 퀴즈 · 설문·투표 · SNS · 리서치·체험 */
+  function methodOf(item) {
+    if (item.category === 'research' || item.category === 'overseas') return 'research';
+    var text = String(item.title || '') + ' ' + String(item.tag || '');
+    if (/퀴즈|낱말|가로세로|초성|O\/X|OX|정답|빈칸/.test(text)) return 'quiz';
+    if (/인스타|SNS|팔로우|댓글|유튜브|구독|리그램|해시태그|블로그/.test(text)) return 'sns';
+    return 'survey';
+  }
+
   function filterItems(items, options, now) {
     return items.filter(function (item) {
       if (options.category !== ALL && item.category !== options.category) return false;
+      if (options.rewardType && options.rewardType !== ALL && rewardTypeOf(item) !== options.rewardType) return false;
+      if (options.method && options.method !== ALL && methodOf(item) !== options.method) return false;
       if (!options.includeExpired && isExpired(item.deadline, now)) return false;
       return matchesQuery(item, options.query);
     });
@@ -257,6 +281,15 @@
       return category.id === id;
     });
     return found ? found.label : '기타';
+  }
+
+  /** 빠른 필터 칩의 보이는 이름(개수 숫자 제외). */
+  function chipLabel(group, value) {
+    var chips = (dom.filterChips && dom.filterChips[group]) || [];
+    for (var i = 0; i < chips.length; i += 1) {
+      if (chips[i].dataset[group] === value) return chips[i].dataset.label || value;
+    }
+    return value;
   }
 
   function countByCategory(items) {
@@ -534,7 +567,14 @@
 
     var row = el(
       'li',
-      { className: 'item is-card', dataset: { category: item.category, id: item.id } },
+      {
+        className: 'item is-card',
+        dataset: {
+          category: item.category,
+          id: item.id,
+          urgency: urgencyOf(daysLeft(item.deadline, now))
+        }
+      },
       [head, body, foot]
     );
 
@@ -586,7 +626,11 @@
     });
 
     var label = state.category === ALL ? '전체' : categoryLabel(state.category);
+    var extras = [];
+    if (state.rewardType !== ALL) extras.push(chipLabel('reward', state.rewardType));
+    if (state.method !== ALL) extras.push(chipLabel('method', state.method));
     var query = state.query.trim();
+    if (extras.length) label += ' · ' + extras.join(' · ');
     if (query) {
       dom.resultCount.textContent = label + ' · ‘' + query + '’ ' + visibleCount + '건';
     } else {
@@ -632,6 +676,93 @@
     button.setAttribute('aria-pressed', state.includeExpired ? 'true' : 'false');
   }
 
+  /* 4a-2) 오늘 마감 하이라이트 · 빠른 필터 ------------------------ */
+
+  /** 오늘 마감이 있으면 그것만, 없으면 7일 안에 닫히는 공고를 최대 4건. */
+  function spotlightPick(openItems, now) {
+    var todays = sortItems(
+      openItems.filter(function (item) {
+        return daysLeft(item.deadline, now) === 0;
+      }),
+      'deadline'
+    );
+    if (todays.length) return { kind: 'today', items: todays.slice(0, 4) };
+    var soon = sortItems(
+      openItems.filter(function (item) {
+        var days = daysLeft(item.deadline, now);
+        return days !== null && days > 0 && days <= WEEK_DAYS;
+      }),
+      'deadline'
+    );
+    return { kind: soon.length ? 'soon' : 'none', items: soon.slice(0, 4) };
+  }
+
+  function spotlightCard(item, now) {
+    var days = daysLeft(item.deadline, now);
+    var foot = el('span', { className: 'spot-foot' }, [
+      el('span', {}, moneyNodes(item.reward || '경품 공고')),
+      item.winners ? el('span', { className: 'sep', text: '·' }) : null,
+      item.winners ? el('span', { text: item.winners }) : null,
+      item.estimatedMinutes ? el('span', { className: 'sep', text: '·' }) : null,
+      item.estimatedMinutes ? el('span', { text: '약 ' + item.estimatedMinutes + '분' }) : null
+    ]);
+    return el('li', { className: 'spot-card' }, [
+      el('a', { attrs: { href: detailHref(item.id) } }, [
+        el('span', { className: 'spot-top' }, [
+          el('span', { className: 'spot-org', text: categoryLabel(item.category) + ' · ' + item.organizer }),
+          el('span', { className: 'dday', attrs: { 'data-urgency': urgencyOf(days) } }, [
+            el('span', { className: 'num', text: ddayLabel(days) }),
+            el('span', { className: 'date', text: item.deadline ? formatDeadline(item.deadline) : '' })
+          ])
+        ]),
+        el('strong', { className: 'spot-title', text: item.title }),
+        foot
+      ])
+    ]);
+  }
+
+  function renderSpotlight(openItems) {
+    if (!dom.spotlight || !dom.spotList) return;
+    var pick = spotlightPick(openItems, state.now);
+    if (!pick.items.length) {
+      dom.spotlight.hidden = true;
+      return;
+    }
+    dom.spotlight.hidden = false;
+    if (dom.spotTitle) {
+      dom.spotTitle.textContent = pick.kind === 'today' ? '🔥 오늘 마감' : '⏳ 마감 임박';
+    }
+    if (dom.spotSub) {
+      dom.spotSub.textContent =
+        pick.kind === 'today'
+          ? '오늘 안에 접수가 끝나는 공고입니다. 마감 시각을 확인하고 바로 참여하세요.'
+          : '오늘 마감은 없습니다. 7일 안에 닫히는 공고부터 보여 드립니다.';
+    }
+    clear(dom.spotList);
+    var fragment = document.createDocumentFragment();
+    pick.items.forEach(function (item) {
+      fragment.append(spotlightCard(item, state.now));
+    });
+    dom.spotList.append(fragment);
+  }
+
+  function renderFilterCounts(openItems) {
+    ['reward', 'method'].forEach(function (group) {
+      var counts = {};
+      openItems.forEach(function (item) {
+        var key = group === 'reward' ? rewardTypeOf(item) : methodOf(item);
+        counts[key] = (counts[key] || 0) + 1;
+      });
+      counts.all = openItems.length;
+      dom.filterChips[group].forEach(function (chip) {
+        var node = chip.querySelector('.n');
+        if (!node) return;
+        var value = counts[chip.dataset[group]];
+        node.textContent = value === undefined ? '0' : String(value);
+      });
+    });
+  }
+
   function render() {
     var openItems = state.items.filter(function (item) {
       return !isExpired(item.deadline, state.now);
@@ -643,7 +774,17 @@
       return matchesQuery(item, state.query);
     });
     var visible = sortItems(
-      filterItems(pool, { category: state.category, query: state.query, includeExpired: state.includeExpired }, state.now),
+      filterItems(
+        pool,
+        {
+          category: state.category,
+          rewardType: state.rewardType,
+          method: state.method,
+          query: state.query,
+          includeExpired: state.includeExpired
+        },
+        state.now
+      ),
       state.sort
     );
 
@@ -651,6 +792,8 @@
     renderCounts(countByCategory(searched), visible.length);
     renderStats(openItems, state.now);
     renderExpiredToggle(hiddenExpired);
+    renderSpotlight(openItems);
+    renderFilterCounts(openItems);
   }
 
   /* 4a) 마감 시세 티커 ------------------------------------------- */
@@ -1312,11 +1455,31 @@
       render();
     });
 
+    ['reward', 'method'].forEach(function (group) {
+      dom.filterChips[group].forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          if (group === 'reward') state.rewardType = chip.dataset.reward;
+          else state.method = chip.dataset.method;
+          dom.filterChips[group].forEach(function (other) {
+            other.setAttribute('aria-pressed', other === chip ? 'true' : 'false');
+          });
+          render();
+        });
+      });
+    });
+
     dom.resetFilters.addEventListener('click', function () {
       state.query = '';
       dom.search.value = '';
       dom.sort.value = 'deadline';
       state.sort = 'deadline';
+      state.rewardType = ALL;
+      state.method = ALL;
+      ['reward', 'method'].forEach(function (group) {
+        dom.filterChips[group].forEach(function (chip) {
+          chip.setAttribute('aria-pressed', chip.dataset[group] === ALL ? 'true' : 'false');
+        });
+      });
       setCategory(ALL);
       dom.search.focus();
     });
@@ -1459,6 +1622,14 @@
     dom.tickerTrack = document.getElementById('tickerTrack');
     dom.tickerGroup = document.getElementById('tickerGroup');
     dom.tickerClone = document.getElementById('tickerClone');
+    dom.spotlight = document.getElementById('todaySpotlight');
+    dom.spotList = document.getElementById('spotList');
+    dom.spotTitle = document.getElementById('todayTitle');
+    dom.spotSub = document.getElementById('todaySub');
+    dom.filterChips = {
+      reward: Array.prototype.slice.call(document.querySelectorAll('.filter-chip[data-reward]')),
+      method: Array.prototype.slice.call(document.querySelectorAll('.filter-chip[data-method]'))
+    };
   }
 
   function renderLoadError() {

@@ -17,7 +17,7 @@ GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애�
 ├── privacy.html          # 개인정보처리방침 (애드센스 심사 필수)
 ├── about.html            # 사이트 소개·선별 기준·문의 (심사 시 신뢰도에 도움)
 ├── 404.html              # GitHub Pages 오류 페이지
-├── guides/               # 설문참여 꿀팁(매거진) — index.html 허브 + 글 14편
+├── guides/               # 설문참여 꿀팁(매거진) — index.html 허브 + 글 25편
 ├── css/
 │   ├── style.css         # 디자인 토큰·레이아웃·목록 카드·상세 뷰·반응형·다크모드
 │   └── doc.css           # 문서형 페이지(방침·소개·404) + 매거진(글 읽기) 공통
@@ -26,12 +26,13 @@ GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애�
 │   └── ads.js            # 애드센스 로더(플레이스홀더면 광고 영역 제거)
 ├── data/
 │   ├── surveys.json      # ★ 콘텐츠 원본 (여기만 고치면 목록이 바뀜)
+│   ├── event_archive.json      # 마감돼 빠진 공고 기록 (build_event_pages.py 가 자동 관리)
 │   └── collected_notices.json  # 수집기가 모은 '검토 후보' (사이트에 바로 올라가지 않음)
 ├── scripts/
 │   ├── collect_notices.py      # 여러 사이트 최신 공고 수집 → 정규화·중복 제거·마감 정리
 │   ├── collectors/             # 사이트별 파서 모듈(moapick·eventhouse·thinkcontest·ppomppu·suto)
 │   ├── enrich_metadata.py      # 모든 공고에 당첨확률·소요시간·개인정보·난이도 채우기
-│   ├── build_event_pages.py    # events/<id>.html 생성
+│   ├── build_event_pages.py    # events/<id>.html 생성 + 마감 페이지 유지(아카이브)
 │   ├── build_sitemap.py        # sitemap.xml 재생성(공고 페이지 자동 반영)
 │   ├── build_jsonld.py         # JSON → index.html ItemList 구조화 데이터 재생성
 │   └── make_og_image.py        # og-image.png / favicon.png 재생성
@@ -95,10 +96,12 @@ python3 scripts/build_jsonld.py
 ### 공고 페이지(`/events/<id>.html`)와 매거진(`/guides/`)
 
 - 카드를 누르면 `events/<id>.html` 로 이동합니다. 페이지는 `scripts/build_event_pages.py` 가 `data/surveys.json` 으로 만듭니다(직접 고치지 마세요 — 다음 빌드에 덮어씁니다).
-- 페이지 구성: 보안 메타 헤더(CSP 등, `guides/index.html` 값을 그대로 복사) · 애드센스 `<head>` 로더 · canonical/OG/Twitter · JSON-LD(WebPage·Breadcrumb·Organization, 접수 시작일을 알 수 있으면 Event) · 당첨확률/소요/개인정보/난이도 요약 · 요약·참여 조건·참여 팁·참여 전 확인 · 공식 링크(`rel="noopener noreferrer"`) · 관련 글 · 마감 임박 다른 공고.
+- 페이지 구성: 보안 메타 헤더(CSP 등, `guides/index.html` 값을 그대로 복사) · 애드센스 `<head>` 로더 · canonical/OG/Twitter · JSON-LD(WebPage·Breadcrumb·Organization, 접수 시작일을 알 수 있으면 Event) · 당첨확률/소요/개인정보/난이도 요약 · 요약·참여 조건·참여 팁·참여 전 확인 · 공식 링크(`rel="noopener noreferrer") · 실전 가이드 카드 2편 · 지금 참여 가능한 비슷한 이벤트 카드 4개.
+- 제목·설명은 `seo_title`/`seo_description` 이 만든다. `제목 — 경품·당첨 인원·마감` 형태로 검색 스니펫에서 바로 값이 보이게 하고, 공고별로 다르게 쓰고 싶으면 `surveys.json` 항목에 `seoTitle`·`seoDescription` 을 넣으면 그 값이 우선한다.
+- 마감돼 `surveys.json` 에서 빠진 공고는 `data/event_archive.json` 에 남는다. `build_event_pages.py` 가 그 공고의 `events/<id>.html` 을 지우지 않고 "⏰ 마감된 이벤트입니다" 배너와 대체 공고 4건으로 다시 그린다(검색 유입 자산 보존).
 - `events/index.html` 은 전체 공고를 분류별로 모은 목록입니다. `sitemap.xml` 은 `scripts/build_sitemap.py` 가 마감이 지나지 않은 공고만 넣습니다.
 - 예전 공유 링크(`?survey=<id>`)도 계속 열립니다(같은 화면에서 상세 뷰로 전환, canonical 은 홈).
-- `/guides/` 는 ‘앤서픽 매거진’으로 부르는 읽기 전용 섹션입니다. 허브(`guides/index.html`) + 글 14편(2026-12-09 기준)으로 이루어지고, 새 글은 같은 head(애드센스·canonical·OG·`Article` JSON-LD)를 복사해 추가합니다.
+- `/guides/` 는 ‘앤서픽 매거진’으로 부르는 읽기 전용 섹션입니다. 허브(`guides/index.html`) + 글 25편(2026-12-12 기준)으로 이루어지고, 새 글은 같은 head(애드센스·canonical·OG·`Article` JSON-LD)를 복사해 추가합니다. 도해는 `scripts/make_guide_figures_*.py` 가 `assets/guides/` 에 만듭니다.
 
 ---
 

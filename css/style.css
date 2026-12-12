@@ -1758,3 +1758,341 @@ img, svg { max-width: 100%; }
   font-size: 12.5px;
   line-height: 1.5;
 }
+
+/* 13) 오늘 마감 하이라이트 · 빠른 필터 ---------------------------- */
+.today-spotlight {
+  padding: 4px 0 26px;
+}
+.spot-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.spot-head h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.spot-head .spot-sub {
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 12.5px;
+}
+.spot-all {
+  margin-left: auto;
+  color: var(--ink-2);
+  font-size: 12.5px;
+  text-decoration: none;
+}
+.spot-all:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.spot-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 700px) {
+  .spot-list { grid-template-columns: 1fr 1fr; }
+}
+.spot-card a {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  height: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  text-decoration: none;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+.spot-card a:hover { border-color: var(--line-strong); background: var(--bg-soft); }
+.spot-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.spot-org {
+  overflow: hidden;
+  color: var(--ink-3);
+  font-size: 11.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.spot-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+.spot-foot {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  color: var(--ink-2);
+  font-size: 12px;
+}
+.spot-foot .px { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.spot-foot .sep { color: var(--line-strong); }
+.spot-empty {
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.filter-bar {
+  padding: 2px 0 0;
+}
+.filter-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  padding: 10px 0 4px;
+  border-top: 1px solid var(--line);
+}
+.filter-label {
+  flex: none;
+  color: var(--ink-3);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+.filter-label + .filter-chips { margin-right: 18px; }
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.filter-chip {
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+}
+.filter-chip:hover { color: var(--ink); border-color: var(--line-strong); }
+.filter-chip[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 600;
+}
+.filter-chip .n {
+  margin-left: 4px;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.7;
+}
+@media (max-width: 600px) {
+  .filter-label + .filter-chips { margin-right: 0; }
+  .filter-row { gap: 6px; padding: 10px 0 6px; }
+  .filter-chips { width: 100%; overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+  .filter-chips::-webkit-scrollbar { display: none; }
+  .filter-chip { flex: none; height: 30px; }
+}
+
+/* 카드 안에서 오늘 마감을 한 번 더 구분 */
+.item[data-urgency="today"] { border-color: color-mix(in srgb, var(--urgent) 40%, var(--line)); }
+.item[data-urgency="today"]:hover { border-color: var(--urgent); }
+
+/* 14) 개별 공고 페이지 — 대체 공고 카드 · 가이드 카드 -------------- */
+.ev-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 640px) {
+  .ev-cards { grid-template-columns: 1fr 1fr; }
+  .ev-cards.is-compact { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .ev-cards.is-compact { grid-template-columns: 1fr; }
+}
+.ev-card > a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 100%;
+  padding: 12px 13px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  text-decoration: none;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+.ev-card > a:hover { border-color: var(--line-strong); background: var(--bg-soft); }
+.ev-card .ev-cat {
+  overflow: hidden;
+  color: var(--ink-3);
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ev-card .ev-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+.ev-card .ev-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+.ev-card .ev-reward {
+  overflow: hidden;
+  color: var(--ink-2);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ev-card .dday .num { height: 18px; padding: 0 5px; font-size: 10.5px; }
+.ev-card .dday .date { font-size: 10.5px; }
+
+.guide-mini-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 560px) {
+  .guide-mini-cards { grid-template-columns: 1fr 1fr; }
+}
+.guide-mini a {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  height: 100%;
+  padding: 12px 13px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  text-decoration: none;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+.guide-mini a:hover { border-color: var(--line-strong); background: var(--bg-soft); }
+.guide-mini-kicker { color: var(--ink-3); font-size: 11px; letter-spacing: 0.01em; }
+.guide-mini strong {
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+.guide-mini-more { margin-top: auto; padding-top: 4px; color: var(--ink-3); font-size: 11.5px; }
+
+/* 마감 공고 배너 */
+.closed-banner {
+  margin: 18px 0 4px;
+  padding: 16px 16px 14px;
+  border: 1px solid color-mix(in srgb, var(--urgent) 30%, var(--line));
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--urgent) 5%, var(--bg));
+}
+.closed-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 7px;
+  color: var(--urgent);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+.closed-text {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+.closed-text strong { color: var(--ink); font-weight: 600; }
+.closed-sub {
+  margin: 14px 0 0;
+  color: var(--ink-3);
+  font-size: 11.5px;
+  letter-spacing: 0.02em;
+}
+.closed-banner .ev-cards { margin-top: 8px; }
+
+/* 전체 목록의 마감 공고 */
+.archive-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 720px) {
+  .archive-list { grid-template-columns: 1fr 1fr; column-gap: 24px; }
+}
+.archive-row + .archive-row,
+.archive-row { border-top: 1px solid var(--line); }
+.archive-row a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  color: var(--ink-2);
+  font-size: 12.5px;
+  text-decoration: none;
+}
+.archive-row a:hover .archive-title { text-decoration: underline; text-underline-offset: 3px; }
+.archive-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.archive-meta {
+  flex: none;
+  color: var(--ink-3);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* 닫힌 공고 배지 */
+.badge.is-closed {
+  border-color: color-mix(in srgb, var(--urgent) 40%, var(--line));
+  color: var(--urgent);
+}

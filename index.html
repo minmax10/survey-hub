@@ -48,7 +48,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/style.css?v=20261210c">
+<link rel="stylesheet" href="css/style.css?v=20261212a">
 <style>
   /* 매거진 글이 14편으로 늘어 스트립을 데스크톱에서 4열·여러 줄로 배치 */
   @media (min-width: 861px) {
@@ -263,6 +263,16 @@
     </div>
   </section>
 
+  <!-- 오늘 마감 하이라이트: app.js 가 채운다. 오늘 마감이 없으면 마감 임박 순으로 보여 준다. -->
+  <section class="wrap today-spotlight" id="todaySpotlight" aria-labelledby="todayTitle" hidden>
+    <div class="spot-head">
+      <h2 id="todayTitle">🔥 오늘 마감</h2>
+      <p class="spot-sub" id="todaySub">오늘 안에 접수가 끝나는 공고입니다.</p>
+      <a class="spot-all" href="events/">전체 공고 목록 →</a>
+    </div>
+    <ul class="spot-list" id="spotList"></ul>
+  </section>
+
   <div class="toolbar" id="toolbar">
     <div class="toolbar-inner">
       <div class="tabs" role="group" aria-label="카테고리 필터" id="chips">
@@ -301,6 +311,28 @@
     </div>
   </div>
 
+  <!-- 빠른 필터: 경품 유형과 참여 방식. app.js 가 상태를 들고 목록을 다시 그린다. -->
+  <div class="wrap filter-bar" id="filterBar">
+    <div class="filter-row" role="group" aria-label="빠른 필터">
+      <span class="filter-label">경품</span>
+      <div class="filter-chips" id="rewardChips">
+        <button class="filter-chip" type="button" data-reward="all" data-label="전체" aria-pressed="true">전체<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-reward="gift" data-label="기프티콘" aria-pressed="false">기프티콘<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-reward="voucher" data-label="상품권" aria-pressed="false">상품권<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-reward="point" data-label="포인트" aria-pressed="false">포인트<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-reward="cash" data-label="현금·사례비" aria-pressed="false">현금·사례비<span class="n">–</span></button>
+      </div>
+      <span class="filter-label">참여</span>
+      <div class="filter-chips" id="methodChips">
+        <button class="filter-chip" type="button" data-method="all" data-label="전체" aria-pressed="true">전체<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-method="quiz" data-label="초간단 퀴즈" aria-pressed="false">초간단 퀴즈<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-method="survey" data-label="설문·투표" aria-pressed="false">설문·투표<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-method="sns" data-label="SNS" aria-pressed="false">SNS<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-method="research" data-label="리서치·체험" aria-pressed="false">리서치·체험<span class="n">–</span></button>
+      </div>
+    </div>
+  </div>
+
   <div class="wrap">
     <ul class="list" id="list" aria-label="설문·이벤트 목록"></ul>
 
@@ -317,7 +349,7 @@
     <div class="guides-strip-head">
       <div class="guides-strip-title">
         <h2 id="guides-title">설문참여 꿀팁</h2>
-        <p>응모 전에 반복해서 생기는 질문 스물한 가지와, 설문 데이터의 출처를 다룬 특집 두 편을 정리했습니다.</p>
+        <p>응모 전에 반복해서 생기는 질문 스물다섯 가지와, 설문 데이터의 출처를 다룬 특집 두 편을 정리했습니다.</p>
       </div>
       <a href="guides/">매거진 전체 보기 →</a>
     </div>
@@ -476,6 +508,20 @@
           <p>지자체 공고문 두 줄에서 자격을 가르는 순서.</p>
         </a>
       </li>
+      <li>
+        <a href="guides/quiz-answer-speed.html">
+          <span class="kicker">24편 · 초성·OX 퀴즈</span>
+          <strong>초성 퀴즈·OX 퀴즈 이벤트, 정답 3초 만에 확인하고 제출하는 법</strong>
+          <p>문제 속 고유명사 하나로 기관 페이지 배너·보도자료까지 찾아가는 순서와, 제출 화면에서 걸리는 지점.</p>
+        </a>
+      </li>
+      <li>
+        <a href="guides/public-survey-winning-tips.html">
+          <span class="kicker">25편 · 설문과 확률</span>
+          <strong>공공기관·지자체 설문조사, 경품 당첨 확률 높이는 실전 팁</strong>
+          <p>당첨 인원과 경품 단가로 기대값을 가늠하고, 무성의 응답·연락 실수로 빠지는 자리를 줄이는 법.</p>
+        </a>
+      </li>
     </ul>
   </section>
 
@@ -609,7 +655,7 @@
   </div>
 </noscript>
 
-<script src="js/ads.js?v=20261210c" defer></script>
-<script src="js/app.js?v=20261210c" defer></script>
+<script src="js/ads.js?v=20261212a" defer></script>
+<script src="js/app.js?v=20261212a" defer></script>
 </body>
 </html>
