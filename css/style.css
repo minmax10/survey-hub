@@ -2096,3 +2096,14 @@ img, svg { max-width: 100%; }
   border-color: color-mix(in srgb, var(--urgent) 40%, var(--line));
   color: var(--urgent);
 }
+
+/* 좁은 화면에서 카드 내용이 목록 폭을 밀어내지 않게 (390px 실측에서 27px 넘침) */
+.list,
+.list > .item,
+.item-body,
+.item-content,
+.item-foot,
+.item-meta,
+.spot-card,
+.ev-card,
+.guide-mini { min-width: 0; }
