@@ -576,6 +576,30 @@ img, svg { max-width: 100%; }
 }
 .tab[aria-pressed="true"] .n { color: var(--ink-2); }
 
+/* 매거진 바로가기: 필터 버튼과 같은 모양의 링크 탭.
+   탭 줄이 가로로 넘치는 화면에서도 늘 보이도록 오른쪽 끝에 붙박이로 두고,
+   필터 탭은 그 아래로 지나가게 한다. */
+a.tab.is-magazine {
+  position: sticky;
+  right: 0;
+  padding-left: 12px;
+  background: var(--bg);
+  color: var(--ink-2);
+  text-decoration: none;
+}
+a.tab.is-magazine:hover { color: var(--ink); }
+/* 붙박이 탭 왼쪽으로 지나가는 필터 탭을 배경에 녹인다. */
+a.tab.is-magazine::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -12px;
+  width: 12px;
+  background: linear-gradient(to right, transparent, var(--bg));
+  pointer-events: none;
+}
+
 .tools {
   display: flex;
   align-items: center;
@@ -660,13 +684,14 @@ img, svg { max-width: 100%; }
     padding-top: 2px;
     padding-bottom: 10px;
   }
+  /* 붙박이 매거진 탭이 오른쪽 끝에 서므로 오른쪽 페이드 마스크는 걷어낸다. */
   .tabs {
     gap: 20px;
     width: 100%;
-    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent 100%);
-    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent 100%);
   }
   .tab { padding: 14px 0 12px; }
+  a.tab.is-magazine { padding-left: 10px; }
+  a.tab.is-magazine::before { left: -10px; width: 10px; }
   .tools { width: 100%; margin-left: 0; gap: 8px; }
   .search-field { flex: 1 1 auto; width: auto; }
   .search-field input { height: 40px; font-size: 14px; }

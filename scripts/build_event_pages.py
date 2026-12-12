@@ -468,7 +468,7 @@ def header_html() -> str:
     <nav class="site-nav" aria-label="주요 메뉴">
       <a href="../">공고 목록</a>
       <a href="index.html">전체 공고</a>
-      <a href="../guides/">참여 꿀팁</a>
+      <a href="../guides/">매거진</a>
       <a href="../about.html">소개</a>
     </nav>
   </div>
@@ -482,7 +482,7 @@ def footer_html(head: dict) -> str:
     <nav class="footer-nav" aria-label="푸터 메뉴">
       <a href="../" class="strong">공고 목록</a>
       <a href="index.html">전체 공고</a>
-      <a href="../guides/">설문참여 꿀팁</a>
+      <a href="../guides/">매거진</a>
       <a href="../about.html">사이트 소개</a>
       <a href="../privacy.html">개인정보처리방침</a>
     </nav>
@@ -822,7 +822,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
     <nav class="site-nav" aria-label="주요 메뉴">
       <a href="../">공고 목록</a>
       <a href="index.html" aria-current="page">전체 공고</a>
-      <a href="../guides/">참여 꿀팁</a>
+      <a href="../guides/">매거진</a>
       <a href="../about.html">소개</a>
     </nav>
   </div>
@@ -848,7 +848,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
     <p class="hub-notes-links">
       <a href="../about.html#entry-check">응모 전 공통 확인 사항</a>
       <span aria-hidden="true">·</span>
-      <a href="../about.html">선별·검수 기준</a>
+      <a href="../about.html">선별 기준</a>
     </p>
   </section>
 </main>
