@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 보안 헤더: 애드센스(adsbygoogle.js·Mediapartners-Google)와 폰트 CDN을 막지 않는 범위에서 설정 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://*.google.com https://www.gstatic.com https://*.gstatic.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googleadservices.com https://cdn.jsdelivr.net https://challenges.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://challenges.cloudflare.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'self' https: https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
+<title>구글폼 설문, 입력한 게 날아가는 건 '초안 저장됨'을 안 기다려서입니다 | 앤서픽</title>
+<meta name="description" content="4페이지짜리 구글폼을 세 번 다시 채웠습니다. 상단의 저장 표시가 뜨기 전에 '다음'을 누르면 왜 답이 날아가는지, 같은 폼을 두 곳에서 열면 왜 1페이지로 돌아가는지, 증상별로 갈라서 정리했습니다.">
+<meta name="author" content="앤서픽">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://minmax10.com/guides/google-form-draft-save.html">
+<meta name="google-adsense-account" content="ca-pub-1010841568199131">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
+<!-- GA4: CSP 때문에 인라인 대신 외부 파일로 큐를 채운다 -->
+<script src="../js/ga.js"></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="앤서픽">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="구글폼 설문, 입력한 게 날아가는 건 '초안 저장됨'을 안 기다려서입니다">
+<meta property="og:description" content="4페이지 폼을 세 번 다시 채웠습니다. 저장 표시가 뜨기 전에 '다음'을 누르면 생기는 일과, 1페이지로 돌아가는 이유.">
+<meta property="og:url" content="https://minmax10.com/guides/google-form-draft-save.html">
+<meta property="og:image" content="https://minmax10.com/assets/guides/google-form-draft-save-1.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="입력이 사라지는 네 지점을 정리한 도해">
+<meta property="article:published_time" content="2026-12-13">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="구글폼 설문, 입력한 게 날아가는 건 '초안 저장됨'을 안 기다려서입니다">
+<meta name="twitter:description" content="4페이지 폼을 세 번 다시 채웠습니다. 저장 표시가 뜨기 전에 '다음'을 누르면 생기는 일과, 1페이지로 돌아가는 이유.">
+<meta name="twitter:image" content="https://minmax10.com/assets/guides/google-form-draft-save-1.webp">
+
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../css/style.css?v=20261212f">
+<link rel="stylesheet" href="../css/doc.css?v=20261212d">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://minmax10.com/guides/google-form-draft-save.html#article",
+      "headline": "구글폼 설문, 입력한 게 날아가는 건 '초안 저장됨'을 안 기다려서입니다",
+      "description": "4페이지짜리 구글폼을 세 번 다시 채운 기록. 초안 자동 저장이 페이지 전환과 부딪히는 지점, 1페이지로 돌아가는 이유, 상단 문구별 대응, 로그인 없이 하는 방법을 정리했습니다.",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "inLanguage": "ko-KR",
+      "articleSection": "실전 · 응모 폼",
+      "author": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/" },
+      "publisher": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/", "logo": { "@type": "ImageObject", "url": "https://minmax10.com/og-image.png" } },
+      "image": [
+        "https://minmax10.com/assets/guides/google-form-draft-save-1.webp",
+        "https://minmax10.com/assets/guides/google-form-draft-save-2.webp"
+      ],
+      "mainEntityOfPage": "https://minmax10.com/guides/google-form-draft-save.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "앤서픽", "item": "https://minmax10.com/" },
+        { "@type": "ListItem", "position": 2, "name": "매거진", "item": "https://minmax10.com/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "구글폼 설문, 입력한 게 날아가는 건 '초안 저장됨'을 안 기다려서입니다" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header mag-header">
+  <div class="header-inner">
+    <a class="brand" href="./">앤서픽<span class="mag-mark">매거진</span></a>
+    <nav class="site-nav" aria-label="매거진 메뉴">
+      <a href="../">공고 목록으로</a>
+      <a href="./">전체 글</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="guide">
+    <p class="mag-kicker"><a href="./">앤서픽 매거진</a> · 26편</p>
+    <h1>구글폼 설문, 입력한 게 날아가는 건 '초안 저장됨'을 안 기다려서입니다</h1>
+    <p class="guide-meta"><span>발행 2026.12.13</span><span>실전 · 응모 폼</span><span>앤서픽 편집부</span></p>
+
+    <div class="prose">
+      <p class="guide-lede">
+        12월 13일 오전, 4페이지짜리 구글폼 만족도 조사를 채우고 있었습니다. 1페이지는 회원인지, 2페이지는 누리집을 얼마나 썼는지, 3페이지는 항목별 만족도, 4페이지는 경품을 받을 이름과 휴대전화 번호였습니다. 3페이지까지 채우고 '다음'을 누르는 순간, 저장된 초안을 불러오겠다는 안내가 떴습니다. '업데이트'를 눌렀더니 1페이지로 돌아갔고, 방금 채운 답은 없었습니다. 같은 일을 세 번 겪고 나서야 원인을 알았습니다. 답이 날아간 건 폼이 이상해서가 아니라, '초안 저장됨'이 뜨기 전에 '다음'을 눌렀기 때문이었습니다.
+      </p>
+
+      <p>
+        이 글은 그날의 기록입니다. 왜 그런 일이 생기는지, 화면에 뜨는 문구가 각각 무슨 뜻인지, 그리고 지금은 어떻게 하고 있는지 순서대로 적었습니다. 4페이지 폼을 다시 채우는 데 걸린 시간은 20분이었고, 그중 16분은 같은 자리를 세 번 돈 값입니다.
+      </p>
+
+      <h2 id="what">네 번 채우고 세 번 날렸습니다</h2>
+
+      <p>
+        첫 번째는 그냥 당황했습니다. 1페이지로 돌아간 화면에서 위로 올려 봤지만 남아 있는 건 비어 있는 선택지뿐이었습니다. 두 번째에는 3페이지에서 같은 안내가 떴고, 이번엔 '업데이트'를 누르지 않고 Esc로 창을 닫았습니다. 그랬더니 이번에는 4페이지에서 제출을 누른 뒤에 같은 창이 다시 떴습니다. 세 번째는 새 탭에서 처음부터 채웠는데, 2페이지에서 또 돌아갔습니다.
+      </p>
+
+      <p>
+        네 번째에야 순서를 바꿨습니다. 답을 채우고 바로 '다음'을 누르는 대신, 화면 위쪽의 저장 표시가 바뀌는 것을 확인한 다음 눌렀습니다. 그때부터 페이지가 넘어갔고, 마지막에 '참여해주셔서 감사합니다'를 보고 나서야 끝났습니다. 서두르지 않으면 되는 일이었는데, 서두른 덕에 세 번을 다시 했습니다.
+      </p>
+
+      <h2 id="draft">화면의 범인은 '초안'입니다</h2>
+
+      <p>
+        구글폼은 로그인한 계정으로 작성하면 진행 내용을 초안으로 자동 저장합니다. 구글 안내에 따르면 마지막으로 고친 때부터 30일 동안 보관되고, 저장되면 폼 위쪽에 '초안 저장됨'이라는 표시가 뜹니다(안내문에는 '저장된 초안'으로 적혀 있습니다). 기기를 바꿔 이어 쓰라고 만든 기능입니다. 회사에서 쓰던 폼을 집에서 마저 채우는 식으로요.
+      </p>
+
+      <p>
+        문제는 이 기능이 한 사람이 한 곳에서 쓴다는 전제 위에 서 있다는 점입니다. 같은 폼을 두 곳에서 열면 초안이 두 개가 되고, 폼은 어느 쪽이 최신인지 물어봅니다. 그때 뜨는 게 '업데이트' 버튼이 달린 창입니다. 제가 만난 게 정확히 그 창이었습니다. 탭을 여러 개 열어 두고 왔다 갔다 했고, 그 사이에 저장이 밀렸습니다.
+      </p>
+
+      <p>
+        초안이 저장되지 않는 경우도 있습니다. 인터넷이 끊겼거나, 폼을 만든 사람이 자동 저장을 꺼 두었거나('저장 사용 중지됨'), 일시적인 오류가 났을 때('초안을 저장할 수 없습니다')입니다. 구글은 뒤의 두 경우에도 제출은 가능하지만, 제출하기 전에 창을 닫으면 작성한 내용을 잃을 수 있다고 안내합니다.
+      </p>
+
+      <h2 id="page1">왜 하필 1페이지로 돌아갈까</h2>
+
+      <p>
+        '업데이트'는 화면에 있는 답을 저장하는 버튼이 아니라, 서버에 저장된 초안을 다시 불러오는 버튼입니다. 그래서 누르면 폼이 처음부터 다시 그려지고, 보던 페이지도 함께 초기화됩니다. 3페이지에서 눌렀는데 1페이지가 나오는 이유가 여기 있습니다. 폼은 내가 어디까지 봤는지를 기억하지 않습니다.
+      </p>
+
+      <p>
+        불러온 초안도 마지막으로 저장된 시점의 답입니다. 답을 입력하면 저장이 조금 늦게 따라옵니다. 저장이 끝나기 전에 '다음'을 누르면 화면은 넘어가지만, 그 페이지에서 고친 마지막 몇 글자는 초안에 들어가지 않습니다. 화면은 1페이지로 돌아가고, 그 사이에 친 답은 저장본에 없습니다. 두 겹으로 잃는 셈입니다.
+      </p>
+
+      <p>
+        그래서 순서가 중요합니다. 답을 채우고, 저장 표시가 바뀌는 것을 보고, 그다음에 '다음'을 누릅니다. 페이지마다 3초쯤 더 쓰는 대신, 처음부터 다시 채우는 5분을 아끼는 거래입니다.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guides/google-form-draft-save-1.webp" width="1200" height="675" alt="저장 전에 다음 누르기, 같은 폼을 두 곳에서 열기, 확인 창의 업데이트와 새로고침, 제출 직전 막힘으로 나눈 네 지점 도해" loading="lazy" decoding="async">
+        <figcaption>입력이 사라지는 지점은 이렇게 네 곳입니다. 앞의 셋은 저장이 따라오기 전에 화면을 옮겨서, 마지막 하나는 응답 자체가 접수되지 않아서 생깁니다. <span class="fig-source">정리: 앤서픽 편집부</span></figcaption>
+      </figure>
+
+      <h2 id="wait">'초안 저장됨'을 기다리는 3초</h2>
+
+      <p>
+        지금은 이 순서로 합니다. 폼이 길수록 효과가 크고, 1페이지짜리 짧은 폼에서는 그냥 지나쳐도 되는 항목이 몇 개 있습니다.
+      </p>
+
+      <ul>
+        <li>폼을 열면 먼저 위쪽 문구를 봅니다. '초안 저장됨'이면 안전하고, '저장 사용 중지됨'이면 이 창을 닫는 순간 끝이라는 뜻입니다.</li>
+        <li>폼은 한 탭에서만 엽니다. 휴대폰으로도 같이 열지 않습니다. 두 곳에서 열면 초안이 갈라집니다.</li>
+        <li>페이지마다 답을 채우고, 저장 표시가 바뀌는 것을 확인한 뒤 '다음'을 누릅니다. 대개 1~2초면 바뀝니다. 안 바뀌면 3초 더 기다립니다.</li>
+        <li>'업데이트' 창이 뜨면 바로 누르지 않습니다. 화면에 있는 답이 서버 초안보다 최신일 수 있습니다. 창을 닫고 채우던 데까지 마친 뒤 제출합니다.</li>
+        <li>주관식이 길면 메모장에 먼저 쓰고 붙여넣습니다. 긴 문장일수록 저장이 늦게 따라오고, 다시 쓰는 비용이 가장 큽니다.</li>
+        <li>제출하면 완료 화면을 캡처합니다. 나중에 접수 확인을 물을 때 가장 빠른 근거입니다.</li>
+      </ul>
+
+      <p>
+        창을 닫는 방법은 Esc를 누르거나 창 바깥을 클릭하면 됩니다. 다만 저장 자체가 계속 실패하고 있다면 닫고 다시 채우는 게 능사가 아닙니다. 그때는 열려 있는 창을 그대로 두고, 남은 문항을 채워 제출까지 끝내는 편이 낫습니다. 구글도 저장 오류가 나도 제출은 가능하다고 안내하니까요.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guides/google-form-draft-save-2.webp" width="1200" height="675" alt="저장된 초안, 저장 사용 중지됨, 초안을 저장할 수 없습니다 세 문구와 각각의 대응을 정리한 도해" loading="lazy" decoding="async">
+        <figcaption>폼 위쪽에 뜨는 문구가 지금 상태를 알려 줍니다. 문구가 다르면 할 일도 다릅니다. <span class="fig-source">자료: Google 고객센터 'Google 양식에서 작성 중인 응답 자동저장하기'</span></figcaption>
+      </figure>
+
+      <h2 id="symptoms">증상이 비슷해도 원인은 다릅니다</h2>
+
+      <p>
+        같은 증상처럼 보여도 원인이 다르면 할 일도 다릅니다. 제가 겪은 것과, 공고 폼을 정리하면서 마주친 것을 한 표로 모았습니다.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>화면에서 보이는 것</th><th>실제 원인</th><th>그때 할 일</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>'다음'이 눌리지 않음</td><td>필수 문항 누락, 형식 오류</td><td>빨간 안내 문구를 읽고 그 문항만 고칩니다</td></tr>
+            <tr><td>'다음'을 눌렀는데 이전 섹션으로</td><td>만든 사람이 답에 따라 되돌리는 분기 설정</td><td>고장이 아닙니다. 답을 바꿔 경로를 확인합니다</td></tr>
+            <tr><td>저장 초안 확인 창이 반복</td><td>같은 폼을 두 곳에서 엶, 저장 밀림</td><td>창을 닫고 한 탭만 남깁니다</td></tr>
+            <tr><td>'초안을 저장할 수 없습니다'</td><td>오프라인, 일시 오류</td><td>창을 닫지 말고 그 상태로 제출합니다</td></tr>
+            <tr><td>'저장 사용 중지됨'</td><td>만든 사람이 자동 저장을 끔</td><td>새로고침·닫기 금지. 한 번에 채웁니다</td></tr>
+            <tr><td>'양식에서 더 이상 응답을 받지 않습니다'</td><td>마감(날짜·응답 수)</td><td>초안은 남지만 제출 불가. 다음 공고로</td></tr>
+            <tr><td>빈 폼이 열림</td><td>다른 계정, 초안 만료(30일)</td><td>초안을 만든 계정으로 원래 링크를 다시 엽니다</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        두 번째 줄은 헷갈리기 쉽습니다. 폼을 만든 사람이 특정 답을 고르면 앞 섹션으로 보내도록 설정할 수 있습니다. 제가 겪은 '1페이지로 돌아감'과 겉모습은 비슷하지만 이건 정상 동작입니다. 아무 답도 안 채웠는데 '다음'을 눌렀을 때 이전으로 돌아간다면 분기를 의심해 보세요. 반대로 답을 채운 뒤에 돌아간다면 저장 문제일 가능성이 큽니다.
+      </p>
+
+      <p>
+        마지막 줄도 2026년 들어 달라졌습니다. 폼을 만든 사람이 날짜와 시각, 또는 응답 수를 정해 자동으로 닫을 수 있게 됐습니다. 공고에 적힌 마감일이 지나지 않았는데 '더 이상 응답을 받지 않습니다'가 뜨면 응답 수 제한이 걸린 경우입니다. 초안은 남아 있어도 제출은 안 됩니다. 마감을 재촉하는 공고일수록 일찍 끝내는 편이 안전한 이유입니다.
+      </p>
+
+      <h2 id="no-login">로그인을 안 하면 초안이 없습니다</h2>
+
+      <p>
+        초안은 로그인한 계정에만 붙습니다. 로그인을 풀고(시크릿창) 작성하면 초안 자체가 생기지 않으니, 두 곳에서 열어도 충돌할 일이 없습니다. 대신 답은 그 탭 안에만 있습니다. 창을 닫거나 새로고침하면 그대로 끝입니다.
+      </p>
+
+      <p>
+        그래서 짧은 폼에는 이쪽이 편합니다. 초성 퀴즈나 투표처럼 1~3분이면 끝나는 폼, 같은 폼을 여러 번 내야 하는 폼이 그렇습니다. 반대로 파일 업로드가 있거나, 응답을 1회로 제한했거나, 이메일 주소를 수집하는 폼은 로그인이 필요합니다. 이 세 가지는 구글이 로그인한 응답자에게만 허용하는 기능입니다.
+      </p>
+
+      <p>
+        개인정보를 넣는 폼이라면 로그인 상태가 오히려 이력이 남는다는 점도 생각해 두세요. 초안에는 이름과 연락처도 함께 들어갑니다. 공용 컴퓨터라면 시크릿창이 낫고, 남의 컴퓨터에서 채웠다면 끝난 뒤 하단 오른쪽의 '양식 지우기'로 답을 비워 두는 편이 좋습니다. 다만 이건 화면의 답을 지우는 기능이지, 이미 낸 응답을 되돌리는 기능은 아닙니다.
+      </p>
+
+      <h2 id="routine">이렇게 하고 있습니다</h2>
+
+      <p>
+        12월 13일 그 폼은 4페이지, 문항은 스무 개 남짓이었습니다. 제대로 했다면 4분, 세 번 다시 채운 덕에 20분이 걸렸습니다. 경품은 2만 원권 30명이었으니, 시간을 돈으로 환산하면 응모 자체가 손해였던 셈입니다. 그래도 배운 건 남았습니다. 폼이 길수록, 마감이 가까울수록 '다음'을 누르기 전 3초가 아깝지 않습니다.
+      </p>
+
+      <p>
+        그날 이후로는 폼을 열면 제일 먼저 위쪽 문구를 봅니다. '초안 저장됨'이면 평소처럼 채우고, 아무 문구도 없으면 로그인을 안 한 것이니 창을 닫으면 끝이라는 걸 기억해 둡니다. 폼 도구마다 저장 방식이 다릅니다. 구글폼은 계정에 초안을 남기고, 기관 자체 폼은 저장 기능이 아예 없는 경우가 많습니다. 도구별로 어디서 막히는지는 8편에 정리해 두었습니다.
+      </p>
+    </div>
+
+    <nav class="guide-pager" aria-label="이전·다음 글">
+      <a href="public-survey-winning-tips.html">
+        <span class="dir">← 이전 글</span>
+        <strong>공공기관·지자체 설문조사, 경품 당첨 확률 높이는 실전 팁</strong>
+      </a>
+    </nav>
+
+    <div class="guide-foot">
+      <p class="guide-source">이 글의 증상과 대응은 2026년 12월 13일 4페이지짜리 구글폼 만족도 조사를 채우며 겪은 기록과, Google 고객센터의 'Google 양식에서 작성 중인 응답 자동저장하기'·'Google 양식에 응답하는 동안 자주 발생하는 오류 해결하기' 안내를 바탕으로 썼습니다. 화면 문구는 계정·언어·폼 설정에 따라 다를 수 있고, 폼을 만든 사람의 설정에 따라 자동 저장이 꺼져 있을 수도 있습니다.</p>
+      <ul class="related">
+        <li><a href="form-platform-compare.html"><span>응모 폼이 구글폼·네이버폼·기관 자체 폼일 때 막히는 지점</span></a></li>
+        <li><a href="survey-answer-guide.html"><span>설문 주관식, 세 문장이면 충분합니다</span></a></li>
+        <li><a href="public-survey-winning-tips.html"><span>공공기관·지자체 설문조사, 경품 당첨 확률 높이는 실전 팁</span></a></li>
+        <li><a href="early-close-timing.html"><span>마감일보다 먼저 끝나는 이벤트 — 조기 마감의 구조와 놓치지 않는 시간</span></a></li>
+      </ul>
+      <p class="guide-bottom"><a href="../">공고 목록 보기</a></p>
+    </div>
+    <section id="comments" class="comments" data-slug="google-form-draft-save" data-turnstile-sitekey="0x4AAAAAAGn4G2dHAVhLA7af" aria-labelledby="comments-title">
+      <div class="comments-head">
+        <h2 class="comments-title" id="comments-title">댓글<span class="comments-count" data-count hidden></span></h2>
+        <p class="comments-note">이름과 비밀번호만으로 남길 수 있습니다. 비밀번호는 댓글을 지울 때만 쓰고, 되돌릴 수 없는 형태로 저장합니다. 이메일은 받지 않습니다.</p>
+      </div>
+      <form class="comment-form" novalidate>
+        <div class="comment-fields">
+          <p class="comment-field">
+            <label for="comment-nick">이름</label>
+            <input id="comment-nick" name="nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="1~20자" required>
+          </p>
+          <p class="comment-field">
+            <label for="comment-pass">삭제용 비밀번호</label>
+            <input id="comment-pass" name="password" type="password" maxlength="20" autocomplete="new-password" placeholder="4~20자" required>
+          </p>
+        </div>
+        <p class="comment-field">
+          <label for="comment-body">댓글</label>
+          <textarea id="comment-body" name="content" rows="4" maxlength="1000" placeholder="이 글에 대한 생각을 남겨 주세요." required></textarea>
+        </p>
+        <div class="comment-foot">
+          <div class="comment-turnstile" data-turnstile></div>
+          <button class="comment-submit" type="submit">댓글 남기기</button>
+        </div>
+        <p class="comment-status" data-status role="status" aria-live="polite" hidden></p>
+      </form>
+      <ol class="comment-list" data-list></ol>
+      <p class="comment-empty" data-empty>아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+      <noscript><p class="comments-note">댓글은 자바스크립트를 켜야 볼 수 있습니다.</p></noscript>
+    </section>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="푸터 메뉴">
+      <a href="../" class="strong">공고 목록</a>
+      <a href="./">매거진</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-legal">
+      © 2026 앤서픽. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
+    </p>
+  </div>
+</footer>
+<!-- 댓글: Cloudflare Worker + D1, 사람 확인은 Turnstile -->
+<script src="../js/comments.js?v=20261212a" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</body>
+</html>
