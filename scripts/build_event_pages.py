@@ -670,16 +670,16 @@ def closed_banner_html(item: dict, items: list[dict], now) -> str:
         moved_to = item.get("movedTo") or ""
         target = next((other for other in items if other["id"] == moved_to), None)
         if target and not base.is_expired(target.get("deadline"), now):
-            link = f'<a class="closed-cta" href="{esc(target["id"])}.html">같은 공고로 이동하기</a>'
+            link = f'<a class="detail-cta closed-cta" href="{esc(target["id"])}.html">같은 공고로 이동하기</a>'
             body = (
                 "이 주소의 공고는 같은 내용의 공고로 정리되어 다른 주소에서 안내하고 있습니다. "
                 f"<strong>{esc(target['title'])}</strong> 페이지에서 지금도 참여할 수 있는지 확인해 보세요."
             )
         elif target:
-            link = f'<a class="closed-cta" href="{esc(target["id"])}.html">같은 공고 보기</a>'
+            link = f'<a class="detail-cta closed-cta" href="{esc(target["id"])}.html">같은 공고 보기</a>'
             body = "이 주소의 공고는 같은 내용의 공고로 정리되어 다른 주소에서 안내하고 있습니다. 그 공고도 마감되었습니다."
         else:
-            link = '<a class="closed-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
+            link = '<a class="detail-cta closed-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
             body = "이 주소의 공고는 목록에서 정리되어 지금은 안내하지 않습니다."
         return (
             '<div class="closed-banner" role="status">'
@@ -700,7 +700,7 @@ def closed_banner_html(item: dict, items: list[dict], now) -> str:
         '<p class="closed-mark">해당 설문·이벤트는 마감(종료)되었습니다</p>'
         f'<p class="closed-text">{when} 지금은 접수할 수 없습니다. 이 페이지는 검색·외부 링크로 '
         "들어온 분을 위해 남겨 두었습니다. 아래에서 지금 접수 중인 공고를 확인해 보세요.</p>"
-        '<a class="closed-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
+        '<a class="detail-cta closed-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
         + (f'<p class="closed-sub">지금 참여 가능한 공고 {len(chosen)}건</p>{picks}' if chosen else '')
         + "</div>"
     )
