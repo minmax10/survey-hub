@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 12:35",
+ "updated": "2026-12-14 15:2x",
  "site": {
   "name": "앤서픽",
   "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -33,6 +33,48 @@
  ],
  "items": [
   {
+   "id": "public-design-pilot-inconvenience-2026",
+   "title": "[공공디자인 파일럿] 공공장소·서비스 불편 경험 캠페인",
+   "organizer": "문화체육관광부 · 한국공예·디자인문화진흥원",
+   "category": "vote",
+   "tag": "설문",
+   "reward": "편의점 5천원권 · 올리브영 5만원권",
+   "winners": "편의점 150명 + 올리브영 10명 추첨",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-01 ~ 12-20",
+   "estimatedMinutes": 4,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "편의점 5천원권 150명 + 올리브영 10명",
+    "count": 160
+   },
+   "privacy": {
+    "label": "이름·휴대전화만",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성별",
+     "연령대",
+     "이름",
+     "휴대전화"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "객관식 7문항 + 주관식 2개 · 3~5분"
+   },
+   "eligibility": [
+    "일상에서 공공공간·시설·서비스를 이용한 국민 누구나 참여할 수 있고, 회원가입이나 로그인은 필요하지 않습니다",
+    "겪은 불편을 ① 어디서 ② 무엇을 하던 중 ③ 어떤 점이 ④ 그 때문에 생긴 일 ⑤ 얼마나 자주 겪었는지 순서로 적습니다",
+    "개인 경험을 묻기 때문에 본인이 실제로 겪은 일을 적어야 하고, 이름·휴대전화와 개인정보 동의를 넣어야 응모가 끝납니다"
+   ],
+   "summary": "문화체육관광부가 주최하고 한국공예·디자인문화진흥원이 주관하는 '공공디자인 파일럿' 국민수요 발굴 캠페인입니다. 버스 정류장에서 비를 맞은 일, 안내판을 보고도 길을 헤맨 일처럼 지나치기 쉬운 공공공간·시설·서비스의 불편을 시민이 직접 알려 주는 조사로, 모인 의견은 공공디자인 사업 운영에 쓰입니다. 참여자 150명에게 편의점 모바일 금액권 5천원, 우수 사례 10명에게 올리브영 모바일 금액권 5만원을 줍니다.",
+   "tip": "주관식이 두 칸이라 경험을 구체적으로 적어야 하는 조사입니다. 화장실·안내 사인·계단·횡단보도 대기 공간처럼 자주 지나치는 곳에서 있었던 일을 하나 골라 '어디서 무엇이 불편했는지 → 그래서 무슨 일이 생겼는지 → 얼마나 자주인지'를 한두 문장씩 쓰면 됩니다. 서로 다른 경험은 여러 번 제출할 수 있지만 경품은 1인 1회 지급입니다.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ/viewform"
+  },
+  {
    "id": "kncap-ev5-safety-survey-2026",
    "title": "[KNCAP] 자동차안전도평가 만족도 설문 (2027 EV5)",
    "organizer": "한국자동차안전평가연구원(KNCAP)",
@@ -44,24 +86,24 @@
    "deadlineNote": "2026-12-14 ~ 12-22",
    "estimatedMinutes": 2,
    "winChance": {
-    "level": "medium",
+    "level": "mid",
     "label": "보통",
-    "note": "배민 상품권 50명",
+    "note": "50명 추첨",
     "count": 50
    },
    "privacy": {
-    "label": "이름·휴대전화만",
-    "level": "basic",
-    "login": false,
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": true,
     "fields": [
      "성명",
-     "휴대전화"
+     "연락처"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "객관식 4문항 · 1~3분"
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
    },
    "eligibility": [
     "국민 누구나 참여할 수 있고 로그인이나 회원가입은 필요하지 않습니다",
@@ -84,24 +126,24 @@
    "deadlineNote": "2026-12-09 ~ 12-15",
    "estimatedMinutes": 4,
    "winChance": {
-    "level": "medium",
+    "level": "mid",
     "label": "보통",
-    "note": "네이버페이 1만원 30명",
+    "note": "30명 추첨",
     "count": 30
    },
    "privacy": {
-    "label": "이름·휴대전화만",
-    "level": "basic",
-    "login": false,
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": true,
     "fields": [
-     "성함",
-     "휴대전화"
+     "성명",
+     "연락처"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "6문항 + 아이디어 한 줄 · 4분"
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
    },
    "eligibility": [
     "만 14세 이상이면 누구나 참여할 수 있고 회원가입이나 로그인은 필요하지 않습니다",
@@ -124,24 +166,24 @@
    "deadlineNote": "2026-12-09 ~ 12-15",
    "estimatedMinutes": 3,
    "winChance": {
-    "level": "medium",
+    "level": "mid",
     "label": "보통",
-    "note": "네이버페이 1만원 30명",
+    "note": "30명 추첨",
     "count": 30
    },
    "privacy": {
-    "label": "이름·휴대전화만",
-    "level": "basic",
-    "login": false,
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": true,
     "fields": [
-     "성함",
-     "휴대전화"
+     "성명",
+     "연락처"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "OX 6문항 · 3분"
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
    },
    "eligibility": [
     "만 14세 이상이면 누구나 참여할 수 있고 회원가입·로그인은 필요하지 않습니다",
@@ -166,21 +208,22 @@
    "winChance": {
     "level": "low",
     "label": "낮음",
-    "note": "시상 4명 · 아이디어 심사"
+    "note": "최우수 1명·우수 1명·장려 2명",
+    "count": 2
    },
    "privacy": {
-    "label": "제안서 서식",
-    "level": "basic",
+    "label": "성명·이메일",
+    "level": "contact",
     "login": false,
     "fields": [
      "성명",
-     "연락처"
+     "이메일"
     ]
    },
    "difficulty": {
-    "level": "medium",
-    "label": "보통",
-    "note": "제안서 작성 후 이메일 제출 · 1인 1건"
+    "level": "hard",
+    "label": "까다로움",
+    "note": "20분 분량"
    },
    "eligibility": [
     "만 18세 이상 전국민 누구나 참여할 수 있고, 1인 1건만 낼 수 있습니다",
@@ -205,23 +248,21 @@
    "winChance": {
     "level": "high",
     "label": "높음",
-    "note": "투썸플레이스 커피·디저트 100명",
+    "note": "100명 추첨",
     "count": 100
    },
    "privacy": {
-    "label": "연령·거주지·성별만",
+    "label": "성별",
     "level": "basic",
-    "login": false,
+    "login": true,
     "fields": [
-     "연령대",
-     "거주 지역",
      "성별"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "객관식 4페이지 · 4분"
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
    },
    "eligibility": [
     "인천항만공사 SNS 채널을 팔로우(구독)한 누구나 참여할 수 있고, 회원가입은 필요하지 않습니다",
@@ -246,22 +287,22 @@
    "winChance": {
     "level": "high",
     "label": "높음",
-    "note": "메가커피 100명·네이버페이 5,000원 50명·10,000원 15명",
+    "note": "165명 추첨",
     "count": 165
    },
    "privacy": {
-    "label": "성명·휴대전화",
+    "label": "성명·연락처",
     "level": "contact",
-    "login": false,
+    "login": true,
     "fields": [
      "성명",
-     "휴대전화 번호"
+     "연락처"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "객관식 위주 5페이지, 5분"
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
    },
    "eligibility": [
     "문화예술교육에 관심 있는 누구나 참여할 수 있고, 로그인과 회원가입은 필요하지 않습니다",
@@ -290,18 +331,15 @@
     "count": 100
    },
    "privacy": {
-    "label": "성명·휴대전화",
-    "level": "contact",
+    "label": "로그인 불필요",
+    "level": "unknown",
     "login": false,
-    "fields": [
-     "성명",
-     "휴대전화 번호"
-    ]
+    "fields": []
    },
    "difficulty": {
     "level": "easy",
     "label": "쉬움",
-    "note": "힌트 링크에서 이력번호 확인 후 4지선다 1문항"
+    "note": "짧은 문항"
    },
    "eligibility": [
     "누구나 로그인 없이 참여할 수 있습니다",
@@ -330,21 +368,18 @@
     "count": 10
    },
    "privacy": {
-    "label": "성명·성별·연령·휴대전화·거주지역",
+    "label": "연락처·성별",
     "level": "contact",
     "login": false,
     "fields": [
-     "성명",
-     "성별",
-     "연령",
-     "휴대전화 번호",
-     "거주지역"
+     "연락처",
+     "성별"
     ]
    },
    "difficulty": {
     "level": "easy",
     "label": "쉬움",
-    "note": "빈칸 한 단어를 적는 퀴즈"
+    "note": "짧은 문항"
    },
    "eligibility": [
     "대구 시민이 아니어도 참여할 수 있고, 거주지역은 시·군·구 선택지에 없으면 '기타'를 고릅니다",
@@ -374,17 +409,17 @@
     "count": 100
    },
    "privacy": {
-    "label": "휴대전화 번호",
+    "label": "연락처",
     "level": "contact",
     "login": false,
     "fields": [
-     "휴대전화 번호"
+     "연락처"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "객관식 10문항과 주관식 1문항, 3~5분"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "학생·학부모·교원·일반회원 누구나 참여할 수 있습니다",
@@ -415,12 +450,11 @@
     "count": 100
    },
    "privacy": {
-    "label": "성명·연락처",
+    "label": "연락처",
     "level": "contact",
     "login": false,
     "fields": [
-     "성명",
-     "휴대전화"
+     "연락처"
     ]
    },
    "difficulty": {
@@ -451,23 +485,24 @@
    "winChance": {
     "level": "high",
     "label": "높음",
-    "note": "133명 추첨(메가커피 아메리카노 120명 포함)",
+    "note": "133명 추첨",
     "count": 133
    },
    "privacy": {
-    "label": "성명·연락처·SNS 아이디",
-    "level": "contact",
+    "label": "성명·연락처·성별+더",
+    "level": "wide",
     "login": false,
     "fields": [
      "성명",
-     "휴대전화 번호",
-     "팔로우한 계정 아이디"
+     "연락처",
+     "성별",
+     "SNS 아이디"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "객관식 20문항과 주관식 1문항, 3~5분"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "응모 대상에 제한이 없어 전국 어디서나 참여할 수 있습니다",
@@ -503,13 +538,13 @@
     "login": false,
     "fields": [
      "성명",
-     "휴대전화 번호"
+     "연락처"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "객관식 11문항과 주관식 2문항"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "응모 대상에 제한이 없어 전국 어디서나 참여할 수 있습니다",
@@ -535,22 +570,19 @@
    "winChance": {
     "level": "mid",
     "label": "보통",
-    "note": "50명 추첨(퀴즈 만점자 대상)",
+    "note": "50명 추첨",
     "count": 50
    },
    "privacy": {
-    "label": "성명·연락처",
-    "level": "contact",
+    "label": "로그인 불필요",
+    "level": "unknown",
     "login": false,
-    "fields": [
-     "성명",
-     "연락처"
-    ]
+    "fields": []
    },
    "difficulty": {
     "level": "hard",
-    "label": "어려움",
-    "note": "보고서 표에서 정답 5개 찾기"
+    "label": "까다로움",
+    "note": "15분 분량"
    },
    "eligibility": [
     "응모 대상에 제한이 없어 전국 어디서나 참여할 수 있습니다",
@@ -590,7 +622,7 @@
    "difficulty": {
     "level": "normal",
     "label": "보통",
-    "note": "설문 응답(8단계)"
+    "note": "설문 응답"
    },
    "eligibility": [
     "부산일자리정보망 회원이 아니어도 비회원으로 참여할 수 있습니다",
@@ -620,18 +652,17 @@
     "count": 150
    },
    "privacy": {
-    "label": "성명·연락처",
-    "level": "contact",
+    "label": "성명",
+    "level": "basic",
     "login": false,
     "fields": [
-     "성명",
-     "연락처"
+     "성명"
     ]
    },
    "difficulty": {
     "level": "normal",
     "label": "보통",
-    "note": "설문 응답(33단계)"
+    "note": "설문 응답"
    },
    "eligibility": [
     "아르코 인스타그램(@arkokorea)을 비롯한 SNS 채널을 보고 참여하는 누구나 응모할 수 있습니다",
@@ -661,12 +692,14 @@
     "count": 150
    },
    "privacy": {
-    "label": "성명·연락처",
-    "level": "contact",
+    "label": "성명·연락처·이메일+더",
+    "level": "wide",
     "login": false,
     "fields": [
      "성명",
-     "연락처"
+     "연락처",
+     "이메일",
+     "성별"
     ]
    },
    "difficulty": {
@@ -702,14 +735,10 @@
     "count": 60
    },
    "privacy": {
-    "label": "성명·연락처·인스타그램 아이디",
-    "level": "contact",
-    "login": true,
-    "fields": [
-     "성명",
-     "연락처",
-     "인스타그램 아이디"
-    ]
+    "label": "공고 참조",
+    "level": "unknown",
+    "login": false,
+    "fields": []
    },
    "difficulty": {
     "level": "normal",
@@ -1430,10 +1459,11 @@
     "count": 10
    },
    "privacy": {
-    "label": "SNS 아이디",
+    "label": "생년월일·SNS 아이디",
     "level": "basic",
     "login": false,
     "fields": [
+     "생년월일",
      "SNS 아이디"
     ]
    },
@@ -1591,10 +1621,15 @@
     "count": 10
    },
    "privacy": {
-    "label": "없음",
-    "level": "none",
+    "label": "연락처·주소·생년월일+더",
+    "level": "wide",
     "login": false,
-    "fields": []
+    "fields": [
+     "연락처",
+     "주소",
+     "생년월일",
+     "SNS 아이디"
+    ]
    },
    "difficulty": {
     "level": "easy",
@@ -2441,11 +2476,12 @@
     "count": 50
    },
    "privacy": {
-    "label": "인스타그램 아이디·인증 캡처",
+    "label": "생년월일·SNS 아이디",
     "level": "basic",
     "login": false,
     "fields": [
-     "인스타그램 아이디"
+     "생년월일",
+     "SNS 아이디"
     ]
    },
    "difficulty": {
