@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:54:34+09:00",
+ "updated": "2026-12-15T06:10:08+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -3028,6 +3028,84 @@
    "url": "https://danjong.ywfestival.com/danjong"
   },
   {
+   "id": "namhae-bomulcho-festival-comment-2026",
+   "title": "남해군 「제3회 남해 보물초 시금치 축제」 댓글 이벤트",
+   "organizer": "남해군",
+   "category": "vote",
+   "tag": "댓글",
+   "reward": "모바일 상품권 1만원권",
+   "winners": "100명",
+   "deadline": "2026-12-17T23:59:00+09:00",
+   "deadlineNote": "2026-12-10 ~ 12-17",
+   "estimatedMinutes": 5,
+   "winChance": {
+    "level": "medium",
+    "label": "보통",
+    "note": "100명 추첨"
+   },
+   "privacy": {
+    "label": "인스타그램 아이디·네이버 로그인",
+    "level": "login",
+    "login": true,
+    "fields": [
+     "인스타그램 아이디",
+     "이름",
+     "휴대전화"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "팔로우 + 댓글 + 인증 화면 폼 제출"
+   },
+   "eligibility": [
+    "남해군 공식 인스타그램 팔로우 또는 블로그 이웃 추가가 필요합니다",
+    "이벤트 게시물에 재료 번호나 이름을 댓글로 남깁니다",
+    "팔로우·댓글 인증 화면을 네이버 폼으로 제출해야 응모가 끝납니다(네이버 로그인 필요)"
+   ],
+   "summary": "제3회 남해 보물초 시금치 축제를 알리는 댓글 이벤트입니다. 보물초 김밥에 넣고 싶은 재료 네 가지(죽방멸치볶음·마늘종장아찌·한우불고기·창선고사리) 중 하나를 골라 댓글로 남기면, 추첨으로 100명에게 모바일 상품권 1만원권을 줍니다(발표 12/22).",
+   "tip": "조건이 세 단계라 댓글만 달면 끝나지 않습니다. 팔로우와 댓글 화면을 캡처해 두었다가 마지막 네이버 폼에 올려야 추첨 대상이 되고, 폼은 네이버 로그인을 요구합니다.",
+   "url": "https://form.naver.com/response/EVOQBr2nXuE"
+  },
+  {
+   "id": "regulatory-reform-satisfaction-2026",
+   "title": "2026 규제개선 국민 만족도 조사",
+   "organizer": "정부 규제개선 캠페인",
+   "category": "vote",
+   "tag": "설문",
+   "reward": "편의점 모바일 상품권 3,000원",
+   "winners": "300명",
+   "deadline": "2026-12-17T23:59:00+09:00",
+   "deadlineNote": "2026-12월 중 ~ 12-17",
+   "estimatedMinutes": 5,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "300명 추첨"
+   },
+   "privacy": {
+    "label": "카카오 로그인·이름·연락처",
+    "level": "login",
+    "login": true,
+    "fields": [
+     "이름",
+     "휴대전화"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "객관식 위주 · 약 5분"
+   },
+   "eligibility": [
+    "대한민국 국민 누구나 참여할 수 있습니다",
+    "참여 폼이 카카오 비즈폼으로 열려 카카오 계정 로그인이 필요합니다"
+   ],
+   "summary": "규제개선 정책을 국민이 어떻게 느끼는지 묻는 만족도 조사입니다. 생활 속 규제와 개선 체감도를 묻는 문항으로 구성되고, 참여자 300명을 추첨해 편의점 모바일 상품권 3,000원을 줍니다.",
+   "tip": "설문 자체는 길지 않지만 폼이 카카오 로그인으로 넘어가 계정 로그인이 필요합니다. 당첨 인원이 300명으로 많은 편이라 짧게 참여할 만한 건입니다.",
+   "url": "https://bizformplus.kakao.com?formId=MA-5408"
+  },
+  {
    "id": "nps-onair-quiz-2026",
    "title": "[국민연금공단] 국민연금 '온에어' 새 단장 기념 초성 퀴즈 이벤트",
    "organizer": "국민연금공단",
@@ -3335,6 +3413,45 @@
    "summary": "CU가 생초코딸기모찌 출시를 기념해 12월 16일까지 여는 인스타그램 댓글 이벤트입니다. 공식 계정을 팔로우한 뒤 게시물의 '딸기에 어디까지 진심이세요'라는 물음에 짧은 댓글을 남기면 되고, 추첨으로 10명에게 CU 모바일상품권 5,000원을 줍니다. 당첨자는 12월 23일에 인스타그램 DM으로 개별 안내합니다.",
    "tip": "팔로우가 빠지면 응모로 인정되지 않으니 먼저 팔로우하고 댓글을 남기세요. 댓글은 한두 문장이면 충분하고 길게 쓰는 사연이 필요하지 않습니다. 당첨 안내가 DM으로 오므로 DM을 받는 계정으로 응모하고, 요청 메시지함도 함께 확인하세요.",
    "url": "https://www.instagram.com/p/DguRam2B0n1/"
+  },
+  {
+   "id": "incheon-metro-goods-vote-2026",
+   "title": "인천교통공사 「굿즈 공모전 온라인 시민투표」",
+   "organizer": "인천교통공사",
+   "category": "vote",
+   "tag": "투표",
+   "reward": "커피 기프티콘 1만원 상당",
+   "winners": "50명",
+   "deadline": "2026-12-16T23:59:00+09:00",
+   "deadlineNote": "2026-12-07 ~ 12-16",
+   "estimatedMinutes": 4,
+   "winChance": {
+    "level": "medium",
+    "label": "보통",
+    "note": "50명 추첨"
+   },
+   "privacy": {
+    "label": "네이버 로그인·이름·연락처",
+    "level": "login",
+    "login": true,
+    "fields": [
+     "이름",
+     "휴대전화"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "후보작 7개 중 2개 선택 · 약 4분"
+   },
+   "eligibility": [
+    "시민 누구나 참여할 수 있습니다",
+    "참여 링크가 네이버 폼으로 열려 네이버 로그인이 필요합니다",
+    "마지막에 경품 발송용 이름·연락처를 넣습니다"
+   ],
+   "summary": "인천교통공사가 굿즈 공모전 최종 심사를 앞두고 여는 온라인 시민투표입니다. 후보작 7개 가운데 마음에 드는 굿즈 2개를 골라 제출하면, 참여자 중 50명을 추첨해 커피 기프티콘 1만원 상당을 줍니다(발표 12/21).",
+   "tip": "투표는 짧지만 참여 링크가 네이버 폼이라 네이버 로그인을 먼저 해야 합니다. 후보작 이름은 게시물 카드뉴스에 있으니 고르기 전에 한 번 훑어보면 됩니다.",
+   "url": "https://form.naver.com/response/Fuq7mOzFGpo"
   },
   {
    "id": "djsiseol-best-practice-vote-2026",
