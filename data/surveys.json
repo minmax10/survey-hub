@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 10:30",
+  "updated": "2026-12-14 11:45",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,47 @@
     }
   ],
   "items": [
+    {
+      "id": "ipa-sns-satisfaction-survey-2026",
+      "title": "[인천항만공사] 2026 SNS 만족도 조사",
+      "organizer": "인천항만공사",
+      "category": "vote",
+      "tag": "설문",
+      "reward": "투썸플레이스 커피·디저트",
+      "winners": "100명 추첨",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-14 ~ 12-27",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "투썸플레이스 커피·디저트 100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "연령·거주지·성별만",
+        "level": "basic",
+        "login": false,
+        "fields": [
+          "연령대",
+          "거주 지역",
+          "성별"
+        ]
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "객관식 4페이지 · 4분"
+      },
+      "eligibility": [
+        "인천항만공사 SNS 채널을 팔로우(구독)한 누구나 참여할 수 있고, 회원가입은 필요하지 않습니다",
+        "구독 중인 채널, 주로 찾는 이유, 인상 깊었던 콘텐츠와 그 이유, 전반 만족도를 고릅니다",
+        "별도 개인정보 입력 없이 연령대·거주지·성별만 고르면 응모가 끝납니다"
+      ],
+      "summary": "인천항만공사가 2026년 한 해 동안 운영한 SNS 채널의 만족도를 묻는 조사입니다. 어떤 채널을 구독하고 있는지, 어떤 정보를 얻으려 찾는지, 올해 본 콘텐츠 중 기억에 남는 것과 그 이유를 고르고 전반 만족도를 5점으로 답합니다. 응답자 100명에게 투썸플레이스 커피·디저트 상품을 보냅니다.",
+      "tip": "인스타그램·유튜브·블로그 중 실제로 구독한 채널만 고르면 되고, 인상 깊었던 콘텐츠는 월간 소식이나 항만 현장 영상처럼 한 달 요약형 콘텐츠를 고르면 이유를 쓰기 쉽습니다. 개인정보 입력란은 없지만 응모 확인을 위해 폼 제출 화면까지 끝까지 넘겨야 합니다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform"
+    },
     {
       "id": "arte-library-renovation-survey-2026",
       "title": "[한국문화예술교육진흥원] arte라이브러리 디지털도서관 개편 만족도 조사",
