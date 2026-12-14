@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:26:37+09:00",
+ "updated": "2026-12-14T11:53:17+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -975,6 +975,45 @@
    "summary": "대한상공회의소의 정책 참여 플랫폼 '소플'이 여는 12월 소플투표입니다. 아세안·인도·중동·라틴아메리카·아프리카 가운데 앞으로 가장 기대되는 K-수출 시장을 고르는 한 문항짜리 투표로, 공고상 참여자 전원에게 네이버페이를 준다고 표기돼 있습니다.",
    "tip": "슈퍼투데이 공고에는 '참여자 전원'으로 적혀 있지만 실제 지급은 소플 계정 포인트·네이버페이 교환 방식일 수 있으니 투표 전 소플의 지급 안내를 한 번 확인하세요. 마감은 12월 23일 오후 6시입니다.",
    "url": "https://sople.me/survey/355262?boardType=ISSUE_PICK_VOTE"
+  },
+  {
+   "id": "shinan-bonsai-garden-naming-2026",
+   "title": "[신안군] 1004섬 분재정원 새 이름 공모전",
+   "organizer": "신안군 동부정원관리사업소",
+   "category": "gift",
+   "tag": "공모전",
+   "reward": "최우수 100만원",
+   "winners": "최우수 1명·우수 1명·장려 2명",
+   "deadline": "2026-12-23T18:00:00+09:00",
+   "deadlineNote": "2026-11-24 ~ 12-23 18:00",
+   "estimatedMinutes": 20,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "시상 4명 · 아이디어 심사"
+   },
+   "privacy": {
+    "label": "제안서 서식",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "medium",
+    "label": "보통",
+    "note": "제안서 작성 후 이메일 제출 · 1인 1건"
+   },
+   "eligibility": [
+    "만 18세 이상 전국민 누구나 참여할 수 있고, 1인 1건만 낼 수 있습니다",
+    "분재정원의 역사·예술성·자연환경·미래비전을 담은 부르기 쉬운 새 명칭을 제안서 서식에 적습니다",
+    "첨부된 제안서(hwpx)를 작성해 지정 이메일로 보내면 접수되고, 결과는 2027년 2월 군 누리집 공지와 개별 통보로 나옵니다"
+   ],
+   "summary": "신안군이 압해읍 1004섬 분재정원의 새 이름을 공모합니다. 분재원과 유리온실, 애기동백 숲, 초화원, 분재기념관, 저녁노을미술관이 모인 13.96ha 복합문화공간으로, 그 정체성과 비전을 담은 명칭을 찾는 공모전입니다. 최우수 100만원, 우수 50만원, 장려 2명 각 20만원을 시상합니다.",
+   "tip": "심사는 명칭과 그 의미를 함께 보므로, 분재(盆栽)와 1004섬·노을·정원이라는 지역 소재를 붙인 이름에 짧은 설명을 달면 읽히기 쉽습니다. 제출은 이메일 접수이고 1인 1건이라 한 번만 낼 수 있으니 서식과 접수처를 공고문에서 확인한 뒤 보내세요.",
+   "url": "https://www.shinan.go.kr/home/www/openinfo/participation_07/participation_07_04/show/40385"
   },
   {
    "id": "mpva-culture-quiz-2026-12",
@@ -2731,6 +2770,86 @@
    "url": "https://arte.or.kr/information/notice/Notice_BoardView.do?board_id=BRD_ID0084149"
   },
   {
+   "id": "smore-ai-service-matching-2026",
+   "title": "[행정안전부] 내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트",
+   "organizer": "행정안전부",
+   "category": "gift",
+   "tag": "이벤트",
+   "reward": "네이버페이 1만원",
+   "winners": "30명 추첨",
+   "deadline": "2026-12-15T23:59:00+09:00",
+   "deadlineNote": "2026-12-09 ~ 12-15",
+   "estimatedMinutes": 4,
+   "winChance": {
+    "level": "medium",
+    "label": "보통",
+    "note": "네이버페이 1만원 30명",
+    "count": 30
+   },
+   "privacy": {
+    "label": "이름·휴대전화만",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성함",
+     "휴대전화"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "6문항 + 아이디어 한 줄 · 4분"
+   },
+   "eligibility": [
+    "만 14세 이상이면 누구나 참여할 수 있고 회원가입이나 로그인은 필요하지 않습니다",
+    "정부 혜택을 찾는 방식을 묻는 6개 문항에 답하고, AI 행정 서비스에 바라는 점을 한 줄로 적습니다",
+    "결과 화면에서 유형이 나오고, 시작할 때 입력한 성함·휴대전화로 추첨 대상이 됩니다"
+   ],
+   "summary": "행정안전부가 AI 정부서비스에 대한 국민 의견을 모으는 매칭 테스트 이벤트입니다. 평소 지원금·혜택을 어떻게 찾는지, 정책 안내에서 답답한 점이 무엇인지, 기대하는 바가 무엇인지를 고르고 짧은 아이디어를 적으면 '스마트 지원금 헌터형'처럼 유형을 알려줍니다. 참여자 30명에게 네이버페이 1만원을 줍니다.",
+   "tip": "답을 고르면 결과 유형이 바로 나오고 별도 제출 버튼은 없습니다. 시작 화면에서 성함과 휴대전화를 넣는 단계가 곧 응모이니, 결과 화면까지 끝까지 진행되어야 추첨 대상이 됩니다.",
+   "url": "https://smore.im/quiz/8Uy2HmTFsA"
+  },
+  {
+   "id": "smore-ai-democracy-ox-quiz-2026",
+   "title": "[행정안전부] AI 민주정부 OX 퀴즈",
+   "organizer": "행정안전부",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "네이버페이 1만원",
+   "winners": "30명 추첨",
+   "deadline": "2026-12-15T23:59:00+09:00",
+   "deadlineNote": "2026-12-09 ~ 12-15",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "medium",
+    "label": "보통",
+    "note": "네이버페이 1만원 30명",
+    "count": 30
+   },
+   "privacy": {
+    "label": "이름·휴대전화만",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성함",
+     "휴대전화"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "OX 6문항 · 3분"
+   },
+   "eligibility": [
+    "만 14세 이상이면 누구나 참여할 수 있고 회원가입·로그인은 필요하지 않습니다",
+    "AI 혜택 알림, 민원 안내, 자동 결정 같은 정부 AI 서비스에 대한 OX 6문항에 답합니다",
+    "문항마다 정답과 해설이 바로 나오고, 마지막에 성함·휴대전화를 넣으면서 응모가 끝납니다"
+   ],
+   "summary": "행정안전부가 운영하는 AI 민주정부 홍보 OX 퀴즈입니다. 혜택알리미가 알아서 챙겨 주는 서비스인지, AI가 국민 민원을 대신 결정하는지처럼 정부 AI 서비스의 역할과 원칙을 OX로 묻습니다. 정답자 중 30명에게 네이버페이 1만원을 줍니다.",
+   "tip": "문항이 6개뿐이고 답을 고르면 바로 정답·해설이 나옵니다. 2025년 12월 기준 혜택알리미가 안내하는 공공서비스는 6,000여 종이라 '약 1,000종' 같은 축소된 숫자는 X로 판단하면 됩니다.",
+   "url": "https://smore.im/quiz/8VVNx5CyYO"
+  },
+  {
    "id": "koddi-chatcody-2026",
    "title": "대국민 장애인복지서비스제도 인지조사·챗코디 만족도",
    "organizer": "한국장애인개발원",
@@ -3577,7 +3696,8 @@
    ],
    "summary": "인천광역치매센터가 치매인식개선사업 홍보채널을 점검하기 위해 12월 14일 정오까지 설문을 받습니다. 채널 이용 경험에 따라 문항이 갈리는 구글 폼 설문이고, 휴대전화번호만 남기면 응모됩니다. 추첨으로 30명에게 모바일 상품권 5,000원을 주고 12월 21일에 발표합니다.",
    "tip": "'홈페이지·SNS를 이용해 본 적이 없다'를 고르면 문항이 크게 줄어 2~3분이면 끝납니다. 다만 공지에 이용 경험이 없는 경우 참여가 제한된다는 문구가 있어, 센터 홈페이지나 인스타그램을 한 번 살펴본 뒤 응답하면 안전합니다.",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA/viewform"
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA/viewform",
+   "archivedAt": "2026-12-14T11:53:17+09:00"
   },
   {
    "id": "anyang-top10-news-vote-2026",
