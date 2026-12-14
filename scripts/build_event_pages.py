@@ -12,7 +12,10 @@
 - 당첨확률·소요시간·개인정보·난이도 요약, 공고 상세·참여 팁·공식 링크(rel="noopener noreferrer")
 - 지금 참여 가능한 비슷한 이벤트 카드 4개 + 실전 가이드 카드 2편(내부 순환)
 - 마감돼 `surveys.json` 에서 빠진 공고도 `data/event_archive.json` 에 남겨 페이지를 404로
-  날리지 않고 "⏰ 마감된 이벤트" 배너 + 대체 공고 4건으로 다시 그린다(SEO 자산 보존)
+  날리지 않고 "해당 설문·이벤트는 마감(종료)되었습니다" 안내 + 지금 접수 중인 공고 4건으로
+  다시 그린다(HTTP 200, 검색 자산 보존). 목록·sitemap 에는 넢지 않는다.
+- 2026-12-11 이전에 파일을 직접 지웠던 공고는 `scripts/restore_deleted_events.py` 로
+  git 이력에서 되살려 같은 아카이브에 넣는다(종료 안내 페이지).
 - `events/index.html`: 전체 공고를 마감순으로 모은 목록 + 마감된 공고 30건(내부 링크용)
 """
 from __future__ import annotations
@@ -334,12 +337,44 @@ def description_of(item: dict) -> str:
 # 페이지 조각
 # ---------------------------------------------------------------------------
 
-def head_html(item: dict, head: dict, now) -> str:
+def closed_title(item: dict) -> str:
+    """마감 페이지 제목 — 검색 결과에서도 '끝난 공고'임을 먼저 알린다."""
+    core = re.sub(r"\s+", " ", item.get("title") or "").strip()
+    if len(core) > 46:
+        core = core[:45].rsplit(" ", 1)[0] + "…"
+    if item.get("closedReason") == "moved":
+        return f"[주소 변경] {core}"
+    return f"[마감] {core}"
+
+
+def closed_description(item: dict) -> str:
+    """마감 페이지 설명 — 마감 시각과 '지금은 접수하지 않는다'를 앞에 둔다."""
+    if item.get("closedReason") == "moved":
+        return (
+            "이 주소의 공고는 같은 내용의 공고로 정리되어 다른 페이지에서 안내하고 있습니다. "
+            "앤서픽에서 지금 진행 중인 공공기관 설문·경품 이벤트를 확인하세요."
+        )
+    when = format_deadline(item.get("deadline")) if item.get("deadline") else "공고 기간 종료"
+    return (
+        f"{when} 마감된 공고입니다. 지금은 접수하지 않습니다. "
+        "이 페이지는 검색으로 들어온 분을 위해 남겨 두었고, 지금 진행 중인 설문·경품 이벤트는 앤서픽 목록에서 볼 수 있습니다."
+    )
+
+
+def head_html(item: dict, head: dict, now, closed: bool = False) -> str:
     url = f"{SITE_URL}events/{item['id']}.html"
-    title = seo_title(item, now)
-    desc = seo_description(item, now)
+    canonical = url
+    if item.get("closedReason") == "moved" and item.get("movedTo"):
+        # 같은 공고가 다른 주소에서 안내 중이면 그쪽을 정본으로 알린다.
+        canonical = f"{SITE_URL}events/{item['movedTo']}.html"
+    expired = closed or base.is_expired(item.get("deadline"), now)
+    if expired:
+        title = closed_title(item)
+        desc = closed_description(item)
+    else:
+        title = seo_title(item, now)
+        desc = seo_description(item, now)
     image = SITE_URL + "og-image.png"
-    expired = base.is_expired(item.get("deadline"), now)
     thumb = item.get("thumb") or ""
     if thumb.startswith("http"):
         image = thumb
@@ -381,7 +416,9 @@ def head_html(item: dict, head: dict, now) -> str:
     }
 
     start = range_start(item.get("deadlineNote", ""), now)
-    if not expired and item.get("deadline") and start and start < item["deadline"]:
+    if expired:
+        pass  # 마감 페이지에는 Event 구조화 데이터를 넣지 않는다(검색이 '진행 중'으로 읽지 않게).
+    elif item.get("deadline") and start and start < item["deadline"]:
         ld["@graph"].append(
             {
                 "@type": "Event",
@@ -419,7 +456,7 @@ def head_html(item: dict, head: dict, now) -> str:
 <meta name="description" content="{esc(desc)}">
 <meta name="author" content="{SITE_NAME}">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{canonical}">
 <meta name="google-adsense-account" content="{ADS_CLIENT}">
 {head['ads_loader']}
 {GA_HEAD}
@@ -624,17 +661,48 @@ def guide_html(item: dict) -> str:
 
 
 def closed_banner_html(item: dict, items: list[dict], now) -> str:
-    """마감 페이지 상단 — 404 대신 상태를 알리고 대체 공고로 보낸다."""
+    """마감 페이지 상단 — 404 대신 종료 상태를 분명히 알리고 진행 중인 공고로 보낸다."""
     chosen = related_choice(item, items, now, 4)
     picks = event_cards_html(chosen, now, compact=True) if chosen else ""
-    deadline = format_deadline(item.get("deadline")) if item.get("deadline") else "마감일 미기재"
+    deadline = format_deadline(item.get("deadline")) if item.get("deadline") else ""
+
+    if item.get("closedReason") == "moved":
+        moved_to = item.get("movedTo") or ""
+        target = next((other for other in items if other["id"] == moved_to), None)
+        if target and not base.is_expired(target.get("deadline"), now):
+            link = f'<a class="closed-cta" href="{esc(target["id"])}.html">같은 공고로 이동하기</a>'
+            body = (
+                "이 주소의 공고는 같은 내용의 공고로 정리되어 다른 주소에서 안내하고 있습니다. "
+                f"<strong>{esc(target['title'])}</strong> 페이지에서 지금도 참여할 수 있는지 확인해 보세요."
+            )
+        elif target:
+            link = f'<a class="closed-cta" href="{esc(target["id"])}.html">같은 공고 보기</a>'
+            body = "이 주소의 공고는 같은 내용의 공고로 정리되어 다른 주소에서 안내하고 있습니다. 그 공고도 마감되었습니다."
+        else:
+            link = '<a class="closed-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
+            body = "이 주소의 공고는 목록에서 정리되어 지금은 안내하지 않습니다."
+        return (
+            '<div class="closed-banner" role="status">'
+            '<p class="closed-mark">주소가 정리된 공고입니다</p>'
+            f'<p class="closed-text">{body}</p>'
+            f'{link}'
+            + (f'<p class="closed-sub">지금 참여 가능한 공고 {len(chosen)}건</p>{picks}' if chosen else '')
+            + "</div>"
+        )
+
+    when = (
+        f"공고상 마감일은 <strong>{esc(deadline)}</strong>으로 이미 지났습니다."
+        if deadline
+        else "공고 기간이 끝났습니다."
+    )
     return (
         '<div class="closed-banner" role="status">'
-        '<p class="closed-mark">⏰ 마감된 이벤트입니다</p>'
-        f'<p class="closed-text">공고상 마감은 <strong>{esc(deadline)}</strong>였습니다. 이 페이지는 검색으로 들어온 분을 위해 남겨 두었고, '
-        '지금은 접수할 수 없습니다. 아래는 오늘 접수 중인 비슷한 공고입니다.</p>'
-        + (f'<p class="closed-sub">지금 참여 가능한 대체 공고 {len(chosen)}건</p>{picks}' if chosen else '')
-        + '</div>'
+        '<p class="closed-mark">해당 설문·이벤트는 마감(종료)되었습니다</p>'
+        f'<p class="closed-text">{when} 지금은 접수할 수 없습니다. 이 페이지는 검색·외부 링크로 '
+        "들어온 분을 위해 남겨 두었습니다. 아래에서 지금 접수 중인 공고를 확인해 보세요.</p>"
+        '<a class="closed-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
+        + (f'<p class="closed-sub">지금 참여 가능한 공고 {len(chosen)}건</p>{picks}' if chosen else '')
+        + "</div>"
     )
 
 
@@ -661,10 +729,14 @@ def page_html(item: dict, items: list[dict], head: dict, now, closed: bool = Fal
             '<p class="note">공고에 따로 적힌 참여 조건은 없습니다. 공식 페이지에서 대상과 유의 사항을 한 번 더 확인하세요.</p>'
         )
 
-    tip_html = section("이렇게 참여하면 빠릅니다", f"<p>{esc(item['tip'])}</p>") if item.get("tip") else ""
+    tip_html = (
+        section("이렇게 참여하면 빠릅니다", f"<p>{esc(item['tip'])}</p>")
+        if item.get("tip") and not expired
+        else ""
+    )
 
     if expired:
-        cta = '<a class="detail-cta" href="../">지금 참여 가능한 이벤트 보기</a>'
+        cta = '<a class="detail-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
         cta_note = (
             f"{item.get('organizer', '주최 기관')} 공지에서 다시 열렸는지 확인하려면 "
             f'<a href="{esc(cta_url)}" target="_blank" rel="noopener noreferrer">공식 페이지</a>를 열어보세요.'
@@ -690,7 +762,7 @@ def page_html(item: dict, items: list[dict], head: dict, now, closed: bool = Fal
     closed_note = closed_banner_html(item, items, now) if expired else ""
     tail = "" if expired else related_html(item, items, now)
 
-    return f"""{head_html(item, head, now)}
+    return f"""{head_html(item, head, now, expired)}
 {header_html()}
 <main id="main">
 <div class="wrap detail-wrap">

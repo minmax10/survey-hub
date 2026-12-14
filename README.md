@@ -38,6 +38,7 @@ GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애�
 │   ├── collectors/             # 사이트별 파서 모듈(moapick·eventhouse·thinkcontest·ppomppu·suto)
 │   ├── enrich_metadata.py      # 모든 공고에 당첨확률·소요시간·개인정보·난이도 채우기
 │   ├── build_event_pages.py    # events/<id>.html 생성 + 마감 페이지 유지(아카이브)
+│   ├── restore_deleted_events.py # git 이력에서 지워진 공고를 아카이브로 복원(종료 안내 페이지)
 │   ├── build_sitemap.py        # sitemap.xml 재생성(공고 페이지 자동 반영)
 │   ├── build_cases_json.py     # 인디 사례 원본 → cases/cases.json (주제 묶음 매핑)
 │   ├── build_cases_page.py     # cases.json → cases/index.html (JSON-LD·noscript 목록 포함)
@@ -105,7 +106,9 @@ python3 scripts/build_jsonld.py
 - 카드를 누르면 `events/<id>.html` 로 이동합니다. 페이지는 `scripts/build_event_pages.py` 가 `data/surveys.json` 으로 만듭니다(직접 고치지 마세요 — 다음 빌드에 덮어씁니다).
 - 페이지 구성: 보안 메타 헤더(CSP 등, `guides/index.html` 값을 그대로 복사) · 애드센스 `<head>` 로더 · canonical/OG/Twitter · JSON-LD(WebPage·Breadcrumb·Organization, 접수 시작일을 알 수 있으면 Event) · 당첨확률/소요/개인정보/난이도 요약 · 요약·참여 조건·참여 팁·참여 전 확인 · 공식 링크(`rel="noopener noreferrer") · 실전 가이드 카드 2편 · 지금 참여 가능한 비슷한 이벤트 카드 4개.
 - 제목·설명은 `seo_title`/`seo_description` 이 만든다. `제목 — 경품·당첨 인원·마감` 형태로 검색 스니펫에서 바로 값이 보이게 하고, 공고별로 다르게 쓰고 싶으면 `surveys.json` 항목에 `seoTitle`·`seoDescription` 을 넣으면 그 값이 우선한다.
-- 마감돼 `surveys.json` 에서 빠진 공고는 `data/event_archive.json` 에 남는다. `build_event_pages.py` 가 그 공고의 `events/<id>.html` 을 지우지 않고 "⏰ 마감된 이벤트입니다" 배너와 대체 공고 4건으로 다시 그린다(검색 유입 자산 보존).
+- 마감돼 `surveys.json` 에서 빠진 공고는 `data/event_archive.json` 에 남는다. `build_event_pages.py` 가 그 공고의 `events/<id>.html` 을 지우지 않고 "해당 설문·이벤트는 마감(종료)되었습니다" 안내 + `지금 진행 중인 설문·이벤트 보러가기` 버튼 + 지금 접수 중인 공고 4건으로 다시 그려 HTTP 200 으로 유지한다(검색 유입 자산 보존). 목록·`sitemap.xml` 에는 넣지 않는다.
+- 2026-12-11 이전 회차가 `events/<id>.html` 을 직접 지워 아카이브에 기록이 없는 공고는 `python3 scripts/restore_deleted_events.py` 로 `data/surveys.json` 의 git 이력에서 되살린다(같은 종료 안내 페이지로 생성).
+- 마감일이 아직 남았는데 목록에서 빠진 건(중복·정정)은 `closedReason: moved` 로 두고 같은 제목의 공고 페이지로 보낸다.
 - `events/index.html` 은 전체 공고를 분류별로 모은 목록입니다. `sitemap.xml` 은 `scripts/build_sitemap.py` 가 마감이 지나지 않은 공고만 넣습니다.
 - 예전 공유 링크(`?survey=<id>`)도 계속 열립니다(같은 화면에서 상세 뷰로 전환, canonical 은 홈).
 - `/guides/` 는 ‘앤서픽 매거진’으로 부르는 읽기 전용 섹션입니다. 허브(`guides/index.html`) + 글 25편(2026-12-12 기준)으로 이루어지고, 새 글은 같은 head(애드센스·canonical·OG·`Article` JSON-LD)를 복사해 추가합니다. 도해는 `scripts/make_guide_figures_*.py` 가 `assets/guides/` 에 만듭니다.
