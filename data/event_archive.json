@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:25:14+09:00",
+ "updated": "2026-12-15T09:49:10+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -539,7 +539,7 @@
    "estimatedMinutes": 3,
    "winChance": {
     "level": "high",
-    "label": "보통",
+    "label": "높음",
     "note": "700명",
     "count": 700
    },
@@ -550,9 +550,9 @@
     "fields": []
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "공고 확인 후 참여"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "국가유산청 SNS 구독자 대상 설문 참여자"
@@ -584,9 +584,9 @@
     "fields": []
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "공고 확인 후 참여"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "겨울호 이달의 기사 빈칸 정답 제출자"
@@ -607,10 +607,10 @@
    "deadlineNote": "2026-11-16 ~ 12-31 · 발표 2027-01-08",
    "estimatedMinutes": 5,
    "winChance": {
-    "level": "mid",
-    "label": "보통",
+    "level": "high",
+    "label": "높음",
     "note": "각 이벤트 220명",
-    "count": 440
+    "count": 220
    },
    "privacy": {
     "label": "공고 참조",
@@ -619,9 +619,9 @@
     "fields": []
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "공고 확인 후 참여"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "인천시민과 전 국민 서포터즈",
@@ -899,6 +899,44 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform"
   },
   {
+   "id": "seoulculture-christmas-event-2026",
+   "title": "서울문화포털 「2026 크리스마스 이벤트」",
+   "organizer": "서울문화포털(서울시 문화정책과)",
+   "category": "gift",
+   "tag": "설문·투표",
+   "reward": "상품권",
+   "winners": "100명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "2026-12-14 ~ 12-27",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
+   },
+   "privacy": {
+    "label": "서울시 통합로그인",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "행사 하나 고르고 신청 버튼만 누르면 끝"
+   },
+   "eligibility": [
+    "서울문화포털 회원(서울시 통합로그인)이면 참여할 수 있습니다",
+    "크리스마스·연말에 즐기고 싶은 문화행사를 골라 응모하는 방식입니다",
+    "이벤트 신청 버튼을 누르면 서울시 통합로그인 화면으로 이동합니다"
+   ],
+   "summary": "서울시 문화정책과가 서울문화포털에서 크리스마스 이벤트를 엽니다. 서울의 크리스마스·연말 문화행사 가운데 즐기고 싶은 행사를 골라 신청하면 추첨으로 상품권을 줍니다. 응모기간은 12월 14일부터 27일까지이고 당첨자는 100명입니다.",
+   "tip": "같은 기간 서울문화포털에서는 「2026년 서울문화포털 홈페이지 이용현황 및 만족도조사」도 함께 진행합니다. 한 번 로그인하면 두 이벤트를 모두 응모할 수 있으니 만족도조사까지 같이 끝내 두면 좋습니다.",
+   "url": "https://culture.seoul.go.kr/culture/event/event/view.do?eventId=1398&menuNo=200040&pageIndex=1",
+   "sourceNote": "서울문화포털 신청참여 · 2026-12-27 마감 · 발표 12/30 · 로그인 필요"
+  },
+  {
    "id": "gangnam-culture-foundation-pr-survey-2026",
    "title": "강남문화재단 「2026년 12월 홍보 이벤트 만족도 조사」",
    "organizer": "강남문화재단",
@@ -915,20 +953,18 @@
     "note": "당첨 인원 공지 없음"
    },
    "privacy": {
-    "label": "이름·휴대전화만",
-    "level": "basic",
-    "login": false,
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": true,
     "fields": [
-     "연령대",
-     "거주지역",
-     "이름",
-     "휴대전화"
+     "성명",
+     "연락처"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "객관식 9문항 + 주관식 1개 · 약 3분"
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
    },
    "eligibility": [
     "누구나 참여할 수 있고 회원가입·로그인이 필요하지 않습니다(네이버 폼)",
@@ -1384,8 +1420,8 @@
    "deadlineNote": "2026-12-01 ~ 12-22 · 발표 12-29",
    "estimatedMinutes": 3,
    "winChance": {
-    "level": "mid",
-    "label": "보통",
+    "level": "high",
+    "label": "높음",
     "note": "100명 추첨",
     "count": 100
    },
@@ -1398,7 +1434,7 @@
    "difficulty": {
     "level": "easy",
     "label": "쉬움",
-    "note": "공고 확인 후 참여"
+    "note": "짧은 문항"
    },
    "eligibility": [
     "온라인 응모 고객(네이버폼)",
@@ -1618,15 +1654,18 @@
     "count": 50
    },
    "privacy": {
-    "label": "공고 참조",
-    "level": "unknown",
+    "label": "성명·이메일",
+    "level": "contact",
     "login": false,
-    "fields": []
+    "fields": [
+     "성명",
+     "이메일"
+    ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "공고 확인 후 참여"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "재외교육기관포털 모든 이용자",
@@ -2039,20 +2078,20 @@
    "estimatedMinutes": 5,
    "winChance": {
     "level": "high",
-    "label": "보통",
+    "label": "높음",
     "note": "1,000명 추첨",
     "count": 1000
    },
    "privacy": {
-    "label": "공고 참조",
-    "level": "unknown",
-    "login": false,
+    "label": "로그인 계정",
+    "level": "login",
+    "login": true,
     "fields": []
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "공고 확인 후 참여"
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
    },
    "eligibility": [
     "만 14세 이상 경기·서울·인천 거주자",
@@ -2074,8 +2113,8 @@
    "deadlineNote": "2026-12-14 ~ 12-20",
    "estimatedMinutes": 3,
    "winChance": {
-    "level": "mid",
-    "label": "보통",
+    "level": "high",
+    "label": "높음",
     "note": "100명 추첨",
     "count": 100
    },
@@ -2088,7 +2127,7 @@
    "difficulty": {
     "level": "easy",
     "label": "쉬움",
-    "note": "공고 확인 후 참여"
+    "note": "짧은 문항"
    },
    "eligibility": [
     "안녕안성 공식 SNS 팔로우 후 투표 폼에서 후보 3개 선택"
@@ -2121,9 +2160,9 @@
     "fields": []
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "공고 확인 후 참여"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "SNS 만족도 설문 참여자"
@@ -2803,18 +2842,19 @@
    "winChance": {
     "level": "low",
     "label": "낮음",
-    "note": "15명 추첨"
+    "note": "15명",
+    "count": 15
    },
    "privacy": {
-    "label": "인스타그램 계정",
-    "level": "sns",
-    "login": true,
+    "label": "공고 참조",
+    "level": "unknown",
+    "login": false,
     "fields": []
    },
    "difficulty": {
     "level": "easy",
     "label": "쉬움",
-    "note": "그림 속 정답을 댓글로 남기면 끝"
+    "note": "짧은 문항"
    },
    "eligibility": [
     "누구나 참여할 수 있습니다",
@@ -2838,20 +2878,23 @@
    "deadlineNote": "2026-12-02 ~ 12-18",
    "estimatedMinutes": 3,
    "winChance": {
-    "level": "medium",
+    "level": "mid",
     "label": "보통",
-    "note": "총 40명 추첨"
+    "note": "40명",
+    "count": 40
    },
    "privacy": {
-    "label": "인스타그램 계정",
-    "level": "sns",
-    "login": true,
-    "fields": []
+    "label": "성명",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성명"
+    ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "동네 이름과 고마운 공간을 한 줄로 남기면 끝"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "누구나 참여할 수 있습니다",
@@ -2877,21 +2920,19 @@
    "winChance": {
     "level": "high",
     "label": "높음",
-    "note": "111명 추첨"
+    "note": "111명",
+    "count": 111
    },
    "privacy": {
-    "label": "이름·휴대전화 입력",
-    "level": "basic",
+    "label": "공고 참조",
+    "level": "unknown",
     "login": false,
-    "fields": [
-     "이름",
-     "휴대전화번호"
-    ]
+    "fields": []
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "객관식 위주 6문항 · 약 5분"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "누구나 참여할 수 있습니다",
@@ -2916,23 +2957,23 @@
    "deadlineNote": "2026-12-09 ~ 12-18",
    "estimatedMinutes": 4,
    "winChance": {
-    "level": "medium",
+    "level": "mid",
     "label": "보통",
-    "note": "20명 추첨"
+    "note": "20명",
+    "count": 20
    },
    "privacy": {
-    "label": "폼 입력(연락처)",
+    "label": "주소",
     "level": "basic",
     "login": false,
     "fields": [
-     "이름",
-     "연락처"
+     "주소"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "만족도 문항 몇 개 · 약 4분"
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
    },
    "eligibility": [
     "해남군의회 SNS에 관심 있는 사람이면 지역과 상관없이 참여할 수 있습니다",
@@ -3122,20 +3163,18 @@
     "count": 206
    },
    "privacy": {
-    "label": "이름·휴대전화만",
-    "level": "basic",
-    "login": false,
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": true,
     "fields": [
-     "연령대",
-     "성별",
-     "이름",
-     "휴대전화"
+     "성명",
+     "연락처"
     ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "객관식 9문항 + 주관식 2개 · 3~5분"
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
    },
    "eligibility": [
     "만 14세 이상이면 캠페인 참여 여부와 관계없이 누구나 참여할 수 있고, 회원가입·로그인은 필요하지 않습니다(구글폼)",
@@ -3170,9 +3209,9 @@
     "fields": []
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "공고 확인 후 참여"
+    "level": "hard",
+    "label": "까다로움",
+    "note": "30분 분량"
    },
    "eligibility": [
     "단종문화제에 관심 있는 국민 누구나, 1인 1건",
@@ -3194,24 +3233,23 @@
    "deadlineNote": "2026-12-10 ~ 12-17",
    "estimatedMinutes": 5,
    "winChance": {
-    "level": "medium",
-    "label": "보통",
-    "note": "100명 추첨"
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
    },
    "privacy": {
-    "label": "인스타그램 아이디·네이버 로그인",
-    "level": "login",
+    "label": "성명",
+    "level": "basic",
     "login": true,
     "fields": [
-     "인스타그램 아이디",
-     "이름",
-     "휴대전화"
+     "성명"
     ]
    },
    "difficulty": {
     "level": "normal",
     "label": "보통",
-    "note": "팔로우 + 댓글 + 인증 화면 폼 제출"
+    "note": "캡처·인증 첨부 필요"
    },
    "eligibility": [
     "남해군 공식 인스타그램 팔로우 또는 블로그 이웃 추가가 필요합니다",
@@ -3236,18 +3274,19 @@
    "winChance": {
     "level": "high",
     "label": "높음",
-    "note": "300명 추첨"
+    "note": "300명",
+    "count": 300
    },
    "privacy": {
-    "label": "카카오 로그인",
+    "label": "로그인 계정",
     "level": "login",
     "login": true,
     "fields": []
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "객관식 위주 5문항 안팎 · 약 2분"
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
    },
    "eligibility": [
     "대한민국 국민 누구나 참여할 수 있습니다",
@@ -3579,20 +3618,23 @@
    "deadlineNote": "2026-12-07 ~ 12-16",
    "estimatedMinutes": 4,
    "winChance": {
-    "level": "medium",
+    "level": "mid",
     "label": "보통",
-    "note": "50명 추첨"
+    "note": "50명",
+    "count": 50
    },
    "privacy": {
-    "label": "네이버 로그인",
-    "level": "login",
+    "label": "성명",
+    "level": "basic",
     "login": true,
-    "fields": []
+    "fields": [
+     "성명"
+    ]
    },
    "difficulty": {
-    "level": "easy",
-    "label": "쉬움",
-    "note": "후보작 7개 중 2개 선택 · 약 4분"
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
    },
    "eligibility": [
     "시민 누구나 참여할 수 있습니다",
@@ -7920,7 +7962,7 @@
    "difficulty": {
     "level": "normal",
     "label": "보통",
-    "note": "영어 말하기 필요"
+    "note": "설문 응답"
    },
    "eligibility": [
     "만 18세 이상, 거주 지역 제한 없이 전 세계 지원 가능",
