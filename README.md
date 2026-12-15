@@ -109,6 +109,7 @@ python3 scripts/build_jsonld.py
 - 마감돼 `surveys.json` 에서 빠진 공고는 `data/event_archive.json` 에 남는다. `build_event_pages.py` 가 그 공고의 `events/<id>.html` 을 지우지 않고 "해당 설문·이벤트는 마감(종료)되었습니다" 안내 + `지금 진행 중인 설문·이벤트 보러가기` 버튼 + 지금 접수 중인 공고 4건으로 다시 그려 HTTP 200 으로 유지한다(검색 유입 자산 보존). 목록·`sitemap.xml` 에는 넣지 않는다.
 - 2026-12-11 이전 회차가 `events/<id>.html` 을 직접 지워 아카이브에 기록이 없는 공고는 `python3 scripts/restore_deleted_events.py` 로 `data/surveys.json` 의 git 이력에서 되살린다(같은 종료 안내 페이지로 생성).
 - 마감일이 아직 남았는데 목록에서 빠진 건(중복·정정)은 `closedReason: moved` 로 두고 같은 제목의 공고 페이지로 보낸다.
+- 공고된 마감일이 남았는데 주최 측이 먼저 접수를 닫은 경우는 `closedReason: early` 로 아카이브에 넣는다. 마감 페이지가 "이미 지났습니다" 대신 "주최 측이 더 일찍 접수를 닫았습니다"로 그려지고, `closedNote` 에 확인한 날짜·경로를 적는다(예: `ai-assistant-interview-2026`).
 - `events/index.html` 은 전체 공고를 분류별로 모은 목록입니다. `sitemap.xml` 은 `scripts/build_sitemap.py` 가 마감이 지나지 않은 공고만 넣습니다.
 - 예전 공유 링크(`?survey=<id>`)도 계속 열립니다(같은 화면에서 상세 뷰로 전환, canonical 은 홈).
 - `/guides/` 는 ‘앤서픽 매거진’으로 부르는 읽기 전용 섹션입니다. 허브(`guides/index.html`) + 글 25편(2026-12-12 기준)으로 이루어지고, 새 글은 같은 head(애드센스·canonical·OG·`Article` JSON-LD)를 복사해 추가합니다. 도해는 `scripts/make_guide_figures_*.py` 가 `assets/guides/` 에 만듭니다.
