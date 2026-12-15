@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:20:57+09:00",
+ "updated": "2026-12-15T21:49:35+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -8470,6 +8470,43 @@
    "summary": "웹사이트와 앱을 사용하며 생각을 말로 설명하는 해외 유료 테스트 플랫폼입니다. 표준 테스트는 15~20분에 $10, 라이브 대화는 시간에 따라 $30에서 $120까지 지급됩니다. 지급은 PayPal만 가능하고 보통 테스트 완료 14일 뒤 들어옵니다.",
    "tip": "영어·프랑스어·독일어 중 하나로 유창하게 말할 수 있어야 합니다. 실제 금액은 테스트마다 대시보드에 표시됩니다.",
    "url": "https://support.usertesting.com/hc/en-us/articles/4405063917075-Applicant-FAQ"
+  },
+  {
+   "id": "lifepoints-paid-surveys",
+   "title": "LifePoints — 해외 유료 설문 (상시 모집)",
+   "organizer": "LifePoints (Lightspeed, Kantar Group)",
+   "category": "vote",
+   "tag": "유료 설문",
+   "reward": "설문 보상 LP 포인트 · e-기프트카드·PayPal 크레딧으로 교환 (최소 교환 기준은 공고 참조)",
+   "winners": "상시 모집",
+   "deadline": null,
+   "deadlineNote": "상시 모집 · 마감 없음",
+   "estimatedMinutes": null,
+   "winChance": {
+    "level": "unknown",
+    "label": "공고 참조",
+    "note": "상시 모집"
+   },
+   "privacy": {
+    "label": "공고 참조",
+    "level": "unknown",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "eligibility": [
+    "한국어 공식 페이지에서 가입 가능",
+    "PayPal 계정 필요 (PayPal로 받을 경우)",
+    "최소 교환 기준은 가입 뒤 계정에서 확인"
+   ],
+   "summary": "Kantar 그룹 Lightspeed가 운영하는 해외 유료 설문 패널입니다. 한국어 공식 페이지가 있고, 설문을 완료하면 LP 포인트가 쌓이며 e-기프트카드와 PayPal 크레딧으로 교환할 수 있습니다. 공식 안내 기준 설문은 평균 10~20분 걸립니다.",
+   "tip": "최소 교환 기준은 공식 한국어 페이지에 단일 금액으로 적혀 있지 않으니, 가입 뒤 내 계정에서 한국 기준 교환 조건을 먼저 확인하세요. 포인트는 가입일로부터 30일 동안 또는 90일 이내에 활동이 없는 경우 만료될 수 있다고 공식 안내에 적혀 있습니다.",
+   "url": "https://www.lifepointspanel.com/ko-kr",
+   "sourceNote": "공식 한국어 페이지(lifepointspanel.com/ko-kr): 가입 가능, e-기프트카드·PayPal 크레딧 교환. 공식 안내 페이지: 설문 평균 10~20분, 포인트 만료 조건. 최소 교환 기준은 공식 페이지에서 단일 값으로 확인되지 않아 공고 참조로 둠."
   }
  ]
 }
