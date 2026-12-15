@@ -60,6 +60,7 @@ def main() -> int:
         entries.append(url_entry(f"{SITE_URL}guides/{name}", today, "monthly", "0.5"))
 
     entries.append(url_entry(SITE_URL + "about.html", today, "monthly", "0.4"))
+    entries.append(url_entry(SITE_URL + "api-access.html", today, "monthly", "0.4"))
     entries.append(url_entry(SITE_URL + "privacy.html", today, "monthly", "0.3"))
 
     xml = (
