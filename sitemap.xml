@@ -409,6 +409,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://minmax10.com/events/ggaf-2026-top10-survey.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://minmax10.com/events/okep-satisfaction-2026.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
@@ -541,6 +547,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://minmax10.com/events/fira-contents-survey-2026.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://minmax10.com/events/seoulculture-christmas-event-2026.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
@@ -656,6 +668,12 @@
   </url>
   <url>
     <loc>https://minmax10.com/events/mofa-data.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/seoul-on-mvoting-open-2026.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -806,6 +824,12 @@
   </url>
   <url>
     <loc>https://minmax10.com/guides/early-close-timing.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/guides/entry-condition-3min.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
