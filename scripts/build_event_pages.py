@@ -355,6 +355,12 @@ def closed_description(item: dict) -> str:
             "앤서픽에서 지금 진행 중인 공공기관 설문·경품 이벤트를 확인하세요."
         )
     when = format_deadline(item.get("deadline")) if item.get("deadline") else "공고 기간 종료"
+    if item.get("closedReason") == "early":
+        dated = f"공고상 마감일은 {when}이었지만, " if item.get("deadline") else ""
+        return (
+            f"{dated}주최 측이 그보다 먼저 신청을 마감했습니다. 지금은 접수하지 않습니다. "
+            "이 페이지는 검색으로 들어온 분을 위해 남겨 두었고, 지금 진행 중인 설문·경품 이벤트는 앤서픽 목록에서 볼 수 있습니다."
+        )
     return (
         f"{when} 마감된 공고입니다. 지금은 접수하지 않습니다. "
         "이 페이지는 검색으로 들어온 분을 위해 남겨 두었고, 지금 진행 중인 설문·경품 이벤트는 앤서픽 목록에서 볼 수 있습니다."
@@ -572,7 +578,13 @@ def checks_html(item: dict, now, closed: bool = False) -> str:
     여기에는 마감 시각·참여 도메인처럼 이 공고에서만 달라지는 값만 남긴다.
     """
     checks = []
-    if item.get("deadline") and closed:
+    if closed and item.get("closedReason") == "early":
+        # 공고된 마감일이 아직 남았는데 주최 측이 먼저 닫은 경우. '이미 지났다'고 쓰면 사실과 다르다.
+        if item.get("deadline"):
+            checks.append(f"공고상 마감 시각은 {format_deadline(item['deadline'])}이었지만, 주최 측이 그보다 먼저 접수를 닫았습니다.")
+        else:
+            checks.append("주최 측이 공고된 마감일보다 먼저 접수를 닫았습니다.")
+    elif item.get("deadline") and closed:
         checks.append(f"공고상 마감 시각은 {format_deadline(item['deadline'])}입니다. 이미 지나 참여할 수 없습니다.")
     elif item.get("deadline"):
         checks.append(f"마감은 {format_deadline(item['deadline'])}입니다. 마감 직전에는 폼이 닫히기도 하니 미리 응모하세요.")
@@ -686,6 +698,20 @@ def closed_banner_html(item: dict, items: list[dict], now) -> str:
             '<p class="closed-mark">주소가 정리된 공고입니다</p>'
             f'<p class="closed-text">{body}</p>'
             f'{link}'
+            + (f'<p class="closed-sub">지금 참여 가능한 공고 {len(chosen)}건</p>{picks}' if chosen else '')
+            + "</div>"
+        )
+
+    if item.get("closedReason") == "early":
+        dated = f"공고상 마감일은 <strong>{esc(deadline)}</strong>이었지만, " if deadline else ""
+        note = item.get("closedNote") or ""
+        return (
+            '<div class="closed-banner" role="status">'
+            '<p class="closed-mark">주최 측이 더 일찍 접수를 닫았습니다</p>'
+            f'<p class="closed-text">{dated}공고에 적힌 날짜보다 먼저 신청이 마감됐습니다. 지금은 접수할 수 없습니다. '
+            "이 페이지는 검색·외부 링크로 들어온 분을 위해 남겨 두었습니다. 아래에서 지금 접수 중인 공고를 확인해 보세요.</p>"
+            + (f'<p class="closed-sub">{esc(note)}</p>' if note else '')
+            + '<a class="detail-cta closed-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
             + (f'<p class="closed-sub">지금 참여 가능한 공고 {len(chosen)}건</p>{picks}' if chosen else '')
             + "</div>"
         )

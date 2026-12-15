@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 보안 헤더: 애드센스(adsbygoogle.js·Mediapartners-Google)와 폰트 CDN을 막지 않는 범위에서 설정 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://*.google.com https://www.gstatic.com https://*.gstatic.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googleadservices.com https://cdn.jsdelivr.net https://challenges.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://cdn.jsdelivr.net https://challenges.cloudflare.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'self' https: https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
+<title>AI가 내 대신 돈을 낼 때, 은행은 무엇을 믿을까 | 앤서픽</title>
+<meta name="description" content="JPMorgan Chase의 AuTHENA와 7개 에이전트 결제 프로토콜을 분석한 RelPay 논문을 바탕으로, KYA(에이전트 신원 확인)와 위임 증명의 실무 스펙을 정리했습니다.">
+<meta name="author" content="앤서픽">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://minmax10.com/guides/kya-agentic-payments.html">
+<meta name="google-adsense-account" content="ca-pub-1010841568199131">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
+<!-- GA4: CSP 때문에 인라인 대신 외부 파일로 큐를 채운다 -->
+<script src="../js/ga.js"></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="앤서픽">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="AI가 내 대신 돈을 낼 때, 은행은 무엇을 믿을까">
+<meta property="og:description" content="에이전트는 열쇠를 갖지 않고, 사람의 서명은 세 번. JPMorgan의 AuTHENA와 7개 결제 프로토콜에서 나온 22건의 결함을 함께 읽었습니다.">
+<meta property="og:url" content="https://minmax10.com/guides/kya-agentic-payments.html">
+<meta property="og:image" content="https://minmax10.com/assets/guides/kya-agentic-payments-1.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="신원 토큰, 과제 토큰, 사용자 승인으로 이어지는 세 단계 확인 구조 도해">
+<meta property="article:published_time" content="2026-12-16">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI가 내 대신 돈을 낼 때, 은행은 무엇을 믿을까">
+<meta name="twitter:description" content="사람의 서명은 세 번, 에이전트 손에는 장기 키를 쥐여주지 않는다. 그리고 서명 한 조각으로는 거래 전체를 지킬 수 없다.">
+<meta name="twitter:image" content="https://minmax10.com/assets/guides/kya-agentic-payments-1.webp">
+
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../css/style.css?v=20261214a">
+<link rel="stylesheet" href="../css/doc.css?v=20261212d">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://minmax10.com/guides/kya-agentic-payments.html#article",
+      "headline": "AI가 내 대신 돈을 낼 때, 은행은 무엇을 믿을까",
+      "description": "JPMorgan Chase의 AuTHENA와 7개 에이전트 결제 프로토콜을 분석한 RelPay 논문을 바탕으로, KYA(에이전트 신원 확인)와 위임 증명의 실무 스펙을 정리한 특집.",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "inLanguage": "ko-KR",
+      "articleSection": "특집 · 규제와 기술",
+      "author": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/" },
+      "publisher": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/", "logo": { "@type": "ImageObject", "url": "https://minmax10.com/og-image.png" } },
+      "image": [
+        "https://minmax10.com/assets/guides/kya-agentic-payments-1.webp",
+        "https://minmax10.com/assets/guides/kya-agentic-payments-2.webp"
+      ],
+      "mainEntityOfPage": "https://minmax10.com/guides/kya-agentic-payments.html",
+      "citation": [
+        "https://arxiv.org/abs/2612.19981",
+        "https://arxiv.org/abs/2612.20927"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "앤서픽", "item": "https://minmax10.com/" },
+        { "@type": "ListItem", "position": 2, "name": "매거진", "item": "https://minmax10.com/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "AI가 내 대신 돈을 낼 때, 은행은 무엇을 믿을까" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header mag-header">
+  <div class="header-inner">
+    <a class="brand" href="./">앤서픽<span class="mag-mark">매거진</span></a>
+    <nav class="site-nav" aria-label="매거진 메뉴">
+      <a href="../">공고 목록으로</a>
+      <a href="./">전체 글</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="guide">
+    <p class="mag-kicker"><a href="./">앤서픽 매거진</a> · 특집</p>
+    <h1>AI가 내 대신 돈을 낼 때, 은행은 무엇을 믿을까</h1>
+    <p class="guide-meta"><span>발행 2026.12.16</span><span>특집 · 규제와 기술</span><span>앤서픽 편집부</span></p>
+
+    <div class="prose">
+      <p class="guide-lede">
+        요즘 AI 비서가 계정에 들어가고 물건도 대신 사 줍니다. 그런데 막상 안을 들여다보면 대부분 사람 계정의 전체 권한이나 API 키를 통째로 넘겨주는 방식입니다. 이렇게 되면 나중에 돈이 잘못 빠져나가도 "사람이 직접 누른 건지, AI가 멋대로 낸 건지" 가릴 근거가 남지 않습니다. 지난 12월 12일과 13일, 이 문제를 정면으로 다룬 두 편의 논문이 나란히 공개됐습니다.
+      </p>
+
+      <h2 id="athena">장기 키를 뺏고 세 번 확인하는 JPMorgan의 설계</h2>
+
+      <p>
+        JPMorgan Chase 연구팀이 공개한 「AuTHENA」(arXiv:2612.19981)는 아예 에이전트 손에 오래 쓰는 암호화 키를 쥐여주지 않습니다. 대신 사람이 서명한 세 가지 증표를 단계별로 확인합니다.
+      </p>
+
+      <p>
+        첫째는 에이전트의 키와 권한 상한을 묶는 신원 토큰, 둘째는 이번 심부름에만 범위를 좁혀 주는 과제 토큰, 셋째는 계좌 등록이나 큰 결제처럼 되돌리기 어려운 행위마다 정확한 금액과 대상을 묶어 받는 사용자 승인입니다.
+      </p>
+
+      <p>
+        눈에 띄는 대목은 두 가지입니다. 기존 OAuth 2.0(RAR·JWT·DPoP) 표준 위에 바로 얹혀 기존 인증 서버에서도 쓸 수 있게 구현했고, 지출 한도나 가맹점 이름 같은 민감한 정보는 영지식 증명(ZKP)으로 가린 채 "허락된 범위 안의 거래"라는 사실만 검증합니다. 논문은 "유능한 에이전트는 평범한 브라우징만으로 캡차를 통과한다"고 짚으며, 이제 캡차로는 사람 여부를 가릴 수 없다고 못 박았습니다.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guides/kya-agentic-payments-1.webp" width="1200" height="675" alt="신원 토큰, 과제 토큰, 사용자 승인의 세 단계로 이어지는 확인 구조와, 기존 OAuth 2.0 위에 얹는 구현 방식" loading="lazy" decoding="async">
+        <figcaption>에이전트 손에는 오래 쓰는 열쇠가 없습니다. 대신 사람이 서명한 증표를 세 번 확인해, 되돌리기 어려운 일만 사람 앞으로 되돌려 보냅니다. <span class="fig-source">자료: AuTHENA (arXiv:2612.19981, 2026.12.12)</span></figcaption>
+      </figure>
+
+      <h2 id="relpay">서명 한 조각만 믿으면 생기는 22개의 구멍</h2>
+
+      <p>
+        다음 날 나온 「RelPay」(arXiv:2612.20927)는 실제로 돌아가는 에이전트 결제 프로토콜 7종(x402, MPP, AP2, ACP, UCP, TAP, Solana Pay)을 뜯어봤습니다. 배경으로 인용된 Coinbase x402만 해도 올해 말까지 Base 네트워크에서 1억 3,800만 건 넘게 처리될 만큼 이미 실전에 들어온 기술들입니다.
+      </p>
+
+      <p>
+        그런데 명세와 소스코드를 검증해 보니 22건의 보안·상호운용 결함이 나왔습니다. 서명 없는 위임 재사용 주장을 현재 요청자의 권한 확인 없이 받아주거나, 같은 저장소를 쓰는 두 SDK가 동일한 이체를 두 번 인정하고, 지불자가 결제 채널을 닫고 잠적하면 이미 제공한 서비스 대금을 회수하지 못하는 식입니다.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guides/kya-agentic-payments-2.webp" width="1200" height="675" alt="권한 확인, 사용량 차감, 대금 회수 세 경계에서 드러난 결함 사례와 각 경계에서 물어야 할 질문" loading="lazy" decoding="async">
+        <figcaption>결함은 한 곳에 몰려 있지 않습니다. 결제의 수명주기마다 다른 질문이 남아 있고, 그 질문에 답하는 주체가 비어 있었습니다. <span class="fig-source">자료: RelPay (arXiv:2612.20927, 2026.12.13)</span></figcaption>
+      </figure>
+
+      <p>
+        연구팀의 결론은 간단합니다. 서명이나 영수증 한 조각이 맞다고 해서 거래 전체가 안전하지는 않다는 겁니다. 권한 확인, 사용량 차감, 대금 회수라는 수명주기 경계마다 누가 무엇을 검증할지 맞물려야 합니다.
+      </p>
+
+      <h2 id="roman">로마법의 대리인과 다음 시장</h2>
+
+      <p>
+        결제 수단이 없던 시대는 지났습니다. 2천 년 전 로마법에서도 주인 대신 거래하던 대리인(procurator)이 허락된 범위를 넘겼을 때 누가 손해를 감당할지가 가장 까다로운 문제였습니다.
+      </p>
+
+      <p>
+        AI 에이전트가 돈을 쓰는 시대도 같습니다. API로 돈을 보내는 기능 자체는 이미 상품화됐고, 앞으로 비싸게 팔리는 것은 "누가, 어디까지, 어떤 조건으로 허락했는지"를 사후에도 입증하는 위임의 증거입니다. 국내에서도 에이전트가 자산을 옮길 때 트래블룰을 적용해야 한다는 논의가 막 나오기 시작한 만큼, 규제와 실무 스펙이 만나는 이 지점을 먼저 읽고 있는 쪽에 기회가 열립니다.
+      </p>
+
+      <h2 id="references">자료 <span class="refs-lang">Sources</span></h2>
+      <p class="refs-note">이 글의 수치와 논문 내용은 아래 1차 자료에서 가져왔습니다. 링크는 모두 2026년 12월 16일에 열어 확인했고, 인용한 수치의 범위와 한계는 논문 표기를 따랐습니다.</p>
+      <ol class="refs">
+        <li>Guo, Y., Karthikeyan, H., de Castro, L., Polychroniadou, A., Voss, L., Wimmer, J., Lane, B., Anderson, Z., Ganesh, S. (2026). AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents. <em>arXiv:2612.19981</em> [cs.CR], 2026-12-12. JPMorgan Chase &amp; Co. <a href="https://arxiv.org/abs/2612.19981" target="_blank" rel="noopener">arxiv.org</a> · 장기 키 없는 실행, 단기 범위 토큰, 사람의 승인 단계를 다룬 4단계 프레임워크</li>
+        <li>Huang, Y., Ling, S., Zhou, Y., Wu, L., Wang, C., Lee, W.-B. (2026). Beyond Payment Verification: A Lifecycle Relational Security Analysis of Agentic Payment Protocols. <em>arXiv:2612.20927</em> [cs.CR], 2026-12-13. <a href="https://arxiv.org/abs/2612.20927" target="_blank" rel="noopener">arxiv.org</a> · 권한·사용량·회수를 18개 보안 불변식으로 정리하고 7개 프로토콜에서 22건의 결함을 보고</li>
+      </ol>
+    </div>
+
+    <nav class="guide-pager" aria-label="이전·다음 글">
+      <a href="kya-agent-identity.html">
+        <span class="dir">← 앞선 특집</span>
+        <strong>KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가</strong>
+      </a>
+    </nav>
+
+    <div class="guide-foot">
+      <p class="guide-source">이 글은 2026년 12월 16일 기준으로 공개된 논문 두 편(AuTHENA, RelPay)을 읽고 썼습니다. 수치와 결함 건수는 각 논문의 집계를 따른 것이며, 프로토콜 명세는 이후 바뀔 수 있습니다. 이 사이트는 설문 응답을 대행하지 않고, 당첨이나 수익을 보장하지 않습니다.</p>
+      <ul class="related">
+        <li><a href="kya-agent-identity.html"><span>KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가</span></a></li>
+        <li><a href="dead-internet-survey-paradox.html"><span>죽은 인터넷 시대의 설문조사, 왜 아직 사람에게 묻는가</span></a></li>
+        <li><a href="privacy-line.html"><span>개인정보 지키면서 설문·경품 챙기는 현실적인 선</span></a></li>
+      </ul>
+      <p class="guide-bottom"><a href="../">공고 목록 보기</a></p>
+    </div>
+    <section id="comments" class="comments" data-slug="kya-agentic-payments" data-turnstile-sitekey="0x4AAAAAAGn4G2dHAVhLA7af" aria-labelledby="comments-title">
+      <div class="comments-head">
+        <h2 class="comments-title" id="comments-title">댓글<span class="comments-count" data-count hidden></span></h2>
+        <p class="comments-note">이름과 비밀번호만으로 남길 수 있습니다. 비밀번호는 댓글을 지울 때만 쓰고, 되돌릴 수 없는 형태로 저장합니다. 이메일은 받지 않습니다.</p>
+      </div>
+      <form class="comment-form" novalidate>
+        <div class="comment-fields">
+          <p class="comment-field">
+            <label for="comment-nick">이름</label>
+            <input id="comment-nick" name="nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="1~20자" required>
+          </p>
+          <p class="comment-field">
+            <label for="comment-pass">삭제용 비밀번호</label>
+            <input id="comment-pass" name="password" type="password" maxlength="20" autocomplete="new-password" placeholder="4~20자" required>
+          </p>
+        </div>
+        <p class="comment-field">
+          <label for="comment-body">댓글</label>
+          <textarea id="comment-body" name="content" rows="4" maxlength="1000" placeholder="이 글에 대한 생각을 남겨 주세요." required></textarea>
+        </p>
+        <div class="comment-foot">
+          <div class="comment-turnstile" data-turnstile></div>
+          <button class="comment-submit" type="submit">댓글 남기기</button>
+        </div>
+        <p class="comment-status" data-status role="status" aria-live="polite" hidden></p>
+      </form>
+      <ol class="comment-list" data-list></ol>
+      <p class="comment-empty" data-empty>아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+      <noscript><p class="comments-note">댓글은 자바스크립트를 켜야 볼 수 있습니다.</p></noscript>
+    </section>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="푸터 메뉴">
+      <a href="../" class="strong">공고 목록</a>
+      <a href="./">매거진</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-legal">
+      © 2026 앤서픽. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
+    </p>
+  </div>
+</footer>
+<!-- 댓글: Cloudflare Worker + D1, 사람 확인은 Turnstile -->
+<script src="../js/comments.js?v=20261212a" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</body>
+</html>
