@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:40:49+09:00",
+ "updated": "2026-12-17T06:19:18+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -3209,6 +3209,396 @@
    "sourceNote": "한국관광공사 열린관광 공식 인스타그램(@tour4all_kto) 프로필 링크(linktr.ee/KTO_tour4all) → Catchsecu 설문 폼 · 7페이지 29문항"
   },
   {
+   "id": "bok-quiz-event-2026",
+   "title": "한국은행 BOK QUIZ EVENT — 컴포즈커피 아이스 아메리카노 100명",
+   "organizer": "한국은행",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "컴포즈커피 아이스 아메리카노 기프티콘",
+   "winners": "100명",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-09 ~ 12-20 · 당첨자 발표 12-28",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
+   },
+   "privacy": {
+    "label": "성명",
+    "level": "basic",
+    "login": true,
+    "fields": [
+     "성명"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "캡처·인증 첨부 필요"
+   },
+   "eligibility": [
+    "한국은행 인스타그램(@thebankofkorea)을 팔로우하고 퀴즈 정답을 댓글로 남깁니다",
+    "작성한 댓글 화면을 캡처해 네이버 폼(naver.me/5RAg5nCR)으로 제출해야 응모가 완료됩니다",
+    "네이버 폼이 로그인 화면으로 연결돼 네이버 로그인이 필요합니다",
+    "정답은 11월 24일에 올라온 한국은행 '경제통계, 그게 뭔데? Ep.05'에서 확인할 수 있습니다"
+   ],
+   "summary": "한국은행이 12월 20일까지 여는 BOK QUIZ 이벤트입니다. 특정 시점에 한 나라의 거주자가 해외에 보유한 금융자산과 비거주자가 국내에 보유한 금융부채 잔액을 기록한 통계표의 이름을 묻고, 정답자 가운데 100명에게 컴포즈커피 아이스 아메리카노 기프티콘을 줍니다.",
+   "tip": "정답은 '국제투자대조표(IIP)'입니다. 댓글에 답을 남긴 뒤 그 댓글이 보이도록 캡처해 네이버 폼에 올려야 하고, 폼은 네이버 로그인이 필요합니다. 당첨자는 12월 28일 개별 통보합니다.",
+   "url": "https://www.instagram.com/p/DgtRPiruwiL/",
+   "sourceNote": "한국은행 인스타그램(@thebankofkorea) · 2026-12-17 확인"
+  },
+  {
+   "id": "incheon-metro-g20-quiz-2026",
+   "title": "인천교통공사 2028 G20 인천 유치 응원 SNS 퀴즈 — BBQ 치킨 등 55명",
+   "organizer": "인천교통공사",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "BBQ 황금올리브치킨 · 올리브영 1만원 상품권 · 투썸 아이스 아메리카노",
+   "winners": "55명",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-11 ~ 12-20 · 당첨자 발표 12-22",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "55명",
+    "count": 55
+   },
+   "privacy": {
+    "label": "로그인 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
+   },
+   "eligibility": [
+    "인천교통공사 공식 SNS 채널(블로그·페이스북·인스타그램·유튜브) 가운데 하나를 구독하면 됩니다",
+    "게시물 QR코드나 참여 링크의 네이버 폼에서 퀴즈 정답을 제출합니다",
+    "네이버 폼이 로그인 화면으로 연결돼 네이버 로그인이 필요합니다"
+   ],
+   "summary": "인천교통공사가 2028 G20 정상회의 인천 유치를 응원하는 SNS 퀴즈 이벤트를 12월 20일까지 엽니다. 인천광역시가 2028년 유치를 추진하는 세계적인 국제회의가 무엇인지 묻고, 참여자 55명에게 BBQ 황금올리브치킨 5명, 올리브영 1만원 상품권 20명, 투썸플레이스 아이스 아메리카노 30명을 줍니다.",
+   "tip": "정답은 'G20 정상회의'입니다. 게시물 이미지의 QR코드나 naver.me/5GcR56C9로 들어가 정답을 고르면 되고, 폼이 네이버 로그인으로 넘어갑니다. 당첨자는 12월 22일 발표합니다.",
+   "url": "https://www.instagram.com/p/DgycCpaBSPO/",
+   "sourceNote": "인천교통공사 인스타그램(@incheonmetro.official) · 2026-12-17 확인"
+  },
+  {
+   "id": "daejeon-donggu-sns-satisfaction-2026",
+   "title": "2026 대전 동구 SNS 채널 만족도 조사 — 네이버페이 5천원 90명",
+   "organizer": "대전광역시 동구청",
+   "category": "vote",
+   "tag": "만족도",
+   "reward": "네이버페이 기프티콘 5,000원권",
+   "winners": "90명",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-07 ~ 12-20 · 당첨자 발표 12-23",
+   "estimatedMinutes": 4,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "90명",
+    "count": 90
+   },
+   "privacy": {
+    "label": "로그인 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "캡처·인증 첨부 필요"
+   },
+   "eligibility": [
+    "대전 동구 SNS 채널을 1개 이상 구독하고 화면을 캡처해 둡니다",
+    "네이버 폼 만족도 설문에 답하고 구독 인증 화면을 함께 제출합니다",
+    "네이버 폼이 로그인 화면으로 연결돼 네이버 로그인이 필요합니다"
+   ],
+   "summary": "대전 동구청이 인스타그램 팔로워 1만 명 돌파를 기념해 12월 20일까지 SNS 채널 만족도 조사를 받습니다. 올해 동구 SNS에서 좋았던 점과 아쉬웠던 점, 앞으로 보고 싶은 콘텐츠를 묻고 참여자 90명에게 네이버페이 5,000원권을 줍니다.",
+   "tip": "설문 전에 동구 SNS 채널 하나를 구독하고 '팔로잉'이 보이는 화면을 캡처해 두세요. 참여 링크는 form.naver.com/response/GwU6sGLussh이고 게시물 하이라이트와 블로그에서도 확인할 수 있습니다. 발표는 12월 23일, 당첨자에게 개별 안내합니다.",
+   "url": "https://form.naver.com/response/GwU6sGLussh",
+   "sourceNote": "대전 동구청 인스타그램(@daejeon_donggu)·블로그(djdonggu) · 2026-12-17 확인"
+  },
+  {
+   "id": "medicaldevice-info-sns-survey-2026",
+   "title": "한국의료기기안전정보원 SNS 만족도 조사 — 투썸 아메리카노 200명",
+   "organizer": "한국의료기기안전정보원",
+   "category": "vote",
+   "tag": "만족도",
+   "reward": "투썸플레이스 아메리카노(R) 모바일 교환권",
+   "winners": "200명",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-14 ~ 12-20 · 당첨자 발표 12-23",
+   "estimatedMinutes": 4,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "200명",
+    "count": 200
+   },
+   "privacy": {
+    "label": "연락처·SNS 아이디",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "연락처",
+     "SNS 아이디"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "캡처·인증 첨부 필요"
+   },
+   "eligibility": [
+    "정보원 공식 인스타그램을 팔로우하고 '팔로잉' 표시가 보이게 화면을 캡처합니다",
+    "블로그 하단 링크의 설문에 답하고 팔로우 인증 이미지를 첨부해 제출합니다",
+    "동일 휴대전화번호나 인스타그램 아이디로 중복 참여하면 1회만 추첨합니다"
+   ],
+   "summary": "한국의료기기안전정보원이 2026년 한 해 SNS 운영을 돌아보며 12월 20일까지 만족도 조사를 엽니다. 정보원 SNS에서 좋았던 점과 아쉬웠던 점, 앞으로 보고 싶은 콘텐츠를 묻고 참여자 200명에게 투썸플레이스 아메리카노 모바일 교환권을 줍니다.",
+   "tip": "인스타그램 팔로우 화면을 캡처해 설문 마지막에 첨부해야 응모가 인정됩니다. 설문 링크는 정보원 블로그 글 하단(d1rd3u11s41u0c.cloudfront.net)이나 인스타그램 프로필에 있습니다. 개인정보 수집에 동의하지 않으면 설문에는 참여해도 추첨에서는 빠집니다.",
+   "url": "https://blog.naver.com/nids_md/224515966117",
+   "sourceNote": "한국의료기기안전정보원 블로그(blog.naver.com/nids_md) · 2026-12-17 확인"
+  },
+  {
+   "id": "incheon-council-emoji-quiz-2026",
+   "title": "인천광역시의회 12월 이모지 퀴즈 — 다이소 1만원 80명",
+   "organizer": "인천광역시의회",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "다이소 모바일 금액권 1만원권",
+   "winners": "80명",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-09 ~ 12-20 · 당첨자 발표 12-23",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "80명",
+    "count": 80
+   },
+   "privacy": {
+    "label": "로그인 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "캡처·인증 첨부 필요"
+   },
+   "eligibility": [
+    "인천광역시의회 SNS를 팔로우하고 이모지가 가리키는 의회 슬로건을 댓글로 남깁니다",
+    "닉네임(아이디)과 작성한 댓글이 보이도록 캡처해 참여 인증샷을 남깁니다",
+    "인증샷을 참여 링크(naver.me/F7FBTVFG)의 네이버 폼으로 제출합니다(네이버 로그인 필요)"
+   ],
+   "summary": "인천광역시의회가 12월 20일까지 제10대 의회 슬로건을 맞히는 이모지 퀴즈를 엽니다. 이모지와 힌트 'ㅅㅁ곁에, 든든한 ㅇㅎ'으로 슬로건을 맞혀 댓글로 남기고 인증샷을 내면 80명에게 다이소 모바일 금액권 1만원권을 줍니다.",
+   "tip": "슬로건은 '시민 곁에, 든든한 의회'입니다. 댓글에 정답을 남긴 뒤 내 닉네임과 댓글이 함께 보이도록 캡처해 참여 링크에 올려야 합니다. 당첨자 발표는 12월 23일이고, 개인정보는 당첨자에게만 따로 받습니다.",
+   "url": "https://www.instagram.com/p/DgtuwwdMnGz/",
+   "sourceNote": "인천광역시의회 인스타그램(@incheon.council) · 2026-12-17 확인"
+  },
+  {
+   "id": "mofa-december-event-2026",
+   "title": "외교부 12월 이벤트 '우주로 넓어지는 대한민국의 외교' — 이디야 20명",
+   "organizer": "외교부",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "이디야커피 HOT화이트초콜릿(L) 모바일쿠폰",
+   "winners": "20명",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-04 ~ 12-20 · 당첨자 발표 12-23",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "성명",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성명"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "외교부 서포터스 공식 블로그를 이웃추가하고 게시글에 공감을 누릅니다",
+    "댓글로 퀴즈 정답과 네이버 아이디를 함께 남깁니다",
+    "공개 계정만 인정되고, 자동화 프로그램이나 다수 계정 응모는 제외됩니다"
+   ],
+   "summary": "외교부가 12월 20일까지 여는 12월 이벤트입니다. 지난 11월 외교부와 우주항공청이 국내 우주기업의 해외 진출을 지원하려고 함께 연 포럼의 이름을 4지선다로 묻고, 정답자 20명에게 이디야커피 HOT화이트초콜릿(L) 모바일쿠폰을 줍니다.",
+   "tip": "힌트는 '민간이 주도하는 새로운 우주산업 시대'를 뜻하는 표현이 행사명에 들어 있다는 것입니다. 정답은 ④ 글로벌 뉴스페이스 포럼입니다. 댓글에 정답과 네이버 아이디를 함께 남기고, 블로그 이웃추가와 공감도 잊지 마세요.",
+   "url": "https://blog.naver.com/mofakr/224491255603",
+   "sourceNote": "외교부 서포터스 블로그(blog.naver.com/mofakr) · 2026-12-17 확인"
+  },
+  {
+   "id": "mabik-ogq-sticker-2026",
+   "title": "국립해양생물자원관 씨큐박사 OGQ 스티커 댓글 이벤트 — 배민 5천원 50명",
+   "organizer": "국립해양생물자원관",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "배달의민족 5,000원 상품권",
+   "winners": "50명",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-08 ~ 12-20 · 당첨자 발표 12-23",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "50명",
+    "count": 50
+   },
+   "privacy": {
+    "label": "공고 참조",
+    "level": "unknown",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "국립해양생물자원관 블로그 이웃을 맺습니다",
+    "네이버 OGQ 마켓에서 씨큐박사 스티커를 무료로 내려받습니다",
+    "이벤트 게시글에 씨큐박사 스티커 댓글을 남깁니다"
+   ],
+   "summary": "국립해양생물자원관이 씨큐박사 OGQ 스티커 출시를 기념해 12월 20일까지 댓글 이벤트를 엽니다. 블로그 이웃을 맺고 스티커를 내려받아 게시글에 스티커 댓글만 남기면 되고, 50명에게 배달의민족 5,000원 상품권을 줍니다.",
+   "tip": "별도 인증 사진이나 긴 글 없이 스티커 댓글만 남기면 됩니다. 중복 댓글은 계정당 1회만 인정되니 한 번만 남기세요. 당첨자에게는 개인정보 동의를 따로 받으니 공개 댓글에 개인정보를 적으면 안 됩니다.",
+   "url": "https://blog.naver.com/mabik/224509990823",
+   "sourceNote": "국립해양생물자원관 블로그(blog.naver.com/mabik) · 2026-12-17 확인"
+  },
+  {
+   "id": "moef-igemonyang-quiz-2026",
+   "title": "재정경제부 '이게모냥' 퀴즈 — 커피 쿠폰 10명",
+   "organizer": "재정경제부",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "커피 쿠폰",
+   "winners": "10명",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-14 ~ 12-20",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "성명",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성명"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "재정경제부 SNS를 팔로우하고 이벤트 게시글에 좋아요를 누릅니다",
+    "게시글 댓글로 퀴즈 정답을 남깁니다",
+    "블로그와 인스타그램 두 채널에서 동시에 진행하며 중복 당첨은 1회만 인정됩니다"
+   ],
+   "summary": "재정경제부가 12월 20일까지 여는 '이게모냥' 퀴즈입니다. 2027년부터 연말정산 때 월세 공제 대상 한도가 1,000만원에서 1,400만원으로 늘어나는 세금 혜택의 이름을 묻고, 정답자 10명에게 커피 쿠폰을 줍니다.",
+   "tip": "정답은 '월세 세액공제'입니다. 재정경제부 홈페이지의 '2026 세제개편안 재경위 전체회의 통과' 참고자료에 힌트가 있습니다. 댓글로 정답만 남기면 되고, 다른 SNS 채널을 함께 구독하면 당첨 확률이 올라간다고 안내합니다.",
+   "url": "https://blog.naver.com/mofe_korea/224515515499",
+   "sourceNote": "재정경제부 블로그(blog.naver.com/mofe_korea) · 2026-12-17 확인"
+  },
+  {
+   "id": "moef-christmas-event-2026",
+   "title": "재정경제부 모모·페페 크리스마스 이벤트 — 외식 상품권 10명",
+   "organizer": "재정경제부",
+   "category": "gift",
+   "tag": "이벤트",
+   "reward": "외식 상품권",
+   "winners": "10명",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-15 ~ 12-20",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "공고 참조",
+    "level": "unknown",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "재정경제부 SNS를 팔로우하고 게시글에 좋아요를 누릅니다",
+    "크리스마스를 함께 보내고 싶은 사람을 댓글에 태그합니다",
+    "블로그와 인스타그램에서 동시에 진행하며 중복 당첨은 1회만 인정됩니다"
+   ],
+   "summary": "재정경제부가 12월 20일까지 여는 크리스마스 이벤트입니다. 크리스마스를 함께 보내고 싶은 사람을 댓글에 태그하면 10명을 추첨해 외식 상품권을 줍니다. 블로그와 인스타그램에서 동시에 진행합니다.",
+   "tip": "댓글에 지인을 태그해야 하니 부담 없이 참여할 수 있는 사람을 골라 남기세요. 블로그와 인스타그램에 모두 참여해도 중복 당첨은 1회만 인정됩니다.",
+   "url": "https://blog.naver.com/mofe_korea/224517001727",
+   "sourceNote": "재정경제부 블로그(blog.naver.com/mofe_korea) · 2026-12-17 확인"
+  },
+  {
+   "id": "odii-travel-survey-2026",
+   "title": "대한민국 구석구석 '오디와 함께한 여행은 어땠나요?' 만족도 조사 — 선착순 달력·추첨 경품",
+   "organizer": "한국관광공사 대한민국 구석구석(오디)",
+   "category": "vote",
+   "tag": "만족도",
+   "reward": "오디 2027 달력(선착순 200명) · 쌤소나이트 캐리어 · 보스 QC 헤드폰 · 커피빈 5천원권",
+   "winners": "1등 1명 · 2등 2명 · 3등 30명 + 선착순 200명",
+   "deadline": "2026-12-20T23:59:00+09:00",
+   "deadlineNote": "2026-12-04 ~ 12-20 · 당첨자 발표 12-24",
+   "estimatedMinutes": 6,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "1등 1명 · 2등 2명 · 3등 30명 + 선착순 200명",
+    "count": 200
+   },
+   "privacy": {
+    "label": "공고 참조",
+    "level": "unknown",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "eligibility": [
+    "오디(Odii) 앱을 내려받고 앱 안 이벤트 페이지로 들어갑니다",
+    "올해 사랑받은 이야기 10개 가운데 3개 이상을 듣고 '이벤트 참여하기'를 누릅니다",
+    "최애 콘텐츠와 만족도 조사 설문을 작성하고 개인정보를 입력해 제출합니다"
+   ],
+   "summary": "한국관광공사의 오디오 가이드 오디(Odii)가 12월 20일까지 2026 만족도 조사를 엽니다. 앱에서 올해 사랑받은 이야기 3개 이상을 듣고 설문에 답하면 선착순 200명에게 2027년 오디 달력을 주고, 1등 1명 캐리어, 2등 2명 보스 헤드폰, 3등 30명 커피빈 5천원권을 추첨합니다.",
+   "tip": "앱 전용 이벤트라 PC로는 참여할 수 없습니다. 앱에서 이벤트 페이지에 들어가 이야기를 3개 이상 들은 뒤 '이벤트 참여하기' 버튼을 눌러야 하고, 중간에 나가면 처음부터 다시 들어야 할 수 있습니다.",
+   "url": "https://blog.naver.com/korea_diary/224508632906",
+   "sourceNote": "대한민국 구석구석 블로그(blog.naver.com/korea_diary) · 2026-12-17 확인"
+  },
+  {
    "id": "junggu-gwangjang-survey-2026",
    "title": "2026 중구 소식지 '중구광장' 구민 만족도 조사",
    "organizer": "서울특별시 중구",
@@ -4571,7 +4961,8 @@
    ],
    "summary": "광산구가 여는 음악축제의 운영 방식, 선호 장르, 관람 형태를 묻는 26문항 설문입니다. 축제를 실제로 관람한 사람을 전제로 한 문항이 섞여 있습니다.",
    "tip": "관람 경험이 없으면 15번 이후 문항이 답하기 어렵습니다. 참여 전에 문항 구성을 먼저 확인하세요.",
-   "url": "https://form.naver.com/response/EP3khT2pyL2"
+   "url": "https://form.naver.com/response/EP3khT2pyL2",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "sahak-pension-pr-survey-2026",
@@ -4611,7 +5002,8 @@
    ],
    "summary": "사립학교교직원연금공단이 한 해 홍보 성과를 점검하려고 여는 설문입니다. 공단이 운영하는 블로그·유튜브·인스타그램 같은 홍보 채널을 얼마나 알고 있는지, 홍보 콘텐츠를 얼마나 자주 봤는지 1~5점으로 답하고 이름과 휴대전화 번호를 남기면 응모가 끝납니다. 참여자 300명에게 투썸플레이스 아이스 아메리카노 R 기프티콘을 줍니다.",
    "tip": "3~5분이면 끝나는 짧은 설문이고 중복 참여는 걸러지니 한 번만 제출하면 됩니다. '알고 있는 홍보 채널' 문항은 최소 한 개를 골라야 다음으로 넘어가니, 해당 채널을 실제로 알고 있을 때만 체크하는 게 좋습니다. 당첨자는 12월 22일 공단 홈페이지 공지사항에 올라옵니다.",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform"
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "mois-goodprice-survey-2026",
@@ -4648,7 +5040,8 @@
    ],
    "summary": "행정안전부가 착한가격업소와 누리집을 더 쓰기 좋게 만들려고 여는 만족도 조사입니다. 업소를 알게 된 경로, 방문 목적과 횟수, 정보 충분성·정확성·최신성, 화면 편의성, 전반 만족과 개선 의견을 묻고 참여자에게 편의점 5,000원권(100명)과 아이스크림 1만원권(3명)을 보냅니다.",
    "tip": "업소를 실제로 이용해 본 적이 없다면 첫 문항에서 '이용한 적 없음'을 고르고, 만족도 문항은 경험한 범위에서 보통으로 답하면 됩니다. 개선 의견에는 지역별 지도와 가격 업데이트 날짜 표시처럼 구체적인 제안을 적으면 성실한 응답으로 보입니다.",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform"
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "bpa-busan-port-top10-vote-2026",
@@ -4687,7 +5080,8 @@
    ],
    "summary": "부산항만공사가 한 해 성과 15개를 공개하고 국민이 10개를 고르는 투표를 엽니다. 3개를 선택하고 휴대폰 번호를 남기면 추첨으로 100명에게 커피 기프티콘을 줍니다.",
    "tip": "로그인 없이 1분이면 끝납니다. 정확히 3개를 골라야 제출되니 두 개만 고르면 '정확히 3개의 옵션을 선택해야 합니다' 안내가 뜹니다.",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform"
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "bpa-top10-vote-2026",
@@ -4724,7 +5118,8 @@
    "summary": "부산항만공사가 올해 부산항의 주요 성과 15개 가운데 국민이 뽑는 10대 성과를 정하려고 여는 온라인 투표입니다. 후보 중 가장 우수하다고 생각하는 성과 3개를 고르면 참여가 끝납니다. 참여자 100명을 추첨해 커피 상품권을 줍니다.",
    "tip": "12월 16일 마감이라 시간은 있지만, BPA 누리집 투표 페이지는 공고에서 직접 확인하고 들어가는 편이 좋습니다.",
    "url": "https://www.eventhouse.kr/site/fgo.php?fnum=322304-2dd799e6&go=2",
-   "sourceNote": "부산항만공사 보도자료(노컷뉴스·아시아경제·파이낸셜뉴스 등 2026-12-07 보도)로 기간·방식·경품·인원을 확인. 참여 링크는 수집기 경유(이벤트하우스) 링크이며, BPA 누리집 투표 페이지를 공고에서 재확인할 것."
+   "sourceNote": "부산항만공사 보도자료(노컷뉴스·아시아경제·파이낸셜뉴스 등 2026-12-07 보도)로 기간·방식·경품·인원을 확인. 참여 링크는 수집기 경유(이벤트하우스) 링크이며, BPA 누리집 투표 페이지를 공고에서 재확인할 것.",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "ri-transport-card-fgd",
@@ -4759,7 +5154,8 @@
    ],
    "summary": "12/15~17 좌담회, 2호선 방배역 인근 대면 진행. 자세한 일정·장소는 선착순으로 안내됩니다.",
    "tip": "신청 폼에서 대중교통 이용 빈도, 선불교통카드 이용 수단·빈도·브랜드(이즐/티머니 등), 충전 방법, 최근 3개월 교통카드 결제 경험, 월평균 소득 구간을 묻습니다. 신청: https://ops.researchi.co.kr/research/47895/apply",
-   "url": "https://researchi.co.kr/newjob/30175"
+   "url": "https://researchi.co.kr/newjob/30175",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "cu-strawberry-mochi-comment-2026",
@@ -4802,7 +5198,8 @@
    ],
    "summary": "CU가 생초코딸기모찌 출시를 기념해 12월 16일까지 여는 인스타그램 댓글 이벤트입니다. 공식 계정을 팔로우한 뒤 게시물의 '딸기에 어디까지 진심이세요'라는 물음에 짧은 댓글을 남기면 되고, 추첨으로 10명에게 CU 모바일상품권 5,000원을 줍니다. 당첨자는 12월 23일에 인스타그램 DM으로 개별 안내합니다.",
    "tip": "팔로우가 빠지면 응모로 인정되지 않으니 먼저 팔로우하고 댓글을 남기세요. 댓글은 한두 문장이면 충분하고 길게 쓰는 사연이 필요하지 않습니다. 당첨 안내가 DM으로 오므로 DM을 받는 계정으로 응모하고, 요청 메시지함도 함께 확인하세요.",
-   "url": "https://www.instagram.com/p/DguRam2B0n1/"
+   "url": "https://www.instagram.com/p/DguRam2B0n1/",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "incheon-metro-goods-vote-2026",
@@ -4841,7 +5238,8 @@
    ],
    "summary": "인천교통공사가 굿즈 공모전 최종 심사를 앞두고 여는 온라인 시민투표입니다. 후보작 7개 가운데 마음에 드는 굿즈 2개를 골라 제출하면, 참여자 중 50명을 추첨해 커피 기프티콘 1만원 상당을 줍니다(발표 12/21).",
    "tip": "투표는 짧지만 참여 링크가 네이버 폼이라 네이버 로그인을 먼저 해야 합니다. 후보작 이름은 게시물 카드뉴스에 있으니 고르기 전에 한 번 훑어보면 됩니다.",
-   "url": "https://form.naver.com/response/Fuq7mOzFGpo"
+   "url": "https://form.naver.com/response/Fuq7mOzFGpo",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "aded-genai-community",
@@ -4880,7 +5278,8 @@
    "summary": "코리아리서치가 생성형 AI 서비스를 테스트할 온라인 커뮤니티 참여자 100명을 모집합니다. 과제는 한 번에 10분 안팎이고 최대 6개월 동안 월 2~4회 이어지며, 과제마다 10~30달러를 받습니다.",
    "tip": "신청은 1차 신청서 → 개별 선정 질문 → 구글 계정 초대 순서입니다. 휴대폰 운영체제와 버전을 물으니 미리 확인해 두세요. 선정 질문은 등록한 메일로 오고, 그 단계까지 마쳐야 참여가 확정됩니다.",
    "url": "https://aded.co.kr/panel/view.php?id=64024",
-   "sourceNote": "aded 공고·코리아리서치 신청 페이지 직접 확인(2026-12-15) · 만 18~64세 · 과제당 $10~30"
+   "sourceNote": "aded 공고·코리아리서치 신청 페이지 직접 확인(2026-12-15) · 만 18~64세 · 과제당 $10~30",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "dgdonggu-sns-satisfaction-2026",
@@ -4922,7 +5321,8 @@
    "summary": "대구 동구청이 한 해 동구 SNS 운영을 돌아보는 만족도 조사를 12월 16일까지 받습니다. 채널별 이용 경험과 만족도, 선호하는 콘텐츠 형식, 2027년에 보고 싶은 콘텐츠, 개선점을 묻고 응답자 100명에게 스타벅스 커피 기프티콘을 줍니다.",
    "tip": "문항이 19개지만 대부분 선택형이고 5분이면 끝납니다. 선호 콘텐츠와 개선점은 3개까지만 고를 수 있으니 미리 정해 두면 빨리 제출됩니다. 당첨자 발표 때 전화번호 일부가 공개되므로 개인 번호 대신 자주 쓰는 번호로 응답하세요.",
    "url": "https://form.naver.com/response/GhwLDjRGJCO",
-   "sourceNote": "대구 동구청 블로그·인스타그램 이벤트(2026-12-09 게시) · 12-09~12-16 · 네이버폼"
+   "sourceNote": "대구 동구청 블로그·인스타그램 이벤트(2026-12-09 게시) · 12-09~12-16 · 네이버폼",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "ai-assistant-interview-2026",
@@ -5007,7 +5407,8 @@
    ],
    "summary": "대전시설관리공단이 한 해 경영 우수사례 9건을 공개하고 시민 투표를 받습니다. 9개 사례 중 2개를 고르면 되고, 문항이 짧아 2분이면 끝납니다. 참여자 중 40명에게 모바일 기프티콘을 주며, 마감은 12월 16일 밤 11시 30분입니다.",
    "tip": "정답이 있는 퀴즈가 아니라 선호도 투표라 아무 사례나 골라도 응모됩니다. 다만 성의 없이 같은 사례만 반복해 고르기보다 사례 소개를 한 번 훑고 고르는 편이 안전합니다. 로그인 없이 성명·연락처만 남기면 됩니다.",
-   "url": "https://form.naver.com/response/5KJcWLUo9M2"
+   "url": "https://form.naver.com/response/5KJcWLUo9M2",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "lh-ux-2026",
@@ -5046,7 +5447,8 @@
    ],
    "summary": "메뉴 구성, 디자인, 응답 속도, 모바일 이용 편의 등 9개 항목을 5점 척도로 묻습니다.",
    "tip": "네이버폼이라 로그인 없이 3분이면 끝납니다. 성함과 휴대전화번호만 남기면 응모가 완료됩니다.",
-   "url": "https://form.naver.com/response/GSAUVEvsrTy"
+   "url": "https://form.naver.com/response/GSAUVEvsrTy",
+   "archivedAt": "2026-12-17T06:19:18+09:00"
   },
   {
    "id": "maeil-soy-protein-comment-2026",
