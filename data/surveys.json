@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:17:17+09:00",
+  "updated": "2026-12-16T22:40:51+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,82 @@
     }
   ],
   "items": [
+    {
+      "id": "ebs-customer-satisfaction-2026",
+      "title": "2026 EBS 고객만족도 설문조사 — 네이버페이 5천원 400명",
+      "organizer": "EBS 한국교육방송공사",
+      "category": "survey",
+      "tag": "만족도",
+      "reward": "네이버페이 포인트 쿠폰",
+      "winners": "400명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "2026-12월 중 ~ 12-28 (EBS 고객센터 진행중 이벤트)",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "400명",
+        "count": 400
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "로그인 후 참여"
+      },
+      "eligibility": [
+        "EBS 서비스를 이용한 사람이면 참여할 수 있습니다",
+        "EBS 홈페이지 회원 로그인이 필요하며, 비회원은 설문 화면으로 넘어가지 않습니다",
+        "경품은 네이버페이 포인트 쿠폰 5,000원권 400명 규모입니다"
+      ],
+      "summary": "EBS가 2026년 고객만족도 설문을 12월 28일까지 받습니다. 방송·온라인 서비스 이용 경험과 만족도, 개선 의견을 묻고 참여자 가운데 400명에게 네이버페이 포인트 쿠폰 5,000원권을 줍니다. EBS 홈페이지 회원만 참여할 수 있습니다.",
+      "tip": "EBS 홈페이지에서 로그인한 뒤 '진행중 이벤트'의 '설문조사참여하기' 버튼으로 들어가면 설문으로 이어집니다. 로그인하지 않으면 '로그인 후 이용가능 합니다' 안내만 뜹니다.",
+      "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
+      "sourceNote": "EBS 고객센터 진행중 이벤트(ebs.co.kr) · 2026-12-16 확인(로그인 필요 확인)"
+    },
+    {
+      "id": "suncheon-sns-satisfaction-survey-2026",
+      "title": "순천시 SNS 공식채널 만족도 조사 — 네이버페이 1만원 250명",
+      "organizer": "순천시",
+      "category": "survey",
+      "tag": "만족도",
+      "reward": "네이버페이 포인트",
+      "winners": "250명",
+      "deadline": "2026-12-22T23:59:00+09:00",
+      "deadlineNote": "2026-12-16 ~ 12-22 (발표일 공고 미표기)",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "250명",
+        "count": 250
+      },
+      "privacy": {
+        "label": "로그인 불필요",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "설문은 누구나 응답할 수 있지만, 경품 추첨은 순천시 SNS 구독자를 대상으로 합니다",
+        "구글 폼이라 별도 회원가입 없이 응답할 수 있습니다",
+        "경품은 네이버페이 포인트 1만원권 250명 규모입니다"
+      ],
+      "summary": "순천시가 공식 SNS 채널 운영 만족도를 12월 22일까지 묻습니다. 채널별 이용 경험과 콘텐츠 만족도, 개선 의견을 4분 분량으로 받고 참여자 가운데 250명에게 네이버페이 포인트 1만원권을 줍니다. 응답은 누구나 할 수 있지만 추첨 대상은 순천시 SNS 구독자입니다.",
+      "tip": "순천시 인스타그램·블로그 등 공식 채널을 팔로우한 뒤 응답하면 추첨 대상 조건을 함께 채울 수 있습니다. 채널을 거의 보지 않았다면 '월 1회 미만'으로 두고 개선 의견 한 줄만 적어도 제출됩니다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA/viewform",
+      "sourceNote": "리워드랭크 공고(rewardrank.co.kr) · 순천시 구글 폼 · 2026-12-16 확인"
+    },
     {
       "id": "nl-koreanmemory-onnaru-survey-2026",
       "title": "국립중앙도서관 「코리안메모리·온나루」 이용 만족도 조사 — 커피 상품권 100명",
