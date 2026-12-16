@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:38:52+09:00",
+ "updated": "2026-12-16T18:42:09+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -4220,7 +4220,7 @@
    "reward": "커피 쿠폰",
    "winners": "20명",
    "deadline": "2026-12-17T23:59:00+09:00",
-   "deadlineNote": "2026-12-15 ~ 12-17 (당첨자 발표 12-18)",
+   "deadlineNote": "2026-12-16 ~ 12-17 (당첨자 발표 12-18)",
    "estimatedMinutes": 2,
    "winChance": {
     "level": "mid",
