@@ -2691,3 +2691,6 @@ a.tab.is-magazine { color: var(--ink-2); }
 
 /* 오늘 마감은 두 칸씩 나란히 서므로 제목 두 줄 높이를 미리 잡아 행 높이를 맞춘다. */
 .spot-title { min-height: 2.9em; }
+
+/* 공고 상세·허브의 소제목은 본문(14.5px)보다 한 단계 크게 */
+.detail-section h2 { font-size: 16px; }
