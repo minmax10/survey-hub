@@ -6,41 +6,38 @@
    ============================================================= */
 
 /* 1) 토큰 -------------------------------------------------------- */
+/* A안 에디토리얼 레저: 웜 페이퍼 바탕 + 잉크 + 버밀리언 포인트. */
 :root {
-  --bg: #ffffff;
-  --bg-soft: #fafafa;
-  --bg-hover: #f4f4f4;
-  --ink: #111111;
-  --ink-2: #525252;
-  --ink-3: #8c8c8c;
-  --line: #e5e5e5;
-  --line-strong: #d0d0d0;
-  --urgent: #c8281f;
+  --bg: #f6f2ea;
+  --bg-soft: #f1ece1;
+  --bg-hover: #efeadf;
+  --ink: #17140f;
+  --ink-2: #4c463c;
+  --ink-3: #8b8375;
+  --line: #e2dccd;
+  --line-strong: #d3cbBA;
+  --urgent: #b3311f;
 
-  --radius: 8px;
-  --radius-sm: 6px;
-  --wrap: 1040px;
+  --paper: #f6f2ea;
+  --paper-deep: #ede7da;
+  --paper-hover: #efeadf;
+  --rule: #d3cbBA;
+  --rule-soft: #e2dccd;
+  --accent: #b3311f;
+
+  --radius: 2px;
+  --radius-sm: 2px;
+  --wrap: 1180px;
   --read: 720px;
   --header-h: 56px;
 
   --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
     'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', system-ui, sans-serif;
+  --serif: 'Noto Serif KR', 'Noto Serif CJK KR', 'Nanum Myeongjo', Georgia,
+    'Times New Roman', serif;
+  --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
 
-  color-scheme: light dark;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0a0a0a;
-    --bg-soft: #141414;
-    --bg-hover: #1c1c1c;
-    --ink: #ededed;
-    --ink-2: #a3a3a3;
-    --ink-3: #737373;
-    --line: #262626;
-    --line-strong: #3d3d3d;
-    --urgent: #ff7b72;
-  }
+  color-scheme: light;
 }
 
 /* 2) 기본 -------------------------------------------------------- */
