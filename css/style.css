@@ -2236,7 +2236,7 @@ a.tab.is-magazine:hover { color: var(--ink); }
   position: relative;
   display: block;
   height: auto;
-  padding: 15px 0 17px 40px;
+  padding: 15px 0 13px 40px;
   border: 0;
   border-top: 1px solid var(--rule-soft);
   border-radius: 0;
@@ -2411,7 +2411,7 @@ a.tab.is-magazine { color: var(--ink-2); }
 .meta-chip {
   display: inline-flex;
   align-items: baseline;
-  gap: 0;
+  gap: 3px;
   padding: 0;
   border: 0;
   border-radius: 0;
@@ -2672,7 +2672,7 @@ a.tab.is-magazine { color: var(--ink-2); }
 
 /* A-14) 미세 조정 ------------------------------------------------- */
 .go-main { gap: 0; }
-.go-main > span { display: inline-flex; align-items: baseline; gap: 0; }
+.go-main > span { display: inline; }
 .item .eligibility { display: none; }
 .guides-strip-head { justify-content: flex-start; gap: 6px 14px; }
 .guides-strip-head > a { margin-left: auto; }
@@ -2688,3 +2688,6 @@ a.tab.is-magazine { color: var(--ink-2); }
 .guide-index h2,
 .about h2,
 .prose h2 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; }
+
+/* 오늘 마감은 두 칸씩 나란히 서므로 제목 두 줄 높이를 미리 잡아 행 높이를 맞춘다. */
+.spot-title { min-height: 2.9em; }
