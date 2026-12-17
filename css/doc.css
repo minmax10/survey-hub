@@ -1025,3 +1025,82 @@
   .comment-delbox-ok,
   .comment-delbox-cancel { flex: 1 1 auto; }
 }
+
+/* =============================================================
+   명조 중심 타이포그래피 (2026-12-18)
+   문서형 페이지·매거진 글도 지면과 같은 명조 활자를 쓴다.
+   라벨(날짜·경로·태그·댓글 폼)만 고딕으로 남긴다.
+   ============================================================= */
+
+/* 읽는 글 — 문서 */
+.doc h3 { font-family: var(--serif); letter-spacing: 0; }
+.doc p,
+.doc li,
+.doc td,
+.doc th,
+.doc .back a { font-family: var(--serif); }
+.doc p { font-size: 14.5px; line-height: 1.88; }
+.doc ul,
+.doc ol { font-size: 14.5px; line-height: 1.88; }
+.doc td, .doc th { line-height: 1.7; font-variant-numeric: lining-nums tabular-nums; }
+.doc .updated,
+.doc .box { font-family: var(--font-sans); }
+
+/* 읽는 글 — 매거진 */
+.prose .guide-lede { font-family: var(--serif); line-height: 1.92; letter-spacing: -0.002em; }
+.prose p { font-size: 15.5px; line-height: 1.9; letter-spacing: 0; }
+.prose ul,
+.prose ol { line-height: 1.85; }
+.prose h2,
+.prose h3 { letter-spacing: 0; }
+.prose td,
+.prose th { line-height: 1.7; font-variant-numeric: lining-nums tabular-nums; }
+.prose figcaption { font-family: var(--serif); font-size: 13px; line-height: 1.7; }
+.prose figcaption .fig-source,
+.prose .refs-note { font-family: var(--font-sans); }
+.prose .refs > li { line-height: 1.8; }
+
+.guide h1,
+.guide-index h1 { letter-spacing: -0.012em; }
+.guide-cards h2,
+.mag-cards h2,
+.mag-feature h2,
+.mag-masthead h1 { font-family: var(--serif); letter-spacing: 0; }
+.guide-cards p,
+.mag-cards p,
+.mag-feature p,
+.mag-standfirst { font-family: var(--serif); line-height: 1.8; }
+.guide-cards p { font-size: 13.5px; }
+.mag-cards p { font-size: 14.5px; }
+.guide-summary li,
+.guide-check li { font-family: var(--serif); line-height: 1.78; }
+.callout p,
+.guide-foot p,
+.related a,
+.guide-toc a,
+.guide-pager strong { font-family: var(--serif); }
+.comment-body,
+.comment-empty { font-family: var(--serif); line-height: 1.85; }
+
+/* 라벨은 고딕 */
+.crumb,
+.guide-meta,
+.kicker,
+.tag,
+.mag-no,
+.mag-issue,
+.mag-feature-meta,
+.summary-label,
+.toc-label,
+.check-label,
+.callout-title,
+.guide-toc .toc-no,
+.guide-pager .dir,
+.comments-title,
+.comments-note,
+.comment-meta,
+.comment-name,
+.comment-time,
+.comment-field label,
+.comment-status,
+.comment-delbox-note { font-family: var(--font-sans); }

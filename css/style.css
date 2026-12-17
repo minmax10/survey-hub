@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap');
 /* =============================================================
    앤서픽 — style.css
    A안 에디토리얼 레저(2026-12-18). 웜 페이퍼 바탕 + 잉크 + 버밀리언 포인트,
@@ -36,8 +36,8 @@
 
   --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
     'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', system-ui, sans-serif;
-  --serif: 'Noto Serif KR', 'Noto Serif CJK KR', 'Nanum Myeongjo', Georgia,
-    'Times New Roman', serif;
+  --serif: 'Noto Serif KR', 'Noto Serif CJK KR', 'Nanum Myeongjo', 'Batang', '바탕',
+    Georgia, 'Times New Roman', serif;
   --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
 
   color-scheme: light;
@@ -61,9 +61,9 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-sans);
+  font-family: var(--serif);
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.72;
   font-feature-settings: 'tnum' 0;
   word-break: keep-all;
   overflow-wrap: anywhere;
@@ -2694,3 +2694,78 @@ a.tab.is-magazine { color: var(--ink-2); }
 
 /* 공고 상세·허브의 소제목은 본문(14.5px)보다 한 단계 크게 */
 .detail-section h2 { font-size: 16px; }
+
+/* =============================================================
+   A-16) 명조 중심 타이포그래피 (2026-12-18)
+   "글씨체가 너무 고딕" 피드백에 따라 지면의 기본 활자를 명조로 두고
+   굵기 400·500·600·700을 본문·리드·리포트·제목·요약에 넓게 쓴다.
+   고딕은 버튼·배지·검색·필터·작은 숫자 라벨에만 남겨 대비를 만든다.
+   ============================================================= */
+
+/* 본문 계열은 명조 (body 상속) — 크기·행간만 명조에 맞게 다듬는다 */
+.page-head .lede { font-family: var(--serif); font-size: 16px; line-height: 1.92; letter-spacing: -0.002em; }
+.page-head .stamp { font-family: var(--font-sans); }
+.ledger dt { font-size: 13.5px; }
+.ledger dd { font-family: var(--serif); font-variant-numeric: lining-nums tabular-nums; letter-spacing: 0; }
+.ledger dd small { font-family: var(--font-sans); }
+.report-body p { font-size: 14px; line-height: 1.88; }
+.report-lines li { font-size: 13px; }
+.report-lines b { font-family: var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+.report-stats .k,
+.report-stats .sub { font-family: var(--font-sans); }
+.report-stats b {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0;
+}
+.report-stats b small { font-family: var(--font-sans); letter-spacing: 0; }
+
+.sec-head h2,
+.spot-head h2,
+.guides-strip-title h2 { font-family: var(--serif); letter-spacing: 0; font-size: 15.5px; }
+
+.item-title {
+  font-family: var(--serif);
+  font-size: 17.5px;
+  font-weight: 600;
+  line-height: 1.52;
+  letter-spacing: 0;
+}
+.item-tip { font-size: 13.5px; line-height: 1.82; letter-spacing: 0; }
+.spot-title {
+  font-family: var(--serif);
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0;
+  min-height: 3em;
+}
+.item-reward .amount { font-family: var(--serif); font-weight: 600; font-variant-numeric: lining-nums tabular-nums; letter-spacing: 0; }
+.item-reward .k, .item-reward .winners .k { font-family: var(--font-sans); }
+
+.guide-strip-list strong { font-size: 17.5px; line-height: 1.5; letter-spacing: 0; }
+.guide-strip-list li:first-child strong { font-size: 21px; line-height: 1.46; }
+.guide-strip-list p { font-size: 13.5px; line-height: 1.76; }
+.article h2 { letter-spacing: 0; }
+.article p, .article ul, .article ol { font-size: 15px; line-height: 1.9; }
+.criteria li { font-size: 14.5px; line-height: 1.85; }
+
+/* 머스트헤드·내비게이션도 명조로 (지면의 이름표) */
+.site-nav a { font-family: var(--serif); font-size: 14px; letter-spacing: 0.01em; }
+.brand-tag { font-family: var(--serif); font-size: 12.5px; letter-spacing: 0.04em; }
+.footer-nav a { font-family: var(--serif); font-size: 13.5px; }
+.archive-row a { font-family: var(--serif); font-size: 13.5px; }
+.archive-meta { font-family: var(--font-sans); }
+.detail-title { letter-spacing: -0.01em; }
+.detail-section h2 { letter-spacing: 0; }
+
+/* 고딕을 남기는 작은 UI 라벨 — 버튼·배지·검색·필터·단위 */
+button, input, select, textarea, optgroup { font-family: var(--font-sans); }
+.badge, .go-btn, .go-main, .quiet-btn, .link-btn, .empty, .detail-cta,
+.tab, .tab-links a, .filter-chip, .filter-label,
+.search-field input, .sort-field select, .toolbar-meta, .result-count,
+.meta-chip, .item-head, .item-meta, .item-more, .eligibility, .dday,
+.spot-org, .spot-foot, .sec-no, .sec-head .cnt, .ledger-note, .report-note,
+.note, .head-note, .site-footer .footer-legal, .skip-link, .topline,
+.search-empty, .pagination, .topline-mid { font-family: var(--font-sans); }

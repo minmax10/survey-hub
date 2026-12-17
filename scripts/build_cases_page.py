@@ -124,7 +124,7 @@ page = f"""<!DOCTYPE html>
 <link rel="apple-touch-icon" href="../favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../css/style.css?v=20261212f">
+<link rel="stylesheet" href="../css/style.css?v=20261218c">
 <link rel="stylesheet" href="cases.css?v=20261213a">
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
