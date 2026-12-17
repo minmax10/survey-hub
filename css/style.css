@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap');
 /* =============================================================
    앤서픽 — style.css
    A안 에디토리얼 레저(2026-12-18). 웜 페이퍼 바탕 + 잉크 + 버밀리언 포인트,
@@ -36,6 +36,9 @@
 
   --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
     'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', system-ui, sans-serif;
+  /* 배민 도현체 — 제목·워드마크·큰 숫자 전용 (단일 400 웨이트) */
+  --display: 'Do Hyeon', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo',
+    'Malgun Gothic', 'Noto Sans KR', system-ui, sans-serif;
   --serif: 'Noto Serif KR', 'Noto Serif CJK KR', 'Nanum Myeongjo', 'Batang', '바탕',
     Georgia, 'Times New Roman', serif;
   --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
@@ -61,7 +64,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.72;
   font-feature-settings: 'tnum' 0;
@@ -1991,12 +1994,12 @@ a.tab.is-magazine:hover { color: var(--ink); }
   padding: 20px 24px 0;
 }
 .brand {
-  font-family: var(--serif);
-  font-weight: 900;
+  font-family: var(--display);
+  font-weight: 400;
   font-size: clamp(32px, 4.2vw, 46px);
   line-height: 1.05;
-  letter-spacing: 0.32em;
-  padding: 0 0 0 0.32em;
+  letter-spacing: 0.16em;
+  padding: 0 0 0 0.16em;
   color: var(--ink);
 }
 .brand:hover { text-decoration: none; color: var(--ink); }
@@ -2009,7 +2012,7 @@ a.tab.is-magazine:hover { color: var(--ink); }
   color: var(--accent);
   vertical-align: middle;
 }
-.mag-header .brand { font-size: clamp(26px, 3vw, 32px); letter-spacing: 0.2em; padding-left: 0.2em; }
+.mag-header .brand { font-size: clamp(26px, 3vw, 32px); letter-spacing: 0.1em; padding-left: 0.1em; }
 .brand-tag {
   padding: 8px 0 0;
   border-left: 0;
@@ -2075,11 +2078,11 @@ a.tab.is-magazine:hover { color: var(--ink); }
 .page-head h1 {
   max-width: none;
   margin: 0 0 20px;
-  font-family: var(--serif);
-  font-weight: 700;
+  font-family: var(--display);
+  font-weight: 400;
   font-size: clamp(30px, 4vw, 50px);
   line-height: 1.28;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
 }
 .page-head h1 em { font-style: normal; color: var(--accent); }
 .page-head .lede { max-width: 610px; font-size: 15.5px; line-height: 1.85; }
@@ -2540,11 +2543,11 @@ a.tab.is-magazine { color: var(--ink-2); }
 .guide-strip-list .kicker { margin-bottom: 7px; color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; }
 .guide-strip-list strong {
   margin-bottom: 7px;
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: 17px;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.5;
-  letter-spacing: -0.01em;
+  letter-spacing: 0;
 }
 .guide-strip-list li:first-child strong { font-size: 21px; line-height: 1.45; }
 .guide-strip-list p { font-size: 12.5px; line-height: 1.7; }
@@ -2562,7 +2565,7 @@ a.tab.is-magazine { color: var(--ink-2); }
 
 /* A-10) 선별 기준 · FAQ ----------------------------------------- */
 .article section { border-top: 1px solid var(--rule); padding: 34px 0; }
-.article h2 { font-family: var(--serif); font-size: 23px; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 14px; }
+.article h2 { font-family: var(--display); font-size: 23px; font-weight: 400; letter-spacing: 0; margin-bottom: 14px; }
 .article p, .article ul, .article ol { font-size: 14.5px; line-height: 1.85; }
 .criteria li { border-top: 1px solid var(--rule-soft); }
 .faq { border-top: 1px solid var(--rule); }
@@ -2584,11 +2587,11 @@ a.tab.is-magazine { color: var(--ink-2); }
   max-width: var(--wrap);
   margin: 0 auto 24px;
   padding: 0 24px;
-  font-family: var(--serif);
-  font-weight: 900;
+  font-family: var(--display);
+  font-weight: 400;
   font-size: clamp(72px, 13vw, 186px);
   line-height: 0.86;
-  letter-spacing: -0.01em;
+  letter-spacing: 0;
   color: var(--paper);
   white-space: nowrap;
   overflow: hidden;
@@ -2626,9 +2629,9 @@ a.tab.is-magazine { color: var(--ink-2); }
 .doc h1,
 .guide h1,
 .guide-index h1,
-.hub-group h2 { font-family: var(--serif); }
-.detail-title { font-size: clamp(26px, 3.3vw, 34px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.34; }
-.detail-section h2, .hub-group h2 { font-weight: 700; letter-spacing: -0.01em; }
+.hub-group h2 { font-family: var(--display); font-weight: 400; }
+.detail-title { font-size: clamp(26px, 3.3vw, 34px); font-weight: 400; letter-spacing: 0; line-height: 1.34; }
+.detail-section h2, .hub-group h2 { font-weight: 400; letter-spacing: 0; }
 .badge, .detail-cta, .ev-card > a, .empty, .search-field input, .sort-field select { border-radius: 2px; }
 .search-field input, .sort-field select { border-radius: 0; }
 .hub-notes { border-top: 1px solid var(--rule); }
@@ -2681,13 +2684,13 @@ a.tab.is-magazine { color: var(--ink-2); }
 /* A-15) 리드 그리드는 첫 화면에만, 나머지 페이지 머리는 지면 흐름대로 */
 .page-head { display: block; }
 .page-head.lead { display: grid; }
-.page-head h1 { font-family: var(--serif); }
+.page-head h1 { font-family: var(--display); font-weight: 400; }
 .detail-wrap h2,
 .doc h2,
 .guide h2,
 .guide-index h2,
 .about h2,
-.prose h2 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; }
+.prose h2 { font-family: var(--display); font-weight: 400; letter-spacing: 0; }
 
 /* 오늘 마감은 두 칸씩 나란히 서므로 제목 두 줄 높이를 미리 잡아 행 높이를 맞춘다. */
 .spot-title { min-height: 2.9em; }
@@ -2696,71 +2699,84 @@ a.tab.is-magazine { color: var(--ink-2); }
 .detail-section h2 { font-size: 16px; }
 
 /* =============================================================
-   A-16) 명조 중심 타이포그래피 (2026-12-18)
-   "글씨체가 너무 고딕" 피드백에 따라 지면의 기본 활자를 명조로 두고
-   굵기 400·500·600·700을 본문·리드·리포트·제목·요약에 넓게 쓴다.
-   고딕은 버튼·배지·검색·필터·작은 숫자 라벨에만 남겨 대비를 만든다.
+   A-16) 배민 도현체 (2026-12-18)
+   제목·디스플레이·큰 숫자 = 배민 도현체(Do Hyeon),
+   본문·요약·메타·UI = 깔끔한 산세리프(Pretendard / Noto Sans KR).
+   Do Hyeon은 400 한 가지 웨이트뿐이라 display 요소는 모두 font-weight: 400 —
+   더 굵게 주면 브라우저가 가짜 볼드로 획을 뭉갠다.
    ============================================================= */
 
-/* 본문 계열은 명조 (body 상속) — 크기·행간만 명조에 맞게 다듬는다 */
-.page-head .lede { font-family: var(--serif); font-size: 16px; line-height: 1.92; letter-spacing: -0.002em; }
+/* 본문 계열은 산세리프 (body 상속) — 크기·행간만 산세리프에 맞게 다듬는다 */
+.page-head .lede { font-family: var(--font-sans); font-size: 16px; line-height: 1.86; letter-spacing: -0.002em; }
 .page-head .stamp { font-family: var(--font-sans); }
 .ledger dt { font-size: 13.5px; }
-.ledger dd { font-family: var(--serif); font-variant-numeric: lining-nums tabular-nums; letter-spacing: 0; }
-.ledger dd small { font-family: var(--font-sans); }
-.report-body p { font-size: 14px; line-height: 1.88; }
+.report-body p { font-size: 14px; line-height: 1.85; }
 .report-lines li { font-size: 13px; }
-.report-lines b { font-family: var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+.report-lines b { font-family: var(--display); font-weight: 400; letter-spacing: 0; }
 .report-stats .k,
 .report-stats .sub { font-family: var(--font-sans); }
 .report-stats b {
-  font-family: var(--serif);
-  font-weight: 600;
-  font-variant-numeric: lining-nums tabular-nums;
+  font-family: var(--display);
+  font-weight: 400;
   letter-spacing: 0;
 }
 .report-stats b small { font-family: var(--font-sans); letter-spacing: 0; }
+.ledger dd { font-family: var(--display); font-weight: 400; letter-spacing: 0; }
+.ledger dd small { font-family: var(--font-sans); }
 
+/* 제목 계열 — 배민 도현체 (400 고정) */
+.brand,
+.site-footer::before,
+.page-head h1,
 .sec-head h2,
 .spot-head h2,
-.guides-strip-title h2 { font-family: var(--serif); letter-spacing: 0; font-size: 15.5px; }
+.guides-strip-title h2,
+.detail-title,
+.detail-wrap h2,
+.detail-section h2,
+.detail h2,
+.hub-group h2,
+.doc h1,
+.doc h2,
+.doc h3,
+.guide h1,
+.guide h2,
+.guide-index h1,
+.guide-index h2,
+.about h2,
+.prose h2,
+.prose h3,
+.article h2,
+.item-title,
+.spot-title,
+.guide-strip-list strong { font-family: var(--display); font-weight: 400; letter-spacing: 0; }
 
-.item-title {
-  font-family: var(--serif);
-  font-size: 17.5px;
-  font-weight: 600;
-  line-height: 1.52;
-  letter-spacing: 0;
-}
-.item-tip { font-size: 13.5px; line-height: 1.82; letter-spacing: 0; }
-.spot-title {
-  font-family: var(--serif);
-  font-size: 16.5px;
-  font-weight: 600;
-  line-height: 1.5;
-  letter-spacing: 0;
-  min-height: 3em;
-}
-.item-reward .amount { font-family: var(--serif); font-weight: 600; font-variant-numeric: lining-nums tabular-nums; letter-spacing: 0; }
+/* 크기·행간 — 도현체는 획이 두툼해 명조보다 조금 작게, 행간은 넉넉히 */
+.sec-head h2,
+.spot-head h2,
+.guides-strip-title h2 { font-size: 15.5px; line-height: 1.5; }
+.item-title { font-size: 17.5px; line-height: 1.5; }
+.item-tip { font-size: 13.5px; line-height: 1.78; letter-spacing: 0; }
+.spot-title { font-size: 16.5px; line-height: 1.48; min-height: 3em; }
+.item-reward .amount { font-family: var(--display); font-weight: 400; letter-spacing: 0; }
 .item-reward .k, .item-reward .winners .k { font-family: var(--font-sans); }
-
-.guide-strip-list strong { font-size: 17.5px; line-height: 1.5; letter-spacing: 0; }
-.guide-strip-list li:first-child strong { font-size: 21px; line-height: 1.46; }
-.guide-strip-list p { font-size: 13.5px; line-height: 1.76; }
+.guide-strip-list strong { font-size: 17.5px; line-height: 1.45; }
+.guide-strip-list li:first-child strong { font-size: 21px; line-height: 1.4; }
+.guide-strip-list p { font-size: 13.5px; line-height: 1.72; }
 .article h2 { letter-spacing: 0; }
-.article p, .article ul, .article ol { font-size: 15px; line-height: 1.9; }
-.criteria li { font-size: 14.5px; line-height: 1.85; }
+.article p, .article ul, .article ol { font-size: 15px; line-height: 1.86; }
+.criteria li { font-size: 14.5px; line-height: 1.8; }
+.detail-title { line-height: 1.32; }
+.detail-section h2 { font-size: 16px; }
 
-/* 머스트헤드·내비게이션도 명조로 (지면의 이름표) */
-.site-nav a { font-family: var(--serif); font-size: 14px; letter-spacing: 0.01em; }
-.brand-tag { font-family: var(--serif); font-size: 12.5px; letter-spacing: 0.04em; }
-.footer-nav a { font-family: var(--serif); font-size: 13.5px; }
-.archive-row a { font-family: var(--serif); font-size: 13.5px; }
+/* 지면의 이름표(내비·푸터·목록 메타)는 산세리프 */
+.site-nav a { font-family: var(--font-sans); font-size: 14px; letter-spacing: 0.01em; }
+.brand-tag { font-family: var(--font-sans); font-size: 12.5px; letter-spacing: 0.04em; }
+.footer-nav a { font-family: var(--font-sans); font-size: 13.5px; }
+.archive-row a { font-family: var(--font-sans); font-size: 13.5px; }
 .archive-meta { font-family: var(--font-sans); }
-.detail-title { letter-spacing: -0.01em; }
-.detail-section h2 { letter-spacing: 0; }
 
-/* 고딕을 남기는 작은 UI 라벨 — 버튼·배지·검색·필터·단위 */
+/* 작은 UI 라벨 — 버튼·배지·검색·필터·단위 */
 button, input, select, textarea, optgroup { font-family: var(--font-sans); }
 .badge, .go-btn, .go-main, .quiet-btn, .link-btn, .empty, .detail-cta,
 .tab, .tab-links a, .filter-chip, .filter-label,
