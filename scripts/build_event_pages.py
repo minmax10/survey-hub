@@ -490,9 +490,8 @@ def head_html(item: dict, head: dict, now, closed: bool = False) -> str:
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{esc(image)}">
 
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
-<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f2ea">
+<meta name="color-scheme" content="light">
 <meta name="format-detection" content="telephone=no">
 
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -913,9 +912,8 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE_URL}og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
-<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f2ea">
+<meta name="color-scheme" content="light">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">

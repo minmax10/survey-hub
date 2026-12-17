@@ -38,9 +38,8 @@
 <meta name="twitter:description" content="공공기관·지자체 설문과 비대면 리서치를 모아 마감 시간과 당첨 인원, 개인정보 요구 범위, 참여 난이도까지 미리 정리해 매일 올립니다.">
 <meta name="twitter:image" content="https://minmax10.com/og-image.png">
 
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
-<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f2ea">
+<meta name="color-scheme" content="light">
 <meta name="format-detection" content="telephone=no">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -48,15 +47,8 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/style.css?v=20261214a">
-<style>
-  /* 매거진 글이 14편으로 늘어 스트립을 데스크톱에서 4열·여러 줄로 배치 */
-  @media (min-width: 861px) {
-    .guide-strip-list { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 26px; }
-    .guide-strip-list li { border-right: 0; }
-    .guide-strip-list a { padding: 15px 0 17px; }
-  }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=20261218b">
 
 <!--
   ========================================================================
@@ -197,10 +189,18 @@
 <body>
 <a class="skip-link" href="#list">목록 바로 보기</a>
 
+<div class="topline">
+  <div class="wrap">
+    <span>공공기관·지자체 설문 리서치 데일리</span>
+    <span class="topline-mid">마감 시각·당첨 인원·개인정보 범위까지 정리</span>
+    <span>매일 낮 갱신 · 링크는 주최 기관 원문</span>
+  </div>
+</div>
+
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="./">앤서픽</a>
-    <span class="brand-tag">공공기관 설문·경품 이벤트 큐레이션</span>
+    <span class="brand-tag">설문 · 리서치 · 경품 이벤트를 헛걸음 없이 고르는 곳</span>
     <nav class="site-nav" aria-label="주요 메뉴">
       <a href="#list" aria-current="page">목록</a>
       <a href="guides/">매거진</a>
@@ -209,70 +209,104 @@
       <a href="#faq" data-optional>FAQ</a>
       <a href="about.html">소개</a>
     </nav>
-    <button class="share-btn" type="button" id="sharePage" aria-label="이 페이지 링크 공유하기">
-      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-        <path d="M7.6 11.4l4.8-2.8M7.6 8.6l4.8 2.8" stroke-linecap="round"></path>
-        <circle cx="5.2" cy="10" r="2"></circle>
-        <circle cx="14.8" cy="6.6" r="2"></circle>
-        <circle cx="14.8" cy="13.4" r="2"></circle>
-      </svg>
-      <span>공유</span>
-    </button>
   </div>
 </header>
 
 <main id="main">
 <div class="list-view" id="listView">
 
-  <!-- 마감 시세 티커: 목록 위에서 오늘 마감·마감 임박·고단가 종목이 흐른다. app.js 가 채운다. -->
-  <section class="ticker" id="marketTicker" aria-label="지금 마감 시세">
-    <div class="ticker-inner">
-      <div class="ticker-indices">
-        <span class="ticker-live"><span class="pulse" aria-hidden="true"></span>LIVE</span>
-        <span class="tick-stat is-wide"><span class="k">응모 가능</span><b data-stat="open">—</b></span>
-        <span class="tick-stat"><span class="k">오늘 마감</span><b data-stat="today">—</b></span>
-        <span class="tick-stat is-wide"><span class="k">7일 내</span><b data-stat="week">—</b></span>
-        <span class="tick-stat"><span class="k">최고<span class="opt"> 단가</span></span><b data-stat="top">—</b></span>
-      </div>
-      <div class="ticker-rail" id="tickerRail">
-        <div class="ticker-track" id="tickerTrack">
-          <div class="ticker-group" id="tickerGroup"></div>
-          <div class="ticker-group is-clone" id="tickerClone" aria-hidden="true" inert></div>
-        </div>
+  <section class="wrap page-head lead" aria-labelledby="page-title">
+    <div class="lead-main">
+      <p class="stamp"><span class="dot" aria-hidden="true"></span><span id="updatedStamp">업데이트 확인 중</span></p>
+      <h1 id="page-title">헛걸음 없이 고르는<br>공공기관 <em>설문·리서치</em></h1>
+      <p class="lede">
+        괜찮은 설문이나 리서치를 찾아 들어가도 막상 회원가입부터 요구하는 경우가 적지 않습니다.
+        공공기관·지자체 설문과 비대면 리서치를 모아 마감 시간, 당첨 인원, 개인정보 요구 범위,
+        참여 난이도까지 미리 정리해 매일 아침 올립니다.
+      </p>
+      <div class="head-foot">
+        <a class="go-main" href="#todaySpotlight"><span>오늘 마감 <b id="goTodayCount">—</b>건부터 보기 ↓</span></a>
+        <button class="quiet-btn" type="button" id="copyPageLink">이 페이지 링크 복사</button>
+        <button class="quiet-btn" type="button" id="sharePage" aria-label="이 페이지 링크 공유하기">공유하기</button>
       </div>
     </div>
+    <aside class="ledger" aria-label="오늘의 숫자">
+      <p class="ledger-head">오늘의 숫자 <span id="ledgerStamp">마감 임박 순</span></p>
+      <dl>
+        <div><dt>응모 가능</dt><dd data-stat="open">—</dd></div>
+        <div class="is-accent"><dt>오늘 마감</dt><dd data-stat="today">—</dd></div>
+        <div><dt>7일 내 마감</dt><dd data-stat="week">—</dd></div>
+        <div><dt>최고 단가</dt><dd data-stat="top">—</dd></div>
+      </dl>
+      <p class="ledger-note">마감 시각이 지난 공고는 목록에서 자동으로 빠집니다. 모든 링크는 주최 기관의 공식 주소입니다.</p>
+    </aside>
   </section>
 
-  <section class="wrap page-head" aria-labelledby="page-title">
-    <p class="stamp"><span class="dot" aria-hidden="true"></span><span id="updatedStamp">업데이트 확인 중</span></p>
-    <h1 id="page-title">헛걸음 없이 골라 참여하는 공공기관 설문·리서치</h1>
-    <p class="lede">
-      괜찮은 설문이나 리서치를 찾아 들어가도 막상 회원가입부터 요구하는 경우가 적지 않습니다.
-      시간 낭비를 줄이기 위해 공공기관·지자체 설문과 비대면 리서치를 모아,
-      마감 시간과 당첨 인원, 개인정보 요구 범위, 참여 난이도까지 미리 정리해 매일 올립니다.
-      마감 임박 순으로 차분히 살펴보고 조건에 맞는 것만 골라 참여해 보세요.
-    </p>
-    <div class="head-foot">
-      <p class="head-note">마감 시각이 지난 공고는 목록에서 자동으로 빠집니다.</p>
-      <button class="quiet-btn" type="button" id="copyPageLink">
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-          <rect x="7.5" y="7.5" width="9" height="9" rx="1.6"></rect>
-          <path d="M12.5 4.5H4.6A1.1 1.1 0 0 0 3.5 5.6v7.9" stroke-linecap="round"></path>
-        </svg>
-        <span>이 페이지 링크 복사</span>
-      </button>
+  <!-- 01 실측 리포트: 직접 응모하며 남긴 숫자. 목록보다 앞에 두어 1차 자료임을 먼저 보인다. -->
+  <section class="wrap report" id="report" aria-labelledby="report-title">
+    <div class="sec-head">
+      <span class="sec-no">01</span>
+      <h2 id="report-title">직접 응모해 보고 남긴 숫자</h2>
+      <p class="sec-sub">공고만 옮겨 적은 목록이 아니라, 직접 넣어 보고 걸러 낸 기록입니다.</p>
+    </div>
+    <ul class="report-stats">
+      <li><span class="k">누적 직접 응모</span><b>213<small>건</small></b><span class="sub">12월 18일까지 집계</span></li>
+      <li class="is-accent"><span class="k">실제 받은 경품</span><b>2<small>건</small></b><span class="sub">한국관광공사 커피 · 행안부 GS25 5천원권</span></li>
+      <li><span class="k">지금 응모 가능</span><b>156<small>건</small></b><span class="sub">주최 기관 131곳</span></li>
+      <li><span class="k">한 건에 걸리는 시간</span><b>4<small>분</small></b><span class="sub">중앙값 · 4분 이하 75건</span></li>
+      <li><span class="k">캡처·첨부를 요구</span><b>16<small>건</small></b><span class="sub">대면 방문 10건</span></li>
+    </ul>
+    <div class="report-body">
+      <div>
+        <p>
+          설문·경품 이벤트는 대부분 <strong>2~4분</strong>이면 끝납니다. 다만 들어가 보면 로그인 화면이나
+          팔로우 인증 캡처가 먼저 나오는 곳이 적지 않습니다. 목록에 <strong>로그인 계정이 필요한 공고 10건</strong>,
+          팔로우·구독 화면을 캡처해 첨부해야 하는 공고 16건, 좌담회처럼 대면 방문이 필요한 공고 10건을
+          따로 표시해 둔 이유입니다. 응모 전에 걸리는 자리를 미리 알면 헛걸음이 줄어듭니다.
+        </p>
+        <p>
+          당첨 인원은 <strong>100명 이상이 59건</strong>, 20명 이하가 25건입니다. 인원이 적은 쪽은 경품이 큰 대신
+          확률이 낮습니다. 시간이 없는 주에는 100명 이상부터 처리하는 편이 낫습니다. 개인정보는 이름·연락처만
+          받는 곳이 64건으로 가장 많고, 주소까지 받는 곳은 5건입니다.
+        </p>
+        <p class="report-note">
+          2026.12.18 데이터 기준, 공고에 적힌 값만으로 센 결과입니다. 마감 요일·당첨 인원·개인정보·소요 시간
+          전체 표는 <a href="guides/event-data-158.html">연말 이벤트 158건 결산</a>에, 각 표시의 기준은
+          <a href="#guide">선별 기준</a>에 정리했습니다.
+        </p>
+      </div>
+      <div>
+        <ul class="report-lines">
+          <li><span>마감이 일요일에 몰린 공고</span><b>44건</b></li>
+          <li><span>당첨 인원 100명 이상</span><b>59건</b></li>
+          <li><span>당첨 인원 20명 이하</span><b>25건</b></li>
+          <li><span>이름·연락처만 받는 곳</span><b>64건</b></li>
+          <li><span>주소까지 받는 곳</span><b>5건</b></li>
+          <li><span>로그인 계정이 필요한 곳</span><b>10건</b></li>
+          <li><span>캡처·첨부를 요구하는 곳</span><b>16건</b></li>
+          <li><span>대면 방문이 필요한 곳</span><b>10건</b></li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <!-- 오늘 마감 하이라이트: app.js 가 채운다. 오늘 마감이 없으면 마감 임박 순으로 보여 준다. -->
   <section class="wrap today-spotlight" id="todaySpotlight" aria-labelledby="todayTitle" hidden>
     <div class="spot-head">
-      <h2 id="todayTitle">🔥 오늘 마감</h2>
+      <span class="sec-no">02</span>
+      <h2 id="todayTitle">오늘 마감</h2>
       <p class="spot-sub" id="todaySub">오늘 안에 접수가 끝나는 공고입니다.</p>
       <a class="spot-all" href="events/">전체 공고 목록 →</a>
     </div>
     <ul class="spot-list" id="spotList"></ul>
   </section>
+
+  <div class="wrap sec-head list-head">
+    <span class="sec-no">03</span>
+    <h2>전체 공고</h2>
+    <p class="sec-sub">마감 임박 순입니다. 탭·검색·필터로 조건을 좁혀 보세요.</p>
+    <a class="sec-link" href="events/">전체 공고 페이지</a>
+  </div>
 
   <div class="toolbar" id="toolbar">
     <div class="toolbar-inner">
@@ -368,9 +402,10 @@
 
   <section class="wrap guides-strip" aria-labelledby="guides-title">
     <div class="guides-strip-head">
+      <span class="sec-no">04</span>
       <div class="guides-strip-title">
-        <h2 id="guides-title">설문참여 꿀팁</h2>
-        <p>응모 전에 반복해서 생기는 질문과, 설문과 결제의 출처를 다룬 특집 세 편을 정리했습니다.</p>
+        <h2 id="guides-title">매거진</h2>
+        <p>응모 전에 읽어두면 덜 헛걸음하는 글. 연말 이벤트 158건 결산과 선별 기준 전문이 있습니다.</p>
       </div>
       <a href="guides/">매거진 전체 보기 →</a>
     </div>
@@ -699,6 +734,6 @@
 </noscript>
 
 <script src="js/ads.js?v=20261212a" defer></script>
-<script src="js/app.js?v=20261212b" defer></script>
+<script src="js/app.js?v=20261218a" defer></script>
 </body>
 </html>

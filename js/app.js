@@ -656,6 +656,8 @@
     setStat('today', todayCount, true);
     setStat('week', weekCount);
     setStat('top', topReward ? formatWon(topReward) : '—');
+    var goTodayCount = document.getElementById('goTodayCount');
+    if (goTodayCount) goTodayCount.textContent = String(todayCount);
   }
 
   function setStat(key, value, urgent) {
@@ -731,7 +733,7 @@
     }
     dom.spotlight.hidden = false;
     if (dom.spotTitle) {
-      dom.spotTitle.textContent = pick.kind === 'today' ? '🔥 오늘 마감' : '⏳ 마감 임박';
+      dom.spotTitle.textContent = pick.kind === 'today' ? '오늘 마감' : '마감 임박';
     }
     if (dom.spotSub) {
       dom.spotSub.textContent =
@@ -1667,6 +1669,10 @@
 
         if (dom.updatedStamp && data.updated) {
           dom.updatedStamp.textContent = formatUpdated(data.updated) + ' · 매일 갱신';
+        }
+        var ledgerStamp = document.getElementById('ledgerStamp');
+        if (ledgerStamp && data.updated) {
+          ledgerStamp.textContent = formatUpdated(data.updated);
         }
         dom.chips.forEach(function (chip) {
           chip.setAttribute('aria-pressed', chip.dataset.cat === state.category ? 'true' : 'false');
