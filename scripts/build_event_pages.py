@@ -380,6 +380,14 @@ def head_html(item: dict, head: dict, now, closed: bool = False) -> str:
     else:
         title = seo_title(item, now)
         desc = seo_description(item, now)
+    # 마감·이동 페이지는 검색 색인에서 뺀다(2026-12-17 애드센스 '가치가 별로 없는 콘텐츠' 대응).
+    # 사용자에게는 그대로 남겨 두고 내부 링크는 따라가게 한다. 이동 페이지는 정본(canonical)이
+    # 따로 있으므로 canonical 쪽에 맡기고 여기서는 손대지 않는다.
+    if expired and item.get("closedReason") != "moved":
+        robots = "noindex,follow"
+    else:
+        robots = "index,follow,max-image-preview:large,max-snippet:-1"
+
     image = SITE_URL + "og-image.png"
     thumb = item.get("thumb") or ""
     if thumb.startswith("http"):
@@ -461,7 +469,7 @@ def head_html(item: dict, head: dict, now, closed: bool = False) -> str:
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="author" content="{SITE_NAME}">
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="robots" content="{robots}">
 <link rel="canonical" href="{canonical}">
 <meta name="google-adsense-account" content="{ADS_CLIENT}">
 {head['ads_loader']}
@@ -985,6 +993,73 @@ def save_archive(entries: dict[str, dict], now) -> None:
     ARCHIVE_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+HOME_LIST_START = "<!-- 홈 정적 목록 시작: app.js 가 로드되면 이 내용을 지우고 다시 그린다 -->"
+HOME_LIST_END = "<!-- 홈 정적 목록 끝 -->"
+
+
+def home_static_list(items: list[dict], now, limit: int = 12) -> str:
+    """첫 화면 목록의 정적 사본.
+
+    첫 화면 목록은 app.js 가 data/surveys.json 을 받아 그린다. 그래서 스크립트를
+    실행하지 않는 크롤러(애드센스 심사 포함)에게는 첫 화면이 빈 목록으로 보였다.
+    마감 임박 순 상위 몇 건을 같은 카드 마크업으로 미리 넣어 두고, app.js 가 뜨면
+    renderList() 가 목록을 비우고 다시 그린다(중복 없음).
+    """
+    open_items = [item for item in items if not base.is_expired(item.get("deadline"), now)]
+    open_items.sort(key=lambda item: (item.get("deadline") is None, item.get("deadline") or ""))
+    rows = []
+    for item in open_items[:limit]:
+        category = item.get("category")
+        chance = (item.get("winChance") or {}).get("label", "공고 참조")
+        privacy = (item.get("privacy") or {}).get("label", "공고 참조")
+        difficulty = (item.get("difficulty") or {}).get("label", "공고 참조")
+        label_dday, urgency = dday_label(item.get("deadline"), now)
+        rows.append(
+            f'<li class="item is-card">'
+            f'<div class="item-head"><span class="cat">{esc(CATEGORY_LABEL.get(category, "공고"))}</span>'
+            f'<span class="dim" aria-hidden="true">·</span><span class="org">{esc(item.get("organizer", ""))}</span></div>'
+            f'<div class="item-content">'
+            f'<h3 class="item-title"><a href="events/{esc(item["id"])}.html">{esc(item.get("title", ""))}</a></h3>'
+            f'<p class="hub-reward">경품 {esc(item.get("reward") or "공고 참조")} · 당첨 {esc(item.get("winners") or "공고 참조")}</p>'
+            f'<ul class="item-meta">'
+            f'<li class="meta-chip is-chance" data-level="{(item.get("winChance") or {}).get("level", "unknown")}"><span class="k">당첨확률</span><b>{esc(chance)}</b></li>'
+            f'<li class="meta-chip"><span class="k">소요</span><b>{esc("약 " + str(item["estimatedMinutes"]) + "분" if item.get("estimatedMinutes") else "공고 참조")}</b></li>'
+            f'<li class="meta-chip is-privacy"><span class="k">개인정보</span><b>{esc(privacy)}</b></li>'
+            f'<li class="meta-chip is-level" data-level="{(item.get("difficulty") or {}).get("level", "normal")}"><span class="k">난이도</span><b>{esc(difficulty)}</b></li>'
+            f'</ul></div>'
+            f'<div class="item-foot"><span class="dday" data-urgency="{urgency}"><span class="num">{esc(label_dday)}</span>'
+            f'<span class="date">{esc(format_deadline(item.get("deadline")))}</span></span></div>'
+            f"</li>"
+        )
+    return "\n      ".join(rows)
+
+
+def refresh_home_static_list(items: list[dict], now, check_only: bool = False) -> int:
+    """index.html 의 정적 목록 구간을 다시 채운다. 구간 표시가 없으면 아무것도 하지 않는다."""
+    target = OUT_DIR.parent / "index.html"
+    if not target.exists():
+        return 0
+    html = target.read_text(encoding="utf-8")
+    if HOME_LIST_START not in html or HOME_LIST_END not in html:
+        return 0
+    head_part, rest = html.split(HOME_LIST_START, 1)
+    _, tail = rest.split(HOME_LIST_END, 1)
+    body = home_static_list(items, now)
+    updated = f"{head_part}{HOME_LIST_START}\n      {body}\n    {HOME_LIST_END}{tail}"
+    # 목록 건수 표시도 같이 맞춘다(app.js가 뜨기 전 문구).
+    live_count = sum(1 for item in items if not base.is_expired(item.get("deadline"), now))
+    updated = re.sub(
+        r'(id="resultCount" aria-live="polite">)[^<]*(</span>)',
+        lambda m: f"{m.group(1)}전체 {live_count}건{m.group(2)}",
+        updated,
+    )
+    if check_only:
+        return 0 if updated == html else 1
+    if updated != html:
+        target.write_text(updated, encoding="utf-8")
+    return 0
+
+
 def build(check_only: bool = False, only: int | None = None) -> int:
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     items = data.get("items", [])
@@ -1057,9 +1132,14 @@ def build(check_only: bool = False, only: int | None = None) -> int:
         elif hub_target.read_text(encoding="utf-8") != hub:
             print("  갱신 필요: events/index.html")
             stale += 1
+        elif refresh_home_static_list(items, now, check_only=True):
+            print("  갱신 필요: index.html 정적 목록")
+            stale += 1
         return 1 if stale else 0
 
     hub_target.write_text(hub, encoding="utf-8")
+    # 첫 화면(index.html)의 정적 목록도 같이 갱신한다.
+    refresh_home_static_list(items, now)
     save_archive(archive, now)
 
     # 마감된 페이지는 지우지 않는다. 아카이브에도 데이터에도 없는 파일만 알려 둔다.
