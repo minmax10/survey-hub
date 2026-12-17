@@ -385,3 +385,12 @@
   .case-3 dd { margin-top: 0; }
   .case-foot { align-items: flex-start; }
 }
+
+/* =====================================================================
+   지면과 같은 활자 (2026-12-18)
+   제목은 배민 도현체(단일 400), 본문·표·라벨은 산세리프.
+   ===================================================================== */
+.cases-head h1,
+.case-h h2,
+.cases-note h2 { font-family: var(--display); font-weight: 400; letter-spacing: 0; }
+.cases-head h1 { line-height: 1.32; }
