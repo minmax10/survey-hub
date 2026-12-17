@@ -2048,14 +2048,22 @@ a.tab.is-magazine:hover { color: var(--ink); }
   color: var(--ink-3);
 }
 .topline .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 34px; }
+/* 좁은 화면 전용 축약 문구: 넓은 화면에서는 숨긴다 */
+.topline-compact { display: none; }
 @media (max-width: 720px) {
   .header-inner { padding: 16px 16px 0; }
   .site-nav { gap: 16px; font-size: 12.5px; flex-wrap: wrap; }
   .brand { font-size: 34px; letter-spacing: 0.28em; padding-left: 0.28em; }
 }
 @media (max-width: 640px) {
-  .topline .wrap { height: 30px; }
+  /* 두 문구를 한 줄에 넣기 위해 글자를 조금 줄이고 축약 문구로 바꾼다.
+     height:auto + min-height 로, 글자를 키운 환경에서 한 줄을 넘겨도 잘리지 않고 늘어나게 둔다. */
+  .topline { font-size: 11px; letter-spacing: 0.03em; }
+  .topline .wrap { height: auto; min-height: 30px; padding-top: 4px; padding-bottom: 4px; gap: 10px; }
+  .topline .wrap > span { min-width: 0; }
   .topline-mid { display: none; }
+  .topline-full { display: none; }
+  .topline-compact { display: inline; }
 }
 
 /* A-2) 리드 기사 -------------------------------------------------- */
