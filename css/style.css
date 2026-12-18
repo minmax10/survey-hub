@@ -1216,6 +1216,33 @@ a.tab.is-magazine:hover { color: var(--ink); }
   color: var(--ink-3);
   font-size: 13px;
 }
+.detail-lead {
+  margin: 0 0 18px;
+  color: var(--ink-2);
+  font-size: 16px;
+  line-height: 1.85;
+  text-wrap: pretty;
+}
+.detail-answer {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  background: var(--bg-soft);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+.detail-answer strong {
+  display: inline-block;
+  margin-right: 8px;
+  color: var(--ink-3);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  vertical-align: 1px;
+}
 
 .detail-facts {
   display: grid;

@@ -272,34 +272,238 @@ def clean_core_title(item: dict) -> str:
     return core or item.get("title") or ""
 
 
+# ---------------------------------------------------------------------------
+# 검색 유입용 표현 — 퀴즈 정답·선착순·만족도 조사·당첨자 발표
+# ---------------------------------------------------------------------------
+
+ANNOUNCE_FWD = re.compile(
+    r'발표(?:일|일은|는)?\s*[:：]?\s*(20\d{2}[.\-/]\d{1,2}[.\-/]\d{1,2}|\d{1,2}\s*월\s*\d{1,2}\s*일|\d{1,2}[-/]\d{1,2})'
+)
+ANNOUNCE_REV = re.compile(
+    r'(\d{1,2}\s*월\s*\d{1,2}\s*일|20\d{2}[.\-/]\d{1,2}[.\-/]\d{1,2})\s*(?:에\s*)?(?:당첨자\s*)?발표'
+)
+ANSWER_POINTER = re.compile(
+    r'(있습니다|있음|나옵니다|나와|볼 수|확인할 수|확인하면|알 수|없습니다|없음|찾을 수|힌트|본문에|기사|자료|카드|보고서|게시물|누리집|페이지|영상|폼 |사이트|등장한|쪽 내용)'
+)
+GIFT_REWARD_RE = re.compile(
+    r'(원권|원\b|상품권|페이|쿠폰|기프티콘|기프트카드|금액권|교환권|아메리카노|라떼|커피|치킨|떡|파리바게뜨|투썸|메가|스타벅스|올리브영|배달|배민|다이소|공차|이디야|교촌|컴포즈|뚜레쥬르)'
+)
+PHYSICAL_REWARD_RE = re.compile(r'(세트|박스|BOX|키트|쌀|달력|캐리어|헤드폰|상자|1kg|10개|반마리)')
+
+
+def normalize_date_text(value: str) -> str:
+    text = re.sub(r'\s+', '', value or '')
+    match = re.match(r'(20\d{2})[.\-/](\d{1,2})[.\-/](\d{1,2})$', text)
+    if match:
+        return f"{match.group(1)}년 {int(match.group(2))}월 {int(match.group(3))}일"
+    match = re.match(r'(\d{1,2})[.\-/](\d{1,2})$', text)
+    if match:
+        return f"{int(match.group(1))}월 {int(match.group(2))}일"
+    match = re.match(r'(\d{1,2})월(\d{1,2})일$', text)
+    if match:
+        return f"{int(match.group(1))}월 {int(match.group(2))}일"
+    return text
+
+
+def announcement_of(item: dict) -> str:
+    """공고의 '당첨자 발표' 날짜 — deadlineNote·summary·tip 에서 찾아 '12월 24일' 꼴로."""
+    for source in (item.get("deadlineNote") or "", item.get("summary") or "", item.get("tip") or ""):
+        match = ANNOUNCE_FWD.search(source) or ANNOUNCE_REV.search(source)
+        if match:
+            return normalize_date_text(match.group(1))
+    return ""
+
+
+def quiz_answer(item: dict, short: bool = False) -> str:
+    """퀴즈 공고의 정답 — 제목 괄호 '(정답 …)' 또는 '정답은 …입니다' 문장에서만 뽑는다."""
+    match = re.search(r'\(\s*정답\s*([^)]+)\)', item.get("title") or "")
+    if match:
+        return match.group(1).strip()
+    for source in (item.get("tip") or "", item.get("summary") or "", " ".join(item.get("eligibility") or [])):
+        for sentence in re.split(r'(?<=[.!?])\s+', source):
+            if "정답은" not in sentence:
+                continue
+            found = re.search(r'정답은\s*(.+)', sentence)
+            if not found:
+                continue
+            value = found.group(1).strip()
+            value = re.sub(r'\s*(?:입니다|이다|이에요|예요)?\s*[.!?]?$', '', value).strip()
+            if value and value[0] in "'\"‘’“”" and value[-1] in "'\"‘’“”":
+                value = value[1:-1].strip()
+            if len(value) > 60 or ANSWER_POINTER.search(value):
+                continue
+            if short and len(value) > 24 and "(" in value:
+                value = value.split("(", 1)[0].strip()
+            if not value or len(value) > 60:
+                continue
+            return value
+    return ""
+
+
+def is_quiz_item(item: dict) -> bool:
+    return "퀴즈" in (item.get("title") or "") or "퀴즈" in (item.get("tag") or "")
+
+
+def is_satisfaction_item(item: dict) -> bool:
+    return "만족도" in (item.get("title") or "") or (item.get("tag") or "") == "만족도"
+
+
+def is_firstcome_item(item: dict) -> bool:
+    blob = " ".join([
+        item.get("title") or "", item.get("reward") or "", item.get("winners") or "",
+        item.get("summary") or "", item.get("tip") or "",
+    ])
+    return "선착순" in blob
+
+
+def firstcome_phrase(item: dict) -> str:
+    """'선착순 400명' 처럼 짧은 표기 — winners·reward·summary 에서 먼저 찾는다."""
+    for source in (item.get("winners") or "", item.get("reward") or "", item.get("summary") or ""):
+        match = re.search(r'선착순\s*\d[\d,]*\s*명', source)
+        if match:
+            return re.sub(r'\s+', ' ', match.group(0)).strip()
+    return "선착순"
+
+
+def is_gift_reward(item: dict) -> bool:
+    reward = item.get("reward") or ""
+    return bool(GIFT_REWARD_RE.search(reward)) and not bool(PHYSICAL_REWARD_RE.search(reward))
+
+
+def split_event_title(item: dict) -> tuple[str, str]:
+    """'이벤트명 — 경품 100명' 꼴에서 이벤트 이름과 경품 줄을 나눈다(경품 줄의 '(정답 …)'는 뺀다)."""
+    raw = re.sub(r"\s+", " ", item.get("title") or "").strip()
+    if " — " in raw:
+        head, tail = raw.split(" — ", 1)
+        tail = re.sub(r"\s*\(\s*정답[^)]*\)", "", tail).strip()
+        if item.get("reward") or item.get("winners") or re.search(r'(\d+\s*명|원|쿠폰|기프티콘|추첨|상품권)', tail):
+            return head.strip(), tail
+    return raw, ""
+
+
+def clean_event_name(item: dict, name: str) -> str:
+    """기관 머리말·끝의 '이벤트'를 덜고, '만족도 조사 이벤트'는 '만족도 조사'로 다듬는다."""
+    org = (item.get("organizer") or "").strip()
+    match = re.match(r'^\[([^\]]+)\]\s*(.+)$', name)
+    if match and org and (match.group(1) in org or org in match.group(1)):
+        rest = match.group(2).strip()
+        key = org[:6]
+        if rest and key and key in rest:
+            name = rest
+    name = re.sub(r'(\s*(?:만족도\s*조사|설문\s*조사|고객만족도\s*조사))\s*(?:이벤트|EVENT)$', r'\1', name, flags=re.IGNORECASE)
+    name = re.sub(r'(\s*(?:퀴즈|QUIZ|조사|설문(?:\s*조사)?))\s*(?:이벤트|EVENT)$', r'\1', name, flags=re.IGNORECASE).strip()
+    return name or (item.get("title") or "")
+
+
+def has_value_in_name(name: str, item: dict) -> bool:
+    """이벤트 이름 안에 이미 경품 금액·인원이 들어 있는지(제목 뒤에 또 붙이지 않게)."""
+    compact = re.sub(r'\s+', '', name or '')
+    for token in re.findall(r'\d[\d,]*(?:\s*만)?\s*(?:원권|원|명)', (item.get("reward") or "") + " " + (item.get("winners") or "")):
+        if re.sub(r'\s+', '', token) in compact:
+            return True
+    brand = re.split(r'[\s,/·+(]', (item.get("reward") or "").strip())[0].replace('모바일', '')
+    if len(brand) >= 2 and brand in name:
+        return True
+    return False
+
+
+def compact_value(item: dict) -> str:
+    reward = re.sub(r'\s+', ' ', (item.get("reward") or "")).strip()
+    reward = re.sub(r'\s*\([^)]*\)', '', reward).strip()
+    winners = re.sub(r'\s+', ' ', (item.get("winners") or "")).strip()
+    if len(reward) > 22:
+        reward = price_token(reward) or reward[:22].rsplit(' ', 1)[0]
+    has_count = bool(re.search(r'\d', winners))
+    if reward and has_count:
+        return f"{reward} {winners}"
+    if reward:
+        return reward
+    return winners if has_count else ""
+
+
 def seo_title(item: dict, now) -> str:
-    """검색결과에서 바로 눌러 볼 수 있게 '무엇 · 얼마 · 언제까지'를 제목에 넣는다."""
+    """검색결과에서 바로 눌러 볼 수 있게 '이벤트명 — 정답/선착순 · 경품 · 마감'을 담는다.
+
+    사람들이 실제로 검색하는 'OO 퀴즈 정답', 'OO 만족도 조사 기프티콘', '선착순',
+    '마감일' 표현을 제목 안에 자연스럽게 둔다.
+    """
     override = (item.get("seoTitle") or "").strip()
     if override:
         return override
-    core = clean_core_title(item)
-    value = value_line(item, now, core)
-    if not value:
-        return f"{core} | {SITE_NAME}"
-    if len(core) <= 34:
-        return f"{core} — {value}"
-    return f"{value} — {core}"
+    name, title_tail = split_event_title(item)
+    name = clean_event_name(item, name)
+    answer = quiz_answer(item, short=True) if is_quiz_item(item) else ""
+    value = title_tail
+    if not value and not has_value_in_name(name, item):
+        value = compact_value(item)
+    feature = ""
+    if is_quiz_item(item) and answer:
+        short = answer
+        if len(short) > 16:
+            short = ""
+        feature = f" 정답 {short}" if short else " 정답"
+    elif is_firstcome_item(item):
+        feature = f" {firstcome_phrase(item)}"
+    elif (
+        is_satisfaction_item(item)
+        and is_gift_reward(item)
+        and "기프티콘" not in name
+        and "기프티콘" not in value
+        and not has_value_in_name(name, item)
+    ):
+        feature = " 기프티콘"
+    if "선착순" in feature:
+        value = re.sub(r'선착순\s*\d[\d,]*\s*명\s*', '', value).strip()
+        value = re.sub(r'^선착순\s*', '', value).strip()
+    moment = parse_dt(item.get("deadline"))
+    if moment:
+        moment = moment.astimezone(base.KST)
+        _, urgency = dday_label(item.get("deadline"), now)
+        deadline = "오늘 마감" if urgency == "today" else f"{moment.month}/{moment.day} 마감"
+    else:
+        deadline = "" if ("상시" in name or "상시" in value) else "상시"
+
+    def compose(v: str, feat: str | None = None) -> str:
+        use_feat = feature if feat is None else feat
+        parts = [part for part in (v, deadline) if part]
+        return f"{name}{use_feat} — {' · '.join(parts)}" if parts else f"{name}{use_feat}"
+
+    title = compose(value)
+    if len(title) > 72 and value:
+        # 긴 제목은 경품 줄을 금액(또는 브랜드)·인원만 남기거나 덜어 낸다.
+        money = price_token(item.get("reward") or "")
+        if money:
+            title = compose(money)
+        else:
+            brand = re.split(r'[\s,/·+(]', (item.get("reward") or "").strip())[0].replace('모바일', '')
+            winners = re.sub(r'\s+', ' ', item.get("winners") or "").strip()
+            shorter = f"{brand} {winners}" if (len(brand) >= 2 and re.search(r'\d', winners)) else ""
+            title = compose(shorter)
+    if len(title) > 72 and feature and "정답" not in feature and "선착순" not in feature:
+        title = compose(value if len(compose(value, "")) <= 72 else "", "")
+    if len(title) > 72:
+        title = f"{name}{feature} — {deadline}" if deadline else f"{name}{feature}"
+    return title
 
 
 def seo_description(item: dict, now) -> str:
-    """경품·당첨 인원·마감을 앞세우고, 남는 자리에 요약을 채운다."""
+    """정답·경품·마감·당첨자 발표를 앞세우고, 남는 자리에 요약을 채운다."""
     override = (item.get("seoDescription") or "").strip()
     if override:
         return override
     bits = []
+    answer = quiz_answer(item, short=True) if is_quiz_item(item) else ""
+    if answer:
+        bits.append(f"정답은 {answer}")
     reward = re.sub(r"\s+", " ", (item.get("reward") or "")).strip()
-    winners = re.sub(r"\s+", "", item.get("winners") or "")
-    if reward and winners:
-        bits.append(f"{reward}, {winners} 추첨")
+    winners = re.sub(r"\s+", " ", item.get("winners") or "").strip()
+    has_count = bool(re.search(r'\d', winners))
+    if reward and has_count and winners not in ("공고 참조", "공고 미표기", "미공지"):
+        bits.append(f"{reward}, {winners}" if "선착순" in winners else f"{reward}, {winners} 추첨")
     elif reward:
         bits.append(reward)
-    elif winners:
-        bits.append(f"{winners} 추첨")
+    elif has_count:
+        bits.append(winners if "선착순" in winners else f"{winners} 추첨")
     moment = parse_dt(item.get("deadline"))
     if moment:
         moment = moment.astimezone(base.KST)
@@ -308,14 +512,19 @@ def seo_description(item: dict, now) -> str:
         bits.append(f"{closing} ({'오늘' if urgency == 'today' else label})")
     else:
         bits.append("상시 모집")
+    announce = announcement_of(item)
+    if announce:
+        bits.append(f"당첨자 발표 {announce}")
     if item.get("estimatedMinutes"):
         bits.append(f"약 {item['estimatedMinutes']}분")
     difficulty = (item.get("difficulty") or {}).get("label")
     if difficulty:
         bits.append(f"난이도 {difficulty}")
     lead = " · ".join(bits)
+    if len(lead) > 150:
+        return lead[:149].rsplit(" ", 1)[0] + "…"
     summary = re.sub(r"\s+", " ", (item.get("summary") or "")).strip()
-    room = 154 - len(lead) - 2
+    room = 155 - len(lead) - 2
     if summary and room > 24:
         body = summary
         if len(body) > room:
@@ -795,6 +1004,19 @@ def page_html(item: dict, items: list[dict], head: dict, now, closed: bool = Fal
     closed_note = closed_banner_html(item, items, now) if expired else ""
     tail = "" if expired else related_html(item, items, now)
 
+    # 본문 상단 리드 — 요약을 첫 화면에 바로 두고, 검색으로 들어오는 사람이 찾는
+    # 정답·선착순·만족도 조사·당첨자 발표 표현이 자연스럽게 머리 부분에 오게 한다.
+    lead_text = summary
+    announce = announcement_of(item)
+    if not expired and announce and "발표" not in summary:
+        lead_text = summary.rstrip() + f" 당첨자 발표는 {announce}입니다."
+    answer = quiz_answer(item) if (not expired and is_quiz_item(item)) else ""
+    answer_html = (
+        f'<p class="detail-answer"><strong>퀴즈 정답</strong> {esc(answer)}</p>'
+        if answer
+        else ""
+    )
+
     return f"""{head_html(item, head, now, expired)}
 {header_html()}
 <main id="main">
@@ -809,11 +1031,12 @@ def page_html(item: dict, items: list[dict], head: dict, now, closed: bool = Fal
   <p class="detail-org">주최 {esc(item.get('organizer', '정보 없음'))}{(' · ' + esc(item['tag'])) if item.get('tag') else ''}</p>
 
   {closed_note}
+  <p class="detail-lead">{esc(lead_text)}</p>
+  {answer_html}
   {facts_html(item, now, expired)}
 
   <p class="indicator-note">{indicator_note}</p>
 
-  {section('이런 조사입니다', f'<p>{esc(summary)}</p>')}
   {section('참여 조건', eligibility_html)}
   {tip_html}
   {section('참여 전에 확인할 것', checks_html(item, now, expired))}
@@ -898,8 +1121,8 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
 <meta name="referrer" content="{esc_attr(head['referrer'])}">
 <meta http-equiv="X-Content-Type-Options" content="{esc_attr(head['nosniff'])}">
 <meta http-equiv="Permissions-Policy" content="{esc_attr(head['permissions'])}">
-<title>전체 공고 목록 — 마감·당첨확률·개인정보·난이도 한눈에 | {SITE_NAME}</title>
-<meta name="description" content="앤서픽에 정리한 공공기관·지자체 설문과 경품 이벤트 전체 목록입니다. 마감 시각, 당첨 인원, 개인정보 요구 범위, 참여 난이도를 함께 표시합니다.">
+<title>공공기관 설문조사·기프티콘 이벤트 전체 목록 — 마감일·선착순·당첨자 발표 | {SITE_NAME}</title>
+<meta name="description" content="앤서픽에 정리한 공공기관·지자체 설문조사와 기프티콘·경품 이벤트 전체 목록입니다. 마감일, 선착순 여부, 당첨자 발표일, 당첨 인원과 개인정보 요구 범위, 참여 난이도를 함께 표시합니다.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{url}">
 <meta name="google-adsense-account" content="{ADS_CLIENT}">
@@ -907,8 +1130,8 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
 {GA_HEAD}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{SITE_NAME}">
-<meta property="og:title" content="전체 공고 목록 | {SITE_NAME}">
-<meta property="og:description" content="마감·당첨확률·개인정보·난이도를 함께 정리한 공공기관 설문·경품 이벤트 전체 목록.">
+<meta property="og:title" content="공공기관 설문조사·기프티콘 이벤트 전체 목록 | {SITE_NAME}">
+<meta property="og:description" content="마감일·선착순·당첨자 발표일·당첨 인원을 함께 정리한 공공기관 설문조사·기프티콘 이벤트 전체 목록.">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE_URL}og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -937,8 +1160,8 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
 <main id="main">
   <section class="wrap page-head">
     <p class="stamp"><span class="dot" aria-hidden="true"></span>{len(open_items)}건 응모 가능 · 마감 지난 {expired_count}건은 내려감</p>
-    <h1 id="page-title">전체 공고 목록</h1>
-    <p class="lede">공고마다 마감 시각과 당첨 인원, 개인정보 요구 범위, 참여 난이도를 함께 적었습니다. 제목을 누르면 공고별 페이지에서 참여 조건과 공식 링크를 볼 수 있습니다.</p>
+    <h1 id="page-title">공공기관 설문조사·기프티콘 이벤트 전체 목록</h1>
+    <p class="lede">만족도 조사, 퀴즈 정답 이벤트, 선착순 경품까지 — 공고마다 마감일과 당첨 인원, 당첨자 발표일, 개인정보 요구 범위, 참여 난이도를 함께 적었습니다. 제목을 누르면 공고별 페이지에서 참여 조건과 공식 링크를 볼 수 있습니다.</p>
   </section>
   <div class="wrap hub">
     {''.join(groups)}

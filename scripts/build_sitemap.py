@@ -74,6 +74,14 @@ def main() -> int:
         f"sitemap.xml 갱신 — 공고 {len(open_items)}건(마감 지남 {len(items) - len(open_items)}건 제외), "
         f"가이드 {len(guide_pages)}편, 합계 {len(entries)}개 주소"
     )
+
+    # 네이버 서치어드바이저·검색 봇 수집용 RSS 피드도 같은 데이터로 함께 갱신한다.
+    try:
+        import build_rss
+
+        build_rss.build()
+    except Exception as exc:  # RSS 실패가 사이트맵 갱신을 막지 않게
+        print(f"경고: rss.xml 갱신 실패 — {exc}")
     return 0
 
 
