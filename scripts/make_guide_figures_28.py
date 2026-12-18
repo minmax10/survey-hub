@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""특집 「AI가 내 대신 돈을 낼 때, 은행은 무엇을 믿을까」 도해 2장을 만든다 (1200x675 webp).
+"""특집 「AI가 대신 돈을 낼 때, 은행은 무엇을 믿을까」 도해 2장을 만든다 (1200x675 webp).
 
     python3 scripts/make_guide_figures_28.py
 
