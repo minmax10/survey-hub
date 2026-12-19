@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 보안 헤더: 애드센스(adsbygoogle.js·Mediapartners-Google)와 폰트 CDN을 막지 않는 범위에서 설정 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://*.google.com https://www.gstatic.com https://*.gstatic.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googleadservices.com https://cdn.jsdelivr.net https://challenges.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://challenges.cloudflare.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'self' https: https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
+<title>카톡에서 연 구글폼, 로그인 화면에서 멈추는 이유 | 앤서픽</title>
+<meta name="description" content="카카오톡·인스타 DM으로 받은 링크로 응모 폼을 열면 로그인 화면에서 멈출 때가 있습니다. 앱 안 브라우저(인앱 브라우저)에서 구글 로그인이 막히는 이유와 밖으로 빼는 순서, 응모 전에 챙길 것을 정리했습니다.">
+<meta name="author" content="앤서픽">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://minmax10.com/guides/inapp-browser-login.html">
+<meta name="google-adsense-account" content="ca-pub-1010841568199131">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
+<!-- GA4: CSP 때문에 인라인 대신 외부 파일로 큐를 채운다 -->
+<script src="../js/ga.js"></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="앤서픽">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="카톡에서 연 구글폼, 로그인 화면에서 멈추는 이유">
+<meta property="og:description" content="카톡·인스타 DM으로 연 응모 폼이 로그인 화면에서 멈추는 건 앱 안 브라우저 때문입니다. 구글 로그인이 막히는 이유와 3초 만에 밖으로 여는 법.">
+<meta property="og:url" content="https://minmax10.com/guides/inapp-browser-login.html">
+<meta property="article:published_time" content="2026-12-19">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="카톡에서 연 구글폼, 로그인 화면에서 멈추는 이유">
+<meta name="twitter:description" content="카톡·인스타 DM으로 연 응모 폼이 로그인 화면에서 멈추는 건 앱 안 브라우저 때문입니다. 구글 로그인이 막히는 이유와 3초 만에 밖으로 여는 법.">
+
+<meta name="theme-color" content="#f6f2ea">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../css/style.css?v=20261219a">
+<link rel="stylesheet" href="../css/doc.css?v=20261218f">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://minmax10.com/guides/inapp-browser-login.html#article",
+      "headline": "카톡에서 연 구글폼, 로그인 화면에서 멈추는 이유",
+      "description": "카카오톡·인스타 DM으로 받은 링크로 응모 폼을 열면 로그인 화면에서 멈출 때가 있습니다. 앱 안 브라우저(인앱 브라우저)에서 구글 로그인이 막히는 이유와 밖으로 빼는 순서, 응모 전에 챙길 것을 정리했습니다.",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "inLanguage": "ko-KR",
+      "articleSection": "실전 · 인앱 브라우저",
+      "author": {
+        "@type": "Organization",
+        "name": "앤서픽",
+        "url": "https://minmax10.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "앤서픽",
+        "url": "https://minmax10.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://minmax10.com/og-image.png"
+        }
+      },
+      "mainEntityOfPage": "https://minmax10.com/guides/inapp-browser-login.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "앤서픽",
+          "item": "https://minmax10.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "매거진",
+          "item": "https://minmax10.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "카톡에서 연 구글폼, 로그인 화면에서 멈추는 이유"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</head>
+<body>
+<header class="site-header mag-header">
+  <div class="header-inner">
+    <a class="brand" href="./">앤서픽<span class="mag-mark">매거진</span></a>
+    <nav class="site-nav" aria-label="매거진 메뉴">
+      <a href="../">공고 목록으로</a>
+      <a href="./">전체 글</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="guide">
+    <p class="mag-kicker"><a href="./">앤서픽 매거진</a> · 30편</p>
+    <h1>카톡에서 연 구글폼, 로그인 화면에서 멈추는 이유</h1>
+    <p class="guide-meta"><span>발행 2026.12.19</span><span>실전 · 인앱 브라우저</span><span>앤서픽 편집부</span></p>
+
+    <div class="prose">
+      <p class="guide-lede">
+        카카오톡이나 인스타그램 메시지로 받은 링크를 눌러 응모 폼을 열었는데 로그인 화면에서 멈추는 일이 있어요. 폼이 고장 난 게 아니라 링크를 연 창이 문제입니다. 앱 안에서 열린 브라우저는 크롬이나 사파리와 다른 창이라, 로그인과 파일 첨부가 여기서 끊겨요. 증상별로 원인을 가르고, 밖으로 빼는 순서를 정리했어요.
+      </p>
+
+      <h2 id="inapp">열린 창이 인앱 브라우저인지부터</h2>
+
+      <p>
+        카카오톡 채팅방, 인스타그램 DM, 네이버 앱, 밴드에서 링크를 누르면 크롬이나 사파리로 넘어가지 않고 그 앱 안에 들어 있는 작은 브라우저로 열립니다. 인앱 브라우저라고 해요. 생김새는 비슷한데 위쪽에 주소창이 없거나 도메인만 옅게 보이고 닫기 표시만 있는 경우가 많아요. 화면 위에 주소가 그대로 보이면 일반 브라우저이고, 앱 이름이나 도메인 조각만 있으면 인앱입니다.
+      </p>
+
+      <p>
+        이 창은 로그인 상태와 쿠키도 크롬·사파리와 따로 놉니다. 사파리에서 로그인해 둔 구글이 인앱 창에서는 로그아웃 상태로 보이는 이유예요.
+      </p>
+
+      <h2 id="symptom">증상마다 원인이 다릅니다</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>증상</th><th>원인</th><th>할 일</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>'이 브라우저 또는 앱에서 Google 계정에 로그인할 수 없습니다' 오류(403)</td><td>구글이 앱 안 브라우저에서 시작된 로그인을 막습니다</td><td>외부 브라우저로 다시 열기</td></tr>
+            <tr><td>로그인 버튼을 눌러도 흰 화면만 뜹니다</td><td>같은 구글 로그인 차단, 또는 팝업 차단</td><td>외부 브라우저로 다시 열기</td></tr>
+            <tr><td>사진을 골랐는데 '지원하지 않는 형식입니다'</td><td>앱 안 브라우저가 파일 형식을 비워 보내는 경우가 있습니다</td><td>외부 브라우저에서 다시 고르기</td></tr>
+            <tr><td>사람 확인 창이 안 뜨고 제출 버튼이 안 눌립니다</td><td>앱 안 브라우저나 광고 차단 환경에서 스크립트가 막힘</td><td>외부 브라우저로 다시 열기</td></tr>
+            <tr><td>제출 완료 화면을 못 봤습니다</td><td>뒤로 가기나 창 닫기로 빠져나감</td><td>접수 확인 방법은 아래 참고</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        가장 흔한 건 맨 윗줄입니다. 응답을 한 번만 받거나 파일 첨부를 붙인 구글폼은 응답자에게 구글 로그인을 요구해요. 그런데 구글은 보안 정책으로 앱 안 브라우저에서 시작된 로그인을 아예 막습니다. 카카오톡에서 구글 로그인을 누르면 흰 화면이 뜨거나 403 오류 페이지가 나오는데, 계정이나 폼 문제가 아니에요. 같은 링크를 크롬이나 사파리에서 열면 그대로 로그인이 됩니다.
+      </p>
+
+      <p>
+        네이버폼이나 기관 자체 폼도 앱 안에서 열면 로그인이 꼬이거나 팝업이 막힐 수 있어요. 어느 폼이든 로그인 화면이 낯설게 멈추면 브라우저를 바꿔 보는 게 먼저입니다.
+      </p>
+
+      <h2 id="open">밖으로 여는 방법</h2>
+
+      <p>
+        앱마다 메뉴 이름과 위치가 조금씩 다르지만, 화면의 점 세 개 메뉴나 공유 버튼 안에 '다른 브라우저로 열기'나 'Safari로 열기'가 있어요.
+      </p>
+
+      <ul>
+        <li>카카오톡 안드로이드: 오른쪽 아래 메뉴에서 다른 브라우저로 열기</li>
+        <li>카카오톡 아이폰: 아래 공유 버튼이나 위쪽 주소를 눌러 Safari로 열기</li>
+        <li>인스타그램·네이버 앱·밴드: 화면의 점 세 개 또는 공유·더보기 메뉴에서 기본 브라우저로 열기</li>
+        <li>메뉴가 없으면: 주소를 길게 눌러 복사한 뒤 크롬이나 사파리 주소창에 붙여 넣기</li>
+      </ul>
+
+      <p>
+        옮긴 브라우저에서 구글이나 네이버에 미리 로그인해 두면 다시 걸리지 않아요. 북마크에 넣어 두면 다음 응모 때 주소를 다시 찾을 필요도 없습니다.
+      </p>
+
+      <h2 id="prepare">응모 전에 챙길 것</h2>
+
+      <div class="guide-check">
+        <p class="check-label">응모 전 네 가지</p>
+        <ul>
+          <li>폼 주소로 열기: 이벤트 이미지 안의 버튼보다 공고문에 적힌 링크 주소를 복사해 직접 여는 쪽이 확실합니다.</li>
+          <li>구글 로그인 미리: 응답 1회 제한이나 파일 첨부가 붙은 구글폼은 로그인을 요구합니다. 평소 쓰는 계정으로 로그인해 두세요.</li>
+          <li>사진은 폰에서: 캡처 첨부 이벤트는 폰에서 찍고 폰 브라우저에서 제출하면 사진을 옮기는 단계가 없습니다.</li>
+          <li>제출 화면은 캡처: 완료 화면을 한 장 찍어 두면 당첨 안내가 없을 때 응모 시각을 확인하는 증빙이 됩니다.</li>
+        </ul>
+      </div>
+
+      <h2 id="check">제출됐는지 확인하는 법</h2>
+
+      <p>
+        제출 버튼을 누르고 완료 화면이 떴다면 접수된 겁니다. 구글폼은 제출할 때 응답 사본 보내기를 체크해 두면 내 메일에 기록이 남아요. 완료 화면을 못 보고 창을 닫았다면 같은 폼을 다시 열어 보세요. '이미 응답했습니다'가 뜨면 첫 응답은 들어간 것이고, 빈 폼이 다시 뜨면 접수가 안 된 것이니 다시 제출하면 됩니다.
+      </p>
+
+      <p>
+        다시 제출할 때는 계정을 바꾸지 마세요. 응답 1회 제한이 걸린 폼에 다른 계정으로 또 넣으면 한 사람이 두 번 응모한 것으로 남아 당첨에서 빠질 수 있어요. 접수가 안 된 게 확실할 때만 같은 계정으로 다시 제출하세요.
+      </p>
+
+      <p>
+        응답 수정 링크를 받았다면 저장해 두세요. 제출 뒤에 오타를 찾았거나 주소를 잘못 적었을 때 고칠 수 있는 통로가 이 링크뿐입니다.
+      </p>
+
+      <h2 id="rule">3초 규칙</h2>
+
+      <p>
+        링크를 열었는데 주소창이 없거나 로그인 화면이 낯설다면, 폼을 채우기 전에 메뉴부터 여세요. 밖으로 한 번 옮기는 데 3초면 되고, 로그인 벽 앞에서 5분을 버리는 것보다 빠릅니다. 응모는 빠르게 눌러서 끝내는 일이 아니라, 제출 완료 화면을 보고 끝내는 일이에요.
+      </p>
+    </div>
+
+    <nav class="guide-pager" aria-label="이전·다음 글">
+      <a href="event-data-158.html">
+        <span class="dir">← 이전 글</span>
+        <strong>연말 이벤트 158건을 세어 보니, 마감은 일요일에 몰려 있었습니다</strong>
+      </a>
+    </nav>
+
+    <div class="guide-foot">
+      <p class="guide-source">이 글은 2026년 12월 기준으로 구글의 로그인 차단 정책 안내와 카카오톡·인앱 브라우저 관련 안내, 응모 중에 실제로 겪은 증상을 바탕으로 썼습니다. 앱 메뉴의 이름과 위치는 버전에 따라 달라질 수 있고, 폼의 로그인 요구는 폼을 만든 사람의 설정에 따라 다르니 응모 전에 원문을 확인하세요.</p>
+      <ul class="related">
+        <li><a href="form-platform-compare.html"><span>응모 폼이 구글폼·네이버폼·기관 자체 폼일 때 막히는 지점</span></a></li>
+        <li><a href="google-form-draft-save.html"><span>구글폼 설문, 입력한 게 날아가는 건 '초안 저장됨'을 안 기다려서입니다</span></a></li>
+        <li><a href="entry-condition-3min.html"><span>이 이벤트 3분이면 끝날까, 응모 조건 세 줄이면 알 수 있어요</span></a></li>
+        <li><a href="public-survey-winning-tips.html"><span>공공기관·지자체 설문조사, 경품 당첨 확률 높이는 실전 팁</span></a></li>
+      </ul>
+      <p class="guide-bottom"><a href="../">공고 목록 보기</a></p>
+    </div>
+
+    <section id="comments" class="comments" data-slug="inapp-browser-login" data-turnstile-sitekey="0x4AAAAAAGn4G2dHAVhLA7af" aria-labelledby="comments-title">
+      <div class="comments-head">
+        <h2 class="comments-title" id="comments-title">댓글<span class="comments-count" data-count hidden></span></h2>
+        <p class="comments-note">이름과 비밀번호만으로 남길 수 있습니다. 비밀번호는 댓글을 지울 때만 쓰고, 되돌릴 수 없는 형태로 저장합니다. 이메일은 받지 않습니다.</p>
+      </div>
+      <form class="comment-form" novalidate>
+        <div class="comment-fields">
+          <p class="comment-field">
+            <label for="comment-nick">이름</label>
+            <input id="comment-nick" name="nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="1~20자" required>
+          </p>
+          <p class="comment-field">
+            <label for="comment-pass">삭제용 비밀번호</label>
+            <input id="comment-pass" name="password" type="password" maxlength="20" autocomplete="new-password" placeholder="4~20자" required>
+          </p>
+        </div>
+        <p class="comment-field">
+          <label for="comment-body">댓글</label>
+          <textarea id="comment-body" name="content" rows="4" maxlength="1000" placeholder="이 글에 대한 생각을 남겨 주세요." required></textarea>
+        </p>
+        <div class="comment-foot">
+          <div class="comment-turnstile" data-turnstile></div>
+          <button class="comment-submit" type="submit">댓글 남기기</button>
+        </div>
+        <p class="comment-status" data-status role="status" aria-live="polite" hidden></p>
+      </form>
+      <ol class="comment-list" data-list></ol>
+      <p class="comment-empty" data-empty>아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+      <noscript><p class="comments-note">댓글은 자바스크립트를 켜야 볼 수 있습니다.</p></noscript>
+    </section>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="푸터 메뉴">
+      <a href="../" class="strong">공고 목록</a>
+      <a href="./">매거진</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-legal">
+      © 2026 앤서픽. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
+    </p>
+    <p class="footer-badges" aria-label="디렉토리 등재 배지">
+      <a href="https://curlship.com" target="_blank" rel="noopener"><img src="https://curlship.com/badge.svg" alt="Listed on CurlShip" width="120" height="20" loading="lazy"></a>
+      <a href="https://botpages.net/" target="_blank" rel="noopener"><img src="https://botpages.net/badge-dark.svg" alt="BotPages" width="74" height="20" loading="lazy"></a>
+    </p>
+  </div>
+</footer>
+<!-- 댓글: Cloudflare Worker + D1, 사람 확인은 Turnstile -->
+<script src="../js/comments.js?v=20261212a" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</body>
+</html>

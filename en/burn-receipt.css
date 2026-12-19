@@ -570,3 +570,7 @@ input[type="date"]:focus{outline:none;border-color:var(--hot)}
 .enfoot nav{ display:flex; flex-wrap:wrap; gap:6px 16px; }
 .enfoot nav a{ color:var(--dim); text-decoration:none; font-size:11px; }
 .enfoot nav a:hover{ color:var(--ink); text-decoration:underline; text-underline-offset:3px; }
+.enfoot .foot-badges{ flex-basis:100%; display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:0; }
+.enfoot .foot-badges a{ display:inline-flex; line-height:0; border-radius:3px; opacity:.92; }
+.enfoot .foot-badges a:hover{ opacity:1; }
+.enfoot .foot-badges img{ display:block; }
