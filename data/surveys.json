@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:20:00+09:00",
+  "updated": "2026-12-20T06:25:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,534 @@
     }
   ],
   "items": [
+    {
+      "id": "geumcheon-harmony-survey-2026",
+      "title": "2027 금천하모니축제 구민 의견조사 — 커피쿠폰 5천원 100명",
+      "organizer": "금천문화재단",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "5천원 상당의 커피쿠폰",
+      "winners": "100명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "2026-12-18 ~ 12-28 (금천구 주민·직장인 대상)",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "금천구에 거주하거나 금천구의 가산동·독산동·시흥동에 직장·사업장이 있는 사람이 대상입니다",
+        "첫 문항에서 거주·활동 지역을 선택합니다 ('해당사항이 없다'를 고르면 대상에서 제외)",
+        "설문조사 추첨을 위한 개인정보 동의가 필수입니다 (미동의 시 제외)",
+        "설문 링크(buly.kr/9XOYyYv)나 QR코드로 접속해 응답합니다"
+      ],
+      "summary": "금천문화재단이 2027년 금천하모니축제 발전방안을 마련하기 위해 12월 28일까지 '2027 금천하모니축제 구민 의견조사'를 진행합니다. 금천구에 거주하거나 가산동·독산동·시흥동에 직장·사업장이 있는 분이 온라인 설문에 응답하면 추첨으로 100명에게 5천원 상당의 커피쿠폰을 줍니다.",
+      "tip": "금천구 주민·직장인만 대상이라 첫 문항에서 '해당사항이 없다'를 고르면 추첨 대상에서 빠집니다. 설문 추첨을 위한 개인정보 동의도 필수라 동의하지 않으면 제외되고, 의견은 2027년 4월 말 예정인 축제 발전방안 수립에 기초자료로 쓰입니다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScABmVp1OgGAXmB6z6nAAXPAvdrS0aFzXOMGoo56AahMK91WA/viewform",
+      "sourceNote": "금천문화재단 인스타그램(@geumcheon_harmony) 게시물과 구글폼 '2027 금천하모니축제 구민 의견조사' 확인(2026-12-20)"
+    },
+    {
+      "id": "incheon-transit-channel-event-2026",
+      "title": "인천교통공사 카카오톡 채널추가 이벤트 시즌2 — BHC 치킨세트 50명",
+      "organizer": "인천교통공사",
+      "category": "event",
+      "tag": "이벤트",
+      "reward": "BHC 치킨세트(2만원 상당)",
+      "winners": "50명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-14 ~ 12-27 (당첨자 발표 12-29)",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "인천교통공사 카카오톡 채널을 친구 추가합니다",
+        "카카오톡 앱에서 채널 게시물의 이벤트 안내에 따라 참여합니다"
+      ],
+      "summary": "인천교통공사가 12월 27일까지 '인천교통공사 카카오톡 채널추가하고 치킨먹자!! 시즌2' 이벤트를 진행합니다. 카카오톡 채널을 친구 추가하면 추첨으로 50명에게 BHC 치킨세트(2만원 상당)를 줍니다. 당첨자는 12월 29일 발표합니다.",
+      "tip": "카카오톡 앱에서 '인천교통공사' 채널을 검색해 추가하거나 게시물 링크(pf.kakao.com/_xexaiQj/115592197)로 들어가 채널을 추가하면 됩니다. 당첨 안내는 채널을 통해 이뤄지니 발표일까지 채널을 유지하세요.",
+      "url": "https://pf.kakao.com/_xexaiQj/115592197",
+      "sourceNote": "인천교통공사 카카오톡 채널 게시물(2026-12-20 확인)"
+    },
+    {
+      "id": "chungnam-youngfarmer-survey-2026",
+      "title": "충남청년농부 카카오톡 채널 만족도 조사 — 네이버페이 5,000원 50명",
+      "organizer": "충남청년농부",
+      "category": "survey",
+      "tag": "만족도",
+      "reward": "네이버페이 포인트 5,000원",
+      "winners": "50명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-01 ~ 12-27 (당첨자 발표 12-31)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "충남청년농부 카카오톡 채널을 친구 추가합니다",
+        "채널 게시물의 '이벤트 참여하기' 링크에서 만족도 조사에 응답합니다"
+      ],
+      "summary": "충남청년농부가 12월 27일까지 카카오톡 채널 만족도 조사 이벤트를 진행합니다. 채널을 추가하고 게시물의 참여 링크에서 '충남청년농부 채널을 그동안 어떻게 이용해 왔는지' 묻는 만족도 조사에 응답하면 추첨으로 50명에게 네이버페이 포인트 5,000원을 줍니다. 당첨자는 12월 31일 발표합니다.",
+      "tip": "카카오톡 앱에서 채널을 추가한 뒤 게시물의 '이벤트 참여하기' 링크로 들어가 설문을 제출해야 합니다. 남긴 의견은 향후 채널 운영에 참고 자료로 쓰입니다.",
+      "url": "https://pf.kakao.com/_Xxixban/115417799",
+      "sourceNote": "충남청년농부 카카오톡 채널 게시물(2026-12-20 확인)"
+    },
+    {
+      "id": "moef-livelihood-ox-quiz-2026",
+      "title": "재정경제부 2027년 달라지는 민생정책 OX 퀴즈 — 커피 쿠폰 10명",
+      "organizer": "재정경제부",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "커피 쿠폰",
+      "winners": "10명",
+      "deadline": "2026-12-23T23:59:00+09:00",
+      "deadlineNote": "2026-12-17 ~ 12-23 (당첨자 발표 12-28)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "재정경제부 유튜브 채널을 구독합니다",
+        "유튜브 커뮤니티 게시물 '경제 놀이터 OX 퀴즈'의 문제를 보고 O·X 중 정답을 댓글로 남깁니다"
+      ],
+      "summary": "재정경제부가 12월 23일까지 '경제 놀이터 — 2027년 달라지는 민생정책 OX 퀴즈' 이벤트를 진행합니다. 유튜브 채널을 구독하고 게시물의 문제를 본 뒤 정답을 댓글로 남기면 추첨으로 10명에게 커피 쿠폰을 줍니다. 당첨자는 12월 28일 채널 커뮤니티 공지로 발표합니다.",
+      "tip": "퀴즈는 재정경제부 유튜브 커뮤니티 게시물에 올라온 OX 문제입니다. 댓글에 정답(O 또는 X)을 적고, 12월 28일 유튜브 채널 커뮤니티 공지에서 당첨자를 확인하세요.",
+      "url": "https://www.youtube.com/post/UgkxQONXOvmb3jIBGWzTQ762kCejYVdnI76h",
+      "sourceNote": "재정경제부 유튜브 게시물과 한푼줍줍 상세 확인(2026-12-20)"
+    },
+    {
+      "id": "krc-santa-wish-event-2026",
+      "title": "한국농어촌공사 산타 초롱이에게 소원을 말해봐 — 투썸 1만원권 30명",
+      "organizer": "한국농어촌공사",
+      "category": "event",
+      "tag": "댓글",
+      "reward": "투썸플레이스 1만원권 모바일쿠폰",
+      "winners": "30명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-16 ~ 12-27 (당첨자 발표 12-31)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "캡처·인증 첨부 필요"
+      },
+      "eligibility": [
+        "한국농어촌공사 SNS(유튜브)를 팔로우합니다",
+        "이루고 싶은 소원을 댓글로 남깁니다",
+        "이벤트 폼 링크에서 인증샷을 제출합니다"
+      ],
+      "summary": "한국농어촌공사가 12월 27일까지 '산타 초롱이에게 소원을 말해봐!' 이벤트를 진행합니다. SNS를 팔로우하고 이루고 싶은 소원을 댓글로 남긴 뒤 이벤트 폼에 인증샷을 제출하면 추첨으로 30명에게 투썸플레이스 1만원권 모바일쿠폰을 줍니다. 당첨자는 12월 31일 발표합니다.",
+      "tip": "댓글만 남기면 끝이 아니고 이벤트 폼에 인증샷까지 제출해야 응모가 완료됩니다. 유튜브 채널 팔로우 화면과 댓글 화면을 캡처해 두면 빨리 끝납니다.",
+      "url": "https://www.youtube.com/post/Ugkx_lT45eM_1kRkNn5BD_h_4mRDcpsV3nfu",
+      "sourceNote": "한국농어촌공사 유튜브 게시물과 한푼줍줍 상세 확인(2026-12-20)"
+    },
+    {
+      "id": "haier-december-quiz-2026",
+      "title": "하이얼 12월 퀴즈 — 미니 와인셀러 최대 보관 병수 맞히기 (치킨·피자·케이크 9명)",
+      "organizer": "하이얼코리아",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "치킨 기프티콘 3명 · 피자 기프티콘 3명 · 케이크 기프티콘 3명",
+      "winners": "9명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-03 ~ 12-24 (당첨자 발표 2027-01 중 DM)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "9명",
+        "count": 9
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "하이얼코리아 인스타그램(@haierkorea)을 팔로우하고 게시물에 좋아요를 누릅니다",
+        "퀴즈 정답을 댓글로 남깁니다 (①1병 ②12병 ③54병 중 선택)",
+        "친구를 태그하면 당첨 확률이 올라갑니다(선택)"
+      ],
+      "summary": "하이얼코리아가 12월 24일까지 '하이얼 12월 퀴즈 이벤트'를 진행합니다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤, 컴팩트한 하이얼 미니 와인셀러에 최대로 보관할 수 있는 와인 병수(①1병 ②12병 ③54병)를 댓글로 맞히면 추첨으로 9명에게 치킨·피자·케이크 기프티콘을 줍니다.",
+      "tip": "하이얼 공식 블로그에 미니 와인셀러(HWC35MNB) 최대 12병 보관이라고 안내되어 있으니 '②12병'을 고르면 됩니다. 당첨자는 2027년 1월 중 DM으로 안내합니다.",
+      "url": "https://www.instagram.com/p/Dgev3FKhX2n/",
+      "sourceNote": "하이얼코리아 인스타그램(@haierkorea) 게시물과 하이얼 공식 블로그 확인(2026-12-20)"
+    },
+    {
+      "id": "hyundai-enc-bim-awards-quiz-2026",
+      "title": "현대엔지니어링 BIM Awards 2026 2관왕 퀴즈 — 투썸·BHC·맘스터치 6명",
+      "organizer": "현대엔지니어링",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "투썸 스초생(R) 1명 · BHC 후라이드+콜라 2명 · 맘스터치 싸이버거 세트 3명",
+      "winners": "6명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-17 ~ 12-24 (당첨자 발표 12-31 DM)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "6명",
+        "count": 6
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "캡처·인증 첨부 필요"
+      },
+      "eligibility": [
+        "현대엔지니어링 인스타그램(@hyundai_hecnim)을 팔로우합니다",
+        "게시물 카드뉴스의 4가지 퀴즈를 풀고 맞힌 개수를 댓글로 남깁니다",
+        "스토리 공유 시 당첨 확률이 올라갑니다(비공개 계정은 스토리 화면 캡처 후 DM)"
+      ],
+      "summary": "현대엔지니어링이 'BIM Awards 2026'에서 OSC Modular 부문 대상과 BIM 활용 우수기업 특별상을 받은 것을 기념해 12월 24일까지 퀴즈 이벤트를 진행합니다. 인스타그램을 팔로우하고 세종 5-1생활권 L5BL 사업 관련 4가지 퀴즈 중 맞힌 개수를 댓글로 남기면 추첨으로 6명에게 투썸플레이스·BHC·맘스터치 기프티콘을 줍니다.",
+      "tip": "정답 개수를 맞혀야 당첨되는 게 아니라, 4문제를 푼 뒤 '몇 개 맞혔는지'를 댓글로 쓰면 추첨 대상이 됩니다. 카드뉴스를 넘겨가며 문제를 확인하고 '정답 ○개' 형식으로 남기세요.",
+      "url": "https://www.instagram.com/p/DhCtR1Sk8Bh/",
+      "sourceNote": "현대엔지니어링 인스타그램(@hyundai_hecnim) 게시물과 한푼줍줍 상세 확인(2026-12-20)"
+    },
+    {
+      "id": "sonoimready-xmas-wishlist-2026",
+      "title": "소노아임레디 크리스마스 멤버십 위시리스트 — 네이버페이 1만원 20명",
+      "organizer": "소노아임레디",
+      "category": "event",
+      "tag": "댓글",
+      "reward": "네이버페이 포인트 1만 원",
+      "winners": "20명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "2026-12-08 ~ 12-28 (당첨자 발표 12-30)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "성명",
+        "level": "basic",
+        "login": false,
+        "fields": [
+          "성명"
+        ]
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "소노아임레디 공식 SNS(인스타그램·페이스북) 계정을 팔로우합니다",
+        "가장 이용하고 싶은 멤버십 서비스 3가지를 골라 댓글로 남깁니다",
+        "비공개 계정은 참여가 제한됩니다"
+      ],
+      "summary": "소노아임레디가 12월 28일까지 '크리스마스 멤버십 위시리스트' 이벤트를 진행합니다. 공식 SNS 계정을 팔로우하고 새롭게 리뉴얼된 소노아임레디 멤버십의 20가지 혜택 중 가장 이용하고 싶은 서비스 3가지를 댓글로 남기면 추첨으로 20명에게 네이버페이 포인트 1만 원을 줍니다. 당첨자는 12월 30일 발표합니다.",
+      "tip": "댓글에는 서비스 이름 3가지를 구체적으로 적어야 합니다(예: 영화공연예매, 홈케어, 타이어교체). 중복 당첨 불가이고 동일 댓글을 반복하면 당첨이 제한되니 한 번만 남기세요.",
+      "url": "https://www.instagram.com/p/DgrkmPukcLY/",
+      "sourceNote": "소노아임레디 인스타그램(@sonoimready) 게시물 확인(2026-12-20)"
+    },
+    {
+      "id": "kyeryongbath-candle-mystery-2026",
+      "title": "계림바스 '누가 양초 M을 가져갔을까?' 추리 댓글 이벤트 — 배민 1만원권 등 21명",
+      "organizer": "계림바스",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "배달의민족 1만원권 15명 · 스마트 바디 드라이어 1명 · 여행용 컬러 필터 샤워기 5명",
+      "winners": "21명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-18 ~ 12-24 (당첨자 발표 12-28 DM)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "21명",
+        "count": 21
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "계림바스 공식 인스타그램(@kelimbath)을 팔로우하고 게시물에 좋아요를 누릅니다",
+        "사진을 넘겨 4명의 손님 중 양초 'M'을 가져간 사람을 추리해 댓글로 남깁니다 (예: 2번)"
+      ],
+      "summary": "계림바스가 12월 24일까지 브랜드 연말 파티에서 사라진 'M' 양초를 찾는 추리 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 좋아요를 누른 뒤, 사진 속 4명의 손님 중 양초 M을 가져간 범인을 댓글로 맞히면 추첨으로 21명에게 배달의민족 1만원권·스마트 바디 드라이어·여행용 필터 샤워기를 줍니다.",
+      "tip": "힌트는 '각 손님이 가진 빨간색 물건'입니다. 카드뉴스를 넘겨 보면 3번 손님 바지 주머니 사이로 빨간 양초 M이 살짝 보입니다. 댓글은 '3번'처럼 간단히 적어도 됩니다.",
+      "url": "https://www.instagram.com/p/DhEoWRgiZqH/",
+      "sourceNote": "계림바스 인스타그램(@kelimbath) 게시물 확인(2026-12-20)"
+    },
+    {
+      "id": "hubase-chosung-quiz-2026",
+      "title": "휴베이스 초성퀴즈 — 'ㄹㅍㅁㅅㅅㅌ' 정답 댓글 이벤트 (커피 10명)",
+      "organizer": "휴베이스",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "커피 기프티콘",
+      "winners": "10명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-18 ~ 12-24 (당첨자 발표 12-28)",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "휴베이스 공식 인스타그램(@hubase_yakguk_official)을 팔로우합니다",
+        "초성 힌트 'ㄹㅍㅁㅅㅅㅌ'의 정답을 댓글로 남깁니다"
+      ],
+      "summary": "약국 체인 휴베이스가 12월 24일까지 초성퀴즈 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 '끊임없이 배우고 자신과 약국을 바꾸는 약사'를 뜻하는 초성 'ㄹㅍㅁㅅㅅㅌ'의 정답을 댓글로 남기면 추첨으로 10명에게 커피 기프티콘을 줍니다.",
+      "tip": "정답은 휴베이스가 스스로를 부르는 말 '리파마시스트(Re-pharmacist)'입니다. 약사와 약국을 바꿔가는 약사를 일컫는 표현이니 그대로 댓글에 적으면 됩니다.",
+      "url": "https://www.instagram.com/p/DhFOkrYFsRZ/",
+      "sourceNote": "휴베이스 인스타그램(@hubase_yakguk_official) 게시물과 휴베이스 관련 인터뷰 기사 확인(2026-12-20)"
+    },
+    {
+      "id": "sellex-wpi-event-2026",
+      "title": "셀렉스 WPI 숨겨진 비밀 이벤트 — 셀렉스 프로핏 WPI 드링크 12개 12명",
+      "organizer": "셀렉스 (매일유업)",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "셀렉스 프로핏 Sports WPI 드링크 초콜릿(330ml×12개)",
+      "winners": "12명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-17 ~ 12-24 (당첨자 발표 12-28 DM)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "12명",
+        "count": 12
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "셀렉스 공식 인스타그램(@maeil_selex)을 팔로우합니다 (비공개 계정 제외)",
+        "영상을 보고 새롭게 알게 된 WPI의 사실을 댓글로 남깁니다"
+      ],
+      "summary": "셀렉스가 12월 24일까지 '셀렉스 WPI에 숨겨진 비밀' 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 영상에서 새롭게 알게 된 WPI의 특징(단백질 20g·BCAA 6,200mg·3 Zero·락토프리 등)을 댓글로 남기면 추첨으로 12명에게 셀렉스 프로핏 Sports WPI 드링크 초콜릿 12개를 줍니다.",
+      "tip": "정답이나 형식 제약 없이 WPI에 대해 새로 안 사실을 쓰면 됩니다. 팔로우가 확인되지 않거나 비공개 계정이면 참여에서 제외되니 공개 계정으로 남기세요.",
+      "url": "https://www.instagram.com/p/DhCumMWIxoF/",
+      "sourceNote": "셀렉스 인스타그램(@maeil_selex) 게시물 확인(2026-12-20)"
+    },
+    {
+      "id": "brita-xmas-glass-jug-2026",
+      "title": "브리타 코리아 크리스마스 이벤트 — 60주년 한정판 글라스 저그 10명",
+      "organizer": "브리타 코리아",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "브리타 60주년 한정판 글라스 저그 (5만원 초과 제세공과금 22% 당첨자 부담)",
+      "winners": "10명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-17 ~ 12-24 (당첨자 발표 12-28 게시물 태그)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "브리타 코리아 공식 인스타그램(@brita.korea_official)을 팔로우하고 게시물에 좋아요를 누릅니다",
+        "글라스 저그를 선물하고 싶은 사람과 그 이유를 댓글로 남깁니다"
+      ],
+      "summary": "브리타 코리아가 크리스마스를 맞아 12월 24일까지 '크리스마스에 전하고 싶은 선물' 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 좋아요를 누른 뒤, 60주년 한정판 글라스 저그를 누구에게 선물하고 싶은지 이유와 함께 댓글로 남기면 추첨으로 10명에게 글라스 저그를 줍니다.",
+      "tip": "경품이 5만 원을 넘어 당첨 시 제세공과금(경품 금액의 22%)을 당첨자가 부담해야 합니다. 당첨자 발표는 12월 28일 게시물 태그로 안내하고, 기한 안에 수령 정보를 주지 않으면 당첨이 취소됩니다.",
+      "url": "https://www.instagram.com/p/DhCkaGbzDCA/",
+      "sourceNote": "브리타 코리아 인스타그램(@brita.korea_official) 게시물 확인(2026-12-20)"
+    },
+    {
+      "id": "konjiam-yearend-vote-2026",
+      "title": "곤지암리조트 연말연시 이벤트 투표 — 투썸 스초생+아메리카노 5명",
+      "organizer": "곤지암리조트",
+      "category": "event",
+      "tag": "투표",
+      "reward": "투썸플레이스 떠먹는 화이트 스초생 + 아메리카노 R 기프티콘",
+      "winners": "5명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-17 ~ 12-24 (당첨자 발표 12-31 DM)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "곤지암리조트 공식 인스타그램(@konjiam_resort)을 팔로우합니다",
+        "A~D 중 가장 기대되는 연말연시 이벤트를 댓글로 남깁니다",
+        "비공개 계정은 당첨에서 제외됩니다"
+      ],
+      "summary": "곤지암리조트가 12월 24일까지 연말연시 이벤트 투표를 진행합니다. 공식 인스타그램을 팔로우하고 A(캐럴 공연)·B(산타 선물)·C(소원 배달)·D(새해 불꽃놀이) 중 가장 기대되는 이벤트를 댓글로 남기면 추첨으로 5명에게 투썸플레이스 떠먹는 화이트 스초생+아메리카노 기프티콘을 줍니다.",
+      "tip": "댓글은 'C – 소원 배달 이벤트가 가장 기대돼요!'처럼 알파벳과 함께 적으면 됩니다. 팔로우와 참여 방법을 모두 지켜야 참여로 인정됩니다.",
+      "url": "https://www.instagram.com/p/DhCtKneksxh/",
+      "sourceNote": "곤지암리조트 인스타그램(@konjiam_resort) 게시물 확인(2026-12-20)"
+    },
+    {
+      "id": "asean-connectivity-forum-comment-2026",
+      "title": "제14차 아세안 연계성 포럼 유튜브 댓글 이벤트 — 투썸 커피+케이크 쿠폰 30명",
+      "organizer": "한-아세안센터 (ASEAN-Korea Centre)",
+      "category": "event",
+      "tag": "댓글",
+      "reward": "투썸플레이스 커피 + 케이크 쿠폰",
+      "winners": "30명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-17 ~ 12-24 (당첨자 개별 연락 · 2027-01-01까지 지급)",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "한-아세안센터 공식 유튜브 채널을 구독합니다",
+        "제14차 아세안 연계성 포럼 영상에 좋아요를 누르고 가장 인상 깊었던 세션에 댓글을 남깁니다",
+        "영상 더보기란의 구글폼을 제출합니다"
+      ],
+      "summary": "한-아세안센터가 12월 24일까지 제14차 아세안 연계성 포럼 유튜브 댓글 이벤트를 진행합니다. 공식 유튜브 채널을 구독하고 포럼 영상(디지털 경제·생산 네트워크·에너지)에 좋아요와 댓글을 남긴 뒤 구글폼을 제출하면 추첨으로 30명에게 투썸플레이스 커피+케이크 쿠폰을 줍니다.",
+      "tip": "댓글만 남기면 안 되고 영상 더보기란의 구글폼까지 제출해야 응모가 완료됩니다. 관심 있는 세션(예: 디지털 경제)을 정해 짧게 감상을 남기면 됩니다.",
+      "url": "https://www.instagram.com/p/DhCrdL0hRPO/",
+      "sourceNote": "한-아세안센터 인스타그램(@asean_korea_centre) 게시물과 한푼줍줍 상세 확인(2026-12-20)"
+    },
     {
       "id": "ssis-welfare-goldenbell-quiz-2026",
       "title": "한국사회보장정보원 도전! 복지 골든벨 퀴즈 — 투썸 아메리카노 40명",
