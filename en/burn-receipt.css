@@ -458,6 +458,19 @@ input[type="date"]:focus{outline:none;border-color:var(--hot)}
 .prompt-link:hover{color:var(--ink);border-bottom-color:var(--hot)}
 .source{margin:14px auto 0;max-width:600px;font-size:10px;line-height:1.55;color:var(--dim);text-align:center}
 
+/* ---------- field guides (Gumroad) ---------- */
+.fg-burn{margin:28px auto 4px;max-width:760px;border-top:1px solid var(--line);padding-top:16px}
+.fg-burn-kicker{margin:0 0 4px;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.fg-burn h2{margin:0 0 12px;font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.fg-burn-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fg-burn-card{display:flex;flex-direction:column;gap:4px;padding:12px 13px;border:1px solid var(--line2);border-radius:6px;background:var(--panel);text-decoration:none;transition:border-color .16s ease,background-color .16s ease}
+.fg-burn-card:hover{border-color:var(--ink);background:var(--bg2)}
+.fg-burn-meta{font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.fg-burn-name{font-size:13.5px;font-weight:700;line-height:1.3;color:var(--ink)}
+.fg-burn-desc{font-size:11.5px;line-height:1.5;color:var(--dim)}
+.fg-burn-go{margin-top:auto;padding-top:5px;font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--hot)}
+@media (max-width:560px){.fg-burn-grid{grid-template-columns:1fr}}
+
 /* ---------- action bar ---------- */
 .actionbar{
   position:fixed;left:0;right:0;bottom:0;z-index:30;

@@ -1024,6 +1024,22 @@ input.big-num:focus { border-bottom-color: var(--ink); }
   display: block; font-size: 12.5px; line-height: 1.55; color: var(--ink-2);
 }
 
+/* 14) field guides (Gumroad) ---------------------------------- */
+.fg { margin-top: clamp(36px, 5.5vw, 60px); }
+.fg-lede {
+  margin: -10px 0 18px; max-width: 64ch;
+  font-size: 13.3px; line-height: 1.6; color: var(--ink-2);
+}
+.fg-list a { display: flex; flex-direction: column; height: 100%; }
+.fg-go {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin-top: auto; padding-top: 10px;
+  font-family: var(--mono); font-size: 10px; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--accent);
+}
+.fg-arrow { transition: transform .16s ease; }
+.fg-list a:hover .fg-arrow { transform: translateX(3px); }
+
 /* 14) bridge to the next statement ---------------------------- */
 .bridge { margin-top: 0; }
 .bridge-card {

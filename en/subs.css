@@ -1275,6 +1275,33 @@ a { color: inherit; }
 .dialog-foot a:hover { color: var(--gold); text-decoration: underline; }
 .dialog-foot span { margin-left: auto; }
 
+/* field guides (Gumroad) -------------------------------------------------- */
+.guide-sec.fg-subs .fg-subs-lede {
+  margin: 0 0 8px;
+  font-family: var(--mono); font-size: 11px; line-height: 1.5;
+  color: var(--dim);
+}
+.fg-subs-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.fg-subs-card {
+  display: flex; flex-direction: column; gap: 4px;
+  padding: 8px 9px;
+  background: var(--panel);
+  border: 2px solid var(--rule);
+  box-shadow: 2px 2px 0 var(--shadow);
+  text-decoration: none; color: var(--ink);
+}
+.fg-subs-card:hover { border-color: var(--gold); }
+.fg-subs-meta {
+  font-family: var(--pix); font-size: 8px; letter-spacing: .06em;
+  color: var(--gold);
+}
+.fg-subs-name {
+  font-family: var(--mono); font-size: 12px; font-weight: 600; line-height: 1.35;
+}
+.fg-subs-card:hover .fg-subs-name { color: var(--gold); }
+.fg-subs-desc { font-family: var(--mono); font-size: 10.5px; line-height: 1.5; color: var(--dim); }
+@media (max-width: 560px) { .fg-subs-grid { grid-template-columns: 1fr; } }
+
 /* 12) toast ---------------------------------------------------------------- */
 body.no-scroll { overflow: hidden; }
 
