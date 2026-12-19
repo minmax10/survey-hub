@@ -1039,6 +1039,15 @@ input.big-num:focus { border-bottom-color: var(--ink); }
 }
 .fg-arrow { transition: transform .16s ease; }
 .fg-list a:hover .fg-arrow { transform: translateX(3px); }
+.fg-free {
+  display: inline-block; align-self: flex-start;
+  margin-top: 10px; padding-bottom: 1px;
+  font-family: var(--mono); font-size: 10px; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--ink-2);
+  border-bottom: 1px solid var(--rule-2);
+  transition: color .16s ease, border-color .16s ease;
+}
+.fg-free:hover { color: var(--accent); border-color: var(--accent); }
 
 /* 14) bridge to the next statement ---------------------------- */
 .bridge { margin-top: 0; }
