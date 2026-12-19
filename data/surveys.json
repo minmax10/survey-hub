@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:58:39+09:00",
+  "updated": "2026-12-20T03:20:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,285 @@
     }
   ],
   "items": [
+    {
+      "id": "ssis-welfare-goldenbell-quiz-2026",
+      "title": "한국사회보장정보원 도전! 복지 골든벨 퀴즈 — 투썸 아메리카노 40명",
+      "organizer": "한국사회보장정보원",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "투썸플레이스 아메리카노 모바일 교환권",
+      "winners": "40명",
+      "deadline": "2026-12-22T23:59:00+09:00",
+      "deadlineNote": "2026-12-09 ~ 12-22 (당첨자 발표 12-28)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "40명",
+        "count": 40
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+        "보건복지부·한국사회보장정보원·복지로 중 한 곳의 공식 채널을 팔로우합니다",
+        "게시물을 넘겨 복지제도 관련 퀴즈 3문제를 확인합니다",
+        "댓글 하나에 1~3번 정답을 형식에 맞춰 남깁니다 (예: 1번 ○번 / 2번 O·X / 3번 O·X)"
+      ],
+      "summary": "한국사회보장정보원이 12월 22일까지 '도전! 복지 골든벨' 퀴즈 이벤트를 진행합니다. 공식 채널을 팔로우하고 복지멤버십 캐릭터가 출제한 3문제의 정답을 댓글 하나에 남기면, 3문항 모두 맞힌 참여자 중 추첨으로 40명에게 투썸플레이스 아메리카노 모바일 교환권을 줍니다. 당첨자는 12월 28일 스토리와 개별 DM으로 안내합니다.",
+      "tip": "문제는 카드뉴스 이미지에 담겨 있어 게시물을 옆으로 넘겨가며 봐야 합니다. 답은 '1번 ○번 / 2번 O·X / 3번 O·X' 형식으로 댓글 하나에 적으면 되고, 3문제를 모두 맞혀야 추첨 대상이 됩니다. 팔로우는 보건복지부·한국사회보장정보원·복지로 중 한 곳만 하면 됩니다.",
+      "url": "https://www.instagram.com/p/Dgt3bljmCaE/",
+      "sourceNote": "한국사회보장정보원 인스타그램(@ssiskorea) 게시물 확인(2026-12-20)"
+    },
+    {
+      "id": "jeju-tpn-sns-survey-2026",
+      "title": "제주테크노파크 SNS 이용만족도 조사 — 빽다방 아메리카노 50명",
+      "organizer": "제주테크노파크",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "빽다방 따뜻한 아메리카노 기프티콘",
+      "winners": "50명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-15 ~ 12-24",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "캡처·인증 첨부 필요"
+      },
+      "eligibility": [
+        "인스타그램·페이스북·네이버 블로그·유튜브·카카오톡 채널 중 제주테크노파크 공식 채널 1곳 이상을 팔로우(구독)합니다",
+        "프로필 링크(naver.me/G0pP7xgZ)의 만족도 조사 설문을 작성합니다",
+        "구독·팔로우 인증샷을 업로드합니다"
+      ],
+      "summary": "제주테크노파크가 12월 24일까지 '2026 제주테크노파크 SNS 이용만족도 조사' 이벤트를 진행합니다. 공식 SNS 채널 한 곳 이상을 팔로우하고 만족도 조사 설문을 작성한 뒤 구독 인증샷을 올리면, 추첨으로 50명에게 빽다방 따뜻한 아메리카노 기프티콘을 줍니다.",
+      "tip": "설문도 네이버폼(naver.me/G0pP7xgZ)에서 받고 인증샷도 함께 올려야 합니다. 인스타그램 팔로우 화면을 미리 캡처해 두면 빨리 끝납니다.",
+      "url": "https://www.instagram.com/p/Dg9jFhKBRGX/",
+      "sourceNote": "한푼줍줍 상세와 제주테크노파크 인스타그램(@jtpissue) 게시물 확인(2026-12-20)"
+    },
+    {
+      "id": "ulsanbukgu-xmas-wish-2026",
+      "title": "울산 북구 관광명소와 크리스마스 소원 댓글 이벤트 — 커피 기프티콘 10명",
+      "organizer": "울산광역시 북구",
+      "category": "event",
+      "tag": "댓글",
+      "reward": "1만 원 상당 커피 기프티콘",
+      "winners": "10명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-17 ~ 12-24 (당첨자 발표 12-28)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+        "울산 북구 관광 인스타그램(@ulsanbukgu_tour)을 팔로우합니다",
+        "2026년 가장 기억에 남는 울산 북구 관광명소와 크리스마스 소원을 댓글로 남깁니다",
+        "함께하고 싶은 친구 또는 가족을 태그합니다"
+      ],
+      "summary": "울산광역시 북구가 12월 24일까지 '2026년 가장 기억에 남는 울산 북구의 명소와 나의 크리스마스 소원은?' 이벤트를 진행합니다. 공식 관광 인스타그램(@ulsanbukgu_tour)을 팔로우하고, 가장 기억에 남는 울산 북구 명소와 크리스마스 소원을 댓글로 남기며 친구·가족을 태그하면 추첨으로 10명에게 1만 원 상당 커피 기프티콘을 줍니다. 당첨자는 12월 28일 발표합니다.",
+      "tip": "당첨자 선정 때 팔로우 여부를 확인하므로 발표일까지 팔로우를 유지하세요. 댓글에는 꼭 친구나 가족을 한 명 이상 태그해야 응모로 인정됩니다.",
+      "url": "https://www.instagram.com/p/DhCnMs-I4ul/",
+      "sourceNote": "한푼줍줍 상세와 울산북구 관광 인스타그램(@ulsanbukgu_tour) 게시물 확인(2026-12-20)"
+    },
+    {
+      "id": "gongju-gunbam-quiz-2026",
+      "title": "제10회 겨울공주 군밤축제 날짜 맞히기 — 배달의민족 1만원권 30명",
+      "organizer": "공주시 (겨울공주 군밤축제)",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "배달의민족 모바일 상품권 1만원권",
+      "winners": "30명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "2026-12-10 ~ 12-28 (당첨자 발표 12-30)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "SNS 아이디",
+        "level": "basic",
+        "login": false,
+        "fields": [
+          "SNS 아이디"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "캡처·인증 첨부 필요"
+      },
+      "eligibility": [
+        "겨울공주 군밤축제 공식 인스타그램 계정을 팔로우하고 화면을 캡처합니다",
+        "이벤트 게시물에 축제 응원 댓글을 남기고 화면을 캡처합니다",
+        "포스터 속 QR코드나 프로필의 네이버폼에서 캡처 이미지 2장과 퀴즈 정답을 제출합니다"
+      ],
+      "summary": "공주시가 12월 28일까지 제10회 겨울공주 군밤축제 날짜 맞히기 이벤트를 진행합니다. 공식 인스타그램(@gongju_gunbam_festival)을 팔로우해 캡처하고, 축제 응원 댓글을 남긴 뒤 그 화면도 캡처해 네이버폼에 정답과 함께 제출하면 추첨으로 30명에게 배달의민족 1만 원권을 줍니다. 정답은 겨울공주 군밤축제 홈페이지에서 확인합니다.",
+      "tip": "팔로우 화면과 댓글 화면을 각각 캡처해 2장을 올려야 하고, 정답은 2027년 1월 며칠부터 며칠까지인지까지 적어야 합니다. 축제 홈페이지(gongjugunbam.com)의 일정을 확인하세요.",
+      "url": "https://www.instagram.com/p/DgwbqAKxU02/",
+      "sourceNote": "한푼줍줍 상세와 겨울공주 군밤축제 인스타그램(@gongju_gunbam_festival) 게시물 확인(2026-12-20)"
+    },
+    {
+      "id": "mofa-public-data-survey-2026",
+      "title": "2026년 외교부 공공데이터 대국민 수요조사 — 모바일 기프티콘 1만원권 50명",
+      "organizer": "외교부",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "모바일 기프티콘 1만원권",
+      "winners": "50명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "2026-12-08 ~ 12-31 24:00",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "연락처",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "대한민국 국민 누구나 참여할 수 있습니다",
+        "국민생각함의 외교부 공공데이터 수요조사 공지를 확인합니다",
+        "공공데이터 이용 경험과 개선 의견에 관한 설문에 응답합니다",
+        "국민신문고 계정으로 로그인하거나 마지막 문항에 휴대전화번호를 입력합니다"
+      ],
+      "summary": "외교부가 12월 31일까지 '2026년 외교부 공공데이터 대국민 수요조사'를 진행합니다. 국민생각함에 올라온 공공데이터 이용 경험과 필요한 개선 의견 설문에 답하면 추첨으로 50명에게 모바일 기프티콘 1만 원권을 줍니다. 공공데이터 제공·이용 활성화를 위한 대국민 조사입니다.",
+      "tip": "국민생각함(epeople.go.kr)에서 참여하며, 국민신문고 계정으로 로그인하거나 마지막 문항에 휴대전화번호를 적으면 됩니다. 다른 계정으로 로그인하면 경품 제공이 어려울 수 있습니다.",
+      "url": "https://www.epeople.go.kr/api/thk/qstnr/selectQstnrThinkBoxDetail.npaid?ideaRegNo=1AE-2611-0001273",
+      "sourceNote": "외교부 국민생각함 공지와 이벤트 소개 블로그 확인(2026-12-20)"
+    },
+    {
+      "id": "busan-prescription-survey-2026",
+      "title": "올 겨울, 나에게 필요한 부산처방은? — 부산 온기 꾸러미 150명",
+      "organizer": "부산광역시·부산관광공사 비짓부산",
+      "category": "event",
+      "tag": "설문",
+      "reward": "부산 온기 꾸러미(파우치·때타월·핸드타월·비누·괄사)",
+      "winners": "150명",
+      "deadline": "2027-01-04T23:55:00+09:00",
+      "deadlineNote": "2026-12-02 ~ 2027-01-04 23:55 (당첨자 발표 2027-01-07)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "150명",
+        "count": 150
+      },
+      "privacy": {
+        "label": "성명·주소",
+        "level": "basic",
+        "login": false,
+        "fields": [
+          "성명",
+          "주소"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "공식 공지에 별도 참가 자격 제한이 없습니다",
+        "비짓부산 겨울관광 특화페이지 'Warm Up in Busan'에서 마음에 드는 처방을 살펴봅니다",
+        "가장 가보고 싶은 장소와 이유를 네이버폼(naver.me/xhPp6ZQZ)에 한 줄로 작성합니다",
+        "경품 배송을 위한 정보를 입력해 제출합니다"
+      ],
+      "summary": "부산광역시와 부산관광공사 비짓부산이 2027년 1월 4일까지 '올 겨울, 나에게 필요한 부산처방은?' 이벤트를 진행합니다. 비짓부산 겨울관광 페이지에서 가보고 싶은 장소와 이유를 한 줄로 적어 네이버폼에 제출하면 추첨으로 150명에게 부산 온기 꾸러미를 보냅니다. 당첨자는 2027년 1월 7일 발표합니다.",
+      "tip": "경품이 실물 꾸러미라 네이버폼에 받을 주소를 적어야 합니다. 이유는 부산 겨울 여행지 이름과 함께 한 줄이면 충분합니다.",
+      "url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000204002001000&ueb_seq=733",
+      "sourceNote": "비짓부산 공식 공지와 이벤트 소개 블로그 확인(2026-12-20)"
+    },
+    {
+      "id": "nakdonggang-freshwater-creature-2026",
+      "title": "국립낙동강생물자원관 나만의 담수생물 시상식 댓글 이벤트 — 올리브영 1만원권 50명",
+      "organizer": "국립낙동강생물자원관",
+      "category": "event",
+      "tag": "댓글",
+      "reward": "올리브영 모바일상품권 1만원권",
+      "winners": "50명",
+      "deadline": "2026-12-22T23:59:00+09:00",
+      "deadlineNote": "2026-12-17 ~ 12-22",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "성명",
+        "level": "basic",
+        "login": false,
+        "fields": [
+          "성명"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "국립낙동강생물자원관 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누릅니다",
+        "기억에 남는 담수생물과 지어 준 상 이름·이유를 댓글로 남깁니다",
+        "네이버폼(naver.me/GhwOFg8c)에 인증 내용을 제출합니다"
+      ],
+      "summary": "국립낙동강생물자원관이 12월 22일까지 '나만의 담수생물 시상식' 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤, 기억에 남는 담수생물과 지어 준 상 이름·이유를 댓글로 남기고 네이버폼에 인증을 제출하면 추첨으로 50명에게 올리브영 모바일 상품권 1만 원권을 줍니다.",
+      "tip": "댓글만 남기면 끝이 아니라 네이버폼(naver.me/GhwOFg8c) 인증 제출까지 마쳐야 합니다. 댓글 내용을 그대로 폼에 적으면 됩니다.",
+      "url": "https://www.instagram.com/p/DhFIgu2j6Vd",
+      "sourceNote": "리워드랭크 상세와 국립낙동강생물자원관 인스타그램 게시물 확인(2026-12-20)"
+    },
     {
       "id": "geri-sns-wish-event-2026",
       "title": "구미전자정보기술원 SNS 소원 이벤트 — 스타벅스 커피 기프티콘 10명",
