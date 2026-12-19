@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 보안 헤더: 애드센스(adsbygoogle.js·Mediapartners-Google)와 폰트 CDN을 막지 않는 범위에서 설정 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://*.google.com https://www.gstatic.com https://*.gstatic.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googleadservices.com https://cdn.jsdelivr.net https://challenges.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://cdn.jsdelivr.net https://challenges.cloudflare.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'self' https: https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
+<title>신원은 안 밝히고 '사람'만 증명하는 법 — 영지식 증명은 어디까지 왔나 | 앤서픽</title>
+<meta name="description" content="유럽연합 연령 확인 앱과 구글 월렛, 프라이버시 패스(RFC 9576~9578), 세마포어와 World ID, ZK패스포트, 패스키까지. 이름과 생년월일을 넘기지 않고 '성인'과 '사람'을 증명하는 영지식 증명을 1차 자료로 정리했습니다.">
+<meta name="author" content="앤서픽">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://minmax10.com/guides/zkp-next-web.html">
+<meta name="google-adsense-account" content="ca-pub-1010841568199131">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
+<!-- GA4: CSP 때문에 인라인 대신 외부 파일로 큐를 채운다 -->
+<script src="../js/ga.js"></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="앤서픽">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="신원은 안 밝히고 '사람'만 증명하는 법 — 영지식 증명은 어디까지 왔나">
+<meta property="og:description" content="여권도 생년월일도 넘기지 않고 '만 18세'와 '중복 없는 한 명'을 증명하는 기술. 프라이버시 패스, EU 연령 확인 청사진, 세마포어와 World ID, 패스키를 1차 자료로 정리했습니다.">
+<meta property="og:url" content="https://minmax10.com/guides/zkp-next-web.html">
+<meta property="og:image" content="https://minmax10.com/assets/guides/zkp-next-web-1.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="연령 확인 때 신분증 사본을 받을 때 서버가 받는 것과 영지식 증명으로 조건 충족만 받을 때 서버가 받는 것 비교">
+<meta property="article:published_time" content="2026-12-19">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="신원은 안 밝히고 '사람'만 증명하는 법 — 영지식 증명은 어디까지 왔나">
+<meta name="twitter:description" content="여권 대신 증명 한 장. 프라이버시 패스, EU 연령 확인, World ID, 패스키가 각각 무엇을 증명하고 무엇을 숨기는지.">
+<meta name="twitter:image" content="https://minmax10.com/assets/guides/zkp-next-web-1.webp">
+
+<meta name="theme-color" content="#f6f2ea">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../css/style.css?v=20261218f">
+<link rel="stylesheet" href="../css/doc.css?v=20261218f">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://minmax10.com/guides/zkp-next-web.html#article",
+      "headline": "신원은 안 밝히고 '사람'만 증명하는 법 — 영지식 증명은 어디까지 왔나",
+      "description": "이름과 생년월일을 넘기지 않고 성인임과 사람임을 증명하는 영지식 증명의 표준, 제도, 실제 서비스를 1차 자료로 정리한 특집.",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "inLanguage": "ko-KR",
+      "articleSection": "특집 · 규제와 기술",
+      "author": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/" },
+      "publisher": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/", "logo": { "@type": "ImageObject", "url": "https://minmax10.com/og-image.png" } },
+      "image": [
+        "https://minmax10.com/assets/guides/zkp-next-web-1.webp",
+        "https://minmax10.com/assets/guides/zkp-next-web-2.webp"
+      ],
+      "mainEntityOfPage": "https://minmax10.com/guides/zkp-next-web.html",
+      "citation": [
+        "https://www.rfc-editor.org/rfc/rfc9576",
+        "https://www.rfc-editor.org/rfc/rfc9577",
+        "https://www.rfc-editor.org/rfc/rfc9578",
+        "https://www.rfc-editor.org/rfc/rfc9474",
+        "https://www.rfc-editor.org/rfc/rfc9497",
+        "https://www.w3.org/TR/webauthn-3/",
+        "https://www.w3.org/TR/digital-credentials/",
+        "https://datatracker.ietf.org/doc/draft-ietf-oauth-sd-jwt-vc/",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026H1035",
+        "https://digital-strategy.ec.europa.eu/en/policies/eu-age-verification",
+        "https://ageverification.dev/av-doc-technical-specification/docs/annexes/annex-B/annex-B-zkp/",
+        "https://blog.cloudflare.com/the-most-seen-ui-on-the-internet-redesigning-turnstile-and-challenge-pages/",
+        "https://blog.cloudflare.com/past-bots-and-humans/",
+        "https://blog.cloudflare.com/eliminating-captchas-on-iphones-and-macs-using-new-standard/",
+        "https://developers.cloudflare.com/privacy-pass/",
+        "https://blog.google/innovation-and-ai/technology/safety-security/opening-up-zero-knowledge-proof-technology-to-promote-privacy-in-age-assurance/",
+        "https://blog.google/products-and-platforms/platforms/google-pay/zero-knowledge-proof-library-linux-foundation/",
+        "https://blog.google/products-and-platforms/platforms/google-pay/google-wallet-age-identity-verifications/",
+        "https://siros.org/blog/multipaz-verifier-demo",
+        "https://www.ofcom.org.uk/online-safety/protecting-children/age-checks-for-online-safety--what-you-need-to-know-as-a-user",
+        "https://fidoalliance.org/passkeys/",
+        "https://docs.zkpassport.id/intro",
+        "https://docs.semaphore.pse.dev/",
+        "https://world.org/blog/announcements/world-id-full-stack-proof-of-human",
+        "https://koreanproof.com/",
+        "https://anon-aadhaar.pse.dev/learn"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "앤서픽", "item": "https://minmax10.com/" },
+        { "@type": "ListItem", "position": 2, "name": "매거진", "item": "https://minmax10.com/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "신원은 안 밝히고 '사람'만 증명하는 법 — 영지식 증명은 어디까지 왔나" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header mag-header">
+  <div class="header-inner">
+    <a class="brand" href="./">앤서픽<span class="mag-mark">매거진</span></a>
+    <nav class="site-nav" aria-label="매거진 메뉴">
+      <a href="../">공고 목록으로</a>
+      <a href="./">전체 글</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="guide">
+    <p class="mag-kicker"><a href="./">앤서픽 매거진</a> · 특집</p>
+    <h1>신원은 안 밝히고 '사람'만 증명하는 법 — 영지식 증명은 어디까지 왔나</h1>
+    <p class="guide-meta"><span>발행 2026.12.19</span><span>특집 · 규제와 기술</span><span>앤서픽 편집부</span></p>
+
+    <div class="prose">
+      <p class="guide-lede">
+        공공기관 설문 공고를 열면 첫 화면 끝에 늘 같은 칸들이 있습니다. 이름, 휴대폰 번호, 때로는 생년월일과 성별까지. 답을 적는 시간보다 그 칸을 채우는 시간이 더 걸리는 경우도 많습니다. 사이트가 이걸 묻는 까닭은 경품을 보내야 해서이기도 하지만, 절반은 "사람이 맞는지" 확인하려는 것입니다. 짧은 설문 하나에 응모가 수백 건 몰리면, 그중 누가 사람이고 누가 스크립트인지 주최 쪽은 알 방법이 없습니다.
+      </p>
+
+      <p>
+        지난 열흘 사이에 이 사이트는 같은 문제를 세 번 다뤘습니다. 웹 트래픽의 절반 이상이 봇이 된 상황에서 <a href="dead-internet-survey-paradox.html">설문조사가 왜 아직 사람에게 묻는지</a>, 사람을 대신해 움직이는 <a href="kya-agent-identity.html">AI 에이전트를 어떻게 확인하는지</a>(KYA), 에이전트가 돈을 쓸 때 <a href="kya-agentic-payments.html">누가 허락했는지를 어떻게 증명하는지</a>. 세 편을 이어 읽으면 같은 곳에 도착합니다. 웹은 사람을 확인할수록 더 많은 정보를 걷고 있다는 사실입니다. 봇이 넘쳐나는 자리에서 정직한 사람은 신분증과 전화번호와 얼굴을 내주는 쪽이 됩니다.
+      </p>
+
+      <p>
+        그런데 확인해야 할 사실은 대개 한두 가지입니다. 성인이다, 이 사람이 맞다, 이 서비스에는 처음이다. 그 한두 가지를 확인하려고 이름과 생년월일, 심하면 주민등록번호까지 넘기는 일이 정말 불가피한지. 최근 몇 년 사이 이 질문에 답하는 기술과 제도가 빠르게 자리를 잡았습니다. 영지식 증명(zero-knowledge proof, ZKP)입니다. 이번 특집은 표준 문서와 논문, 정부 문서를 직접 열어 영지식 증명이 어디까지 왔는지, 무엇을 확인하고 무엇을 여전히 믿어야 하는지 정리했습니다.
+      </p>
+
+      <h2 id="challenge">확인이 거칠수록 더 많이 걷습니다</h2>
+
+      <p>
+        먼저 숫자부터 보겠습니다. 클라우드플레어가 운영하는 Turnstile과 보안 확인 페이지는 하루에 76억 7천만 번(7.67 billion) 호출됩니다. 2026년 2월에 회사가 밝힌 수치이고, 같은 글의 집계에 따르면 하루 확인 건수는 2023년 21억 4천만 번에서 2024년 30억 번, 2025년 53억 5천만 번으로 늘었습니다. 1년에 평균 58퍼센트씩 늘어난 셈입니다. 사이트 입구마다 사람인지 물어보는 문지기가 생겼고, 그 문지기는 점점 더 자주 불립니다.
+      </p>
+
+      <p>
+        확인 방법은 여러 가지입니다. 그림을 고르게 하는 보안문자(캡차)는 사람인지만 확인하고 버리면 되니 그나마 가볍습니다. 그런데 이 방식은 사람에게도 귀찮고, 지금은 AI에게도 잘 풀립니다. 그래서 많은 사이트가 더 확실한 쪽으로 갑니다. 계정, 휴대폰 번호, 신분증, 얼굴입니다. 2025년 7월 25일부터 영국에서는 성인물 사이트와 앱이 "효과가 높은 연령 확인"을 의무적으로 붙여야 합니다. 영국 방송통신 규제기관인 오프컴(Ofcom)이 제시하는 방법은 얼굴 나이 추정, 오픈뱅킹, 디지털 신분증 서비스, 신용카드 확인, 이메일 기반 나이 추정, 통신사 나이 확인, 신분증 대조 일곱 가지입니다. 어느 것이든 얼굴이나 카드, 신분증, 통신사 정보 가운데 하나를 내놓아야 합니다.
+      </p>
+
+      <p>
+        이 방향으로 계속 가면 웹은 두 갈래로 갈립니다. 한쪽은 문을 지나갈 때마다 신분증을 내는 곳, 다른 쪽은 문을 아예 걸어 잠그고 계정을 만들어야 들어가는 곳입니다. 어느 쪽이든 문 안에 들어간 사람은 계속 추적받거나, 계정에 신원이 묶여 있게 됩니다. 웹이 처음 열렸을 때 사람들은 기사를 읽으려고 "내가 누구인지"를 말하지 않았습니다. 지금은 신원이 아니라도 사람임을 확인해 주지 않으면 읽지 못하는 곳이 늘고 있습니다.
+      </p>
+
+      <p>
+        문제는 그 확인이 필요한 사실보다 많은 데이터를 가져간다는 것입니다. 만 18세가 넘었는지만 알면 되는 서비스가 생년월일을 받고, 사람인지만 알면 되는 곳이 이름과 전화번호를 받습니다. 영지식 증명은 이 한 단계를 줄이려는 시도입니다.
+      </p>
+
+      <h2 id="proof">1985년에 던진 질문, 증명은 최소한 무엇을 담아야 하는가</h2>
+
+      <p>
+        영지식 증명이라는 말은 1985년에 처음 나왔습니다. 샤피 골드바서(Shafi Goldwasser), 실비오 미칼리(Silvio Micali), 찰스 라코프(Charles Rackoff)가 ACM 계산이론 심포지엄(STOC '85)에서 발표하고 1989년 SIAM Journal on Computing 18권 1호에 실은 논문 「The Knowledge Complexity of Interactive Proof Systems」입니다. 세 사람이 던진 질문은 이렇습니다. 어떤 명제가 참이라는 것을 증명할 때, "참"이라는 한 비트 말고 얼마나 많은 것을 함께 알려 주어야 하는가.
+      </p>
+
+      <p>
+        흔한 증명은 답을 다 보여 줍니다. "이 그래프에 해밀턴 순환이 있다"를 보이려면 그 순환을 직접 보여 주면 됩니다. 그런데 그 순환을 보여 주는 순간 "있다"는 사실 말고도 그 순환의 모양이 전부 넘어갑니다. 세 사람은 질문자와 증명자가 주고받는 대화형 증명(interactive proof system)을 정의하고, "참"이라는 사실 외에 아무것도 알려 주지 않는 증명, 즉 지식 복잡도(knowledge complexity)가 0인 증명이 존재한다는 것을 보였습니다.
+      </p>
+
+      <p>
+        조금 풀어 쓰면 영지식 증명은 세 가지 성질을 만족하는 증명입니다. 명제가 참이면 증명자는 확인자를 확실히 납득시킬 수 있어야 하고(완전성), 명제가 거짓이면 어떻게 속이려 해도 확인자는 거의 확률적으로 속지 않아야 하며(건전성), 무엇보다 확인자는 명제가 참이라는 사실 외에 아무것도 알아내지 못해야 합니다(영지식성). 증명자를 믿을 필요도, 확인자를 믿을 필요도 없습니다. 수학만 확인하면 됩니다.
+      </p>
+
+      <p>
+        나중에 이 대화형 증명은 상대와 주고받지 않아도 되는 비대화형 증명으로 바뀌었고, 실용적인 증명 시스템이 잇달아 나왔습니다. 2016년 젠스 그로스(Jens Groth)의 논문 「On the Size of Pairing-based Non-interactive Arguments」가 내놓은 방식(흔히 Groth16이라고 부릅니다)은 증명이 군 원소 세 개, 확인이 페어링 세 번이면 끝납니다. 세마포어와 아난 아다르처럼 널리 쓰이는 영지식 시스템이 이 계열 위에 서 있습니다.
+      </p>
+
+      <p>
+        신원 확인의 맥락에서 증명하는 명제는 대개 이런 모양입니다. "나는 정부가 서명한 어떤 문서를 갖고 있는데, 그 문서의 생년월일 칸은 오늘 기준으로 18년 전보다 앞선다." 확인자는 증명을 받아서 서명이 정말 그 나라 발급기관의 것인지, 문서가 유효기간 안에 있는지, 생년월일이 조건을 만족하는지를 확인합니다. 그런데도 이름, 생년월일 자체, 여권번호, 사진은 보지 못합니다. 증명을 만든 사람의 휴대폰 밖으로 나오지 않기 때문입니다.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guides/zkp-next-web-1.webp" width="1200" height="675" alt="연령 확인 시 신분증 사본을 받을 때 서버가 받는 것과, 영지식 증명으로 조건 충족만 받을 때 서버가 받는 것·보지 못하는 것 비교" loading="lazy" decoding="async">
+        <figcaption>확인하는 쪽이 받는 것은 '조건 충족'뿐입니다. 신분증 원본과 생년월일은 휴대폰을 떠나지 않습니다. 다만 문서가 진짜인지 확인하는 뿌리는 그대로입니다. <span class="fig-source">자료: EU Age Verification Blueprint Annex A·B(2026), ZKPassport, Frigo &amp; shelat, Anonymous Credentials from ECDSA(2026)</span></figcaption>
+      </figure>
+
+      <h2 id="privacy-pass">한 번 풀고 여러 번 쓰는 익명 토큰, 프라이버시 패스</h2>
+
+      <p>
+        여권을 통째로 증명하는 영지식 회로보다 먼저, 더 단순한 방식으로 현장에 들어온 기술이 있습니다. 익명 토큰, 그중에서도 프라이버시 패스(Privacy Pass)입니다.
+      </p>
+
+      <p>
+        출발점은 2017년의 불편이었습니다. 클라우드플레어의 CDN을 쓰는 사이트들은 봇을 막으려고 보안문자를 띄웠는데, 같은 IP 주소를 여러 사람이 함께 쓰는 Tor나 VPN 사용자에게 그 보안문자가 유독 많이 뜬다는 사실이 드러났습니다. 2018년 Proceedings on Privacy Enhancing Technologies에 실린 논문 「Privacy Pass: Bypassing Internet Challenges Anonymously」(데이비슨, 골드버그, 설리번, 탱커슬리, 발소더)는 브라우저 확장 프로그램 하나를 내놓았습니다. 보안문자를 한 번 풀면 토큰 30개를 받고, 다음부터는 그 토큰을 내서 보안문자를 건너뛰는 방식입니다. 토큰은 발급 기록과 연결되지 않기 때문에, 사이트는 "누군가 확인을 통과했다"는 것만 알고 누가 언제 통과했는지는 모릅니다.
+      </p>
+
+      <p>
+        토큰이 발급과 연결되지 않게 하는 도구는 블라인드 서명입니다. 1982년 데이비드 채움(David Chaum)이 「Blind Signatures for Untraceable Payments」에서 처음 소개한 개념으로, 채움은 탄소지가 깔린 봉투를 비유로 들었습니다. 봉투 겉에 서명을 하면 안쪽 종이에 서명이 옮겨 찍히는데, 서명하는 사람은 봉투 안의 종이를 본 적이 없습니다. 서명은 진짜지만 서명자와 종이는 연결되지 않습니다. 2023년에 이 방식은 IETF 표준 RFC 9474(RSA Blind Signatures)로 정리됐습니다. 클라이언트가 메시지를 흐릿하게 만들어 서버에 보내고, 서버가 서명한 것을 클라이언트가 풀면 서버 공개키로 검증할 수 있는 서명이 나옵니다.
+      </p>
+
+      <p>
+        프라이버시 패스는 2024년 6월 IETF 표준 세 편으로 묶였습니다. RFC 9576 「The Privacy Pass Architecture」는 구조와 역할을, RFC 9577 「The Privacy Pass HTTP Authentication Scheme」은 토큰을 제시하는 HTTP 방식을, RFC 9578 「Privacy Pass Issuance Protocols」는 발급 방식을 정합니다. 등장인물은 네 명입니다. 클라이언트(브라우저), 확인자(Attester, 보안문자를 확인하거나 기기를 증명해 주는 쪽), 발급자(Issuer, 토큰에 서명하는 쪽), 그리고 토큰을 받아들이는 원점(Origin, 사이트)입니다. 발급 방식은 두 가지입니다. RFC 9497의 OPRF(oblivious pseudorandom function)를 쓰는 비공개 검증 토큰(타입 0x0001)과 RFC 9474 블라인드 RSA를 쓰는 공개 검증 토큰(타입 0x0002)입니다. 앞의 것은 발급자의 비밀키로 검증하고, 뒤의 것은 발급자의 공개키만 있으면 누구나 검증합니다. 공개 검증 토큰이면 사이트는 발급자와 따로 손을 맞출 필요 없이 그 발급자의 공개키를 신뢰 목록에 넣기만 하면 됩니다.
+      </p>
+
+      <p>
+        현장에서 어느 정도로 돌고 있을까요. 클라우드플레어는 2019년부터 자사 네트워크에 프라이버시 패스를 받아들였고, 2026년 4월 블로그에 "클라우드플레어 인프라에서 하루에 수십억 개의 토큰 규모로 확장됐고, 주로 프라이버시 릴레이 서비스에 쓰인다"고 적었습니다. Turnstile의 판정 신호에도 들어가 있습니다. 애플은 2022년 iOS 16과 macOS Ventura에 Private Access Tokens를 넣었습니다. 서버가 PrivateToken 인증 방식을 제시하면, 아이클라우드 확인자(attester)가 기기의 Secure Enclave 인증서로 기기를 증명하고, 클라우드플레어나 패스틀리 같은 발급자가 블라인드 서명을 해 주는 구조입니다. 클라우드플레어는 이 표준으로 "지원 기기에서 보안문자의 거의 100퍼센트가 사라질 것"이라고 적었습니다.
+      </p>
+
+      <p>
+        주의할 점이 하나 있습니다. 애플의 토큰이 증명하는 것은 "이 사람이 성인이다"가 아니라 "이 아이클라우드 계정이 로그인된 정품 기기다"입니다. 클라우드플레어도 2026년 4월 글에서 프라이버시 패스의 한계를 솔직하게 적었습니다. 이미 발급한 토큰은 동적으로 한도를 바꾸거나 취소할 수 없고, 토큰 하나로 제시는 한 번만 할 수 있으며, 익명성이 강한 탓에 새 발급자가 시장에 들어오기 어렵습니다. 그 회사가 지금 살펴보는 것이 익명 요청 한도 자격(Anonymous Rate-Limit Credentials, ARC)과 익명 크레딧 토큰(Anonymous Credit Tokens, ACT)입니다. 같은 글에는 이런 경고도 있습니다. 속성을 증명하는 인프라는 그 속성을 요구하는 인프라가 될 수 있다고요.
+      </p>
+
+      <h2 id="eu-age">여권을 보여 주지 않고 '만 18세'만, EU의 연령 확인</h2>
+
+      <p>
+        가장 큰 규모로 이 기술을 제도 안에 넣는 곳은 유럽연합입니다. 유럽연합 집행위원회는 2025년 7월 14일 연령 확인 해법의 청사진(blueprint)을 공개했고, 2026년 4월 15일 기능이 다 갖춰졌다고 밝혔습니다. 4월 29일에는 권고 (EU) 2026/1035 「EU 전역 연령 확인 기술의 공통 프레임워크 구축에 관한 권고」를 채택했습니다. 회원국이 2026년 12월 31일까지 자국민이 쓸 수 있는 연령 확인 해법을 내놓으라고 권고하는 문서입니다. 프랑스, 덴마크, 그리스, 이탈리아, 스페인, 키프로스, 아일랜드 일곱 나라가 2026년 안에 시범 적용하는 중입니다. 설계와 개발은 스페인의 스키탈레스(Scytáles)와 독일의 T-시스템스(T-Systems)가 맡았습니다. 앱은 EU 디지털 신원지갑(EUDI Wallet)에 들어가거나 따로 서는 '미니 지갑'으로 쓸 수 있습니다.
+      </p>
+
+      <p>
+        앱이 하는 일은 단순합니다. 생체 여권이나 신분증, 국가 전자신분증, 은행 앱 같은 곳에서 나이에 관한 증명을 한 번 받아 저장하고, 나중에 사이트가 "만 18세 이상인가요"라고 물으면 그 질문에만 답합니다. 이름도, 생년월일도 저장하지 않고 사이트에 보내지 않습니다. 지갑 안의 증명은 ISO/IEC 18013-5 형식(mdoc)의 '연령 증명 속성'이고, 앱은 그 서명을 확인한 뒤 영지식 증명을 만들어 사이트에 보냅니다. 사이트가 받는 것은 "이 발급자가 서명했고, 유효기간 안에 있고, 조건을 만족한다"는 증명과 요청마다 다른 난수 값뿐입니다. 유럽연합 청사진의 기술 문서(Annex A·B)는 이 증명을 기본 제시 방식으로 정하고, 영지식 증명을 만들 수 없는 기기에서는 일반 mdoc 제시를 대체 경로로 쓰도록 했습니다. 일반 제시는 여러 번 쓰면 같은 증명이 드러나 연결될 수 있어서, 한 번 발급한 증명을 한 번만 쓰는 일괄 발급으로 위험을 줄입니다.
+      </p>
+
+      <p>
+        증명을 만드는 방식은 롱펠로(Longfellow)입니다. 구글의 마테오 프리고(Matteo Frigo)와 아비 셸랫(abhi shelat)이 2026년 5월 4일 IACR Communications in Cryptology 3권 1호에 발표한 「Anonymous Credentials from ECDSA」가 바탕입니다. 흥미로운 대목은 기존 인프라를 바꾸지 않는다는 점입니다. 지금 정부와 은행이 쓰는 서명은 대부분 ECDSA(P-256)이고, 이 서명에 대한 영지식 증명은 그동안 너무 느려서 외면받았습니다. 두 사람은 sumcheck와 Ligero 계열의 증명 방식으로 그 병목을 피했습니다. 논문에 따르면 ECDSA 서명 자체에 대한 증명은 20밀리초 수준, ISO mdoc의 전체 제시 흐름은 휴대폰에서 몇백 밀리초 수준입니다. 발급기관은 서명 방식을 바꿀 필요가 없고, 기기의 보안칩도 바꿀 필요가 없습니다.
+      </p>
+
+      <p>
+        구글은 2025년 7월 3일 이 라이브러리를 오픈소스로 공개했고, 2026년 9월 2일에는 리눅스 재단 유럽 산하 포스트-퀀텀 암호화 연합에 기부했습니다. 2025년 4월 구글 월렛이 이 영지식 증명을 나이 확인에 쓰겠다고 발표했고, 지금은 데이팅 앱 범블(Bumble)이 나이 확인에 씁니다. 유럽연합 청사진은 2026년 7월 기준으로 이 방식을 기본으로 채택했고, 트레일 오브 비츠(2025년 8월)와 ISRG(2025년 10월), 학계 전문가 패널(2025년 12월)의 외부 검토를 받았습니다. 청사진 문서에 따르면 iOS 27과 안드로이드 10부터 영지식 증명 생성을 지원합니다.
+      </p>
+
+      <p>
+        아직 표준이 다 끝난 것은 아닙니다. 증명을 주고받는 브라우저 API인 W3C 디지털 자격증명(Digital Credentials)은 2026년 12월 4일에도 Working Draft 상태이고, 증명 형식을 정하는 IETF 초안(draft-google-cfrg-libzk)은 2026년 7월 기준으로 CFRG의 작업 항목으로 채택되지 않았습니다. 선택적 공개용 SD-JWT VC도 2026년 11월 30일 판(draft-28)이 RFC 편집 대기 중입니다. 기계는 거의 다 만들어졌고, 규칙을 적는 일이 뒤따르고 있습니다.
+      </p>
+
+      <p>
+        여권을 직접 읽는 쪽도 있습니다. 오픈소스 프로젝트 ZK패스포트(ZKPassport)는 130개 넘는 나라의 전자여권·신분증·거류증 NFC 칩을 읽어 발급국 서명을 ICAO 공개키 인프라에 비추어 확인한 뒤, 휴대폰 안에서 영지식 증명을 만듭니다. 서비스가 받는 것은 "만 18세 이상"이나 "제재 대상이 아니다" 같은 질문의 답이고, 여권 정보는 휴대폰을 떠나지 않습니다. 같은 여권은 앱마다 널리파이어(nullifier)를 하나씩 만들어 같은 사람이 같은 서비스에서 두 계정을 만들기 어렵게 합니다. 이 SDK는 아즈텍(Aztec)의 6,000만 달러 규모 토큰 세일의 참가 자격 확인과 데브커넥트(Devconnect) 참가자 할인에 쓰였습니다. 인도의 아난 아다르(Anon Aadhaar)는 아다르 QR 코드의 정부 서명을 회로 안에서 확인해 만 18세 이상, 핀 코드, 주, 성별만 선택적으로 보여 줍니다. 방식은 조금씩 달라도 질문은 같습니다. 문서는 보여 주지 않고, 문서에 적힌 조건만 확인하는 것.
+      </p>
+
+      <h2 id="uniqueness">중복 없는 한 명이라는 것은 어디서 오나</h2>
+
+      <p>
+        여기까지는 대개 '성인인가'와 '자격이 있는가'에 관한 이야기입니다. 가장 까다로운 질문은 따로 있습니다. 이 사람이 중복 없는 한 명의 사람인가.
+      </p>
+
+      <p>
+        영지식 증명만으로는 사람이 한 명이라는 사실을 만들어 낼 수 없습니다. 증명은 이미 있는 사실을 보여 줄 뿐입니다. 사람마다 하나씩만 있는 것, 다시 말해 유일함의 뿌리를 어디에 두느냐가 문제의 핵심입니다. 정부가 발급한 신분증이 뿌리가 될 수 있고, 홍채나 얼굴 같은 생체정보가 뿌리가 될 수도 있습니다. 결국 어느 뿌리를 고르느냐에 따라 무엇을 믿어야 하는지가 정해집니다.
+      </p>
+
+      <p>
+        이 질문에 오픈소스로 널리 쓰이는 것이 세마포어(Semaphore)입니다. 이더리움 생태계의 프라이버시 연구 조직 PSE(Privacy &amp; Scaling Explorations)가 관리하는 프로토콜로, 사용법은 이렇습니다. 각자는 비밀키와 그 해시로 만든 약정(commitment)을 갖고, 이 약정들이 모인 그룹은 머클 트리(4판은 LeanIMT)로 표현됩니다. 그룹 구성원은 자기가 그룹 안에 있다는 것과 자기가 보내려는 메시지를 영지식 증명으로 보여 줍니다. 이때 같은 사람이 같은 범위(scope)에서 두 번 행동하지 못하도록, 비밀값과 범위를 해시한 널리파이어를 함께 내놓습니다. 널리파이어는 그 범위 안에서만 일정하게 나오고 범위가 바뀌면 다른 값이 되어 서로 연결되지 않습니다. 투표, 서명, 익명 게시처럼 "이 그룹의 누군가가 한 번 말했다"가 필요한 곳에 쓰입니다.
+      </p>
+
+      <p>
+        그룹을 어떻게 채우느냐가 이 질문의 답을 가릅니다. 월드(World, 옛 월드코인)의 World ID는 이 세마포어 계열 위에 서 있습니다. 2026년 상반기 재단이 밝힌 수치는 오비(Orb)로 사람임을 확인한 증명이 1,800만 건을 넘고, World ID가 쓰인 횟수는 4억 5,000만 번이 넘으며, 참여 국가는 160개국입니다. 2026년 4월 17일 공개한 World ID 4.0은 계정 기반으로 바뀌어 여러 키를 두고 키를 바꾸거나 되찾을 수 있게 했고, 널리파이어는 여러 노드가 나누어 계산하는 OPRF로 만듭니다. 자격 증명도 오비 홍채로 받는 사람 증명 하나에서, 홍채 대신 여권·신분증 같은 정부 발급 문서가 주는 고유함을 쓰는 쪽으로 넓어졌습니다. 여기서 영지식 증명이 하는 일은 확인 과정과 사용 기록을 끊는 것입니다. 누가 인증했는지는 밝히지 않고 "확인된 사람 집합의 구성원이 한 번 행동했다"는 사실만 남깁니다.
+      </p>
+
+      <p>
+        다만 이 구조에서 유일함의 뿌리는 오비라는 기기와 그 회사의 생체정보 확인 절차에 놓여 있습니다. 영지식 증명은 그 뿌리를 숨겨 주지 않습니다. 분산형이라고 부르는 것과 실제로 무엇을 믿어야 하는지는 다른 이야기입니다.
+      </p>
+
+      <p>
+        한국에도 출발선에 선 프로젝트가 있습니다. 마세랩스(Masse Labs)가 만드는 KProof(한국형 증명)는 행정안전부와 한국조폐공사가 운영하는 모바일 신분증에서 신분증 데이터를 받아 휴대폰 안에서 영지식 증명을 만듭니다. 지금은 성인 여부(kr-age), 본인 확인(kr-ownership), 거주 시·도(kr-region) 세 가지 회로가 공개돼 있고, 서비스마다 다른 식별값을 만들어 중복 참여를 막습니다. 한국조폐공사로부터 모바일 신분증 연계 승인을 받았고 현재 시험 중이며, 공개된 시연 화면에는 만 19세 이상 증명 생성에 6.1초가 걸린 것으로 적혀 있습니다. 아직 상용 서비스는 아니지만, 정부가 발급한 신분증을 영지식 증명의 뿌리로 삼는 방식이 국내에서도 움직이기 시작한 셈입니다.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guides/zkp-next-web-2.webp" width="1200" height="675" alt="Privacy Pass, ZK 연령 증명, Semaphore·World ID, 패스키가 각각 증명하는 사실과 숨기는 값, 무엇을 믿어야 하는지 비교한 표" loading="lazy" decoding="async">
+        <figcaption>네 가지 확인 방식이 증명하는 사실과 숨기는 값, 그리고 각각 무엇을 믿어야 하는지입니다. 숨기는 값이 늘어나도 '무엇을 믿어야 하는지'는 사라지지 않습니다. <span class="fig-source">자료: RFC 9576~9578, W3C WebAuthn Level 3(2026), EU Age Verification Blueprint Annex B, World ID 4.0 사양, Semaphore 문서</span></figcaption>
+      </figure>
+
+      <h2 id="passkeys">패스키는 금고의 열쇠, 증명서는 금고 안에 있습니다</h2>
+
+      <p>
+        이쯤에서 오해 하나를 정리하고 싶습니다. 요즘 로그인 화면에서 자주 보이는 패스키가 영지식 증명과 같은 것이라고 생각하기 쉽습니다. 둘은 묻는 질문부터 다릅니다.
+      </p>
+
+      <p>
+        패스키는 FIDO2·WebAuthn 표준에 기반한 공개키 자격증명입니다. 웹 인증 API인 WebAuthn은 2019년 3월 1단계, 2021년 4월 2단계를 거쳐 2026년 8월 25일 3단계가 W3C 권고안(Recommendation)이 됐습니다. 사이트에 계정을 만들 때 기기는 그 사이트에만 통하는 공개키·개인키 한 쌍을 만들고, 개인키는 기기의 보안 영역에 남습니다. 로그인할 때 기기는 사이트가 보낸 난수와 그 사이트의 주소(origin)를 개인키로 서명합니다. 주소가 서명에 묶이기 때문에 피싱 사이트에서는 이 서명이 통하지 않습니다. W3C 규격은 서로 다른 사이트가 상대 사이트의 패스키가 있는지조차 알 수 없게 설계되어 있습니다.
+      </p>
+
+      <p>
+        하지만 이 서명이 증명하는 것은 "이 사이트 계정의 열쇠를 쥔 기기"라는 사실 하나입니다. 나이가 몇 살인지, 어느 나라 국민인지, 이 사람이 전에 가입한 적이 있는지는 말해 주지 않습니다. 사이트는 로그인한 계정을 알고 있기 때문에 패스키는 익명의 증명이 아니라 계정의 자물쇠입니다. 스웨덴 SIROS 재단이 2026년 8월에 올린 지갑 시연을 보면 그 역할이 분명합니다. 지갑을 열 때 패스키와 지문으로 잠금을 풀고, 그다음에 지갑 안의 신분증 자격으로 영지식 증명을 만듭니다. 패스키는 금고의 열쇠이고, 증명서는 금고 안에 따로 있습니다.
+      </p>
+
+      <p>
+        블라인드 서명과 헷갈리기 쉬운 것도 같은 이유입니다. 블라인드 서명은 서명자가 서명할 내용을 모르게 하는 도구이고(프라이버시 패스의 토큰 발급), 패스키는 사이트가 요구한 값을 서명하는 도구입니다. 둘은 경쟁하지 않고 한 지갑 안에서 같이 쓰입니다.
+      </p>
+
+      <h2 id="limits">증명 바깥에 남는 것들</h2>
+
+      <p>
+        여기까지 읽으면 영지식 증명이 웹의 감시를 거의 다 없앨 것처럼 들릴 수 있습니다. 하지만 직접 만든 사람들의 글은 훨씬 조심스럽습니다.
+      </p>
+
+      <p>
+        증명 바깥의 연결 가능성은 그대로 남습니다. 클라우드플레어는 2026년 4월 글에서 익명 토큰이 "IP 주소, 쿠키, 계정 상태, 시간차 같은 다른 층의 연결 가능성까지 없애지는 않는다"고 적었습니다. 증명이 아무리 익명이어도 같은 네트워크에서 같은 시간에 접속하면 그 바깥 기록으로 엮일 수 있습니다. 영지식 증명은 증명 안쪽만 지켜 줍니다.
+      </p>
+
+      <p>
+        무엇을 믿어야 하는지도 그대로입니다. 증명은 발급자가 서명한 문서가 진짜라는 것을 전제로 합니다. 정부가 발급한 증명이라면 정부를, 월드의 증명이라면 오비와 그 회사를, 유럽연합의 연령 확인이라면 신뢰 목록에 오른 발급자를 믿어야 합니다. 그래서 유럽연합은 연령 확인 기술과 별도로 'EU 연령 확인 스킴'과 신뢰 발급자 목록, 신뢰 해법 목록을 만들겠다고 했습니다. 발급자가 누구이며 어떤 조건으로 발급하는지를 관리하는 일이 기술만큼 중요해졌다는 뜻입니다.
+      </p>
+
+      <p>
+        발급자 생태계가 하나로 굳을 위험도 있습니다. 클라우드플레어는 "아무도 참여를 좌우하는 단일 문지기가 있어서는 안 된다"고 쓰면서도, 익명성 때문에 새 발급자가 자리를 잡기 어렵다는 점을 인정합니다. 속성을 증명하는 기술이 기기 인증을 통과한 기기에만 토큰을 주는 식으로 쓰이면 오래된 기기와 그 사용자가 그냥 빠집니다. 이 회사는 "누구든 자기 기기를 만들고 자기 브라우저를 쓰고 어떤 운영체제로든 웹에 접근할 수 있어야 한다"는 기준을 글로 적어 두었습니다.
+      </p>
+
+      <p>
+        제도는 대개 확인을 요구하는 쪽으로 기울 수 있습니다. 유럽연합의 연령 확인은 증명을 권하는 제도지만, 회원국이 그 해법을 실행하기 시작하면 플랫폼은 특정 형식의 증명을 요구하게 됩니다. 그때 증명하지 못하는 사람은 문 앞에서 막힙니다. 클라우드플레어도 자기 블로그에 이렇게 적었습니다. 어떤 속성 하나를 증명할 수 있는 시스템은 다른 속성도 증명할 수 있다고요.
+      </p>
+
+      <p>
+        비용과 속도, 그리고 검증되지 않은 부분도 아직 있습니다. 시연으로는 2초 안팎, KProof 사례에서는 6.1초, 논문 실측은 몇백 밀리초입니다. 배터리와 저가 기기, 서버 부하까지 생각하면 아직 해결되지 않은 문제가 많습니다. 트레일 오브 비츠와 ISRG의 검토는 mdoc 회로에서 제약이 덜 걸린 증인 변수 때문에 증명이 잘못 통과될 수 있는 결함을 찾았고, 프로젝트는 이를 고쳐 0.8.4판에 반영했다고 합니다. 기술은 아직 움직이는 중입니다.
+      </p>
+
+      <h2 id="ours">이 사이트의 자리</h2>
+
+      <p>
+        다시 이 사이트로 돌아오겠습니다. 이 사이트가 모으는 것은 공공기관의 공고와 설문이고, 응답을 대신 채워 주는 기능은 없습니다. 그 결정의 근거는 지난 특집에 적었습니다. 응답이 사람의 것이 아니면 그 데이터는 근거로서 값을 잃습니다. 그래서 공고를 읽어 가는 봇과, 대신 응모하는 봇을 다르게 봅니다.
+      </p>
+
+      <p>
+        지금 이 사이트가 사람을 확인하는 방법은 단순합니다. 방문 기록을 보고, robots.txt에 규칙을 적고, 필요하면 서버 단계에서 거릅니다. 전화번호나 신분증을 받는 일은 없습니다. 그런데 설문 하나에 1인 1회 참여가 걸려 있거나, 경품이 성인만 받을 수 있거나, 같은 사람이 여러 이메일로 응모하는 일을 걸러야 한다면 지금의 방법으로는 어렵습니다. 그때 확인해야 하는 것은 이름이 아니라 "사람이다, 한 번이다, 조건을 채운다"입니다. 프라이버시 패스와 영지식 자격증명은 정확히 그 세 가지를 확인하는 도구입니다. 아직 이 사이트가 그 기능을 붙인 것은 아닙니다. 표준과 사업자 쪽이 자리를 잡으면, 응모 폼에 전화번호를 묻는 대신 증명 한 장을 받는 선택지가 생길 수 있습니다. 그 증명에는 이름도, 생년월일도, 여권번호도 담기지 않습니다.
+      </p>
+
+      <p>
+        1985년 세 사람의 질문은 수학 문제로 시작했습니다. 증명은 "참"이라는 한 비트 말고 얼마나 많은 것을 담아야 하는가. 그 질문에 대한 답이 41년이 지나 휴대폰 안으로 들어왔습니다. 이제 남은 문제는 수학이 아닙니다. 어떤 문 앞에서 무엇을 물을지, 그리고 그 문을 누가 세울지입니다. 이름 없이도 사람이라는 것을 증명할 수 있게 된다면, 다음에 정할 것은 무엇을 묻지 않을지입니다.
+      </p>
+
+      <h2 id="references">자료 <span class="refs-lang">Sources</span></h2>
+      <p class="refs-note">이 글의 수치와 표준 번호, 논문 내용은 아래 1차 자료에서 가져왔습니다. 링크는 모두 2026년 12월 18일에 열어 확인했고, 표준의 진행 상태는 2026년 12월 19일 기준입니다.</p>
+      <ol class="refs">
+        <li>IETF. RFC 9576, <em>The Privacy Pass Architecture</em> (A. Davidson, J. Iyengar, C. A. Wood), Informational, 2024-06. <a href="https://www.rfc-editor.org/rfc/rfc9576" target="_blank" rel="noopener">rfc-editor.org</a></li>
+        <li>IETF. RFC 9577, <em>The Privacy Pass HTTP Authentication Scheme</em> (T. Pauly, S. Valdez, C. A. Wood), Proposed Standard, 2024-06. <a href="https://www.rfc-editor.org/rfc/rfc9577" target="_blank" rel="noopener">rfc-editor.org</a></li>
+        <li>IETF. RFC 9578, <em>Privacy Pass Issuance Protocols</em> (S. Celi, A. Davidson, S. Valdez, C. A. Wood), Proposed Standard, 2024-06. <a href="https://www.rfc-editor.org/rfc/rfc9578" target="_blank" rel="noopener">rfc-editor.org</a></li>
+        <li>IETF. RFC 9474, <em>RSA Blind Signatures</em> (F. Denis, F. Jacobs, C. A. Wood), Proposed Standard, 2023-10. <a href="https://www.rfc-editor.org/rfc/rfc9474" target="_blank" rel="noopener">rfc-editor.org</a></li>
+        <li>IETF. RFC 9497, <em>Oblivious Pseudorandom Functions (OPRFs) Using Prime-Order Groups</em> (A. Davidson, A. Faz-Hernandez, N. Sullivan, C. A. Wood), 2023-12. <a href="https://www.rfc-editor.org/rfc/rfc9497" target="_blank" rel="noopener">rfc-editor.org</a></li>
+        <li>W3C. <em>Web Authentication: An API for accessing Public Key Credentials — Level 3</em>, W3C Recommendation, 2026-08-25. <a href="https://www.w3.org/TR/webauthn-3/" target="_blank" rel="noopener">w3.org</a></li>
+        <li>W3C. <em>Digital Credentials</em>, W3C Working Draft, 2026-12-04. <a href="https://www.w3.org/TR/digital-credentials/" target="_blank" rel="noopener">w3.org</a></li>
+        <li>IETF. <em>SD-JWT-based Verifiable Digital Credentials (SD-JWT VC)</em>, draft-ietf-oauth-sd-jwt-vc-28, 2026-11-30. <a href="https://datatracker.ietf.org/doc/draft-ietf-oauth-sd-jwt-vc/" target="_blank" rel="noopener">datatracker.ietf.org</a></li>
+        <li>European Commission. <em>Commission Recommendation (EU) 2026/1035 of 29 April 2026 on establishing a common framework for EU wide Age Verification technologies</em>. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026H1035" target="_blank" rel="noopener">eur-lex.europa.eu</a></li>
+        <li>Goldwasser, S., Micali, S., Rackoff, C. (1985). The Knowledge Complexity of Interactive Proof-Systems. <em>STOC '85</em>, 291–304. 저널판은 <em>SIAM Journal on Computing</em> 18(1), 186–208, 1989. <a href="https://doi.org/10.1145/22145.22178" target="_blank" rel="noopener">doi.org</a></li>
+        <li>Chaum, D. (1982). Blind Signatures for Untraceable Payments. <em>Advances in Cryptology — CRYPTO '82</em>, Plenum Press, 199–203. <a href="https://doi.org/10.1007/978-1-4757-0602-4_18" target="_blank" rel="noopener">doi.org</a></li>
+        <li>Groth, J. (2016). On the Size of Pairing-based Non-interactive Arguments. <em>EUROCRYPT 2016</em>, LNCS 9666, 305–326. <a href="https://eprint.iacr.org/2016/260" target="_blank" rel="noopener">eprint.iacr.org</a></li>
+        <li>Davidson, A., Goldberg, I., Sullivan, N., Tankersley, G., Valsorda, F. (2018). Privacy Pass: Bypassing Internet Challenges Anonymously. <em>Proceedings on Privacy Enhancing Technologies</em>, 2018(3), 164–180. <a href="https://doi.org/10.1515/popets-2018-0026" target="_blank" rel="noopener">doi.org</a></li>
+        <li>Frigo, M., shelat, a. (2026). Anonymous Credentials from ECDSA. <em>IACR Communications in Cryptology</em>, 3(1), 2026-05-04. <a href="https://cic.iacr.org/p/3/1/7" target="_blank" rel="noopener">cic.iacr.org</a> · <a href="https://doi.org/10.62056/a3qjmpgxq" target="_blank" rel="noopener">doi.org</a></li>
+        <li>European Commission. <em>The EU approach to age verification</em> (2026-11-10 갱신). <a href="https://digital-strategy.ec.europa.eu/en/policies/eu-age-verification" target="_blank" rel="noopener">digital-strategy.ec.europa.eu</a></li>
+        <li>European Commission. <em>EU Age Verification Blueprint</em> — Annex B <em>Zero Knowledge Proofs for the Age Verification Solution</em> (2026-07 갱신). <a href="https://ageverification.dev/av-doc-technical-specification/docs/annexes/annex-B/annex-B-zkp/" target="_blank" rel="noopener">ageverification.dev</a></li>
+        <li>European Commission. <em>EU Age Verification Solution</em> FAQ (2026-05-18). <a href="https://digital-strategy.ec.europa.eu/en/faqs/eu-age-verification-solution" target="_blank" rel="noopener">digital-strategy.ec.europa.eu</a></li>
+        <li>Cloudflare Blog. (2026-02-27). <em>The most-seen UI on the Internet? Redesigning Turnstile and Challenge Pages</em>. <a href="https://blog.cloudflare.com/the-most-seen-ui-on-the-internet-redesigning-turnstile-and-challenge-pages/" target="_blank" rel="noopener">blog.cloudflare.com</a></li>
+        <li>Cloudflare Blog. (2026-04-21). <em>Moving past bots vs. humans</em>. <a href="https://blog.cloudflare.com/past-bots-and-humans/" target="_blank" rel="noopener">blog.cloudflare.com</a></li>
+        <li>Cloudflare Blog. (2022-06-08). <em>Private Access Tokens: eliminating CAPTCHAs on iPhones and Macs with open standards</em>. <a href="https://blog.cloudflare.com/eliminating-captchas-on-iphones-and-macs-using-new-standard/" target="_blank" rel="noopener">blog.cloudflare.com</a></li>
+        <li>Apple Developer. <em>Replace CAPTCHAs with Private Access Tokens</em> (WWDC22, session 10077, 2022-06-08). <a href="https://developer.apple.com/videos/play/wwdc2022/10077/" target="_blank" rel="noopener">developer.apple.com</a></li>
+        <li>Cloudflare. <em>Privacy Pass</em> — Cloudflare docs. <a href="https://developers.cloudflare.com/privacy-pass/" target="_blank" rel="noopener">developers.cloudflare.com</a></li>
+        <li>Google Blog. (2025-07-03). <em>Opening up 'Zero-Knowledge Proof' technology to promote privacy in age assurance</em>. <a href="https://blog.google/innovation-and-ai/technology/safety-security/opening-up-zero-knowledge-proof-technology-to-promote-privacy-in-age-assurance/" target="_blank" rel="noopener">blog.google</a></li>
+        <li>Google Blog. (2026-09-02). <em>Our latest Linux Foundation Europe donation will build a more private digital world</em>. <a href="https://blog.google/products-and-platforms/platforms/google-pay/zero-knowledge-proof-library-linux-foundation/" target="_blank" rel="noopener">blog.google</a></li>
+        <li>Google Blog. (2025-04-29). <em>It's now easier to prove age and identity with Google Wallet</em>. <a href="https://blog.google/products-and-platforms/platforms/google-pay/google-wallet-age-identity-verifications/" target="_blank" rel="noopener">blog.google</a></li>
+        <li>SIROS Foundation. (2026-08-31). <em>Under the hood: privacy-preserving age verification with Longfellow-ZK</em>. <a href="https://siros.org/blog/multipaz-verifier-demo" target="_blank" rel="noopener">siros.org</a></li>
+        <li>Ofcom. (2025-06-26). <em>Age checks for online safety — what you need to know as a user</em>. <a href="https://www.ofcom.org.uk/online-safety/protecting-children/age-checks-for-online-safety--what-you-need-to-know-as-a-user" target="_blank" rel="noopener">ofcom.org.uk</a></li>
+        <li>FIDO Alliance. <em>Passkeys</em>. <a href="https://fidoalliance.org/passkeys/" target="_blank" rel="noopener">fidoalliance.org</a></li>
+        <li>ZKPassport. 공식 사이트·문서·회로 저장소. <a href="https://zkpassport.id/" target="_blank" rel="noopener">zkpassport.id</a> · <a href="https://docs.zkpassport.id/intro" target="_blank" rel="noopener">docs.zkpassport.id</a> · <a href="https://github.com/zkpassport/circuits" target="_blank" rel="noopener">github.com/zkpassport</a></li>
+        <li>Semaphore. 문서·공식 사이트. <a href="https://semaphore.pse.dev/" target="_blank" rel="noopener">semaphore.pse.dev</a> · <a href="https://docs.semaphore.pse.dev/" target="_blank" rel="noopener">docs.semaphore.pse.dev</a> · <a href="https://github.com/semaphore-protocol/semaphore" target="_blank" rel="noopener">github.com/semaphore-protocol</a></li>
+        <li>World. <em>The Simple Plan and Phase 3 of the real human network</em>(2026-06) · <em>Introducing the new World ID: full-stack Proof of Human</em>(2026-04-17) · <em>Intro to zero-knowledge proofs, Semaphore and their application in World ID</em>(2023-08-17) · <em>World ID 4.0 product and technical specifications</em>. <a href="https://world.org/thesimpleplan" target="_blank" rel="noopener">world.org</a> · <a href="https://worldcoin.github.io/world-id-protocol/world-id-4-specs/index.html" target="_blank" rel="noopener">world-id-4-specs</a></li>
+        <li>KProof (Masse Labs). 공식 사이트·GitHub. <a href="https://koreanproof.com/" target="_blank" rel="noopener">koreanproof.com</a> · <a href="https://github.com/masselabs/kproof" target="_blank" rel="noopener">github.com/masselabs</a></li>
+        <li>Anon Aadhaar (PSE). 문서·GitHub. <a href="https://anon-aadhaar.pse.dev/learn" target="_blank" rel="noopener">anon-aadhaar.pse.dev</a> · <a href="https://github.com/anon-aadhaar/anon-aadhaar" target="_blank" rel="noopener">github.com/anon-aadhaar</a></li>
+      </ol>
+    </div>
+
+    <nav class="guide-pager" aria-label="이전·다음 글">
+      <a href="kya-agentic-payments.html">
+        <span class="dir">← 앞선 특집</span>
+        <strong>AI가 대신 돈을 낼 때, 은행은 무엇을 믿을까</strong>
+      </a>
+    </nav>
+
+    <div class="guide-foot">
+      <p class="guide-source">이 글은 2026년 12월 18일까지 공개된 1차 자료를 읽고 썼습니다. 표준의 진행 상태(W3C 작업 초안, CFRG 채택 여부, RFC 편집 대기)와 유럽연합 회원국의 시행 일정은 이후 바뀔 수 있으니 원문을 확인하세요. World ID 수치는 재단이 밝힌 값입니다. 이 사이트는 설문 응답을 대행하지 않고, 당첨이나 수익을 보장하지 않습니다.</p>
+      <ul class="related">
+        <li><a href="kya-agentic-payments.html"><span>AI가 대신 돈을 낼 때, 은행은 무엇을 믿을까</span></a></li>
+        <li><a href="kya-agent-identity.html"><span>KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가</span></a></li>
+        <li><a href="dead-internet-survey-paradox.html"><span>죽은 인터넷 시대의 설문조사, 왜 아직 사람에게 묻는가</span></a></li>
+        <li><a href="privacy-line.html"><span>개인정보 지키면서 설문·경품 챙기는 현실적인 선</span></a></li>
+      </ul>
+      <p class="guide-bottom"><a href="../">공고 목록 보기</a></p>
+    </div>
+    <section id="comments" class="comments" data-slug="zkp-next-web" data-turnstile-sitekey="0x4AAAAAAGn4G2dHAVhLA7af" aria-labelledby="comments-title">
+      <div class="comments-head">
+        <h2 class="comments-title" id="comments-title">댓글<span class="comments-count" data-count hidden></span></h2>
+        <p class="comments-note">이름과 비밀번호만으로 남길 수 있습니다. 비밀번호는 댓글을 지울 때만 쓰고, 되돌릴 수 없는 형태로 저장합니다. 이메일은 받지 않습니다.</p>
+      </div>
+      <form class="comment-form" novalidate>
+        <div class="comment-fields">
+          <p class="comment-field">
+            <label for="comment-nick">이름</label>
+            <input id="comment-nick" name="nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="1~20자" required>
+          </p>
+          <p class="comment-field">
+            <label for="comment-pass">삭제용 비밀번호</label>
+            <input id="comment-pass" name="password" type="password" maxlength="20" autocomplete="new-password" placeholder="4~20자" required>
+          </p>
+        </div>
+        <p class="comment-field">
+          <label for="comment-body">댓글</label>
+          <textarea id="comment-body" name="content" rows="4" maxlength="1000" placeholder="이 글에 대한 생각을 남겨 주세요." required></textarea>
+        </p>
+        <div class="comment-foot">
+          <div class="comment-turnstile" data-turnstile></div>
+          <button class="comment-submit" type="submit">댓글 남기기</button>
+        </div>
+        <p class="comment-status" data-status role="status" aria-live="polite" hidden></p>
+      </form>
+      <ol class="comment-list" data-list></ol>
+      <p class="comment-empty" data-empty>아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+      <noscript><p class="comments-note">댓글은 자바스크립트를 켜야 볼 수 있습니다.</p></noscript>
+    </section>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="푸터 메뉴">
+      <a href="../" class="strong">공고 목록</a>
+      <a href="./">매거진</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-legal">
+      © 2026 앤서픽. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
+    </p>
+  </div>
+</footer>
+<!-- 댓글: Cloudflare Worker + D1, 사람 확인은 Turnstile -->
+<script src="../js/comments.js?v=20261212a" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</body>
+</html>
