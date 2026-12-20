@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 보안 헤더: 애드센스(adsbygoogle.js·Mediapartners-Google)와 폰트 CDN을 막지 않는 범위에서 설정 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://*.google.com https://www.gstatic.com https://*.gstatic.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googleadservices.com https://cdn.jsdelivr.net https://challenges.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://cdn.jsdelivr.net https://challenges.cloudflare.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'self' https: https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
+<title>AI 비서한테 카드 맡기는 세상, &quot;그만 써&quot; 한마디가 안 통하는 이유 | 앤서픽</title>
+<meta name="description" content="AI 비서한테 카드를 맡기는 세상. 정작 사고는 권한을 내줄 때보다 회수할 때 터집니다. 발급자가 권한을 뺏어도 받아들이는 서버가 공개키를 외워 둔 동안은 그대로 통과시키는 구조를 짚었습니다.">
+<meta name="author" content="앤서픽">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://minmax10.com/guides/agent-permission-revocation.html">
+<meta name="google-adsense-account" content="ca-pub-1010841568199131">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
+<!-- GA4: CSP 때문에 인라인 대신 외부 파일로 큐를 채운다 -->
+<script src="../js/ga.js"></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="앤서픽">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="AI 비서한테 카드 맡기는 세상, &quot;그만 써&quot; 한마디가 안 통하는 이유">
+<meta property="og:description" content="권한을 내주는 건 쉬운데, &quot;그만 써&quot;라고 했을 때 바로 멈추게 하는 건 왜 어려울까. 캐시에 막힌 회수 신호와 그 사이의 책임 구간을 따라갑니다.">
+<meta property="og:url" content="https://minmax10.com/guides/agent-permission-revocation.html">
+<meta property="og:image" content="https://minmax10.com/assets/guides/agent-permission-revocation-1.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="권한 회수에서 받는 쪽 캐시를 거쳐 계속 통과로 이어지는 흐름을 나타낸 도해">
+<meta property="article:published_time" content="2026-12-20">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 비서한테 카드 맡기는 세상, &quot;그만 써&quot; 한마디가 안 통하는 이유">
+<meta name="twitter:description" content="권한은 내줄 때보다 회수할 때가 어렵습니다. 멈춤 신호가 캐시에 막히는 동안 AI 에이전트는 계속 통과합니다.">
+<meta name="twitter:image" content="https://minmax10.com/assets/guides/agent-permission-revocation-1.webp">
+
+<meta name="theme-color" content="#f6f2ea">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../css/style.css?v=20261219a">
+<link rel="stylesheet" href="../css/doc.css?v=20261218f">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://minmax10.com/guides/agent-permission-revocation.html#article",
+      "headline": "AI 비서한테 카드 맡기는 세상, \"그만 써\" 한마디가 안 통하는 이유",
+      "description": "권한을 내줄 때보다 회수할 때가 왜 어려운지, 캐시에 막힌 멈춤 신호와 그 사이의 책임 구간을 짚은 특집.",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "inLanguage": "ko-KR",
+      "articleSection": "특집 · 규제와 기술",
+      "author": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/" },
+      "publisher": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/", "logo": { "@type": "ImageObject", "url": "https://minmax10.com/og-image.png" } },
+      "image": [
+        "https://minmax10.com/assets/guides/agent-permission-revocation-1.webp"
+      ],
+      "mainEntityOfPage": "https://minmax10.com/guides/agent-permission-revocation.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "앤서픽", "item": "https://minmax10.com/" },
+        { "@type": "ListItem", "position": 2, "name": "매거진", "item": "https://minmax10.com/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "AI 비서한테 카드 맡기는 세상, \"그만 써\" 한마디가 안 통하는 이유" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header mag-header">
+  <div class="header-inner">
+    <a class="brand" href="./">앤서픽<span class="mag-mark">매거진</span></a>
+    <nav class="site-nav" aria-label="매거진 메뉴">
+      <a href="../">공고 목록으로</a>
+      <a href="./">전체 글</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="guide">
+    <p class="mag-kicker"><a href="./">앤서픽 매거진</a> · 특집</p>
+    <h1>AI 비서한테 카드 맡기는 세상, "그만 써" 한마디가 안 통하는 이유</h1>
+    <p class="guide-meta"><span>발행 2026.12.20</span><span>특집 · 규제와 기술</span><span>앤서픽 편집부</span></p>
+
+    <div class="prose">
+      <p class="guide-lede">
+        요즘 AI 에이전트한테 내 대신 일하게 시키는 얘기가 많다. 메일을 정리하고, 설문이나 예약을 처리하고, 심하면 소액 결제까지 대신 해 준다. 이때 제일 먼저 나오는 질문은 대개 "이 봇이 진짜 내 비서가 맞나?"다. 그래서 신원 인증(KYA)이나 영지식 증명(ZKP) 같은 기술이 앞다퉈 붙는다.
+      </p>
+
+      <p>
+        근데 정작 현장에서 사고가 터지는 지점은 '들어올 때'가 아니라 '나갈 때'다. 권한을 한 번 내준 뒤에 마음이 바뀌었거나, 에이전트가 이상한 행동을 시작해서 당장 멈춰야 할 때 생각보다 바로 안 끊긴다.
+      </p>
+
+      <p>
+        이유는 의외로 단순하다. 지금 웹에서 돌아가는 대부분의 인증 구조는 '매번 발급자에게 물어보는 방식'이 아니라 '처음 받아온 열쇠 꾸러미를 한동안 외워두는 방식'이기 때문이다.
+      </p>
+
+      <p>
+        API 서버나 웹사이트 입장에서는 매 요청마다 인증 서버에 "이 토큰 아직 유효한가요?" 하고 물어보면 느려지고 서버비도 많이 든다. 그래서 열쇠 목록(공개키)을 10분이나 1시간, 길게는 하루 동안 자기 메모리에 저장해 두고 알아서 통과시킨다. 문제는 바로 그 사이 시간이다.
+      </p>
+
+      <p>
+        발급하는 쪽에서는 "방금 이 에이전트 권한 뺏었어" 하고 스위치를 내려도, 받아들이는 쪽 서버가 자기 메모리를 새로 고치기 전까지는 그 에이전트를 정상 손님으로 계속 받아준다.
+      </p>
+
+      <p>
+        더 골치 아픈 건, 표준 문서들을 뜯어봐도 "그 대기 시간의 최대치를 누가 책임지고 얼마나 줄여야 하는지" 못 박아 둔 경우가 거의 없다는 점이다. 발급자도 안 정하고, 받는 쪽은 성능 때문에 길게 잡고, 결국 그 빈틈은 고스란히 사용자 몫이 된다.
+      </p>
+
+      <p>
+        사람이 하루에 한두 번 로그인할 때는 이 10분이 큰 문제가 아니었다. 하지만 AI 에이전트는 1분에도 수백 번씩 요청을 날린다.
+      </p>
+
+      <p>
+        최근 네트워크 트래픽 조사를 보면 전체 웹 HTML 요청의 절반 이상이 이미 봇에서 나온다. 속도가 백 배 빨라진 세상에서는 10분짜리 확인 지연도 옛날 기준으로는 며칠 동안 문 열어둔 거나 다름없다.
+      </p>
+
+      <p>
+        결국 다음 세대 웹에서 진짜 필요한 건 "너 누구야"를 한 번 더 멋지게 증명하는 기술만은 아니다. "방금 끝냈어"라는 신호가 중간 캐시에 막히지 않고 즉시 멈춤으로 이어지는 구조, 그리고 그 사이의 책임 구간을 0에 가깝게 줄이는 약속이다. 입구만 깐깐하게 막아놓고 출구 문고리가 고장 나 있으면, 아무리 좋은 자물쇠를 채워도 안심이 안 된다.
+      </p>
+    </div>
+
+    <nav class="guide-pager" aria-label="이전·다음 글">
+      <a href="zkp-next-web.html">
+        <span class="dir">← 앞선 특집</span>
+        <strong>신원은 안 밝히고 '사람'만 증명하는 법 — 영지식 증명은 어디까지 왔나</strong>
+      </a>
+    </nav>
+
+    <div class="guide-foot">
+      <p class="guide-source">이 글은 2026년 12월 20일 앤서픽 편집부가 쓴 특집입니다. 인증 구조와 캐시 설정은 서비스마다 다를 수 있으니, 실제 설정은 해당 서비스의 문서를 확인하세요. 이 사이트는 설문 응답을 대행하지 않고, 당첨이나 수익을 보장하지 않습니다.</p>
+      <ul class="related">
+        <li><a href="zkp-next-web.html"><span>신원은 안 밝히고 '사람'만 증명하는 법 — 영지식 증명은 어디까지 왔나</span></a></li>
+        <li><a href="kya-agentic-payments.html"><span>AI가 대신 돈을 낼 때, 은행은 무엇을 믿을까</span></a></li>
+        <li><a href="kya-agent-identity.html"><span>KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가</span></a></li>
+        <li><a href="dead-internet-survey-paradox.html"><span>죽은 인터넷 시대의 설문조사, 왜 아직 사람에게 묻는가</span></a></li>
+      </ul>
+      <p class="guide-bottom"><a href="../">공고 목록 보기</a></p>
+    </div>
+    <section id="comments" class="comments" data-slug="agent-permission-revocation" data-turnstile-sitekey="0x4AAAAAAGn4G2dHAVhLA7af" aria-labelledby="comments-title">
+      <div class="comments-head">
+        <h2 class="comments-title" id="comments-title">댓글<span class="comments-count" data-count hidden></span></h2>
+        <p class="comments-note">이름과 비밀번호만으로 남길 수 있습니다. 비밀번호는 댓글을 지울 때만 쓰고, 되돌릴 수 없는 형태로 저장합니다. 이메일은 받지 않습니다.</p>
+      </div>
+      <form class="comment-form" novalidate>
+        <div class="comment-fields">
+          <p class="comment-field">
+            <label for="comment-nick">이름</label>
+            <input id="comment-nick" name="nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="1~20자" required>
+          </p>
+          <p class="comment-field">
+            <label for="comment-pass">삭제용 비밀번호</label>
+            <input id="comment-pass" name="password" type="password" maxlength="20" autocomplete="new-password" placeholder="4~20자" required>
+          </p>
+        </div>
+        <p class="comment-field">
+          <label for="comment-body">댓글</label>
+          <textarea id="comment-body" name="content" rows="4" maxlength="1000" placeholder="이 글에 대한 생각을 남겨 주세요." required></textarea>
+        </p>
+        <div class="comment-foot">
+          <div class="comment-turnstile" data-turnstile></div>
+          <button class="comment-submit" type="submit">댓글 남기기</button>
+        </div>
+        <p class="comment-status" data-status role="status" aria-live="polite" hidden></p>
+      </form>
+      <ol class="comment-list" data-list></ol>
+      <p class="comment-empty" data-empty>아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+      <noscript><p class="comments-note">댓글은 자바스크립트를 켜야 볼 수 있습니다.</p></noscript>
+    </section>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="푸터 메뉴">
+      <a href="../" class="strong">공고 목록</a>
+      <a href="./">매거진</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-legal">
+      © 2026 앤서픽. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
+    </p>
+    <p class="footer-badges" aria-label="디렉토리 등재 배지">
+      <a href="https://curlship.com" target="_blank" rel="noopener"><img src="https://curlship.com/badge.svg" alt="Listed on CurlShip" width="120" height="20" loading="lazy"></a>
+      <a href="https://botpages.net/" target="_blank" rel="noopener"><img src="https://botpages.net/badge-dark.svg" alt="BotPages" width="74" height="20" loading="lazy"></a>
+    </p>
+  </div>
+</footer>
+<!-- 댓글: Cloudflare Worker + D1, 사람 확인은 Turnstile -->
+<script src="../js/comments.js?v=20261212a" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</body>
+</html>
