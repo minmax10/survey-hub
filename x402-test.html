@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="same-origin">
+<meta name="theme-color" content="#f6f2ea">
+<meta name="color-scheme" content="light">
+<title>x402 결제 테스트 | 앤서픽</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #f6f2ea;
+    --paper: #fffdf8;
+    --ink: #17140f;
+    --ink-2: #4c463c;
+    --ink-3: #8b8375;
+    --line: #e2dccd;
+    --accent: #b3311f;
+    --ok: #1f6f43;
+    --ok-bg: #e7f2ea;
+    --warn: #9a5207;
+    --warn-bg: #fbeedc;
+    --fail: #a82a1a;
+    --fail-bg: #fbe7e3;
+    --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+    --sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', system-ui, sans-serif;
+    color-scheme: light;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.6;
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+  header.top {
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+  }
+  .top-inner {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 14px 18px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand { font-weight: 800; letter-spacing: -0.02em; font-size: 17px; }
+  .tag { font-size: 12px; color: var(--ink-3); }
+  main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px 18px 48px;
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(24px, 6vw, 30px);
+    line-height: 1.25;
+    letter-spacing: -0.03em;
+  }
+  .lead {
+    margin: 0 0 18px;
+    color: var(--ink-2);
+    font-size: 14.5px;
+  }
+  .lead strong { color: var(--ink); }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 16px 18px;
+    margin: 0 0 14px;
+  }
+  .card h2 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    letter-spacing: -0.01em;
+  }
+  .card h3 {
+    margin: 18px 0 6px;
+    font-size: 14px;
+  }
+  dl.kv { margin: 0 0 14px; display: grid; gap: 6px; }
+  dl.kv > div {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    gap: 10px;
+    align-items: baseline;
+    font-size: 13.5px;
+  }
+  dl.kv dt { color: var(--ink-3); }
+  dl.kv dd { margin: 0; color: var(--ink); word-break: break-all; }
+  dl.kv.small > div { grid-template-columns: 80px 1fr; font-size: 13px; }
+  .mono { font-family: var(--mono); font-size: 12.5px; }
+  .ok { color: var(--ok); font-weight: 600; }
+  .warn { color: var(--warn); font-weight: 600; }
+  .fail { color: var(--fail); font-weight: 600; }
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 54px;
+    padding: 12px 16px;
+    border: 1px solid var(--ink);
+    border-radius: 10px;
+    font: inherit;
+    font-size: 15.5px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.35;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    background: var(--ink);
+    color: #fff;
+    transition: opacity 0.15s ease;
+  }
+  .btn + .btn { margin-top: 10px; }
+  .btn.accent { background: var(--accent); border-color: var(--accent); }
+  .btn.ghost { background: transparent; color: var(--ink); }
+  .btn:disabled { opacity: 0.5; cursor: default; }
+  .btn:active:not(:disabled) { opacity: 0.8; }
+  .btn.is-busy { opacity: 0.65; }
+  .notice {
+    margin: 0 0 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .notice.warn { background: var(--warn-bg); color: #6b3a05; font-weight: 400; }
+  .toast {
+    margin: 0 0 14px;
+    min-height: 20px;
+    font-size: 13px;
+    color: var(--ok);
+    font-weight: 600;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+  .toast.show { opacity: 1; }
+
+  ol.steps {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 14px 0 0;
+    border-top: 1px solid var(--line);
+    display: grid;
+    gap: 10px;
+  }
+  ol.steps li {
+    display: grid;
+    grid-template-columns: 14px 1fr;
+    gap: 10px;
+    align-items: start;
+  }
+  ol.steps .dot {
+    width: 10px;
+    height: 10px;
+    margin-top: 6px;
+    border-radius: 50%;
+    border: 2px solid var(--line);
+    background: transparent;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  ol.steps b {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+  ol.steps small {
+    display: block;
+    color: var(--ink-3);
+    font-size: 12px;
+    line-height: 1.5;
+    word-break: break-word;
+  }
+  ol.steps li.is-active .dot {
+    border-color: var(--accent);
+    background: var(--accent);
+    animation: pulse 1s ease-in-out infinite;
+  }
+  ol.steps li.is-done .dot { border-color: var(--ok); background: var(--ok); }
+  ol.steps li.is-fail .dot { border-color: var(--fail); background: var(--fail); }
+  ol.steps li.is-fail b { color: var(--fail); }
+  ol.steps li.is-done small { color: var(--ink-2); }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(179, 49, 31, 0.45); }
+    50% { box-shadow: 0 0 0 5px rgba(179, 49, 31, 0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    ol.steps li.is-active .dot { animation: none; }
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .badge.ok { background: var(--ok-bg); color: var(--ok); }
+  .badge.fail { background: var(--fail-bg); color: var(--fail); }
+  .tx-label {
+    margin: 0 0 4px;
+    font-size: 12px;
+    color: var(--ink-3);
+  }
+  .tx-hash {
+    display: block;
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1.5;
+    word-break: break-all;
+    user-select: all;
+    -webkit-user-select: all;
+  }
+  #txLink { margin-top: 10px; }
+  #copyTx { margin-top: 8px; min-height: 44px; font-size: 14px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 4px; }
+  .pill {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    padding: 5px 10px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--bg);
+    font-size: 12.5px;
+  }
+  .pill b { color: var(--ink-3); font-weight: 500; }
+  .pill i { font-style: normal; font-weight: 600; }
+  .pill.ok i { color: var(--ok); }
+  .pill.warn i { color: var(--warn); }
+  .pill.fail i { color: var(--fail); }
+  .summary-text { font-size: 13.5px; color: var(--ink-2); margin: 0 0 6px; }
+  details { margin-top: 12px; }
+  details summary {
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+    padding: 4px 0;
+  }
+  pre {
+    margin: 8px 0 0;
+    padding: 10px;
+    border-radius: 8px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    font-family: var(--mono);
+    font-size: 11.5px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-break: break-all;
+    max-height: 280px;
+    overflow: auto;
+  }
+  #errorBox h3 { margin-top: 0; font-size: 16px; }
+  #errorBox p { margin: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  #errorBox .hint { color: var(--ink); }
+  .foot {
+    margin-top: 22px;
+    font-size: 12px;
+    color: var(--ink-3);
+    line-height: 1.7;
+  }
+  .foot a { color: var(--ink-3); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <span class="brand">앤서픽</span>
+    <span class="tag">비공개 점검용 페이지</span>
+  </div>
+</header>
+
+<main>
+  <p class="eyebrow">X402 · BASE USDC</p>
+  <h1>x402 결제 테스트</h1>
+  <p class="lead">메타마스크로 <strong>$0.002 USDC</strong>를 결제해 <strong>JWKS 감사 API</strong> 응답을 받아 봅니다. 결제가 끝나면 정산 트랜잭션 해시가 화면에 나옵니다.</p>
+
+  <section class="card" id="walletCard" aria-labelledby="walletTitle">
+    <h2 id="walletTitle">지갑 상태</h2>
+    <div class="notice warn" id="noWallet" hidden>
+      메타마스크 지갑이 감지되지 않았습니다. 안드로이드 메타마스크 앱의 내장 브라우저에서
+      <strong>https://minmax10.com/x402-test.html</strong> 을 열어 주세요.
+    </div>
+    <dl class="kv">
+      <div><dt>지갑</dt><dd id="wAccount">아직 연결하지 않았습니다</dd></div>
+      <div><dt>네트워크</dt><dd id="wChain">-</dd></div>
+      <div><dt>Base USDC 잔액</dt><dd id="wBalance">-</dd></div>
+    </dl>
+    <button class="btn" id="btnConnect" type="button">1. 메타마스크 연결 &amp; Base 전환 (8453)</button>
+  </section>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+  <section class="card" id="payCard" aria-labelledby="payTitle">
+    <h2 id="payTitle">결제 실행</h2>
+    <dl class="kv small">
+      <div><dt>요청</dt><dd class="mono">GET /api/v1/jwks-audit</dd></div>
+      <div><dt>감사 대상</dt><dd class="mono">https://www.googleapis.com/oauth2/v3/certs</dd></div>
+      <div><dt>금액</dt><dd>$0.002 USDC · Base (eip155:8453)</dd></div>
+      <div><dt>받는 주소</dt><dd class="mono">0x0746966a24c6e997463A9C179dd7415cD1af4204</dd></div>
+    </dl>
+    <button class="btn accent" id="btnPay" type="button">2. $0.002 USDC x402 결제 테스트 실행</button>
+
+    <ol class="steps" id="steps" aria-label="결제 진행 단계">
+      <li data-step="challenge" class="is-idle">
+        <span class="dot" aria-hidden="true"></span>
+        <div><b>402 결제 요청서 받기</b><small>PAYMENT-REQUIRED 헤더를 읽어 결제 조건을 확인합니다.</small></div>
+      </li>
+      <li data-step="sign" class="is-idle">
+        <span class="dot" aria-hidden="true"></span>
+        <div><b>EIP-712 지불 서명</b><small>TransferWithAuthorization 서명을 메타마스크에서 승인합니다.</small></div>
+      </li>
+      <li data-step="retry" class="is-idle">
+        <span class="dot" aria-hidden="true"></span>
+        <div><b>PAYMENT-SIGNATURE 로 재요청</b><small>서명을 붙여 같은 주소를 다시 호출합니다.</small></div>
+      </li>
+      <li data-step="settle" class="is-idle">
+        <span class="dot" aria-hidden="true"></span>
+        <div><b>정산 영수증 확인</b><small>PAYMENT-RESPONSE 의 트랜잭션 해시를 확인합니다.</small></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="card" id="result" hidden aria-live="polite">
+    <span class="badge ok">결제 성공 · 200 OK</span>
+    <p class="tx-label">정산 트랜잭션 해시</p>
+    <code class="tx-hash" id="txHash"></code>
+    <a class="btn ghost" id="txLink" href="https://basescan.org/" target="_blank" rel="noopener noreferrer">BaseScan에서 트랜잭션 보기</a>
+    <button class="btn ghost" id="copyTx" type="button">해시 복사</button>
+    <dl class="kv small" style="margin-top:14px">
+      <div><dt>결제 금액</dt><dd id="rAmount">-</dd></div>
+      <div><dt>지갑</dt><dd id="rPayer" class="mono">-</dd></div>
+      <div><dt>시각</dt><dd id="rTime">-</dd></div>
+    </dl>
+    <h3>응답 요약</h3>
+    <p class="summary-text" id="rSummary"></p>
+    <div class="pills" id="rPills"></div>
+    <details>
+      <summary>응답 JSON 전체 보기</summary>
+      <pre id="rBody"></pre>
+    </details>
+  </section>
+
+  <section class="card" id="errorBox" hidden aria-live="assertive">
+    <span class="badge fail">결제 실패</span>
+    <h3 id="eTitle"></h3>
+    <p id="eDetail"></p>
+    <p class="hint" id="eHint"></p>
+    <details id="eRawWrap">
+      <summary>기술 상세 보기</summary>
+      <pre id="eRaw"></pre>
+    </details>
+  </section>
+
+  <details class="card" id="rawBox" hidden>
+    <summary>요청·응답 원문 보기 (402 요청서 · 서명 페이로드 · 응답 본문)</summary>
+    <h3 style="margin-top:10px">402 PAYMENT-REQUIRED</h3>
+    <pre id="rawChallenge"></pre>
+    <h3>PAYMENT-SIGNATURE 페이로드</h3>
+    <pre id="rawPayload"></pre>
+    <h3>최종 응답 본문</h3>
+    <pre id="rawResponse"></pre>
+  </details>
+
+  <p class="foot">
+    이 페이지는 결제 흐름 점검용 비공개 유틸 페이지입니다. 검색에 노출되지 않으며, 지갑의 개인키는 어디에도 저장되지 않습니다.
+    서명은 이 기기의 메타마스크 안에서만 만들어집니다.
+  </p>
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  var CONFIG = {
+    chainId: 8453,
+    chainIdHex: '0x2105',
+    usdc: '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913',
+    apiUrl: 'https://minmax10.com/api/v1/jwks-audit?url=' + encodeURIComponent('https://www.googleapis.com/oauth2/v3/certs'),
+    baseChain: {
+      chainId: '0x2105',
+      chainName: 'Base',
+      nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+      rpcUrls: ['https://mainnet.base.org'],
+      blockExplorerUrls: ['https://basescan.org']
+    }
+  };
+
+  var state = { account: null, chainId: null, busy: false };
+  var toastTimer = null;
+
+  function $(id) { return document.getElementById(id); }
+
+  var els = {
+    noWallet: $('noWallet'),
+    wAccount: $('wAccount'),
+    wChain: $('wChain'),
+    wBalance: $('wBalance'),
+    btnConnect: $('btnConnect'),
+    btnPay: $('btnPay'),
+    toast: $('toast'),
+    result: $('result'),
+    txHash: $('txHash'),
+    txLink: $('txLink'),
+    copyTx: $('copyTx'),
+    rAmount: $('rAmount'),
+    rPayer: $('rPayer'),
+    rTime: $('rTime'),
+    rSummary: $('rSummary'),
+    rPills: $('rPills'),
+    rBody: $('rBody'),
+    errorBox: $('errorBox'),
+    eTitle: $('eTitle'),
+    eDetail: $('eDetail'),
+    eHint: $('eHint'),
+    eRaw: $('eRaw'),
+    eRawWrap: $('eRawWrap'),
+    rawBox: $('rawBox'),
+    rawChallenge: $('rawChallenge'),
+    rawPayload: $('rawPayload'),
+    rawResponse: $('rawResponse')
+  };
+
+  // ---- 인코딩 도우미 -------------------------------------------------------
+
+  function b64encodeUtf8(str) {
+    var bytes = new TextEncoder().encode(str);
+    var bin = '';
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  }
+
+  function b64decodeUtf8(b64) {
+    var cleaned = String(b64).trim().replace(/-/g, '+').replace(/_/g, '/');
+    var pad = cleaned.length % 4;
+    if (pad) cleaned += new Array(5 - pad).join('=');
+    var bin = atob(cleaned);
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  }
+
+  function decodeHeaderJson(value) {
+    if (!value) return null;
+    try { return JSON.parse(b64decodeUtf8(value)); } catch (e) { return null; }
+  }
+
+  function randomNonce() {
+    var bytes = new Uint8Array(32);
+    crypto.getRandomValues(bytes);
+    var hex = '';
+    for (var i = 0; i < bytes.length; i++) hex += bytes[i].toString(16).padStart(2, '0');
+    return '0x' + hex;
+  }
+
+  function shortAddr(a) {
+    if (!a) return '';
+    var s = String(a);
+    return s.length > 14 ? s.slice(0, 6) + '…' + s.slice(-4) : s;
+  }
+
+  function formatUsdc(atomic) {
+    var n = Number(atomic);
+    if (!isFinite(n)) return String(atomic);
+    return (n / 1000000).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 6 });
+  }
+
+  function formatTime(v) {
+    var d = v ? new Date(v) : new Date();
+    if (isNaN(d.getTime())) return String(v || '');
+    try {
+      return d.toLocaleString('ko-KR', { dateStyle: 'medium', timeStyle: 'medium' });
+    } catch (e) {
+      return d.toISOString();
+    }
+  }
+
+  function normalizeChainId(cid) {
+    if (cid === null || cid === undefined) return null;
+    if (typeof cid === 'number') return '0x' + cid.toString(16);
+    var s = String(cid).trim();
+    if (/^0x[0-9a-f]+$/i.test(s)) return s.toLowerCase();
+    if (/^\d+$/.test(s)) return '0x' + Number(s).toString(16);
+    return s.toLowerCase();
+  }
+
+  // ---- 지갑 ----------------------------------------------------------------
+
+  function getProvider() {
+    var eth = window.ethereum;
+    if (!eth) return null;
+    if (Array.isArray(eth.providers) && eth.providers.length) {
+      for (var i = 0; i < eth.providers.length; i++) {
+        if (eth.providers[i] && eth.providers[i].isMetaMask) return eth.providers[i];
+      }
+      return eth.providers[0];
+    }
+    return eth;
+  }
+
+  function extractCode(err) {
+    if (!err) return null;
+    if (typeof err.code === 'number') return err.code;
+    if (err.code === 'CHAIN_MISMATCH') return 'CHAIN_MISMATCH';
+    if (err.data && typeof err.data.code === 'number') return err.data.code;
+    if (err.data && err.data.originalError && typeof err.data.originalError.code === 'number') {
+      return err.data.originalError.code;
+    }
+    return null;
+  }
+
+  function explainWalletError(err, context) {
+    var code = extractCode(err);
+    var msg = String((err && err.message) || err || '');
+    var raw = 'code=' + (code === null ? '-' : code) + (msg ? ' · ' + msg : '');
+
+    if (code === 'CHAIN_MISMATCH') {
+      return {
+        title: '지갑이 Base 네트워크에 있지 않습니다',
+        detail: msg,
+        hint: '1번 버튼으로 Base(8453)로 전환한 뒤 다시 시도해 주세요.',
+        raw: raw
+      };
+    }
+    if (code === 4001 || /user rejected|user denied|rejected the request|denied message signature|request rejected/i.test(msg)) {
+      return {
+        title: '메타마스크에서 거부했습니다',
+        detail: context === '연결'
+          ? '연결 또는 네트워크 전환 요청을 거부했습니다.'
+          : '지갑 서명 창에서 [거부]를 누르면 서명이 만들어지지 않아 결제가 진행되지 않습니다.',
+        hint: '이 상태에서는 USDC가 빠져나가지 않았습니다. 다시 시도하면 새 요청이 뜹니다.',
+        raw: raw
+      };
+    }
+    if (code === -32002) {
+      return {
+        title: '메타마스크에 이미 대기 중인 요청이 있습니다',
+        detail: '메타마스크 앱을 열어 대기 중인 요청을 처리하거나 닫은 뒤 다시 시도해 주세요.',
+        hint: '',
+        raw: raw
+      };
+    }
+    if (code === 4100) {
+      return {
+        title: '지갑 연결 권한이 없습니다',
+        detail: '메타마스크에서 이 사이트의 연결을 허용해 주세요.',
+        hint: '1번 버튼을 다시 누르면 연결 창이 뜹니다.',
+        raw: raw
+      };
+    }
+    if (code === 4900 || code === 4901) {
+      return {
+        title: '지갑 연결이 끊어졌습니다',
+        detail: '메타마스크와의 연결이 닫혔습니다.',
+        hint: '1번 버튼으로 다시 연결해 주세요.',
+        raw: raw
+      };
+    }
+    if (code === 4902) {
+      return {
+        title: '지갑에 Base 네트워크가 없습니다',
+        detail: 'Base 네트워크를 지갑에 추가하지 못했습니다.',
+        hint: '1번 버튼을 다시 누르면 Base 추가 창이 뜹니다.',
+        raw: raw
+      };
+    }
+    if (code === -32603 || /internal json-rpc/i.test(msg)) {
+      return {
+        title: '지갑 내부 오류가 났습니다',
+        detail: '메타마스크가 요청을 처리하지 못했습니다.',
+        hint: '잠시 뒤 다시 시도해 주세요.',
+        raw: raw
+      };
+    }
+    return {
+      title: '지갑 요청을 처리하지 못했습니다',
+      detail: msg || '알 수 없는 지갑 오류입니다.',
+      hint: '잠시 뒤 다시 시도해 주세요.',
+      raw: raw
+    };
+  }
+
+  function renderWallet() {
+    var provider = getProvider();
+    if (!provider) {
+      els.noWallet.hidden = false;
+      els.wAccount.textContent = '지갑을 찾을 수 없습니다';
+      els.wAccount.title = '';
+      els.wChain.textContent = '-';
+      els.wChain.className = '';
+      els.wBalance.textContent = '-';
+      els.wBalance.className = '';
+      return;
+    }
+    els.noWallet.hidden = true;
+    els.wAccount.textContent = state.account ? shortAddr(state.account) : '아직 연결하지 않았습니다';
+    els.wAccount.title = state.account || '';
+    if (!state.chainId) {
+      els.wChain.textContent = '-';
+      els.wChain.className = '';
+    } else if (state.chainId === CONFIG.chainIdHex) {
+      els.wChain.textContent = 'Base (8453)';
+      els.wChain.className = 'ok';
+    } else {
+      els.wChain.textContent = '다른 네트워크 (chainId ' + (parseInt(state.chainId, 16) || state.chainId) + ')';
+      els.wChain.className = 'warn';
+    }
+  }
+
+  async function refreshWalletState() {
+    var provider = getProvider();
+    if (!provider) { renderWallet(); return; }
+    try {
+      var accounts = await provider.request({ method: 'eth_accounts' });
+      state.account = accounts && accounts.length ? accounts[0] : null;
+      state.chainId = normalizeChainId(await provider.request({ method: 'eth_chainId' }));
+    } catch (e) { /* 무시 */ }
+    renderWallet();
+    await refreshBalance();
+  }
+
+  async function refreshBalance() {
+    var provider = getProvider();
+    if (!state.account || state.chainId !== CONFIG.chainIdHex) {
+      els.wBalance.textContent = state.account ? 'Base에서만 표시됩니다' : '-';
+      els.wBalance.className = '';
+      return;
+    }
+    try {
+      var data = '0x70a08231' + state.account.toLowerCase().replace(/^0x/, '').padStart(64, '0');
+      var result = await provider.request({ method: 'eth_call', params: [{ to: CONFIG.usdc, data: data }, 'latest'] });
+      if (!result || result === '0x') throw new Error('empty');
+      var bal = BigInt(result);
+      var text = formatUsdc(bal) + ' USDC';
+      if (bal < BigInt(2000)) {
+        els.wBalance.textContent = text + ' · $0.002보다 적음';
+        els.wBalance.className = 'warn';
+      } else {
+        els.wBalance.textContent = text;
+        els.wBalance.className = 'ok';
+      }
+    } catch (e) {
+      els.wBalance.textContent = '조회 실패';
+      els.wBalance.className = '';
+    }
+  }
+
+  async function ensureBase(provider) {
+    var cid = normalizeChainId(await provider.request({ method: 'eth_chainId' }));
+    if (cid === CONFIG.chainIdHex) { state.chainId = cid; return; }
+    try {
+      await provider.request({ method: 'wallet_switchEthereumChain', params: [{ chainId: CONFIG.chainIdHex }] });
+    } catch (err) {
+      var code = extractCode(err);
+      var msg = String((err && err.message) || '');
+      if (code === 4902 || /unrecognized chain|unknown chain|not added|try adding the chain/i.test(msg)) {
+        await provider.request({ method: 'wallet_addEthereumChain', params: [CONFIG.baseChain] });
+        try {
+          await provider.request({ method: 'wallet_switchEthereumChain', params: [{ chainId: CONFIG.chainIdHex }] });
+        } catch (e2) { /* 아래 체인 확인에서 판단 */ }
+      } else {
+        throw err;
+      }
+    }
+    cid = normalizeChainId(await provider.request({ method: 'eth_chainId' }));
+    state.chainId = cid;
+    if (cid !== CONFIG.chainIdHex) {
+      var e = new Error('Base(8453)가 아닌 네트워크입니다: chainId ' + (parseInt(cid, 16) || cid));
+      e.code = 'CHAIN_MISMATCH';
+      throw e;
+    }
+  }
+
+  async function connectAndSwitch() {
+    if (state.busy) return;
+    var provider = getProvider();
+    if (!provider) {
+      renderWallet();
+      showPaymentError(makeErr('지갑 연결', '메타마스크가 필요합니다',
+        '메타마스크 앱의 내장 브라우저에서 이 페이지를 열어 주세요.',
+        '주소창에 https://minmax10.com/x402-test.html 을 입력하면 됩니다.', 'window.ethereum 없음'));
+      return;
+    }
+    setBusy(true);
+    hideMessages();
+    try {
+      var accounts = await provider.request({ method: 'eth_requestAccounts' });
+      if (!accounts || !accounts.length) throw new Error('연결된 계정이 없습니다.');
+      state.account = accounts[0];
+      await ensureBase(provider);
+      renderWallet();
+      await refreshBalance();
+      showToast('메타마스크 연결 · Base 네트워크 확인 완료');
+    } catch (err) {
+      renderWallet();
+      var w = explainWalletError(err, '연결');
+      showPaymentError(makeErr('지갑 연결', w.title, w.detail, w.hint, w.raw));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  // ---- 화면 상태 ------------------------------------------------------------
+
+  function showToast(msg) {
+    els.toast.textContent = msg;
+    els.toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { els.toast.classList.remove('show'); }, 2800);
+  }
+
+  function setBusy(busy) {
+    state.busy = busy;
+    els.btnConnect.disabled = busy;
+    els.btnPay.disabled = busy;
+    els.btnConnect.classList.toggle('is-busy', busy);
+    els.btnPay.classList.toggle('is-busy', busy);
+    els.btnConnect.setAttribute('aria-busy', busy ? 'true' : 'false');
+    els.btnPay.setAttribute('aria-busy', busy ? 'true' : 'false');
+  }
+
+  function hideMessages() {
+    els.result.hidden = true;
+    els.errorBox.hidden = true;
+  }
+
+  function resetSteps() {
+    var items = document.querySelectorAll('#steps li');
+    for (var i = 0; i < items.length; i++) {
+      items[i].className = 'is-idle';
+    }
+    var texts = {
+      challenge: '402 응답과 PAYMENT-REQUIRED 헤더를 기다리는 중…',
+      sign: 'EIP-712 TransferWithAuthorization 서명',
+      retry: '서명을 붙여 다시 요청',
+      settle: 'PAYMENT-RESPONSE 정산 영수증 확인'
+    };
+    for (var name in texts) {
+      var small = document.querySelector('#steps li[data-step="' + name + '"] small');
+      if (small) small.textContent = texts[name];
+    }
+  }
+
+  function setStep(name, status, text) {
+    var li = document.querySelector('#steps li[data-step="' + name + '"]');
+    if (!li) return;
+    li.className = 'is-' + status;
+    var small = li.querySelector('small');
+    if (small && typeof text === 'string' && text) small.textContent = text;
+  }
+
+  function markActiveStepFailed() {
+    var active = document.querySelector('#steps li.is-active');
+    if (active) {
+      active.className = 'is-fail';
+      var small = active.querySelector('small');
+      if (small) small.textContent = '실패 — 아래 안내를 확인해 주세요.';
+    }
+  }
+
+  function makeErr(stage, title, detail, hint, raw) {
+    return { isPaymentError: true, stage: stage, title: title, detail: detail, hint: hint, raw: raw || '' };
+  }
+
+  function showPaymentError(err) {
+    els.result.hidden = true;
+    els.errorBox.hidden = false;
+    els.eTitle.textContent = err.title || '결제하지 못했습니다';
+    els.eDetail.textContent = err.detail || '';
+    els.eHint.textContent = err.hint || '';
+    els.eHint.hidden = !err.hint;
+    if (err.raw) {
+      els.eRaw.textContent = String(err.raw);
+      els.eRawWrap.hidden = false;
+    } else {
+      els.eRawWrap.hidden = true;
+    }
+    try { els.errorBox.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+  }
+
+  function explainServerError(status, reason, body) {
+    var r = String(reason || '').toLowerCase();
+    if (status === 503) {
+      return {
+        title: '서버의 결제 설정이 아직 준비되지 않았습니다 (503)',
+        detail: '엔드포인트가 402 결제 요구를 내보내지 않고 있습니다.',
+        hint: '잠시 뒤 다시 시도해 주세요. USDC는 빠져나가지 않았습니다.'
+      };
+    }
+    if (/insufficient/.test(r)) {
+      return {
+        title: 'USDC 잔액이 부족합니다',
+        detail: 'Base 체인의 USDC 잔액이 $0.002보다 적습니다. (' + reason + ')',
+        hint: 'Base 네트워크의 USDC를 조금 충전한 뒤 다시 시도해 주세요. 가스비(ETH)는 결제 시설이 대신 내므로 필요 없습니다.'
+      };
+    }
+    if (/valid_before|expired/.test(r)) {
+      return {
+        title: '서명 유효 시간이 지났습니다',
+        detail: '서명에 적힌 유효 시각(validBefore)이 이미 지났습니다. (' + reason + ')',
+        hint: '휴대폰 시각이 맞는지 확인하고 다시 시도해 주세요. 다시 시도하면 5분짜리 새 서명이 만들어집니다.'
+      };
+    }
+    if (/valid_after/.test(r)) {
+      return {
+        title: '서명이 아직 유효하지 않습니다',
+        detail: '서명의 시작 시각(validAfter)이 현재보다 뒤로 해석되었습니다. (' + reason + ')',
+        hint: '휴대폰 시각을 자동 설정으로 맞춘 뒤 다시 시도해 주세요.'
+      };
+    }
+    if (/nonce/.test(r)) {
+      return {
+        title: '이미 사용한 서명입니다',
+        detail: '이 nonce의 지불 서명은 이미 쓰였습니다. (' + reason + ')',
+        hint: '다시 시도하면 새 nonce로 서명합니다. 버튼을 한 번 더 눌러 주세요.'
+      };
+    }
+    if (/signature|failed_to_verify/.test(r)) {
+      return {
+        title: '서명을 검증하지 못했습니다',
+        detail: '지갑이 만든 EIP-712 서명이 결제 요구와 맞지 않습니다. (' + reason + ')',
+        hint: '지갑이 Base(8453)에 연결돼 있는지 확인하고 다시 시도해 주세요. 계속 실패하면 페이지를 새로고침한 뒤 시도해 주세요.'
+      };
+    }
+    if (/network_mismatch|invalid_network|invalid_scheme/.test(r)) {
+      return {
+        title: '결제 조건이 서버 요구와 다릅니다',
+        detail: '네트워크나 결제 방식이 402 요구와 맞지 않습니다. (' + reason + ')',
+        hint: '페이지를 새로고침한 뒤 다시 시도해 주세요.'
+      };
+    }
+    if (/recipient_mismatch|value_mismatch|authorization_value|to_mismatch|missing_eip712/.test(r)) {
+      return {
+        title: '결제 요청 내용이 402 요구와 다릅니다',
+        detail: '받는 주소·금액·도메인 정보가 서버 요구와 다르게 서명되었습니다. (' + reason + ')',
+        hint: '페이지를 새로고침해 최신 402 요청서를 다시 받은 뒤 시도해 주세요.'
+      };
+    }
+    if (/simulation|transaction_failed|transaction_state/.test(r)) {
+      return {
+        title: '결제 시설이 정산을 거부했습니다',
+        detail: 'USDC 전송 시뮬레이션이 실패했습니다. 잔액 부족이나 서명 조건 문제일 수 있습니다. (' + reason + ')',
+        hint: 'Base 체인의 USDC 잔액을 확인하고 다시 시도해 주세요. 정산되지 않았으니 USDC는 빠져나가지 않았습니다.'
+      };
+    }
+    if (/settle/.test(r)) {
+      return {
+        title: '정산 단계에서 실패했습니다',
+        detail: '결제 시설이 정산을 마치지 못했습니다. (' + reason + ')',
+        hint: 'BaseScan에서 지갑의 최근 거래를 확인한 뒤 다시 시도해 주세요.'
+      };
+    }
+    return {
+      title: '결제가 거절되었습니다 (HTTP ' + status + ')',
+      detail: '결제 시설(Facilitator)이 서명을 승인하지 않았습니다. (' + reason + ')',
+      hint: 'USDC는 빠져나가지 않았습니다. 잠시 뒤 다시 시도해 주세요.'
+    };
+  }
+
+  // ---- 결제 실행 ------------------------------------------------------------
+
+  async function runPayment() {
+    if (state.busy) return;
+    var provider = getProvider();
+    if (!provider) {
+      renderWallet();
+      showPaymentError(makeErr('시작 전', '메타마스크가 필요합니다',
+        '메타마스크 앱의 내장 브라우저에서 이 페이지를 열어 주세요.',
+        '주소창에 https://minmax10.com/x402-test.html 을 입력하면 됩니다.', 'window.ethereum 없음'));
+      return;
+    }
+    setBusy(true);
+    hideMessages();
+    resetSteps();
+    try {
+      // 0) 지갑 연결 · Base 확인
+      var accounts = await provider.request({ method: 'eth_accounts' });
+      if (!accounts || !accounts.length) accounts = await provider.request({ method: 'eth_requestAccounts' });
+      if (!accounts || !accounts.length) throw new Error('연결된 계정이 없습니다.');
+      var account = accounts[0];
+      state.account = account;
+      await ensureBase(provider);
+      renderWallet();
+      refreshBalance();
+
+      // 1) 402 결제 요청서
+      setStep('challenge', 'active', '402 응답과 PAYMENT-REQUIRED 헤더를 기다리는 중…');
+      var first = await fetch(CONFIG.apiUrl, {
+        method: 'GET',
+        headers: { accept: 'application/json' },
+        cache: 'no-store'
+      });
+      var prHeader = first.headers.get('payment-required');
+      if (first.status !== 402 || !prHeader) {
+        var firstText = '';
+        try { firstText = await first.text(); } catch (e0) {}
+        throw makeErr('결제 요청 받기', '결제 요구(402)를 받지 못했습니다',
+          '서버가 HTTP ' + first.status + ' 로 응답했습니다. 정상이라면 402와 PAYMENT-REQUIRED 헤더가 와야 합니다.',
+          '잠시 뒤 다시 시도해 주세요. 이 단계에서는 결제가 일어나지 않았습니다.',
+          'HTTP ' + first.status + ' · ' + firstText.slice(0, 500));
+      }
+      var challenge = decodeHeaderJson(prHeader);
+      if (!challenge || !Array.isArray(challenge.accepts) || !challenge.accepts.length) {
+        throw makeErr('결제 요청 받기', 'PAYMENT-REQUIRED 헤더를 읽지 못했습니다',
+          '헤더 값이 x402 v2 형식이 아닙니다.',
+          '페이지를 새로고침한 뒤 다시 시도해 주세요.', String(prHeader).slice(0, 300));
+      }
+      els.rawChallenge.textContent = JSON.stringify(challenge, null, 2);
+      els.rawBox.hidden = false;
+
+      var req = null;
+      for (var i = 0; i < challenge.accepts.length; i++) {
+        var a = challenge.accepts[i];
+        if (a && a.scheme === 'exact' && a.network === 'eip155:8453') { req = a; break; }
+      }
+      if (!req) req = challenge.accepts[0];
+      if (req.network !== 'eip155:8453') {
+        throw makeErr('결제 요청 받기', '지원하지 않는 결제 네트워크입니다',
+          '서버가 요구한 네트워크: ' + req.network + ' (이 페이지는 Base 8453 전용입니다).',
+          '');
+      }
+      if (!req.extra || !req.extra.name || !req.extra.version) {
+        throw makeErr('결제 요청 받기', 'EIP-712 도메인 정보가 없습니다',
+          'PAYMENT-REQUIRED의 extra.name / extra.version이 비어 있습니다.', '');
+      }
+      setStep('challenge', 'done', '$' + formatUsdc(req.amount) + ' USDC · 받는 주소 ' + shortAddr(req.payTo));
+
+      // 2) EIP-712 서명 (TransferWithAuthorization)
+      setStep('sign', 'active', '메타마스크 서명 창에서 승인해 주세요…');
+      var now = Math.floor(Date.now() / 1000);
+      var ttl = Number(req.maxTimeoutSeconds) || 300;
+      var validBefore = String(now + ttl);
+      var nonce = randomNonce();
+      var authorization = {
+        from: account,
+        to: req.payTo,
+        value: String(req.amount),
+        validAfter: '0',
+        validBefore: validBefore,
+        nonce: nonce
+      };
+      var typedData = {
+        types: {
+          EIP712Domain: [
+            { name: 'name', type: 'string' },
+            { name: 'version', type: 'string' },
+            { name: 'chainId', type: 'uint256' },
+            { name: 'verifyingContract', type: 'address' }
+          ],
+          TransferWithAuthorization: [
+            { name: 'from', type: 'address' },
+            { name: 'to', type: 'address' },
+            { name: 'value', type: 'uint256' },
+            { name: 'validAfter', type: 'uint256' },
+            { name: 'validBefore', type: 'uint256' },
+            { name: 'nonce', type: 'bytes32' }
+          ]
+        },
+        primaryType: 'TransferWithAuthorization',
+        domain: {
+          name: req.extra.name,
+          version: req.extra.version,
+          chainId: CONFIG.chainId,
+          verifyingContract: req.asset
+        },
+        message: authorization
+      };
+      var signature = await provider.request({
+        method: 'eth_signTypedData_v4',
+        params: [account, JSON.stringify(typedData)]
+      });
+      if (!signature || !/^0x[0-9a-fA-F]{130}$/.test(String(signature))) {
+        throw makeErr('서명', '서명 형식이 올바르지 않습니다',
+          '지갑이 65바이트 서명(0x + 130자)을 돌려주지 않았습니다.',
+          '메타마스크를 최신 버전으로 업데이트한 뒤 다시 시도해 주세요.', String(signature).slice(0, 120));
+      }
+      setStep('sign', 'done', 'EIP-712 서명 완료 · ' + shortAddr(signature) + ' · 유효 ' + Math.round(ttl / 60) + '분');
+
+      // 3) PAYMENT-SIGNATURE 로 재요청
+      setStep('retry', 'active', 'PAYMENT-SIGNATURE 헤더로 다시 요청하는 중…');
+      var paymentPayload = {
+        x402Version: challenge.x402Version || 2,
+        resource: challenge.resource,
+        accepted: req,
+        payload: { authorization: authorization, signature: signature }
+      };
+      els.rawPayload.textContent = JSON.stringify(paymentPayload, null, 2);
+      var sigHeader = b64encodeUtf8(JSON.stringify(paymentPayload));
+      var paid = await fetch(CONFIG.apiUrl, {
+        method: 'GET',
+        headers: { accept: 'application/json', 'PAYMENT-SIGNATURE': sigHeader },
+        cache: 'no-store'
+      });
+      var paidText = await paid.text();
+      var paidBody = null;
+      try { paidBody = JSON.parse(paidText); } catch (e1) {}
+      els.rawResponse.textContent = paidBody ? JSON.stringify(paidBody, null, 2) : paidText.slice(0, 4000);
+      var receipt = decodeHeaderJson(paid.headers.get('payment-response'));
+
+      if (!paid.ok) {
+        var errChallenge = decodeHeaderJson(paid.headers.get('payment-required'));
+        var reason = (errChallenge && errChallenge.error) || (paidBody && (paidBody.error || paidBody.message)) || ('HTTP ' + paid.status);
+        var explained = explainServerError(paid.status, reason, paidBody);
+        setStep('retry', 'fail', 'HTTP ' + paid.status + ' · ' + String(reason));
+        throw makeErr('재요청', explained.title, explained.detail, explained.hint,
+          'HTTP ' + paid.status + ' · ' + String(reason) + (paidBody ? '\n' + JSON.stringify(paidBody).slice(0, 800) : ''));
+      }
+      setStep('retry', 'done', '200 OK · 감사 결과 응답 받음');
+
+      // 4) 정산 영수증
+      setStep('settle', 'active', 'PAYMENT-RESPONSE 정산 영수증 확인 중…');
+      if (receipt && receipt.success === false) {
+        setStep('settle', 'fail', '정산 실패 · ' + (receipt.errorReason || 'unknown'));
+        throw makeErr('정산', '정산이 완료되지 않았습니다',
+          '결제 시설이 정산을 거부했습니다: ' + (receipt.errorReason || '알 수 없음'),
+          'BaseScan에서 지갑의 최근 거래를 확인한 뒤 다시 시도해 주세요.', JSON.stringify(receipt, null, 2));
+      }
+      var txHash = receipt && receipt.transaction ? String(receipt.transaction) : '';
+      setStep('settle', 'done', txHash ? '정산 완료 · ' + shortAddr(txHash) : 'PAYMENT-RESPONSE 헤더가 없습니다');
+      renderResult({
+        txHash: txHash,
+        body: paidBody,
+        payer: (receipt && receipt.payer) || account,
+        amount: req.amount
+      });
+    } catch (err) {
+      if (err && err.isPaymentError) {
+        showPaymentError(err);
+      } else if (err && (err.name === 'TypeError' || /failed to fetch|networkerror|load failed|network request failed/i.test(String(err.message || '')))) {
+        markActiveStepFailed();
+        showPaymentError(makeErr('진행', '서버에 연결하지 못했습니다',
+          '인터넷 연결을 확인하고 다시 시도해 주세요.',
+          '요청이 서버에 닿지 않았으니 결제도 일어나지 않았습니다.', String((err && err.message) || err)));
+      } else {
+        var w = explainWalletError(err, '진행');
+        showPaymentError(makeErr('진행', w.title, w.detail, w.hint, w.raw));
+      }
+      markActiveStepFailed();
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  function renderResult(info) {
+    els.errorBox.hidden = true;
+    els.result.hidden = false;
+    if (info.txHash) {
+      els.txHash.textContent = info.txHash;
+      els.txLink.href = 'https://basescan.org/tx/' + info.txHash;
+      els.txLink.hidden = false;
+      els.copyTx.hidden = false;
+    } else {
+      els.txHash.textContent = '정산 영수증(PAYMENT-RESPONSE)에 트랜잭션 해시가 없습니다';
+      els.txLink.hidden = true;
+      els.copyTx.hidden = true;
+    }
+    els.rAmount.textContent = '$' + formatUsdc(info.amount) + ' USDC';
+    els.rPayer.textContent = info.payer || '-';
+    els.rPayer.title = info.payer || '';
+    els.rTime.textContent = formatTime(new Date());
+
+    var body = info.body || {};
+    els.rSummary.textContent = (typeof body.summary === 'string' && body.summary)
+      ? body.summary
+      : '응답 본문에 요약 문장이 없습니다. 아래 원문을 확인해 주세요.';
+
+    els.rPills.innerHTML = '';
+    function addPill(k, v, tone) {
+      var span = document.createElement('span');
+      span.className = 'pill' + (tone ? ' ' + tone : '');
+      var b = document.createElement('b');
+      b.textContent = k;
+      var i = document.createElement('i');
+      i.textContent = v;
+      span.appendChild(b);
+      span.appendChild(i);
+      els.rPills.appendChild(span);
+    }
+    if (body.risk) {
+      var grade = String(body.risk.grade || '-');
+      var score = typeof body.risk.score === 'number' ? ' (' + body.risk.score + '점)' : '';
+      var tone = (grade === 'high' || grade === 'critical') ? 'warn' : (grade === 'low' ? 'ok' : '');
+      addPill('위험 등급', grade + score, tone);
+      if (Array.isArray(body.risk.findings)) addPill('발견 사항', body.risk.findings.length + '건', body.risk.findings.length ? 'warn' : 'ok');
+    }
+    if (body.jwks) {
+      if (typeof body.jwks.keyCount === 'number') addPill('키 개수', body.jwks.keyCount + '개');
+      if (Array.isArray(body.jwks.keyTypes) && body.jwks.keyTypes.length) addPill('키 종류', body.jwks.keyTypes.join(', '));
+    }
+    if (body.target && body.target.status) addPill('대상 HTTP', String(body.target.status));
+    if (body.generatedAt) addPill('생성 시각', formatTime(body.generatedAt));
+
+    els.rBody.textContent = info.body ? JSON.stringify(info.body, null, 2) : '(응답 본문 없음)';
+    try { els.result.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+  }
+
+  function copyTxHash() {
+    var text = els.txHash.textContent || '';
+    if (!text || text.indexOf('0x') !== 0) {
+      showToast('복사할 해시가 없습니다');
+      return;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showToast('트랜잭션 해시를 복사했습니다');
+      }, function () {
+        showToast('복사가 막혔습니다. 해시를 길게 눌러 선택해 주세요');
+      });
+    } else {
+      showToast('해시를 길게 눌러 선택해 주세요');
+    }
+  }
+
+  function init() {
+    var provider = getProvider();
+    renderWallet();
+    if (provider) {
+      refreshWalletState();
+      if (typeof provider.on === 'function') {
+        provider.on('accountsChanged', function (accs) {
+          state.account = accs && accs.length ? accs[0] : null;
+          renderWallet();
+          refreshBalance();
+        });
+        provider.on('chainChanged', function (cid) {
+          state.chainId = normalizeChainId(cid);
+          renderWallet();
+          refreshBalance();
+        });
+      }
+    }
+    els.btnConnect.addEventListener('click', connectAndSwitch);
+    els.btnPay.addEventListener('click', runPayment);
+    els.copyTx.addEventListener('click', copyTxHash);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>
