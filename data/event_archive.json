@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:19:49+09:00",
+ "updated": "2026-12-21T06:34:35+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -1350,6 +1350,87 @@
    "sourceNote": "한푼줍줍 신규 목록과 스톤헨지 인스타그램 게시물 확인(2026-12-20)"
   },
   {
+   "id": "declassy-global-product-comment-2026",
+   "title": "2026 세계일류상품 선정 기념 축하 댓글 이벤트 — 올리브영 기프트카드 3만원 10명",
+   "organizer": "디클래시",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "올리브영 기프트카드 3만원권",
+   "winners": "10명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "2026-12-31 마감",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "디클래시 공식 인스타그램을 팔로우합니다",
+    "게시물에 나온 문구를 넣어 세계일류상품 선정을 축하하는 댓글을 남깁니다",
+    "친구 태그는 선택사항입니다 · 폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "디클래시가 12월 31일까지 2026 세계일류상품 선정 기념 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 나온 축하 문구를 넣어 댓글을 남기면 추첨으로 10명에게 올리브영 기프트카드 3만원권을 줍니다.",
+   "tip": "게시물이 지정한 문구를 그대로 넣고 축하하는 한 문장을 더하면 좋습니다. 친구 태그는 필수가 아닙니다.",
+   "url": "https://www.instagram.com/p/Dg9EIoSlBpw/",
+   "sourceNote": "한푼줍줍 신규 목록과 디클래시 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "busan-port-homepage-satisfaction-2026",
+   "title": "2026년 부산항만공사 홈페이지 만족도 조사 — 모바일 커피쿠폰 20명",
+   "organizer": "부산항만공사(BPA)",
+   "category": "vote",
+   "tag": "설문",
+   "reward": "모바일 커피쿠폰",
+   "winners": "20명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "2026-12-18 ~ 12-31",
+   "estimatedMinutes": 4,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "eligibility": [
+    "부산항만공사 홈페이지를 이용한 누구나 참여할 수 있습니다",
+    "이용자 유형·연령대·방문 목적·만족도 등 설문에 응답합니다",
+    "경품 응모는 선택사항으로 이름과 휴대전화번호를 입력합니다",
+    "로그인 없이 구글폼으로 제출합니다"
+   ],
+   "summary": "부산항만공사가 12월 31일까지 홈페이지 만족도 조사를 진행합니다. 이용자 유형과 방문 목적, 홈페이지 만족도, 개선 항목과 의견을 묻는 설문에 답하고 경품 응모에 이름과 휴대전화번호를 남기면 20명을 추첨해 모바일 커피쿠폰을 줍니다.",
+   "tip": "전체 만족도에서 '보통'을 고르면 세부 문항을 건너뛰고 개선 항목과 의견으로 넘어가 2~3분이면 끝납니다. 의견란에는 개인정보를 적지 말라고 안내하고 있습니다.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQHo_4l-rV6SpZt-csTup9-B1n0EzGGYa05wWwxgY1FrVbdw/viewform",
+   "sourceNote": "한푼줍줍 신규 목록과 부산항만공사 구글폼 확인(2026-12-21)"
+  },
+  {
    "id": "geumgang-fine-dust-ox-quiz-2026",
    "title": "제8차 미세먼지 계절관리제 시민과 함께하는 OX 퀴즈 — 추첨 50명",
    "organizer": "금강유역환경청",
@@ -1621,6 +1702,125 @@
    "tip": "유튜브 계정으로 구독과 댓글을 남겨야 합니다.",
    "url": "https://www.instagram.com/p/DhCRRX4BOU9/",
    "sourceNote": "한푼줍줍 신규 목록과 청도군 인스타그램 게시물 확인(2026-12-20)"
+  },
+  {
+   "id": "malhaebocca-launch-follow-2026",
+   "title": "말해보카 런칭 기념 팔로우 이벤트 — 올리브영 기프트카드 1만원 30명",
+   "organizer": "말해보카",
+   "category": "gift",
+   "tag": "팔로우",
+   "reward": "올리브영 기프트카드 1만원권",
+   "winners": "30명",
+   "deadline": "2026-12-30T23:59:00+09:00",
+   "deadlineNote": "2026-12-30 마감",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "30명",
+    "count": 30
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "말해보카 공식 인스타그램을 팔로우합니다",
+    "게시물 퀴즈의 빈칸 정답을 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "말해보카가 12월 30일까지 런칭 기념 팔로우 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물의 퀴즈 정답을 댓글로 남기면 추첨으로 30명에게 올리브영 기프트카드 1만원권을 줍니다.",
+   "tip": "퀴즈는 게시물에 적힌 문장의 빈칸을 채우는 형식으로, 정답은 두 글자입니다. 댓글에 정답과 짧은 소감을 함께 적으면 참여가 확인하기 쉽습니다.",
+   "url": "https://www.instagram.com/p/Dg_i1x1RqWC/",
+   "sourceNote": "한푼줍줍 신규 목록과 말해보카 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "oneofdam-2027-wish-comment-2026",
+   "title": "원오브뎀? 원하면뎀! 2027 새해 소원 이벤트 — 립밤 10명",
+   "organizer": "원오브뎀",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "원오브뎀 컬러 핏 립밤 더스크베리",
+   "winners": "10명",
+   "deadline": "2026-12-30T23:59:00+09:00",
+   "deadlineNote": "12-16 ~ 12-30 (당첨자 발표 12-31)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "1인 1계정으로 인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "원오브뎀 이벤트 게시물에 좋아요를 누르고 2027년 이루고 싶은 소원을 댓글로 남깁니다",
+    "원오브뎀 인스타그램을 팔로우하면 당첨 확률이 올라갑니다(선택)",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "원오브뎀이 12월 30일까지 2027 새해 소원 댓글 이벤트를 진행합니다. 게시물에 좋아요를 누르고 2027년에 이루고 싶은 소원을 댓글로 남기면 추첨으로 10명에게 컬러 핏 립밤 더스크베리를 줍니다.",
+   "tip": "소원은 한두 문장으로 구체적으로 적으면 좋습니다. 인스타그램과 스레드 이벤트가 각각 열려 있어 둘 다 참여할 수 있고, 발표는 12월 31일입니다.",
+   "url": "https://www.instagram.com/p/DhAMfQ4kggQ/",
+   "sourceNote": "한푼줍줍 신규 목록과 원오브뎀 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "imnotbottle-tumbler-comment-2026",
+   "title": "아임보틀 텀블러 댓글 이벤트 — 선택한 컬러의 텀블러 5명",
+   "organizer": "아임보틀",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "선택한 컬러의 텀블러",
+   "winners": "5명",
+   "deadline": "2026-12-30T23:59:00+09:00",
+   "deadlineNote": "2026-12-30 마감",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "성명",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성명"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "아임보틀 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "가장 마음에 드는 텀블러 컬러를 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "아임보틀이 12월 30일까지 텀블러 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 마음에 드는 텀블러 컬러를 댓글로 남기면 추첨으로 5명에게 해당 컬러의 텀블러를 줍니다.",
+   "tip": "게시물에 소개된 컬러 이름과 함께 쓰고 싶은 상황을 한 문장 덧붙이면 좋습니다.",
+   "url": "https://www.instagram.com/p/Dg9kNhEE8IF/",
+   "sourceNote": "한푼줍줍 신규 목록과 아임보틀 인스타그램 게시물 확인(2026-12-21)"
   },
   {
    "id": "eoli-snow-prediction-comment-2026",
@@ -3926,6 +4126,127 @@
    "sourceNote": "한푼줍줍 신규 목록과 보노 인스타그램 게시물 확인(2026-12-20)"
   },
   {
+   "id": "skt-phone-quiz-comment-2026",
+   "title": "SK텔레콤 '궁금한 게 생기면 일단 전화하라는' 이벤트 — 배달의민족 1만원 20명",
+   "organizer": "SK텔레콤",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "배달의민족 1만원권",
+   "winners": "20명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "2026-12-27 마감",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "SK텔레콤 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "게시물에 나온 전화번호 퀴즈의 정답과 짧은 감상평을 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "SK텔레콤이 12월 27일까지 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤, 영상에 나온 전화번호 형식의 퀴즈 정답과 감상평을 댓글로 남기면 추첨으로 20명에게 배달의민족 1만원권을 줍니다.",
+   "tip": "정답은 게시물 본문에 나와 있습니다. 정답과 함께 전화로 AI를 쓴다는 설정에 맞는 한두 문장을 적으면 좋습니다.",
+   "url": "https://www.instagram.com/p/DhEhjf1hG3k/",
+   "sourceNote": "한푼줍줍 신규 목록과 SK텔레콤 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "kla-dishsoap-4line-comment-2026",
+   "title": "클라 주방세제 센시티브 출시 기념 '주방세제' 4행시 이벤트 — 30명",
+   "organizer": "클라",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "주방 듀오 세트·소프넛 액상 세탁세제·주방세제 센시티브",
+   "winners": "30명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "2026-12-27 마감",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "30명",
+    "count": 30
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "클라 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "주(주)·방·세·제로 시작하는 4행시를 댓글로 남깁니다",
+    "4행시 없이 응원 댓글만 남겨도 추첨 대상이 됩니다 · 폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "클라가 12월 27일까지 주방세제 센시티브 출시 기념 4행시 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 주·방·세·제로 시작하는 4행시를 댓글로 남기면 추첨으로 30명에게 주방세제와 세탁세제 세트를 줍니다.",
+   "tip": "4행시의 각 행을 주·방·세·제로 시작하고 댓글에서 줄바꿈을 유지하면 읽기 좋습니다. 4행시가 어려우면 응원 댓글만으로도 추첨 대상입니다.",
+   "url": "https://www.instagram.com/p/DhEhkNmkz1M/",
+   "sourceNote": "한푼줍줍 신규 목록과 클라 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "hanacard-travelogplus-japan-comment-2026",
+   "title": "하나카드 트래블로그플러스 일본 여행 이벤트 — 파리바게뜨 롤케익 5명",
+   "organizer": "하나카드",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "파리바게뜨 산딸기 듬뿍 롤케익",
+   "winners": "5명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "2026-12-27 마감",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "성명",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성명"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "하나카드 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "일본 여행에서 가고 싶은 도시를 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "하나카드가 12월 27일까지 트래블로그플러스 일본 여행 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 일본에서 가고 싶은 도시를 댓글로 남기면 추첨으로 5명에게 파리바게뜨 산딸기 듬뿍 롤케익을 줍니다.",
+   "tip": "도시 이름 하나에 그 이유를 짧게 붙이면 좋습니다. 일본 여행 경험이 없어도 참여할 수 있습니다.",
+   "url": "https://www.instagram.com/p/DhEinpqv8JR/",
+   "sourceNote": "한푼줍줍 신규 목록과 하나카드 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
    "id": "gangnam-culture-foundation-pr-survey-2026",
    "title": "강남문화재단 「2026년 12월 홍보 이벤트 만족도 조사」",
    "organizer": "강남문화재단",
@@ -4125,6 +4446,45 @@
    "tip": "댓글 문구는 공지에 적힌 그대로 남기면 됩니다. 경품 배송을 위해 당첨 시 개인정보를 요청받을 수 있습니다.",
    "url": "https://www.instagram.com/p/DhJx7ihoG_X/",
    "sourceNote": "한푼줍줍 신규 목록과 백산수 인스타그램 게시물 확인(2026-12-20)"
+  },
+  {
+   "id": "crispiefresh-low-sugar-bowl-comment-2026",
+   "title": "크리스피프레시 저당덮밥 네 글자 기대평 이벤트 — 1만원권 5명",
+   "organizer": "크리스피프레시",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "1만원권",
+   "winners": "5명",
+   "deadline": "2026-12-26T23:59:00+09:00",
+   "deadlineNote": "2026-12-26 마감",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "크리스피프레시 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "저당덮밥 메뉴에 어울리는 네 글자 기대평을 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "크리스피프레시가 12월 26일까지 저당덮밥 네 글자 기대평 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 저당덮밥에 어울리는 네 글자를 댓글로 남기면 추첨으로 5명에게 1만원권을 줍니다.",
+   "tip": "네 글자 기대평에는 '당걱정끝'처럼 저당이라는 특징을 살린 표현이 어울립니다. 글자 수를 꼭 네 글자로 맞춰 주세요.",
+   "url": "https://www.instagram.com/p/Dg_7dPuyIjB/",
+   "sourceNote": "한푼줍줍 신규 목록과 크리스피프레시 인스타그램 게시물 확인(2026-12-21)"
   },
   {
    "id": "donghak-december-quiz-2026",
@@ -5791,6 +6151,86 @@
    "sourceNote": "한-아세안센터 인스타그램(@asean_korea_centre) 게시물과 한푼줍줍 상세 확인(2026-12-20)"
   },
   {
+   "id": "kia-ev-v2l-yearend-recipe-2026",
+   "title": "기아 EV V2L 연말 요리 댓글 이벤트 — BHC 뿌링클치킨 5명",
+   "organizer": "기아",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "BHC 뿌링클치킨",
+   "winners": "5명",
+   "deadline": "2026-12-24T23:59:00+09:00",
+   "deadlineNote": "2026-12-24 마감",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "성명",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성명"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "기아 공식 인스타그램(@kia.kor)을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "EV V2L로 만들어 보고 싶은 연말 요리를 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "기아가 12월 24일까지 EV V2L 연말 요리 댓글 이벤트를 진행합니다. 공식 인스타그램(@kia.kor)을 팔로우하고 게시물에 좋아요를 누른 뒤 EV V2L로 만들어 보고 싶은 연말 요리를 댓글로 남기면 추첨으로 5명에게 BHC 뿌링클치킨을 줍니다.",
+   "tip": "차박·캠핑처럼 실내에서 전기포트와 그릴을 쓰는 장면과 요리 이름을 한 줄로 적으면 좋습니다. 비공개 계정은 당첨에서 빠질 수 있습니다.",
+   "url": "https://www.instagram.com/p/Dg9jEIxCfgY/",
+   "sourceNote": "한푼줍줍 신규 목록과 기아 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "psai-christmas-follow-2026",
+   "title": "PSAI 크리스마스 팔로우 이벤트 — 스타벅스 5,000원 기프티콘 10명",
+   "organizer": "PSAI",
+   "category": "gift",
+   "tag": "팔로우",
+   "reward": "스타벅스 5,000원 기프티콘",
+   "winners": "10명",
+   "deadline": "2026-12-24T23:59:00+09:00",
+   "deadlineNote": "2026-12-24 마감",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "PSAI 공식 인스타그램(@psai.kr)을 팔로우합니다",
+    "별도 댓글이나 폼 제출은 없습니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "PSAI가 12월 24일까지 크리스마스 팔로우 이벤트를 진행합니다. 공식 인스타그램(@psai.kr)을 팔로우한 뒤 추첨으로 10명에게 스타벅스 5,000원 기프티콘을 줍니다.",
+   "tip": "팔로우만 하면 되는 가장 간단한 형태입니다. 추첨 전에 팔로우를 유지하세요.",
+   "url": "https://www.instagram.com/p/DgtmiPNR8wR",
+   "sourceNote": "한푼줍줍 신규 목록과 PSAI 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
    "id": "sh-integrity-factchecker-quiz-2026",
    "title": "SH 청렴일보 읽고 시민 팩트체커 퀴즈 풀면 커피 기프티콘 100명",
    "organizer": "서울주택도시개발공사(SH)",
@@ -6569,6 +7009,88 @@
    "tip": "게시물의 초성과 힌트를 보고 정답을 적으면 됩니다.",
    "url": "https://www.instagram.com/p/Dg9NXKXpFsj/",
    "sourceNote": "한푼줍줍 신규 목록과 아임팩킹 인스타그램 게시물 확인(2026-12-20)"
+  },
+  {
+   "id": "coper-christmas-mela-cream-comment-2026",
+   "title": "코페르 크리스마스 멜라 크림 댓글 이벤트 — 멜라 크림 5명",
+   "organizer": "코페르",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "멜라 크림",
+   "winners": "5명",
+   "deadline": "2026-12-23T23:59:00+09:00",
+   "deadlineNote": "12-18 ~ 12-23 (당첨자 DM 발송 12-24)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "SNS 아이디",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "SNS 아이디"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "공개 인스타그램 계정을 쓰는 누구나 참여할 수 있습니다",
+    "코페르 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "멜라 크림에 대한 기대평이나 후기를 댓글로 남깁니다",
+    "스토리 공유는 당첨 확률 올리기(선택) · 폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "코페르가 12월 23일까지 크리스마스 멜라 크림 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 멜라 크림 기대평이나 후기를 댓글로 남기면 추첨으로 5명에게 멜라 크림을 줍니다.",
+   "tip": "겨울철 피부 고민처럼 크림을 찾게 되는 상황 한 가지와 기본적인 사용감을 적으면 좋습니다. 당첨자는 12월 24일 DM으로 안내합니다.",
+   "url": "https://www.instagram.com/p/DhFYrZ4E9Xp/",
+   "sourceNote": "한푼줍줍 신규 목록과 코페르 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "drpepti-yearend-thanks-comment-2026",
+   "title": "닥터펩티 연말 감사 댓글 이벤트 — 펩타이드 앰플·넥 크림 10명",
+   "organizer": "닥터펩티",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "펩타이드 볼륨 에센스 2.0 5명 · 펩타이드 볼륨 넥 크림 5명",
+   "winners": "10명",
+   "deadline": "2026-12-23T23:59:00+09:00",
+   "deadlineNote": "2026-12-23 마감",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "성명",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성명"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "닥터펩티 공식 인스타그램을 팔로우합니다",
+    "받고 싶은 제품 이름과 하트 이모지를 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "닥터펩티가 12월 23일까지 연말 감사 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 받고 싶은 제품 이름과 하트 이모지를 댓글로 남기면 추첨으로 10명에게 펩타이드 볼륨 에센스 2.0과 넥 크림을 줍니다.",
+   "tip": "에센스 5명·넥 크림 5명으로 나뉘어 있어 받고 싶은 제품 이름을 정확히 적어야 합니다.",
+   "url": "https://www.instagram.com/p/DhCHA7pkvL_/",
+   "sourceNote": "한푼줍줍 신규 목록과 닥터펩티 인스타그램 게시물 확인(2026-12-21)"
   },
   {
    "id": "policy-talk-k-q4-vote-2026",
@@ -7612,6 +8134,84 @@
    "tip": "게시물 안내에 따라 정답을 제출하면 됩니다.",
    "url": "https://www.instagram.com/p/Dg_slrsmOkM/",
    "sourceNote": "한푼줍줍 신규 목록과 울산큰애기 인스타그램 게시물 확인(2026-12-20)"
+  },
+  {
+   "id": "coupang-christmas-jamcon-comment-2026",
+   "title": "쿠팡 미리 크리스마스 잼컨 댓글 이벤트 — 귤 한 박스 10명",
+   "organizer": "쿠팡",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "귤 한 박스",
+   "winners": "10명",
+   "deadline": "2026-12-22T23:59:00+09:00",
+   "deadlineNote": "12-18 ~ 12-22 (당첨자 발표 12-24)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "쿠팡 공식 인스타그램(@coupang)을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "미리 크리스마스 잼컨 영상 속에서 손을 든다고 댓글을 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "쿠팡이 12월 22일까지 미리 크리스마스 잼컨 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 참여하면 추첨으로 10명에게 귤 한 박스를 줍니다.",
+   "tip": "댓글에는 게시물이 요청한 짧은 말과 함께 영상 속 장면을 한 마디 곁들이면 좋습니다. 발표는 12월 24일입니다.",
+   "url": "https://www.instagram.com/p/DhFNXbyB0eL/",
+   "sourceNote": "한푼줍줍 신규 목록과 쿠팡 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "switbalance-eightball-comment-2026",
+   "title": "스윗밸런스 에잇볼 최애 맛 댓글 이벤트 — 에잇볼 2종 20명",
+   "organizer": "스윗밸런스",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "에잇볼 2종",
+   "winners": "20명",
+   "deadline": "2026-12-22T23:59:00+09:00",
+   "deadlineNote": "12-18 ~ 12-22 (당첨자 발표 12-24)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "스윗밸런스 공식 인스타그램을 팔로우합니다",
+    "1~4번 중 최애 맛 번호와 좋아하는 이유를 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "스윗밸런스가 12월 22일까지 에잇볼 최애 맛 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 1~4번 메뉴 중 최애 맛 번호와 좋아하는 이유를 댓글로 남기면 추첨으로 20명에게 에잇볼 2종을 줍니다.",
+   "tip": "번호와 함께 맛을 설명하는 한 문장을 적으면 좋습니다. 발표는 12월 24일입니다.",
+   "url": "https://www.instagram.com/p/DhEhe3nFkkS/",
+   "sourceNote": "한푼줍줍 신규 목록과 스윗밸런스 인스타그램 게시물 확인(2026-12-21)"
   },
   {
    "id": "mpva-culture-quiz-2026-12",
@@ -8758,6 +9358,45 @@
    "tip": "정답은 댓글이 아니라 고정 댓글 링크의 네이버폼에만 적어야 합니다. 띄어쓰기·표기는 공지 그대로 쓰고, 친구 태그는 필수가 아닌 확률 업 요소입니다.",
    "url": "https://www.instagram.com/p/DhCioi7vy6L/",
    "sourceNote": "이벤트하우스 323458 상세와 강원콘텐츠코리아랩 인스타그램 게시물·이벤트모아 안내 확인(2026-12-20)"
+  },
+  {
+   "id": "mercure-seoul-magok-2nd-comment-2026",
+   "title": "머큐어 서울 마곡 2주년 댓글 이벤트 — 객실·뷔페·키캡 12명",
+   "organizer": "머큐어 서울 마곡",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "스위트 객실·수페리어 객실·모아시스 뷔페·머큐어 키캡",
+   "winners": "12명",
+   "deadline": "2026-12-21T23:59:00+09:00",
+   "deadlineNote": "2026-11-19 ~ 12-21 (당첨자 개별 DM, 조기 발표 가능)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "12명",
+    "count": 12
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "머큐어 서울 마곡 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "① 객실 ② 뷔페 ③ M Lounge & Bar ④ 수영장 중 가장 끌리는 겨울의 순간을 골라 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "머큐어 서울 마곡이 12월 21일까지 2주년 기념 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 네 가지 겨울의 순간 중 가장 끌리는 것을 댓글로 고르면 추첨으로 스위트 객실·수페리어 객실·모아시스 뷔페·머큐어 키캡 등 12명에게 줍니다.",
+   "tip": "번호와 함께 고른 이유를 한 문장 보태면 좋습니다. 마감이 12월 21일이라 오늘 안에 댓글을 남겨야 합니다.",
+   "url": "https://www.instagram.com/p/Df6synLu4QZ/",
+   "sourceNote": "한푼줍줍 신규 목록과 머큐어 서울 마곡 인스타그램 게시물 확인(2026-12-21)"
   },
   {
    "id": "visitbusan-award-survey-2026",
