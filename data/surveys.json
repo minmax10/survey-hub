@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:25:00+09:00",
+  "updated": "2026-12-20T10:37:51+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,44 @@
     }
   ],
   "items": [
+    {
+      "id": "kspokrace-speedclub-quiz-2026",
+      "title": "경륜경정 SPEED CLUB 슬기로운 준빵생활 영상 퀴즈 — 신세계상품권 1만원 50명",
+      "organizer": "국민체육진흥공단 경륜경정",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "신세계상품권 1만원",
+      "winners": "50명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "2026-12-18 ~ 12-25 (당첨자 발표 12-30)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "공고 참조",
+        "level": "unknown",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "캡처·인증 첨부 필요"
+      },
+      "eligibility": [
+        "경륜경정 SPEED CLUB 공식 유튜브 채널을 구독합니다",
+        "준빵조교가 출연한 '슬기로운 준빵생활' 영상(경륜장 가서 인생 공부한다던 사람의 최후)을 시청합니다",
+        "영상 댓글에 센터 명칭 퀴즈 정답과 감상평을 함께 남깁니다"
+      ],
+      "summary": "국민체육진흥공단 경륜경정이 12월 25일까지 '슬기로운 준빵생활' 영상 시청 퀴즈 이벤트를 진행합니다. SPEED CLUB 공식 유튜브 채널을 구독하고 준빵조교가 출연한 영상을 본 뒤 댓글에 센터 명칭 정답과 감상평을 남기면 추첨으로 50명에게 신세계상품권 1만원을 줍니다. 당첨자는 12월 30일 발표합니다.",
+      "tip": "정답은 영상 댓글에 다수 올라온 센터 명칭을 참고하고, 표기는 공식 공지 그대로 쓰세요. 구독 화면과 댓글 화면을 캡처해 두면 편합니다.",
+      "url": "https://www.youtube.com/watch?v=3nMpXSVwdC0",
+      "sourceNote": "이벤트하우스 323453 상세와 경륜경정 SPEED CLUB 유튜브 채널 확인(2026-12-20)"
+    },
     {
       "id": "chorogusan-winter-newsletter-quiz-2026",
       "title": "초록우산 2026 겨울호 소식지 퀴즈 — 투썸 카페라테 커피 쿠폰 10명",
