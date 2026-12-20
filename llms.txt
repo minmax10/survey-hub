@@ -1,0 +1,25 @@
+# AnswerPick (minmax10.com)
+
+> AnswerPick is a Korean directory of open surveys, giveaways, public votes, research panels and events, with a free summary feed and x402-paid structured APIs for AI agents.
+
+## Free
+
+- [Homepage](https://minmax10.com/): Today's open surveys and events, in Korean.
+- [Event directory](https://minmax10.com/events/): One page per open item, with eligibility and participation notes.
+- [Summary feed](https://minmax10.com/data/surveys.json): JSON summary of open items for crawlers and same-origin pages (id, title, org, category, reward, deadline, summary, pageUrl).
+- [Guides](https://minmax10.com/guides/): Korean explainers on surveys, privacy and small money routines.
+- [API and data usage](https://minmax10.com/api-access.html): What may be quoted, what is not, and how to request a key.
+
+## Paid API (x402 v2, USDC on Base)
+
+Each endpoint is a GET, answers HTTP 402 with a base64 PAYMENT-REQUIRED header while unpaid, and settles in USDC on Base mainnet (eip155:8453). No account or API key is required; an invalid query returns 400 and is not settled.
+
+- [GET /api/v1/events](https://minmax10.com/api/v1/events) - $0.005: Full structured feed of Korean surveys, giveaways, public votes, research panels and events (Korean text; filters: limit, category, q).
+- [GET /api/v1/events/en](https://minmax10.com/api/v1/events/en) - $0.003: English-keyed feed with English category labels, ISO deadlines, days remaining and estimated effort; titles and summaries stay in Korean (filters: limit, category, days, q).
+- [GET /api/v1/jwks-audit](https://minmax10.com/api/v1/jwks-audit?url=https%3A%2F%2Fexample.com%2F.well-known%2Fjwks.json) - $0.002: Real-time JWKS cache and security audit. Takes ?url=<https_jwks_url> and returns Cache-Control/max-age, ETag/Last-Modified/Expires/Age, key count, key types, algorithms and sizes, a stale/revocation risk grade and findings. https on port 443 only; private, loopback and internal hosts are rejected.
+
+## Machine-readable
+
+- [OpenAPI 3.1](https://minmax10.com/openapi.json): Endpoints, parameters and x-payment-info prices.
+- [x402 manifest](https://minmax10.com/.well-known/x402): x402 v2 resource-server manifest (eip155:8453, USDC, payTo).
+- [Sitemap](https://minmax10.com/sitemap.xml)
