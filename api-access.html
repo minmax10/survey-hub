@@ -9,7 +9,7 @@
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
 <title>공고 데이터 이용 안내 | 앤서픽</title>
-<meta name="description" content="앤서픽 공고 데이터를 인용할 때 지켜 주실 기준, 목록 파일(/data/surveys.json)의 자동 수집 제한, 전체 데이터를 쓰는 유료 API(/api/v1/surveys) 키 발급 방법을 안내합니다.">
+<meta name="description" content="앤서픽 공고 데이터를 인용할 때 지켜 주실 기준, 목록 파일(/data/surveys.json)의 자동 수집 제한, 전체 데이터를 쓰는 유료 API(x402, USDC 요금) 안내입니다.">
 <meta name="robots" content="index,follow">
 <meta name="google-adsense-account" content="ca-pub-1010841568199131">
 <link rel="canonical" href="https://minmax10.com/api-access.html">
@@ -49,7 +49,7 @@
 <main class="wrap">
   <article class="doc">
     <h1>공고 데이터 이용 안내</h1>
-    <p class="updated">최종 수정 2026-12-15</p>
+    <p class="updated">최종 수정 2026-12-21</p>
 
     <p>
       앤서픽의 공고 목록은 사람이 화면에서 조건을 비교하고 참여를 결정하도록 정리한 데이터입니다.
@@ -113,20 +113,32 @@
       하루 몇 건 수준의 개별 페이지 확인은 제한하지 않습니다.
     </p>
 
-    <h2>전체 데이터가 필요할 때 — API</h2>
+    <h2>전체 데이터가 필요할 때 — 유료 API</h2>
     <p>
-      목록을 자체 서비스·연구·자동화에 쓰려면 <code>/api/v1/surveys</code> 를 이용해 주세요.
-      발급받은 키를 <code>Authorization: Bearer &lt;키&gt;</code> 로 보내면 <code>/data/surveys.json</code> 과 같은 전체 데이터를 돌려드립니다.
-      키가 없거나 틀리면 <code>402 payment_required</code> 입니다.
+      목록을 자체 서비스·연구·자동화에 쓰려면 요청 1건마다 USDC로 결제하는 x402 API를 쓸 수 있습니다.
+      계정 가입이나 키 발급 없이 호출하고, 결제 조건은 <code>402</code> 응답의 <code>PAYMENT-REQUIRED</code> 헤더로 받습니다.
     </p>
-    <pre><code>curl -H "Authorization: Bearer &lt;발급받은 키&gt;" \
-  https://minmax10.com/api/v1/surveys</code></pre>
+    <table>
+      <thead>
+        <tr><th>엔드포인트</th><th>요금</th><th>내용</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>GET /api/v1/events</code></td><td>$0.005</td><td>한국어 설문·이벤트 전체 피드. <code>limit</code>·<code>category</code>·<code>q</code>로 거릅니다.</td></tr>
+        <tr><td><code>GET /api/v1/events/en</code></td><td>$0.003</td><td>영문 키 피드. 분류 이름, 마감 시각(ISO), 남은 일수, 예상 소요 시간을 영문으로 정리하고 제목·요약은 한국어 그대로 둡니다.</td></tr>
+        <tr><td><code>GET /api/v1/jwks-audit</code></td><td>$0.002</td><td>JWKS 캐시·보안 감사. <code>?url=</code>에 https JWKS 주소를 넣습니다.</td></tr>
+      </tbody>
+    </table>
+    <p>
+      결제는 Base 메인넷의 USDC로 하고, x402 v2 형식(<code>PAYMENT-SIGNATURE</code> 헤더)을 씁니다.
+      형식과 가격은 <code>/openapi.json</code>, 결제 조건 요약은 <code>/.well-known/x402</code> 에 있습니다.
+    </p>
+    <pre><code>curl https://minmax10.com/api/v1/events?limit=5</code></pre>
     <p>
       전체 데이터에는 위 요약본 항목에 더해 원문 신청 주소(<code>url</code>), 참여 요령(<code>tip</code>), 참여 조건(<code>eligibility</code>),
       예상 소요 시간(<code>estimatedMinutes</code>), 당첨 인원(<code>winners</code>), 확인 출처(<code>sourceNote</code>)가 담깁니다.
     </p>
     <p>
-      키 발급과 이용 조건(호출 한도·요금)은 메일 <a href="mailto:eddiehwang125@gmail.com">eddiehwang125@gmail.com</a> 로 문의해 주세요.
+      API 키 발급이나 이용 조건(호출 한도·요금) 문의는 메일 <a href="mailto:eddiehwang125@gmail.com">eddiehwang125@gmail.com</a> 로 보내 주세요.
       쓰실 목적과 예상 호출량을 함께 적어 주시면 회신이 빠릅니다.
     </p>
 

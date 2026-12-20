@@ -1,9 +1,12 @@
 User-agent: *
 Allow: /
+# 유료 API 경로는 검색 크롤링에서 제외
+Disallow: /api/v1/
 
 # 구글 검색·애드센스 크롤러는 항상 허용한다 (광고 게재·색인 유지)
 User-agent: Googlebot
 Allow: /
+Disallow: /api/v1/
 
 User-agent: Googlebot-Image
 Allow: /
