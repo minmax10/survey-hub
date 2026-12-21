@@ -101,6 +101,67 @@ OVERRIDES: dict[str, dict] = {
     "gwangmyeong-citizen-dialogue-survey-2027": {
         "privacy": {"label": "연락처", "level": "contact", "login": True, "fields": ["연락처"]},
     },
+    # 2026-12-21 15:02 회차 신규 등재분 — 원문(공고·폼)에서 확인한 개인정보 범위
+    # 사이버진로교육센터: 홈페이지 팝업 → 네이버폼에 정답·개인정보(성명·연락처) 제출, 네이버 로그인 필요
+    "cyberedu-blank-quiz-2026": {
+        "privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]},
+    },
+    # 구글폼 11문항 끝: 개인정보 동의 '예' + 성함 + 휴대전화 번호 (구글 로그인 없이 제출)
+    "aircenter-sns-survey-2026": {
+        "privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]},
+    },
+    # 모두의 광장 공지: 네이버폼(form.naver.com/response/3TJyRv59ERQ) — 네이버 로그인 필요, 경품 휴대폰 안내
+    "korail-public-data-survey-2026": {
+        "privacy": {"label": "연락처", "level": "contact", "login": True, "fields": ["연락처"]},
+    },
+    # 개인정보포털 설문(privacy.go.kr surveySeq=94) — 토스·온마이데이터 로그인 후 참여, 당첨 개별 안내
+    "toss-onmydata-service-event-2026": {
+        "privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]},
+    },
+    # 경상남도: 카카오톡 채널 추가 인증 캡처를 네이버폼으로 제출 (네이버 로그인 필요)
+    "gyeongnam-kakao-channel-event-2026": {
+        "privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": True, "fields": ["성명", "연락처", "캡처 이미지"]},
+    },
+    # 부산경제진흥원: 네이버폼 투표 — 네이버 로그인 필요
+    "bepa-best-project-vote-2026": {
+        "privacy": {"label": "연락처", "level": "contact", "login": True, "fields": ["연락처"]},
+    },
+    # 던킨TV: 유튜브 구독·댓글만 (폼·개인정보 없음)
+    "dunkin-tv-peanuts-comment-2026": {
+        "privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []},
+    },
+    # 도시락통: 인스타그램 팔로우·댓글만 (폼·개인정보 없음, 당첨 개별 DM)
+    "dosirak-esim-yearend-travel-2026": {
+        "privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []},
+    },
+    # 고려사이버대: 인스타 팔로우 + 유튜브 시청 + 네이버폼 설문 (개별 문자 안내)
+    "korea-cyber-univ-ai-video-2026": {
+        "privacy": {"label": "연락처", "level": "contact", "login": True, "fields": ["연락처"]},
+    },
+    # KFE: 유튜브 구독 + 네이버폼 구독 인증샷 제출 + 게시물 댓글
+    "kfe-youtube-subscribe-2026": {
+        "privacy": {"label": "연락처·캡처", "level": "contact", "login": True, "fields": ["연락처", "캡처 이미지"]},
+    },
+    # 세라젬: 인스타 팔로우·좋아요 + 개인 계정에 반려동물 사진 업로드 + '참여 완료' 댓글
+    "ceragem-pet-contest-2026": {
+        "privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []},
+    },
+    # 손에 잡히는 경제: 유튜브 댓글 + 네이버폼 참여 인증 신청
+    "coffeetime-b-comment-event-2026": {
+        "privacy": {"label": "연락처", "level": "contact", "login": True, "fields": ["연락처"]},
+    },
+    # 국가교육위원회: 인스타그램 댓글에 학생·청소년 태그만
+    "nec-youth-panel-comment-2026": {
+        "privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []},
+    },
+    # 먼치극장: 유튜브 댓글·좋아요 + QR 참여 신청서 제출
+    "munchi-theater-cheer-comment-2026": {
+        "privacy": {"label": "연락처", "level": "contact", "login": True, "fields": ["연락처"]},
+    },
+    # 사이버한국외대: 구글폼에 성함·휴대폰 번호·주소 입력(도서 배송), 구글 로그인 없음
+    "cufs-reading-campaign-dec-book-2026": {
+        "privacy": {"label": "성명·연락처·주소", "level": "wide", "login": False, "fields": ["성명", "연락처", "주소"]},
+    },
 }
 
 
