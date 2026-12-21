@@ -92,6 +92,15 @@ OVERRIDES: dict[str, dict] = {
     "kostat-ox": {
         "privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]},
     },
+    # 원문: 네이버 블로그 이웃 추가 + 댓글 + 네이버폼(네이버 로그인 필요, 배송용 신청 정보·이메일 안내)
+    "onew-toner-1plus1-christmas-2026": {
+        "privacy": {"label": "성명·연락처·주소", "level": "wide", "login": True, "fields": ["성명", "연락처", "주소"]},
+        "difficulty": {"level": "easy", "label": "쉬움", "note": "짧은 댓글·폼 작성"},
+    },
+    # 원문: 광명시 공식 블로그의 네이버폼(form.naver.com) 링크 — 네이버 로그인 필요
+    "gwangmyeong-citizen-dialogue-survey-2027": {
+        "privacy": {"label": "연락처", "level": "contact", "login": True, "fields": ["연락처"]},
+    },
 }
 
 
