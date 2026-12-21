@@ -256,6 +256,29 @@ OVERRIDES: dict[str, dict] = {
     "klacc-christmas-leisure-plan-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
     # 2026-12-22 00:02 회차 — GS25 히든이벤트 인스타그램 댓글(별도 폼 없음, 로그인 계정)
     "gs25-hidden-flavor-predict-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    # 2026-12-22 03:01 회차 — 신규 22건(인스타그램·유튜브·웹 이벤트, 별도 폼 없음)
+    "gangwonland-betting-ep2-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "maisondgourmet-butter-review-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "skt-merry-tmas-galaxy-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "neurun-zombie-watch-running-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "onyou-etelie-perfume-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "komsa-winter-marine-safety-quiz-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "yeungnam-jigaksaeng-mv-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "nh-wallet-ep3-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "gs25-choco-hazelnut-hidden-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "longji-pore-set-follow-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "obsbot-yearend-face-story-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "hackers-japanese-xmas-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "sb-seafood-pasta-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "seouljangsu-homepage-renewal-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "wolmae-makgeolli-pick-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "rincl-ecolabel-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "obangdogam-newyear-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "dudup-cica-pad-quiz-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "ibk-support-ep6-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "duho-7000-follower-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "maeil-soymilk-routine-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "cmc-homepage-renewal-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
 }
 
 
