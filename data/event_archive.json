@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:21:34+09:00",
+ "updated": "2026-12-22T00:07:26+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -119,6 +119,44 @@
    "summary": "2027년 1/28~31 중 1회 방문, 2호선·3호선 교대역 14번 출구 인근 대면. 설문조사 약 2시간, 설문조사+좌담회 약 4시간. 대상1 설문 13만원·설문+좌담회 23만원, 대상2 설문 10만원·설문+좌담회 20만원. 참석 시 신분증·차량등록증 지참.",
    "tip": "좌담회 참여 대상자는 설문조사 완료 후 확인됩니다. 신청: https://ops.researchi.co.kr/research/47904/apply",
    "url": "https://researchi.co.kr/newjob/30206"
+  },
+  {
+   "id": "gs25-hidden-flavor-predict-2026",
+   "title": "GS25 히든이벤트 — 후와후와 딸기크림쫀득빵 다음 플레이버 예측 댓글 이벤트 (GS25 모바일상품권 5천원권 50명)",
+   "organizer": "GS25",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "GS25 모바일상품권 5천원권",
+   "winners": "50명",
+   "deadline": "2027-01-21T23:59:00+09:00",
+   "deadlineNote": "게시 2026-12-04 · 마감 2027-01-21 (당첨자 발표 2027-01-22)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "50명",
+    "count": 50
+   },
+   "privacy": {
+    "label": "로그인 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "GS25 인스타그램(@gs25_official)을 팔로우합니다",
+    "이 게시물을 친구에게 DM으로 공유합니다",
+    "후와후와 딸기크림쫀득빵 다음으로 만나고 싶은 맛을 댓글로 남깁니다"
+   ],
+   "summary": "GS25가 2027년 1월 21일까지 '후와후와 딸기크림쫀득빵 다음 플레이버 예측' 댓글 이벤트를 진행합니다. GS25 인스타그램을 팔로우하고 게시물을 친구에게 DM으로 공유한 뒤 다음으로 만나고 싶은 맛을 댓글로 남기면 추첨으로 50명에게 GS25 모바일상품권 5천원권을 줍니다. 당첨자는 2027년 1월 22일 발표합니다.",
+   "tip": "팔로우·DM 공유·댓글 세 가지를 모두 해야 합니다. 말차·요거트·군고구마처럼 흔한 답보다 구체적인 맛을 한 줄 적으면 눈에 띕니다.",
+   "url": "https://www.instagram.com/p/Dgg5zg6hKQn/",
+   "sourceNote": "한푼줍줍 상세와 GS25 인스타그램 게시물 확인(2026-12-22)"
   },
   {
    "id": "breadbarbershop-heart-cert-2026",

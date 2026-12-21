@@ -254,6 +254,8 @@ OVERRIDES: dict[str, dict] = {
     "gs-thefresh-chlorella-strawberry-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
     "dongwon-spring-2027-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
     "klacc-christmas-leisure-plan-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    # 2026-12-22 00:02 회차 — GS25 히든이벤트 인스타그램 댓글(별도 폼 없음, 로그인 계정)
+    "gs25-hidden-flavor-predict-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
 }
 
 

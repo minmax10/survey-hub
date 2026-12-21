@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:25:00+09:00",
+  "updated": "2026-12-22T00:10:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,44 @@
     }
   ],
   "items": [
+    {
+      "id": "gs25-hidden-flavor-predict-2026",
+      "title": "GS25 히든이벤트 — 후와후와 딸기크림쫀득빵 다음 플레이버 예측 댓글 이벤트 (GS25 모바일상품권 5천원권 50명)",
+      "organizer": "GS25",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "GS25 모바일상품권 5천원권",
+      "winners": "50명",
+      "deadline": "2027-01-21T23:59:00+09:00",
+      "deadlineNote": "게시 2026-12-04 · 마감 2027-01-21 (당첨자 발표 2027-01-22)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "GS25 인스타그램(@gs25_official)을 팔로우합니다",
+        "이 게시물을 친구에게 DM으로 공유합니다",
+        "후와후와 딸기크림쫀득빵 다음으로 만나고 싶은 맛을 댓글로 남깁니다"
+      ],
+      "summary": "GS25가 2027년 1월 21일까지 '후와후와 딸기크림쫀득빵 다음 플레이버 예측' 댓글 이벤트를 진행합니다. GS25 인스타그램을 팔로우하고 게시물을 친구에게 DM으로 공유한 뒤 다음으로 만나고 싶은 맛을 댓글로 남기면 추첨으로 50명에게 GS25 모바일상품권 5천원권을 줍니다. 당첨자는 2027년 1월 22일 발표합니다.",
+      "tip": "팔로우·DM 공유·댓글 세 가지를 모두 해야 합니다. 말차·요거트·군고구마처럼 흔한 답보다 구체적인 맛을 한 줄 적으면 눈에 띕니다.",
+      "url": "https://www.instagram.com/p/Dgg5zg6hKQn/",
+      "sourceNote": "한푼줍줍 상세와 GS25 인스타그램 게시물 확인(2026-12-22)"
+    },
     {
       "id": "kaist-podkai-ep11-comment-2026",
       "title": "KAIST 팟KAI스트 EP.11 댓글 이벤트 — 베스킨라빈스 싱글킹 10명",
