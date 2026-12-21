@@ -8,6 +8,7 @@
 - [Event directory](https://minmax10.com/events/): One page per open item, with eligibility and participation notes.
 - [Summary feed](https://minmax10.com/data/surveys.json): JSON summary of open items for crawlers and same-origin pages (id, title, org, category, reward, deadline, summary, pageUrl).
 - [Guides](https://minmax10.com/guides/): Korean explainers on surveys, privacy and small money routines.
+- [Korea life troubleshooting: 50 fixes](https://minmax10.com/en/korea-troubleshooter.html): English guide (searchable in English or Korean) to everyday Korean screens — 3D Secure, 본인인증, boiler 외출 mode, 종량제 봉투, ARC and health insurance, parcels, emergency numbers — with the exact Korean button names.
 - [API and data usage](https://minmax10.com/api-access.html): What may be quoted, what is not, and how to request a key.
 
 ## Paid API (x402 v2, USDC on Base)
