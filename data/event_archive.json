@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:34:35+09:00",
+ "updated": "2026-12-21T09:35:27+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -447,6 +447,45 @@
    "tip": "정답은 게시물 댓글에 올라온 답을 참고하고, 공식 노선 안내와 맞춰 확인하세요.",
    "url": "https://www.instagram.com/p/DhCfg-IvQjZ/",
    "sourceNote": "한푼줍줍 상세 확인(2026-12-20)"
+  },
+  {
+   "id": "hallym-medical-center-health-bingo-2027",
+   "title": "한림대학교의료원 2027 새해맞이 건강습관 빙고 댓글 이벤트 — 메가MGC커피 50명",
+   "organizer": "한림대학교의료원",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "메가MGC커피 아이스 아메리카노",
+   "winners": "50명",
+   "deadline": "2027-01-01T23:59:00+09:00",
+   "deadlineNote": "12-18 ~ 2027-01-01 (당첨자 발표 2027-01-08)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "50명",
+    "count": 50
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "한림대학교의료원 공식 인스타그램(@humc_health)을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "2027년에 실천할 건강습관 빙고 한 줄의 번호와 포부를 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "한림대학교의료원이 2027년 1월 1일까지 새해맞이 건강습관 빙고 댓글 이벤트를 진행합니다. 공식 인스타그램(@humc_health)을 팔로우하고 게시물의 3×3 빙고에서 한 줄을 골라 번호와 건강 포부를 댓글로 남기면 추첨으로 50명에게 메가MGC커피 아이스 아메리카노를 줍니다.",
+   "tip": "빙고 칸은 ① 국물 반만 먹기 ② 폰 끊고 12시 전 꿀잠 ③ 텀블러로 물 챙겨 마시기 ④ 한 정거장 먼저 내려 걷기 ⑤ 건강검진 받기 ⑥ 혈당 스파이크 줄이기 ⑦ 헬스 등록하고 가기 ⑧ 거북목 스트레칭 ⑨ 술자리 1차에서 귀가입니다. 예를 들어 258처럼 세 번호와 짧은 다짐을 적으면 됩니다.",
+   "url": "https://www.instagram.com/p/DhFKxzuifkK/",
+   "sourceNote": "이벤트하우스 323526·한림대학교의료원 인스타그램 게시물 확인(2026-12-21)"
   },
   {
    "id": "nowonarts-customer-satisfaction-2026",
@@ -1429,6 +1468,88 @@
    "tip": "전체 만족도에서 '보통'을 고르면 세부 문항을 건너뛰고 개선 항목과 의견으로 넘어가 2~3분이면 끝납니다. 의견란에는 개인정보를 적지 말라고 안내하고 있습니다.",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQHo_4l-rV6SpZt-csTup9-B1n0EzGGYa05wWwxgY1FrVbdw/viewform",
    "sourceNote": "한푼줍줍 신규 목록과 부산항만공사 구글폼 확인(2026-12-21)"
+  },
+  {
+   "id": "brother-korea-one-word-2026",
+   "title": "브라더 코리아 「2026년의 나를 한 단어로 표현한다면?」 댓글 이벤트 — 네이버페이 5천원 10명",
+   "organizer": "브라더코리아",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "네이버페이 포인트 5,000원",
+   "winners": "10명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "12-20 ~ 12-31 (당첨자 발표 2027-01-07, 개별 DM)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "성명·연락처·주소",
+    "level": "wide",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처",
+     "주소"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "브라더 코리아 공식 인스타그램(@brother_kr)을 팔로우합니다",
+    "2026년의 나를 표현하는 한 단어와 그 이유를 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다(당첨 시 성함·연락처·주소 입력)"
+   ],
+   "summary": "브라더 코리아가 12월 31일까지 「2026년의 나를 한 단어로 표현한다면?」 댓글 이벤트를 진행합니다. 공식 인스타그램(@brother_kr)을 팔로우하고 2026년의 나를 나타내는 한 단어와 이유를 댓글로 남기면 추첨으로 10명에게 네이버페이 포인트 5,000원을 줍니다.",
+   "tip": "단어 하나와 짧은 이유를 붙여 한두 문장으로 쓰면 좋고, 이미 쓰인 단어와 겹치지 않게 고르면 눈에 띕니다. 발표는 2027년 1월 7일 개별 DM입니다.",
+   "url": "https://www.instagram.com/p/DhFOYSeG9ND/",
+   "sourceNote": "이벤트하우스 323525·브라더 코리아 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "sisafer-mbti-quiz-2026",
+   "title": "에스아이세이퍼 안전 파트너 시오의 MBTI 맞히고 스벅 1만원 받자 — 스타벅스 기프트카드 1만원 10명",
+   "organizer": "에스아이세이퍼",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "스타벅스 기프트카드 1만원",
+   "winners": "10명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "12-18 ~ 12-31 (당첨자 발표 2027-01-07, 게시물 댓글)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "에스아이세이퍼 공식 인스타그램(@si.safer)을 팔로우합니다",
+    "게시물 속 캐릭터 시오의 MBTI를 추리해 댓글로 남깁니다",
+    "게시물 좋아요는 선택사항이며 폼·개인정보 입력은 없습니다"
+   ],
+   "summary": "에스아이세이퍼가 12월 31일까지 안전 파트너 캐릭터 시오의 MBTI를 맞히는 댓글 이벤트를 진행합니다. 공식 인스타그램(@si.safer)을 팔로우하고 시오의 MBTI를 댓글로 남긴 정답자 중 추첨으로 10명에게 스타벅스 기프트카드 1만원권을 줍니다.",
+   "tip": "힌트는 계정 상단 고정 게시물에 있습니다. 위험요소를 놓치지 않고 체크리스트 정리를 좋아하는 원칙주의자 캐릭터라 정답은 'ISTJ'입니다. 비공개 계정과 DM이 불가한 계정은 당첨에서 빠질 수 있습니다.",
+   "url": "https://www.instagram.com/p/DhFKOuKByPq/",
+   "sourceNote": "한푼줍줍 신규 목록과 에스아이세이퍼 인스타그램 게시물 확인(2026-12-21)"
   },
   {
    "id": "geumgang-fine-dust-ox-quiz-2026",
@@ -5334,6 +5455,45 @@
    "sourceNote": "한푼줍줍 신규 목록과 이노엔 인스타그램 게시물 확인(2026-12-20)"
   },
   {
+   "id": "kihs-lucky-vending-comment-2026",
+   "title": "한국수자원조사기술원 수꼼이의 행운 자판기 댓글 이벤트 — 신세계상품권 1만원 15명",
+   "organizer": "한국수자원조사기술원",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "신세계상품권 1만원권",
+   "winners": "15명",
+   "deadline": "2026-12-25T23:59:00+09:00",
+   "deadlineNote": "12-17 ~ 12-25 (당첨자 발표 12-31)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "15명",
+    "count": 15
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "한국수자원조사기술원 공식 인스타그램(@kihs_survey)을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "새해에 원하는 행운을 골라 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "한국수자원조사기술원이 12월 25일까지 수꼼이의 행운 자판기 댓글 이벤트를 진행합니다. 공식 인스타그램(@kihs_survey)을 팔로우하고 게시물에 좋아요를 누른 뒤 새해에 원하는 행운을 댓글로 남기면 추첨으로 15명에게 신세계상품권 1만원권을 줍니다.",
+   "tip": "게시물의 행운 자판기 목록에서 하나를 고르고 그 이유를 짧게 덧붙이면 좋습니다. 발표는 12월 31일입니다.",
+   "url": "https://www.instagram.com/p/DhCl8tXmNq_/",
+   "sourceNote": "이벤트하우스 323535·한국수자원조사기술원 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
    "id": "nps-webzine-ox-quiz-2026",
    "title": "웹진 〈내 곁에 국민연금〉 2026년 하반기호 OX 퀴즈",
    "organizer": "국민연금공단",
@@ -6231,6 +6391,84 @@
    "sourceNote": "한푼줍줍 신규 목록과 PSAI 인스타그램 게시물 확인(2026-12-21)"
   },
   {
+   "id": "haetchi-soulfriends-yearend-moment-2026",
+   "title": "해치와 소울프렌즈 「2026 가장 기억에 남는 순간은?」 댓글 이벤트 — 메가MGC커피 15명",
+   "organizer": "해치와 소울프렌즈",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "메가MGC커피 모바일 쿠폰",
+   "winners": "15명",
+   "deadline": "2026-12-24T23:59:00+09:00",
+   "deadlineNote": "12-18 ~ 12-24 (당첨자 발표 12-28)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "15명",
+    "count": 15
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "해치와 소울프렌즈 공식 인스타그램(@hechi.soul.friends)을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "2026년 가장 기억에 남는 순간을 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "해치와 소울프렌즈가 12월 24일까지 연말 댓글 이벤트를 진행합니다. 공식 인스타그램(@hechi.soul.friends)을 팔로우하고 게시물에 좋아요를 누른 뒤 2026년 가장 기억에 남는 순간을 댓글로 남기면 추첨으로 15명에게 메가MGC커피 모바일 쿠폰을 줍니다.",
+   "tip": "여행·가족·퇴근길처럼 구체적인 장면 하나를 고르면 다른 댓글과 덜 겹칩니다. 발표는 12월 28일입니다.",
+   "url": "https://www.instagram.com/p/DhFWf5dMnW0/",
+   "sourceNote": "이벤트하우스 323519·해치와 소울프렌즈 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "cruntin-huruti-marshmallow-shake-2026",
+   "title": "크런틴 럭키 크런치 연말 감사 이벤트 — 후루티마시멜로 단백질 쉐이크 1box 10명",
+   "organizer": "크런틴",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "후루티마시멜로 단백질 쉐이크 1box",
+   "winners": "10명",
+   "deadline": "2026-12-24T23:59:00+09:00",
+   "deadlineNote": "12-17 ~ 12-24 (당첨자 발표 12-28)",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다(비공개 계정도 가능)",
+    "크런틴 공식 인스타그램(@cruntin.kr)을 팔로우합니다",
+    "해당 게시물에 좋아요를 누릅니다",
+    "댓글·폼·개인정보 입력 요건은 없습니다"
+   ],
+   "summary": "크런틴이 12월 24일까지 연말 감사 이벤트를 진행합니다. 공식 인스타그램(@cruntin.kr)을 팔로우하고 해당 게시물에 좋아요를 누르면 추첨으로 10명에게 후루티마시멜로 단백질 쉐이크 1box를 줍니다.",
+   "tip": "공식 조건은 팔로우와 좋아요뿐이고 댓글은 필수가 아닙니다. 발표는 12월 28일 댓글 공지와 개별 DM으로 안내합니다.",
+   "url": "https://www.instagram.com/p/DhCz6FYRrNo/",
+   "sourceNote": "한푼줍줍 신규 목록과 크런틴 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
    "id": "sh-integrity-factchecker-quiz-2026",
    "title": "SH 청렴일보 읽고 시민 팩트체커 퀴즈 풀면 커피 기프티콘 100명",
    "organizer": "서울주택도시개발공사(SH)",
@@ -7091,6 +7329,125 @@
    "tip": "에센스 5명·넥 크림 5명으로 나뉘어 있어 받고 싶은 제품 이름을 정확히 적어야 합니다.",
    "url": "https://www.instagram.com/p/DhCHA7pkvL_/",
    "sourceNote": "한푼줍줍 신규 목록과 닥터펩티 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "hanatour-first-word-comment-2026",
+   "title": "하나투어 밍글링 투어 첫마디 댓글 이벤트 — 메가MGC커피 아메리카노 100명",
+   "organizer": "하나투어",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "메가MGC커피 아메리카노",
+   "winners": "100명",
+   "deadline": "2026-12-23T23:59:00+09:00",
+   "deadlineNote": "12-17 ~ 12-23 (당첨자 발표 12-28, 개별 DM)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "하나투어 공식 인스타그램(@hanatour_official)을 팔로우합니다",
+    "처음 만난 여행 친구에게 건넬 나의 첫마디를 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "하나투어가 12월 23일까지 밍글링 투어 첫마디 댓글 이벤트를 진행합니다. 공식 인스타그램(@hanatour_official)을 팔로우하고 처음 만난 여행 친구에게 건넬 첫마디를 댓글로 남기면 추첨으로 100명에게 메가MGC커피 아메리카노를 줍니다.",
+   "tip": "누구나 할 법한 인사 대신 '어디서 오셨어요, 이번 여행에서 제일 기대되는 게 뭐예요?'처럼 자연스러운 한두 문장이 좋습니다. 발표는 12월 28일 개별 DM으로 안내합니다.",
+   "url": "https://www.instagram.com/p/DhCX4TczBMt/",
+   "sourceNote": "이벤트하우스 323505·하나투어 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "naverpay-world-first-item-quiz-2026",
+   "title": "네이버페이 「실제 출시된 세계 최초 아이템 찾기」 퀴즈 댓글 이벤트 — 네이버페이 포인트 1만원 20명",
+   "organizer": "네이버페이",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "네이버페이 포인트 1만원",
+   "winners": "20명",
+   "deadline": "2026-12-23T23:59:00+09:00",
+   "deadlineNote": "12-18 ~ 12-23 (당첨자 발표 12-31, 개별 DM)",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "성명",
+    "level": "basic",
+    "login": false,
+    "fields": [
+     "성명"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "네이버페이 공식 인스타그램(@naverpay_official)을 팔로우합니다",
+    "게시물에 소개된 실제 출시된 세계 최초 아이템의 이름을 댓글로 남깁니다",
+    "폼·캡처·개인정보 입력은 없습니다"
+   ],
+   "summary": "네이버페이가 12월 23일까지 「실제 출시된 세계 최초 아이템 찾기」 퀴즈 댓글 이벤트를 진행합니다. 공식 인스타그램(@naverpay_official)을 팔로우하고 게시물의 퀴즈 정답을 댓글로 남기면 추첨으로 20명에게 네이버페이 포인트 1만원을 줍니다.",
+   "tip": "정답은 'Npay 머니카드 3D'입니다. 마이크로렌즈 어레이 기술로 실제 출시된 카드이니 게시물 본문에서 이름을 확인하고 댓글에 그대로 적으세요. 비공개 계정은 당첨에서 빠질 수 있습니다.",
+   "url": "https://www.instagram.com/p/DhFRltTvIyC/",
+   "sourceNote": "이벤트하우스 323522·네이버페이 인스타그램 게시물 확인(2026-12-21)"
+  },
+  {
+   "id": "cheonan-council-christmas-wish-2026",
+   "title": "천안시의회 모아·이음 산타에게 크리스마스 소원 들려주기 — 커피쿠폰 20명",
+   "organizer": "천안시의회",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "커피쿠폰",
+   "winners": "20명",
+   "deadline": "2026-12-23T23:59:00+09:00",
+   "deadlineNote": "12-16 ~ 12-23 (당첨자 발표 12-24)",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "없음",
+    "level": "none",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "eligibility": [
+    "인스타그램을 쓰는 누구나 참여할 수 있습니다",
+    "천안시의회 공식 인스타그램(@cheonancouncil)을 팔로우하고 게시물에 좋아요를 누릅니다",
+    "올해 크리스마스에 꼭 이루고 싶은 소원을 댓글로 남깁니다",
+    "친구 태그·리그램은 선택사항(당첨확률 UP)이며 폼·개인정보 입력은 없습니다"
+   ],
+   "summary": "천안시의회가 12월 23일까지 모아·이음 산타에게 크리스마스 소원을 들려주는 댓글 이벤트를 진행합니다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 크리스마스에 이루고 싶은 소원을 댓글로 남기면 추첨으로 20명에게 커피쿠폰을 줍니다.",
+   "tip": "가족과 보내는 저녁, 작은 선물 같은 구체적인 소원을 한두 문장으로 적으면 좋습니다. 발표는 12월 24일입니다.",
+   "url": "https://www.instagram.com/p/Dg_eqAtj1Tu/",
+   "sourceNote": "이벤트하우스 323529·천안시의회 인스타그램 게시물 확인(2026-12-21)"
   },
   {
    "id": "policy-talk-k-q4-vote-2026",
