@@ -279,6 +279,8 @@ OVERRIDES: dict[str, dict] = {
     "duho-7000-follower-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
     "maeil-soymilk-routine-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
     "cmc-homepage-renewal-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    # 2026-12-22: 구글폼 만족도 조사 — 응답 제출 시 연락처 입력
+    "hot2seoul-sports-portal-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}},
 }
 
 
