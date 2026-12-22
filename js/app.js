@@ -1668,7 +1668,7 @@
         if (dom.sort) dom.sort.value = state.sort;
 
         if (dom.updatedStamp && data.updated) {
-          dom.updatedStamp.textContent = formatUpdated(data.updated) + ' · 매일 갱신';
+          dom.updatedStamp.textContent = formatUpdated(data.updated);
         }
         var ledgerStamp = document.getElementById('ledgerStamp');
         if (ledgerStamp && data.updated) {
