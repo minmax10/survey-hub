@@ -16,11 +16,14 @@
 
 ## Paid API (x402 v2, USDC on Base)
 
-Each endpoint is a GET, answers HTTP 402 with a base64 PAYMENT-REQUIRED header while unpaid, and settles in USDC on Base mainnet (eip155:8453). No account or API key is required; an invalid query returns 400 and is not settled.
+Each endpoint is a GET, answers HTTP 402 with a base64 PAYMENT-REQUIRED header while unpaid, and settles in USDC on Base mainnet (eip155:8453). No account or API key is required; an invalid query returns 400 and is not settled. No crypto wallet? A 30-day, 5,000-request API key pass is sold on Gumroad: https://ansorpick.gumroad.com/l/korea-api-pass ($19).
 
 - [GET /api/v1/events](https://minmax10.com/api/v1/events) - $0.005: Full structured feed of Korean surveys, giveaways, public votes, research panels and events (Korean text; filters: limit, category, q).
 - [GET /api/v1/events/en](https://minmax10.com/api/v1/events/en) - $0.003: English-keyed feed with English category labels, ISO deadlines, days remaining and estimated effort; titles and summaries stay in Korean (filters: limit, category, days, q).
 - [GET /api/v1/jwks-audit](https://minmax10.com/api/v1/jwks-audit?url=https%3A%2F%2Fexample.com%2F.well-known%2Fjwks.json) - $0.002: Real-time JWKS cache and security audit. Takes ?url=<https_jwks_url> and returns Cache-Control/max-age, ETag/Last-Modified/Expires/Age, key count, key types, algorithms and sizes, a stale/revocation risk grade and findings. https on port 443 only; private, loopback and internal hosts are rejected.
+- [GET /api/v1/korea/troubleshooter](https://minmax10.com/api/v1/korea/troubleshooter) - $0.02: Korea Troubleshooter — 51 everyday Korean life fixes (3D Secure loops, 본인인증, boiler 외출 mode, trash bags, delivery, subway, taxi and airport, ARC, health insurance, parcels, emergency numbers) with the exact Korean button names, 3-5 steps and the exception. Filters: q (English or Korean, space-separated terms AND), category (pay|home|go|admin|daily), limit (1-51, default 10).
+- [GET /api/v1/korea/visa-jeonse-rules](https://minmax10.com/api/v1/korea/visa-jeonse-rules) - $0.03: Korean immigration and housing rules as JSON: five foreign-resident reporting duties, the 15-day change-of-residence clock and late-report fine schedule (₩100,000-₩1,000,000), the F-2-7 points residence status (80 of 170; age, education, Korean, income, bonus, deductions, grant durations, routes), and the jeonse deposit chain (registry extract, 확정일자, 30-day lease report, HUG guarantee, 임차권등기명령). Filter: topic (all|visa|jeonse).
+- [GET /api/v1/korea/travel-essentials](https://minmax10.com/api/v1/korea/travel-essentials) - $0.01: Korean travel and emergency rules: Seoul taxi meters and typical Incheon Airport fares, eight taxi/airport-cab scam patterns, Incheon Airport taxi stands by terminal, AREX and limousine options, Seoul Station city-terminal cut-offs, the Jeju 20-inch bus luggage rule, T-money and Climate Card short passes with 2026 subway fares, 119/1339 emergency numbers, the KTAS triage scale and the 90% emergency-room co-pay rule. Filter: topic (all|taxi|airport|jeju|transit|emergency).
 
 ## Machine-readable
 
