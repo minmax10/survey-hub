@@ -9,7 +9,7 @@
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
 <title>인디 랩 — 혼자 만든 도구와, 그 도구가 남긴 숫자 | 앤서픽</title>
-<meta name="description" content="스크린타임을 돈으로 인쇄하는 영문 팩폭 영수증, 구독 누수 영수증 BLEED.EXE, 그리고 레딧·인디해커가 직접 남긴 해외 인디 사례 28건. 로그인 없이 브라우저에서 바로 쓰는 도구와 사례 기록을 한곳에 모았습니다.">
+<meta name="description" content="스크린타임을 진짜 감열 영수증으로 인쇄하는 팩폭 영수증(한국어), 구독 누수 영수증 BLEED.EXE, 그리고 레딧·인디해커가 직접 남긴 해외 인디 사례 28건. 로그인 없이 브라우저에서 바로 쓰는 도구와 사례 기록을 한곳에 모았습니다.">
 <meta name="keywords" content="인디 랩, 인디해커, 사이드 프로젝트, 스크린타임 계산기, 구독 계산기, 마이크로SaaS 사례, 부수입 도구">
 <meta name="author" content="앤서픽">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -62,6 +62,7 @@
       "isPartOf": { "@id": "https://minmax10.com/#website" },
       "publisher": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/" },
       "hasPart": [
+        { "@type": "SoftwareApplication", "name": "팩폭 영수증 — 스크린타임 시급 계산기", "url": "https://minmax10.com/indie/burn-receipt.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ko-KR", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" } },
         { "@type": "SoftwareApplication", "name": "Screen Time Burn Receipt", "url": "https://minmax10.com/en/burn-receipt.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
         { "@type": "SoftwareApplication", "name": "BLEED.EXE — Subscription Bleed Receipt", "url": "https://minmax10.com/en/subscription-bleed.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
         { "@type": "CollectionPage", "name": "해외 인디 사례 28건", "url": "https://minmax10.com/cases/" }
@@ -105,18 +106,20 @@
     <li>
       <article class="lab-row">
         <div class="lab-body">
-          <p class="lab-k"><span class="num">01</span>영문 도구 · 스크린타임</p>
-          <h2><a href="../en/burn-receipt.html">팩폭 영수증 — 스크린타임 시급 계산기</a></h2>
+          <p class="lab-k"><span class="num">01</span>한국어 도구 · 스크린타임</p>
+          <h2><a href="burn-receipt.html">팩폭 영수증 — 스크린타임 시급 계산기</a></h2>
           <p class="lab-desc">
-            시급과 앱별 사용 시간을 넣으면 하루·한 달·1년 손실 금액을 계산하고,
-            매일 기록·월별 캘린더 관리와 영수증 PNG 저장까지 바로 할 수 있습니다.
+            시급과 앱별 사용 시간을 넣으면 하루·한 달·1년 손실과 5년 기회비용까지 계산하고,
+            진짜 감열 영수증처럼 슬롯에서 뽑아줍니다. 항목을 꺼보면 돌아오는 돈이 보이고,
+            일일 기록·월별 캘린더와 1080×1350 PNG 저장까지 바로 됩니다.
           </p>
           <p class="lab-meta">
-            통화 4종(USD·KRW·EUR·GBP) · 급여 3종 + 실효세율 · 깨어있는 시간 점유율 · 월별 캘린더 · 1080×1350 PNG 저장
+            원화 기본 · 통화 4종 · 추천 하루 4종 · 항목별 ON/OFF · 5년 기회비용 · 일일 캘린더 · 1080×1350 PNG 저장
+            · <a href="../en/burn-receipt.html" hreflang="en">English version</a>
           </p>
-          <a class="lab-go" href="../en/burn-receipt.html">영수증 만들기 →</a>
+          <a class="lab-go" href="burn-receipt.html">영수증 만들기 →</a>
         </div>
-        <a class="lab-fig" href="../en/burn-receipt.html" aria-label="팩폭 영수증 열기">
+        <a class="lab-fig" href="burn-receipt.html" aria-label="팩폭 영수증 열기">
           <img src="../en/og-burn.png" alt="감열지 영수증에 인쇄된 스크린타임 손실 내역 화면" width="1200" height="630" loading="lazy">
         </a>
       </article>

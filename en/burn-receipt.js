@@ -58,6 +58,17 @@
     { label: 'Digital minimalist', min: 60, w: [20, 30, 20, 30] }
   ];
 
+  /* One-press loadouts: whole days, set exactly, every field still editable. */
+  var LOADOUTS = [
+    { key: 'doomscroll', label: 'DOOMSCROLL', split: { short: 120, video: 60, social: 60, other: 0 } },
+    { key: 'latenight', label: 'LATE NIGHT', split: { short: 90, video: 120, social: 0, other: 0 } },
+    { key: 'commuter', label: 'COMMUTER', split: { short: 0, video: 45, social: 45, other: 30 } },
+    { key: 'minimal', label: 'MINIMAL', split: { short: 10, video: 10, social: 5, other: 5 } }
+  ];
+
+  var SPLIT_KEYS = ['short', 'video', 'social', 'other'];
+  var SPLIT_LABEL = { short: 'Short-form', video: 'Video', social: 'Social', other: 'Other apps' };
+
   var SPLIT_META = [
     { key: 'short', label: 'Short-form' },
     { key: 'video', label: 'Video' },
@@ -69,7 +80,7 @@
 
   var KEY = {
     cur: 'burn_cur', basis: 'burn_basis', pay: 'burn_pay', tax: 'burn_tax',
-    awake: 'burn_awake',
+    awake: 'burn_awake', rate: 'burn_rate', on: 'burn_on',
     short: 'burn_m_short', video: 'burn_m_video', social: 'burn_m_social', other: 'burn_m_other'
   };
 
@@ -80,7 +91,9 @@
     pay: 60000,
     tax: 22,
     awake: 16,
-    split: { short: 90, video: 60, social: 40, other: 20 }
+    rate: 7,
+    split: { short: 90, video: 60, social: 40, other: 20 },
+    on: { short: true, video: true, social: true, other: true }
   };
 
   var selDate = '';
@@ -107,6 +120,16 @@
       var v = parseFloat(ls(KEY[k]));
       if (isFinite(v) && v >= 0) S.split[k] = clamp(Math.round(v), 0, MAX_MIN);
     });
+    var r = parseFloat(ls(KEY.rate));
+    if (isFinite(r) && r >= 0 && r <= 30) S.rate = r;
+    var on = ls(KEY.on);
+    if (on && /^[01]{4}$/.test(on)) {
+      for (var oi = 0; oi < 4; oi++) S.on[SPLIT_KEYS[oi]] = on.charAt(oi) === '1';
+    }
+  }
+
+  function saveOn() {
+    lsSet(KEY.on, SPLIT_KEYS.map(function (k) { return S.on[k] ? '1' : '0'; }).join(''));
   }
 
   function defaults(code) {
@@ -175,6 +198,10 @@
     if (!isFinite(n)) n = 0;
     return n >= 10 ? String(Math.round(n)) : (Math.round(n * 10) / 10).toFixed(1);
   }
+  function fmtRate(r) {
+    if (!isFinite(r)) r = 0;
+    return (Math.round(r * 10) / 10).toFixed(1);
+  }
   function hm(min) {
     min = Math.max(0, Math.round(min));
     var h = Math.floor(min / 60), m = min % 60;
@@ -214,7 +241,30 @@
   }
 
   /* ================= calculation ================= */
-  function totalMin() { return S.split.short + S.split.video + S.split.social + S.split.other; }
+  function totalMin() {
+    var t = 0;
+    for (var i = 0; i < SPLIT_KEYS.length; i++) {
+      var k = SPLIT_KEYS[i];
+      if (S.on[k]) t += S.split[k];
+    }
+    return t;
+  }
+  function cutMin() {
+    var t = 0;
+    for (var i = 0; i < SPLIT_KEYS.length; i++) {
+      var k = SPLIT_KEYS[i];
+      if (!S.on[k]) t += S.split[k];
+    }
+    return t;
+  }
+  function cutLabels() {
+    var out = [];
+    for (var i = 0; i < SPLIT_KEYS.length; i++) {
+      var k = SPLIT_KEYS[i];
+      if (!S.on[k]) out.push(SPLIT_LABEL[k]);
+    }
+    return out.join(', ');
+  }
 
   function hourlyNet() {
     var t = clamp(S.tax, 0, 80) / 100;
@@ -226,12 +276,23 @@
   function compute() {
     var h = hourlyNet();
     var min = totalMin();
+    var cut = cutMin();
     var today = h * (min / 60);
     var awakeShare = S.awake > 0 ? (min / 60) / S.awake : 0;
+
+    /* 5-year opportunity cost: this month's loss invested monthly for 60 months */
+    var monthly = today * 30;
+    var i = clamp(S.rate, 0, 30) / 100 / 12;
+    var factor = i > 0 ? (Math.pow(1 + i, 60) - 1) / i : 60;
+    var paid5 = monthly * 60;
+    var worth5 = monthly * factor;
+    var growth5 = worth5 - paid5;
+
     return {
       hourly: h,
       perMin: h / 60,
       minutes: min,
+      cut: cut,
       today: today,
       month: today * 30,
       year: today * 365,
@@ -240,7 +301,14 @@
       saveYear: today * 365 * REDUCE_RATE,
       saveDays: (min / 60) * 365 / 24 * REDUCE_RATE,
       share: awakeShare,
-      free: Math.max(0, S.awake - min / 60)
+      free: Math.max(0, S.awake - min / 60),
+      rate: clamp(S.rate, 0, 30),
+      monthly: monthly,
+      paid5: paid5,
+      worth5: worth5,
+      growth5: growth5,
+      cutYear: h * (cut / 60) * 365,
+      cutDays: (cut / 60) * 365 / 8
     };
   }
 
@@ -272,7 +340,8 @@
    'calTitle','calCount','calPrev','calNext','calJump','calGrid',
    'sumBurn','sumSave','sumAvg','sumShare','sumNote',
    'receipt','saveBtn','copyBtn','sharePanel','shareText','shareClose','xShare','xShareTail','toast','cv',
-   'printer','paperStage','paperStageInner','printerState','printMeta','printBtn','printBtnLbl','soundBtn'
+   'printer','paperStage','paperStageInner','printerState','printMeta','printBtn','printBtnLbl','soundBtn',
+   'oppRate','oppWorth','oppGrow','cutBack','cutDays','retNum','retLbl','linkBtn','guideBtn','guide'
   ].forEach(function (id) { el[id] = document.getElementById(id); });
 
   var prefersReduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -313,6 +382,24 @@
     el.roMonth.innerHTML = money(R.month);
     el.roYear.innerHTML = money(R.year);
     el.roDays.innerHTML = fmtDays(R.yearDays) + '<small>d / yr</small>';
+
+    /* 5-year opportunity cost + cut-off recovery */
+    if (el.oppRate) el.oppRate.textContent = fmtRate(R.rate);
+    if (el.oppWorth) el.oppWorth.textContent = money(R.worth5);
+    if (el.oppGrow) el.oppGrow.textContent = '+' + money(R.growth5) + ' growth over what you paid';
+    if (el.cutBack && el.cutDays) {
+      if (R.cut > 0) {
+        el.cutBack.textContent = '+' + money(R.cutYear) + '/yr';
+        el.cutBack.classList.add('good');
+        el.cutDays.textContent = cutLabels() + ' OFF \u00b7 +' + fmtDays(R.cutDays) + ' workdays back';
+        el.cutDays.classList.add('good');
+      } else {
+        el.cutBack.textContent = money(0) + '/yr';
+        el.cutBack.classList.remove('good');
+        el.cutDays.textContent = 'flip a row OFF to see it';
+        el.cutDays.classList.remove('good');
+      }
+    }
   }
 
   /* ================= setup ================= */
@@ -339,6 +426,7 @@
     el.paySym.textContent = c.sym;
     if (document.activeElement !== el.payNum) el.payNum.value = payFmt(S.pay);
     if (document.activeElement !== el.taxNum) el.taxNum.value = S.tax;
+    if (el.retNum && document.activeElement !== el.retNum) el.retNum.value = S.rate;
 
     var basisLabels = { annual: 'Annual salary, gross', monthly: 'Monthly take-home, net', hourly: 'Hourly rate, gross' };
     el.payLabel.textContent = basisLabels[S.basis];
@@ -378,6 +466,12 @@
   }
 
   /* ================= split ================= */
+  function sameSplit(a, b) {
+    return a.short === b.short && a.video === b.video && a.social === b.social && a.other === b.other;
+  }
+  function allOn() {
+    return S.on.short && S.on.video && S.on.social && S.on.other;
+  }
   function renderSplit() {
     if (document.activeElement !== el.spShort) el.spShort.value = S.split.short;
     if (document.activeElement !== el.spVideo) el.spVideo.value = S.split.video;
@@ -385,11 +479,35 @@
     if (document.activeElement !== el.spOther) el.spOther.value = S.split.other;
     el.spTotal.textContent = clockText(totalMin());
 
-    var btns = document.querySelectorAll('.preset');
+    /* per-category ON / OFF switches */
+    var rows = document.querySelectorAll('.brk-row');
+    for (var r = 0; r < rows.length; r++) {
+      var cat = rows[r].getAttribute('data-cat');
+      var on = !!S.on[cat];
+      rows[r].classList.toggle('is-off', !on);
+      var sw = rows[r].querySelector('[data-toggle]');
+      if (sw) sw.setAttribute('aria-checked', String(on));
+      var inp = rows[r].querySelector('input');
+      if (inp) inp.disabled = !on;
+    }
+
+    var btns = document.querySelectorAll('.preset[data-preset]');
     for (var i = 0; i < btns.length; i++) {
       var idx = parseInt(btns[i].getAttribute('data-preset'), 10);
-      btns[i].setAttribute('aria-pressed', String(PRESETS[idx].min === totalMin()));
+      var want = splitOf(PRESETS[idx].min, PRESETS[idx].w);
+      btns[i].setAttribute('aria-pressed', String(allOn() && sameSplit(want, S.split)));
     }
+
+    var los = document.querySelectorAll('.lo[data-loadout]');
+    for (var j = 0; j < los.length; j++) {
+      var lo = loadoutByKey(los[j].getAttribute('data-loadout'));
+      var isOn = !!lo && allOn() && sameSplit(lo.split, S.split);
+      los[j].setAttribute('aria-pressed', String(isOn));
+    }
+  }
+  function loadoutByKey(key) {
+    for (var i = 0; i < LOADOUTS.length; i++) if (LOADOUTS[i].key === key) return LOADOUTS[i];
+    return null;
   }
 
   /* ================= daily log ================= */
@@ -639,6 +757,12 @@
     L.push(kv('365-day projection', money(R.year, { dec: c.dec }), 'sum'));
     L.push(kv('Days gone / year', fmtDays(R.yearDays) + ' days', 'sum'));
 
+    L.push('<hr class="r-rule">');
+    L.push('<div class="r-sec">5-year opportunity cost &middot; at ' + fmtRate(R.rate) + '%</div>');
+    L.push(kv('Paid in over 5 years', money(R.paid5, { dec: c.dec })));
+    L.push(kv('5-yr invested', money(R.worth5, { dec: c.dec }), 'sum'));
+    L.push(kv('Of that, growth', '+' + money(R.growth5, { dec: c.dec }), 'plus'));
+
     L.push('<div class="r-sec">Reality check</div>');
     for (var i = 0; i < c.items.length; i++) {
       var it = c.items[i];
@@ -652,7 +776,8 @@
     for (var si = 0; si < SPLIT_META.length; si++) {
       var sp = SPLIT_META[si];
       var sm = S.split[sp.key];
-      L.push(kv(sp.label, hm(sm) + ' &middot; ' + money(R.perMin * sm, { dec: c.dec })));
+      if (S.on[sp.key]) L.push(kv(sp.label, hm(sm) + ' &middot; ' + money(R.perMin * sm, { dec: c.dec })));
+      else L.push(kv(sp.label + ' <span class="pr">OFF</span>', hm(sm) + ' cut'));
     }
 
     /* One receipt line per hour of screen time, so the bill gets longer
@@ -676,6 +801,15 @@
     L.push(kv('Back per year', '+' + money(R.saveYear, { dec: c.dec }), 'plus'));
     L.push(kv('Time back / year', '+' + fmtDays(R.saveDays) + ' days', 'plus'));
 
+    L.push('<hr class="r-rule">');
+    L.push('<div class="r-sec">If you cut off-items</div>');
+    if (R.cut > 0) {
+      L.push(kv(cutLabels() + ' <span class="pr">OFF</span>', '+' + money(R.cutYear, { dec: c.dec }) + '/yr'));
+      L.push(kv('Workdays back / year', '+' + fmtDays(R.cutDays) + ' workdays', 'plus'));
+    } else {
+      L.push(kv('Nothing switched off', 'flip a row OFF to see what comes back'));
+    }
+
     L.push('<div class="r-stamp-wrap"><div class="r-stamp">' + fmtDays(R.yearDays) + ' days<span>gone this year</span></div></div>');
 
     L.push('<div class="r-bar">' + barcodeSVG(R) + '</div>');
@@ -694,21 +828,106 @@
     }
   }
 
-  /* ================= share text ================= */
-  function shareText() {
-    var R = compute(), c = CUR[S.cur];
-    return 'My screen time today: ' + hm(R.minutes) + ' = ' + money(R.today) + ' gone.\n' +
-      'At ' + money(R.hourly, { dec: c.dec }) + '/h that is ' + money(R.year) + ' and ' + fmtDays(R.yearDays) + ' days a year.\n' +
-      'A 57% cut hands back ' + money(R.saveYear) + ' a year.\n' +
-      '@minmax10_en · minmax10.com/en';
+  /* ================= share text & share link ================= */
+  var CANON_URL = 'https://minmax10.com/en/burn-receipt.html';
+  var SHARE_TEXT_TAIL = '\n\nScreen time burn receipt (free, no sign-up):';
+  function round2(v) { return Math.round(v * 100) / 100; }
+
+  /* Every input travels in the query string, so opening the link rebuilds the same receipt. */
+  function params() {
+    var q = new URLSearchParams();
+    q.set('cu', S.cur);
+    q.set('b', S.basis);
+    q.set('a', round2(S.pay));
+    q.set('tx', round2(S.tax));
+    q.set('aw', round2(S.awake));
+    q.set('s', SPLIT_KEYS.map(function (k) { return S.split[k]; }).join(','));
+    q.set('on', SPLIT_KEYS.map(function (k) { return S.on[k] ? '1' : '0'; }).join(''));
+    q.set('r', round2(S.rate));
+    return q;
+  }
+  function shareUrl() {
+    var base = (location.origin && location.origin !== 'null') ? location.origin + location.pathname : CANON_URL;
+    return base + '?' + params().toString();
+  }
+  function applyParams() {
+    var q;
+    try { q = new URLSearchParams(location.search); } catch (e) { return false; }
+    if (!q.has('cu') && !q.has('a') && !q.has('s')) return false;
+    var cu = q.get('cu');
+    if (cu && CUR[cu]) S.cur = cu;
+    var b = q.get('b');
+    if (b === 'annual' || b === 'monthly' || b === 'hourly') S.basis = b;
+    function num(key) { var v = parseFloat(q.get(key)); return isFinite(v) ? v : null; }
+    var a = num('a'); if (a !== null && a > 0) S.pay = a;
+    var tx = num('tx'); if (tx !== null) S.tax = clamp(tx, 0, 80);
+    var aw = num('aw'); if (aw !== null) S.awake = clamp(aw, 10, 20);
+    var rt = num('r'); if (rt !== null) S.rate = clamp(rt, 0, 30);
+    if (q.has('s')) {
+      var f = (q.get('s') || '').split(',');
+      for (var i = 0; i < 4; i++) {
+        var v = parseFloat(f[i]);
+        if (isFinite(v) && v >= 0) S.split[SPLIT_KEYS[i]] = clamp(Math.round(v), 0, MAX_MIN);
+      }
+    }
+    var on = q.get('on');
+    if (on && /^[01]{4}$/.test(on)) {
+      for (var j = 0; j < 4; j++) S.on[SPLIT_KEYS[j]] = on.charAt(j) === '1';
+    }
+    return true;
+  }
+  function saveAllState() {
+    lsSet(KEY.cur, S.cur); lsSet(KEY.basis, S.basis); lsSet(KEY.pay, S.pay);
+    lsSet(KEY.tax, S.tax); lsSet(KEY.awake, S.awake); lsSet(KEY.rate, S.rate);
+    for (var i = 0; i < SPLIT_KEYS.length; i++) lsSet(KEY[SPLIT_KEYS[i]], S.split[SPLIT_KEYS[i]]);
+    saveOn();
   }
 
-  var SHARE_URL = 'https://minmax10.com/en/burn-receipt.html';
-  var SHARE_TEXT_TAIL = '\n\nScreen time burn receipt (free, no sign-up):';
+  var urlTimer = 0, booted = false;
+  function queueUrl() {
+    clearTimeout(urlTimer);
+    urlTimer = setTimeout(function () {
+      try { history.replaceState(null, '', location.pathname + '?' + params().toString()); } catch (e) {}
+    }, 450);
+  }
+
+  function copyText(text, done) {
+    function ok() { toast(done); }
+    function fail() { toast('Clipboard blocked \u2014 select the link and copy by hand'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(ok, function () { legacyCopy(text, ok, fail); });
+    } else {
+      legacyCopy(text, ok, fail);
+    }
+  }
+  function legacyCopy(text, ok, fail) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    var done = false;
+    try { done = document.execCommand('copy'); } catch (e) { done = false; }
+    document.body.removeChild(ta);
+    if (done) ok(); else fail();
+  }
+
+  function shareText() {
+    var R = compute(), c = CUR[S.cur];
+    var out = 'My screen time today: ' + hm(R.minutes) + ' = ' + money(R.today) + ' gone.\n' +
+      'At ' + money(R.hourly, { dec: c.dec }) + '/h that is ' + money(R.year) + ' and ' + fmtDays(R.yearDays) + ' days a year.\n' +
+      'Invested for 5 years at ' + fmtRate(R.rate) + '%: ' + money(R.worth5) + '.\n';
+    if (R.cut > 0) out += 'Cutting ' + cutLabels() + ' gives back ' + money(R.cutYear) + '/yr and ' + fmtDays(R.cutDays) + ' workdays.\n';
+    else out += 'A 57% cut hands back ' + money(R.saveYear) + ' a year.\n';
+    return out + '@minmax10_en \u00b7 minmax10.com/en';
+  }
+
   function updateShareLink() {
     var href = 'https://x.com/intent/tweet?text=' +
       encodeURIComponent(shareText() + SHARE_TEXT_TAIL) +
-      '&url=' + encodeURIComponent(SHARE_URL) +
+      '&url=' + encodeURIComponent(shareUrl()) +
       '&via=minmax10_en';
     if (el.xShare) el.xShare.href = href;
     if (el.xShareTail) el.xShareTail.href = href;
@@ -896,7 +1115,7 @@
     x.fillStyle = g;
     x.fillRect(0, 0, W, H);
 
-    var PX = 96, PW = 888, PY = 64, PH = 1222, PAD = 56;
+    var PX = 96, PW = 888, PY = 48, PH = 1250, PAD = 56;
     var CX = PX + PAD, CW = PW - PAD * 2;
     var RX = PX + PW - PAD;
 
@@ -987,24 +1206,24 @@
     }
 
     /* header */
-    txt('BURN RECEIPT', W / 2, 152, { size: 64, font: PUNCH, align: 'center' });
-    txt('SCREEN TIME · LOSS STATEMENT', W / 2, 196, { size: 20, color: dim, align: 'center', spacing: 4 });
-    txt('NO. ' + receiptNo(), CX, 240, { size: 20, color: dim });
-    txt(longDate(), RX, 240, { size: 20, color: dim, align: 'right' });
-    dashed(262);
+    txt('BURN RECEIPT', W / 2, 136, { size: 62, font: PUNCH, align: 'center' });
+    txt('SCREEN TIME · LOSS STATEMENT', W / 2, 178, { size: 19, color: dim, align: 'center', spacing: 4 });
+    txt('NO. ' + receiptNo(), CX, 220, { size: 19, color: dim });
+    txt(longDate(), RX, 220, { size: 19, color: dim, align: 'right' });
+    dashed(242);
 
-    var y = 300;
+    var y = 272;
     function kvline(k, v, o) {
       o = o || {};
-      txt(k, CX, y, { size: o.ks || 27, font: SANS, color: o.kc || ink });
-      txt(v, RX, y, { size: o.vs || 27, font: MONO, weight: o.w || '500', color: o.vc || ink, align: 'right' });
-      y += (o.gap || 32);
+      txt(k, CX, y, { size: o.ks || 26, font: SANS, color: o.kc || ink });
+      txt(v, RX, y, { size: o.vs || 25, font: MONO, weight: o.w || '500', color: o.vc || ink, align: 'right' });
+      y += (o.gap || 28);
     }
     function sec(t) {
-      txt(t, CX, y, { size: 19, color: dim, font: MONO, spacing: 3 });
-      y += 32;
+      txt(t, CX, y, { size: 18, color: dim, font: MONO, spacing: 3 });
+      y += 26;
     }
-    function sep() { dashed(y); y += 30; }
+    function sep() { dashed(y); y += 22; }
 
     kvline('Hourly (net)', money(R.hourly, { dec: c.dec }));
     kvline('Screen time', clockText(R.minutes));
@@ -1012,9 +1231,9 @@
     kvline('Screen ÷ awake', pctText(R.share * 100));
     sep();
 
-    txt("TODAY'S LOSS", CX, y + 4, { size: 24, color: dim, font: SANS });
-    txtFit(money(R.today, { dec: c.dec }), CX, y + 92, 450, { size: 88, weight: '700', font: MONO, color: stamp });
-    y += 128;
+    txt("TODAY'S LOSS", CX, y + 4, { size: 22, color: dim, font: SANS });
+    txtFit(money(R.today, { dec: c.dec }), CX, y + 74, 450, { size: 76, weight: '700', font: MONO, color: stamp });
+    y += 96;
     sep();
 
     kvline('30-day projection', money(R.month, { dec: c.dec }));
@@ -1022,12 +1241,18 @@
     kvline('Days gone / year', fmtDays(R.yearDays) + ' days');
     sep();
 
+    sec('5-YEAR OPPORTUNITY COST · AT ' + fmtRate(R.rate) + '%');
+    kvline('Paid in over 5 years', money(R.paid5, { dec: c.dec }));
+    kvline('5-yr invested', money(R.worth5, { dec: c.dec }), { w: '700' });
+    kvline('Of that, growth', '+' + money(R.growth5, { dec: c.dec }), { vc: good, w: '600' });
+    sep();
+
     sec('REALITY CHECK');
     for (var i = 0; i < c.items.length; i++) {
       var it = c.items[i];
       var key = it.name + ' (' + money(it.price, { dec: c.dec }) + ')';
       var val = it.mode === 'count' ? countText(R.today / it.price, it.unit) : pctText(R.today / it.price * 100);
-      kvline(key, val, { ks: 26, vs: 26 });
+      kvline(key, val, { ks: 25, vs: 24 });
     }
     sep();
 
@@ -1037,9 +1262,16 @@
     kvline('Time back / year', '+' + fmtDays(R.saveDays) + ' days', { vc: good, w: '600' });
     sep();
 
+    if (R.cut > 0) {
+      kvline('If you cut off-items', '+' + money(R.cutYear, { dec: c.dec }) + '/yr · +' + fmtDays(R.cutDays) + ' workdays back', { ks: 24, vs: 21, vc: good, w: '600' });
+    } else {
+      kvline('If you cut off-items', 'nothing switched off', { ks: 24, vs: 21, kc: dim, vc: dim });
+    }
+    sep();
+
     /* stamp beside the headline figure */
     x.save();
-    x.translate(RX - 106, 505);
+    x.translate(RX - 106, 426);
     x.rotate(-7 * Math.PI / 180);
     x.strokeStyle = stamp;
     x.globalAlpha = 0.85;
@@ -1058,7 +1290,7 @@
     x.restore();
 
     /* barcode */
-    var by = y, bh = 48, bx = CX, bw = CW;
+    var by = y, bh = 42, bx = CX, bw = CW;
     var sd = seedOf(R), barX = 0, bars = [];
     for (var k2 = 0; k2 < 76; k2++) {
       sd = (sd * 1103515245 + 12345) >>> 0;
@@ -1072,11 +1304,11 @@
     for (var b = 0; b < bars.length; b++) {
       x.fillRect(bx + bars[b][0] * scale, by, Math.max(1, bars[b][1] * scale), bh);
     }
-    txt(barcodeCode(R), PX + PW / 2, by + bh + 30, { size: 20, color: dim, align: 'center', spacing: 5 });
+    txt(barcodeCode(R), PX + PW / 2, by + bh + 26, { size: 19, color: dim, align: 'center', spacing: 5 });
 
-    txt('THANK YOU FOR SCROLLING', PX + PW / 2, by + bh + 66, { size: 19, color: dim, align: 'center', spacing: 4 });
-    txt('* ' + clockText(R.minutes) + ' × ' + money(R.hourly, { dec: c.dec }) + '/h', PX + PW / 2, by + bh + 92, { size: 18, color: dim, align: 'center' });
-    txt('@minmax10_en · minmax10.com/en', PX + PW / 2, by + bh + 120, { size: 17, color: dim, align: 'center', spacing: 1 });
+    txt('THANK YOU FOR SCROLLING', PX + PW / 2, by + bh + 58, { size: 18, color: dim, align: 'center', spacing: 4 });
+    txt('* ' + clockText(R.minutes) + ' × ' + money(R.hourly, { dec: c.dec }) + '/h', PX + PW / 2, by + bh + 82, { size: 17, color: dim, align: 'center' });
+    txt('@minmax10_en · minmax10.com/en', PX + PW / 2, by + bh + 108, { size: 16, color: dim, align: 'center', spacing: 1 });
 
     return cv.toDataURL('image/png');
   }
@@ -1101,6 +1333,7 @@
     renderReceipt(flash);
     if (!el.sharePanel.hidden) el.shareText.textContent = shareText();
     updateShareLink();
+    if (booted) queueUrl();
   }
 
   /* ================= inputs ================= */
@@ -1197,13 +1430,80 @@
     renderAll(false);
   });
 
-  var presetBtns = document.querySelectorAll('.preset');
+  el.retNum.addEventListener('input', function () {
+    var v = parseFloat(el.retNum.value);
+    if (!isFinite(v)) v = 0;
+    S.rate = clamp(v, 0, 30);
+    lsSet(KEY.rate, S.rate);
+    renderAll(false);
+  });
+  el.retNum.addEventListener('blur', function () {
+    el.retNum.value = S.rate;
+    renderAll(false);
+  });
+
+  var presetBtns = document.querySelectorAll('.preset[data-preset]');
   for (var p = 0; p < presetBtns.length; p++) {
     presetBtns[p].addEventListener('click', function () {
       var idx = parseInt(this.getAttribute('data-preset'), 10);
       var pre = PRESETS[idx];
       distribute(pre.min, pre.w);
+      setAllOn(true);
       renderAll(true);
+      toast(pre.label + ' \u2014 ' + hm(totalMin()) + ' on screen');
+    });
+  }
+
+  /* loadouts: one press sets all four categories and switches every row ON */
+  function setAllOn(on) {
+    for (var i = 0; i < SPLIT_KEYS.length; i++) S.on[SPLIT_KEYS[i]] = !!on;
+    saveOn();
+  }
+  var loadoutBtns = document.querySelectorAll('.lo[data-loadout]');
+  for (var lp = 0; lp < loadoutBtns.length; lp++) {
+    loadoutBtns[lp].addEventListener('click', function () {
+      var lo = loadoutByKey(this.getAttribute('data-loadout'));
+      if (!lo) return;
+      S.split = { short: lo.split.short, video: lo.split.video, social: lo.split.social, other: lo.split.other };
+      for (var i = 0; i < SPLIT_KEYS.length; i++) {
+        S.on[SPLIT_KEYS[i]] = true;
+        lsSet(KEY[SPLIT_KEYS[i]], S.split[SPLIT_KEYS[i]]);
+      }
+      saveOn();
+      renderAll(true);
+      toast(lo.label + ' loaded \u2014 ' + hm(totalMin()) + ' on screen. Edit any row.');
+    });
+  }
+
+  /* ON / OFF switches + +15m / +30m quick-add, delegated on the breakdown grid */
+  var brkGrid = document.querySelector('.brk');
+  if (brkGrid) {
+    brkGrid.addEventListener('click', function (e) {
+      var t = e.target;
+      var sw = t.closest ? t.closest('[data-toggle]') : null;
+      if (sw) {
+        var key = sw.getAttribute('data-toggle');
+        if (!S.on.hasOwnProperty(key)) return;
+        S.on[key] = !S.on[key];
+        saveOn();
+        renderAll(true);
+        var R = compute();
+        if (!S.on[key]) toast(SPLIT_LABEL[key] + ' OFF \u2014 +' + money(R.cutYear) + '/yr \u00b7 +' + fmtDays(R.cutDays) + ' workdays back');
+        else toast(SPLIT_LABEL[key] + ' back ON \u2014 ' + hm(totalMin()) + ' on screen');
+        return;
+      }
+      var add = t.closest ? t.closest('[data-add]') : null;
+      if (add) {
+        var k2 = add.getAttribute('data-add');
+        var mins = parseInt(add.getAttribute('data-min'), 10) || 0;
+        if (!S.split.hasOwnProperty(k2)) return;
+        S.split[k2] = clamp(S.split[k2] + mins, 0, MAX_MIN);
+        if (!S.on[k2]) S.on[k2] = true;
+        lsSet(KEY[k2], S.split[k2]);
+        saveOn();
+        renderAll(true);
+        toast(SPLIT_LABEL[k2] + ' +' + mins + 'm \u2014 ' + hm(totalMin()) + ' on screen');
+      }
     });
   }
 
@@ -1319,6 +1619,46 @@
   el.copyBtn.addEventListener('click', function () { openShare(el.sharePanel.hidden); });
   el.shareClose.addEventListener('click', function () { openShare(false); el.copyBtn.focus(); });
 
+  /* Copy share link: every input travels in the query string */
+  if (el.linkBtn) {
+    el.linkBtn.addEventListener('click', function () {
+      copyText(shareUrl(), 'Share link copied \u2014 it carries your numbers and opens the same receipt');
+      el.linkBtn.classList.add('is-copied');
+      setTimeout(function () { el.linkBtn.classList.remove('is-copied'); }, 1400);
+    });
+  }
+
+  /* Guide / FAQ modal */
+  function openGuide() {
+    if (!el.guide) return;
+    el.guide.hidden = false;
+    var body = el.guide.querySelector('.dialog-body');
+    if (body) body.scrollTop = 0;
+    var x = el.guide.querySelector('.dialog-x');
+    if (x) try { x.focus(); } catch (e) {}
+  }
+  function closeGuide() {
+    if (!el.guide || el.guide.hidden) return;
+    el.guide.hidden = true;
+    if (el.guideBtn) try { el.guideBtn.focus(); } catch (e) {}
+  }
+  if (el.guideBtn) el.guideBtn.addEventListener('click', openGuide);
+  if (el.guide) {
+    var closeEls = el.guide.querySelectorAll('[data-close]');
+    for (var ci = 0; ci < closeEls.length; ci++) closeEls[ci].addEventListener('click', closeGuide);
+  }
+  document.addEventListener('keydown', function (e) {
+    if (!el.guide || el.guide.hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); closeGuide(); return; }
+    if (e.key === 'Tab') {
+      var f = el.guide.querySelectorAll('button, [href], summary, input, [tabindex]:not([tabindex="-1"])');
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
   /* ================= clock ================= */
   function paintClock() {
     var d = new Date();
@@ -1328,6 +1668,7 @@
   /* ================= boot ================= */
   migrateV1();
   loadConfig();
+  if (applyParams()) saveAllState();
   var now = new Date();  selDate = todayStr();
   calY = now.getFullYear();
   calM = now.getMonth();
@@ -1335,6 +1676,7 @@
   paintClock();
   setInterval(paintClock, 20000);
   renderAll(false);
+  booted = true;
   setTimeout(function () { if (!prefersReduce) animateTo(compute().today); else paintNumber(); }, 60);
 
   /* feed the bill on open: right away on desktop, when scrolled into view on phones */
@@ -1371,6 +1713,10 @@
     isPrinting: function () { return printing; },
     printed: function () { return printedOnce; },
     billCm: billCm,
-    feedMs: feedMsFor
+    feedMs: feedMsFor,
+    shareUrl: shareUrl,
+    loadout: function (key) { var b = document.querySelector('.lo[data-loadout="' + key + '"]'); if (b) b.click(); },
+    toggle: function (key) { var b = document.querySelector('[data-toggle="' + key + '"]'); if (b) b.click(); },
+    setRate: function (v) { S.rate = clamp(v, 0, 30); lsSet(KEY.rate, S.rate); renderAll(true); }
   };
 })();

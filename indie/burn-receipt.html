@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="ko" data-ads-client="ca-pub-1010841568199131">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://*.google.com https://www.gstatic.com https://*.gstatic.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googleadservices.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://cdn.jsdelivr.net https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'self' https:; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
+
+<title>팩폭 영수증 — 스크린타임 시급 계산기 | 앤서픽</title>
+<meta name="description" content="오늘 휴대폰을 몇 시간 봤는지 시급으로 계산해 진짜 영수증처럼 인쇄합니다. 프리셋·항목별 켜고 끄기·5년 기회비용·공유 링크·1080×1350 PNG 저장·일일 캘린더까지, 로그인 없이 브라우저에서만.">
+<meta name="keywords" content="스크린타임 계산기, 폰 사용 시간 돈 계산, 시급 계산기, 감열 영수증, doomscrolling, 팩폭 영수증, 5년 기회비용, 앤서픽">
+<meta name="author" content="앤서픽">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="google-adsense-account" content="ca-pub-1010841568199131">
+<link rel="canonical" href="https://minmax10.com/indie/burn-receipt.html">
+<link rel="alternate" hreflang="ko" href="https://minmax10.com/indie/burn-receipt.html">
+<link rel="alternate" hreflang="en" href="https://minmax10.com/en/burn-receipt.html">
+<link rel="alternate" hreflang="x-default" href="https://minmax10.com/indie/burn-receipt.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="앤서픽">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="오늘 당신의 폰이 청구한 영수증">
+<meta property="og:description" content="스크린타임을 내 시급으로 계산해 감열 프린터에서 진짜 영수증처럼 뽑아줍니다. 항목을 꺼보면 돌아오는 돈이 보입니다.">
+<meta property="og:url" content="https://minmax10.com/indie/burn-receipt.html">
+<meta property="og:image" content="https://minmax10.com/en/og-burn.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="어두운 카운터 위 감열 영수증에 인쇄된 스크린타임 손실 내역">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="오늘 당신의 폰이 청구한 영수증">
+<meta name="twitter:description" content="스크린타임을 시급으로 바꿔 감열 영수증으로 뽑아주는 무료 도구. 1080×1350 PNG로 저장해 그대로 올려보세요.">
+<meta name="twitter:image" content="https://minmax10.com/en/og-burn.png">
+<meta name="twitter:site" content="@minmax10_en">
+
+<meta name="theme-color" content="#DFDACE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0E10" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark light">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="burn-receipt.css?v=20261223a">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
+<!-- GA4: CSP 때문에 인라인 대신 외부 파일로 큐를 채운다 -->
+<script src="../js/ga.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "팩폭 영수증 — 스크린타임 시급 계산기",
+      "url": "https://minmax10.com/indie/burn-receipt.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": "ko-KR",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": { "@type": "Organization", "name": "앤서픽", "url": "https://minmax10.com/" },
+      "description": "하루 스크린타임을 실수령 시급으로 계산해 감열 영수증처럼 인쇄하는 무료 도구. 프리셋·항목별 ON/OFF·5년 기회비용·공유 링크·1080×1350 PNG 저장·일일 기록 캘린더를 브라우저에서 제공합니다.",
+      "featureList": [
+        "연봉·월급·시급과 실효세율로 실수령 시급 계산",
+        "숏폼·영상·SNS·기타 앱으로 나눈 화면 시간",
+        "원클릭 추천 하루(둠스크롤·심야 정주행·출퇴근길·미니멀)와 항목별 +15분/+30분 추가",
+        "항목별 켜기·끄기 — 끄면 1년에 돌아오는 돈과 근무일 계산",
+        "기대 수익률을 넣는 5년 기회비용(월 복리)",
+        "감열 프린터 슬롯에서 영수증이 뽑히는 출력 애니메이션과 효과음",
+        "1080×1350 영수증 PNG 저장과 일일 기록·월간 캘린더",
+        "입력값을 담은 공유 링크와 안내/FAQ"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "오늘의 손실은 어떻게 계산하나요?", "acceptedAnswer": { "@type": "Answer", "text": "실수령 시급 × (화면 시간 ÷ 60)입니다. 연봉은 세전 연봉 × (1 − 실효세율) ÷ 2,080시간, 월급은 실수령액 그대로, 시급은 세전 시급 × (1 − 실효세율)로 계산합니다. 켜둔 항목만 합산합니다." } },
+        { "@type": "Question", "name": "추천 하루와 +15분/+30분 버튼은 어떤 기능인가요?", "acceptedAnswer": { "@type": "Answer", "text": "둠스크롤(숏폼 2시간·영상 1시간·SNS 1시간), 심야 정주행(숏폼 1시간 30분·영상 2시간), 출퇴근길(영상 45분·SNS 45분·기타 30분), 미니멀(총 30분)을 한 번에 채우고 모든 항목을 다시 켭니다. +15분/+30분 버튼은 그 항목만 늘립니다." } },
+        { "@type": "Question", "name": "항목을 끄면 어떻게 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "오늘의 손실·게이지·환산·5년 기회비용에서 빠지고, 영수증에 '떼어내면' 섹션으로 1년에 돌아오는 돈과 근무일이 인쇄됩니다. 적어둔 분은 보존되어 다시 켜면 복구됩니다." } },
+        { "@type": "Question", "name": "5년 기회비용은 정확히 무엇인가요?", "acceptedAnswer": { "@type": "Answer", "text": "이번 달 손실(하루 손실 × 30)을 입력한 기대 수익률로 60개월 동안 매달 넣고 월 복리로 굴렸을 때의 금액입니다. 수익률 0%면 5년치 납입액과 같습니다. 고정 수익률을 적용한 산수이며 수익을 보장하지 않습니다." } },
+        { "@type": "Question", "name": "공유 링크에는 무엇이 담기나요?", "acceptedAnswer": { "@type": "Answer", "text": "통화·급여 기준·급여·세율·깨어있는 시간·항목별 분·켜고 끈 상태·기대 수익률이 주소 안에 들어갑니다. 링크를 열면 같은 영수증이 그대로 다시 나옵니다. 일일 기록은 이 브라우저에만 저장됩니다." } }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "앤서픽", "item": "https://minmax10.com/" },
+        { "@type": "ListItem", "position": 2, "name": "인디 랩", "item": "https://minmax10.com/indie/" },
+        { "@type": "ListItem", "position": 3, "name": "팩폭 영수증", "item": "https://minmax10.com/indie/burn-receipt.html" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../">앤서픽</a>
+    <span class="brand-tag">인디 툴 · 인디 랩</span>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../">목록</a>
+      <a href="../guides/">매거진</a>
+      <a href="./">인디 랩</a>
+      <a href="../about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand">
+      <svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M3 1h9v11.2l-1.5-1-1.5 1-1.5-1-1.5 1-1.5-1L3 12.2V1Z"/>
+        <path d="M5.5 4.5h4M5.5 7h4"/>
+      </svg>
+      <span><b>팩폭 영수증</b></span>
+    </div>
+    <div class="topbar-r">
+      <button class="topbtn" id="guideBtn" type="button" aria-haspopup="dialog" aria-controls="guide">안내 / FAQ</button>
+      <div class="clock mono" id="clock">--.-- --:--</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid">
+      <div class="col-l">
+
+        <!-- ============ 오늘 태운 돈 ============ -->
+        <section class="board" aria-labelledby="boardTitle">
+          <div class="board-label" id="boardTitle"><span class="led" aria-hidden="true"></span>오늘 태운 돈</div>
+          <div class="big"><span class="cur" id="curSym">&#8361;</span><span id="todayOut">0</span></div>
+          <div class="rate" id="rateOut">&nbsp;</div>
+          <p class="verdict" id="verdictOut">계산 중</p>
+
+          <div class="gauge">
+            <div class="gauge-head">
+              <span>깨어있는 시간 중 화면 비중</span>
+              <span class="mono" id="gaugePct">0%</span>
+            </div>
+            <div class="gauge-track" id="gaugeTrack" role="img" aria-label="깨어있는 시간에서 차지하는 화면 시간 비중">
+              <div class="gauge-fill" id="gaugeFill"></div>
+              <div class="ticks" aria-hidden="true"></div>
+            </div>
+            <div class="gauge-foot">
+              <span class="mono" id="gaugeTime">0분</span>
+              <span id="gaugeFree">깨어있는 16.0시간 중</span>
+            </div>
+          </div>
+
+          <dl class="readouts">
+            <div><dt>30일이면</dt><dd id="roMonth">0</dd></div>
+            <div><dt>365일이면</dt><dd id="roYear">0</dd></div>
+            <div><dt>1년에 사라지는 날</dt><dd id="roDays">0</dd></div>
+          </dl>
+          <div class="opp">
+            <div class="opp-c">
+              <span class="opp-k">5년 투자하면 <b id="oppRate">7.0</b>% 기준</span>
+              <b class="opp-v" id="oppWorth">&#8361;0</b>
+              <span class="opp-s" id="oppGrow">납입액 대비 +&#8361;0 수익</span>
+            </div>
+            <div class="opp-c">
+              <span class="opp-k">떼어내면 (끈 항목)</span>
+              <b class="opp-v good" id="cutBack">+&#8361;0/년</b>
+              <span class="opp-s" id="cutDays">1년에 +0 근무일</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ 추천 하루 ============ -->
+        <section class="presets" aria-label="스크린타임 추천">
+          <button class="preset" type="button" data-preset="0"><span class="pl">직장인 평균</span><span class="pv">3:30</span></button>
+          <button class="preset" type="button" data-preset="1"><span class="pl">숏폼 폭주</span><span class="pv">5:00</span></button>
+          <button class="preset" type="button" data-preset="2"><span class="pl">주말 방전</span><span class="pv">7:00</span></button>
+          <button class="preset" type="button" data-preset="3"><span class="pl">디지털 미니멀</span><span class="pv">1:00</span></button>
+        </section>
+        <p class="preset-cap">추천 하루 <span>&middot; 한 번 누르면 하루가 채워집니다</span></p>
+        <section class="presets loadouts" aria-label="스크린타임 추천 하루">
+          <button class="preset lo" type="button" data-loadout="doomscroll"><span class="pl">둠스크롤</span><span class="pv">4:00</span></button>
+          <button class="preset lo" type="button" data-loadout="latenight"><span class="pl">심야 정주행</span><span class="pv">3:30</span></button>
+          <button class="preset lo" type="button" data-loadout="commuter"><span class="pl">출퇴근길</span><span class="pv">2:00</span></button>
+          <button class="preset lo" type="button" data-loadout="minimal"><span class="pl">미니멀</span><span class="pv">0:30</span></button>
+        </section>
+
+        <!-- ============ 시급 카드 ============ -->
+        <section class="panel" aria-labelledby="rateTitle">
+          <div class="panel-head">
+            <h2 id="rateTitle">시급 카드</h2>
+            <span class="tag">설정</span>
+          </div>
+
+          <div class="row">
+            <span class="lbl" id="curLbl">통화</span>
+            <select id="curSel" aria-labelledby="curLbl">
+              <option value="KRW">KRW &#8361;</option>
+              <option value="USD">USD $</option>
+              <option value="EUR">EUR &euro;</option>
+              <option value="GBP">GBP &pound;</option>
+            </select>
+          </div>
+
+          <div class="row" style="display:block">
+            <span class="lbl" style="display:block;margin-bottom:6px">급여 기준</span>
+            <div class="seg wide" role="group" aria-label="급여 기준">
+              <button type="button" data-basis="annual" aria-pressed="true">연봉</button>
+              <button type="button" data-basis="monthly" aria-pressed="false">월급</button>
+              <button type="button" data-basis="hourly" aria-pressed="false">시급</button>
+            </div>
+            <div class="payrow">
+              <span class="sym" id="paySym">&#8361;</span>
+              <input id="payNum" type="text" inputmode="decimal" autocomplete="off" aria-labelledby="payLabel" value="48,000,000">
+            </div>
+            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px">
+              <span class="hint" id="payLabel">연봉 (세전)</span>
+              <span class="hint mono" id="payPer" style="font-size:10.5px"></span>
+            </div>
+            <div class="quick" id="quickRow" role="group" aria-label="빠른 금액"></div>
+          </div>
+
+          <div class="row">
+            <span class="lbl"><b id="taxLbl">실효세율</b><span id="taxNote">세전 금액에 적용</span></span>
+            <span style="display:flex;align-items:center;gap:4px">
+              <input class="num" id="taxNum" type="number" inputmode="numeric" min="0" max="80" step="1" value="20" aria-labelledby="taxLbl" style="width:72px">
+              <span class="hint" style="margin:0">%</span>
+            </span>
+          </div>
+
+          <p class="hint" id="payHint" style="margin-top:8px"></p>
+
+          <div class="row">
+            <span class="lbl"><b id="retLbl">기대 수익률</b><span>5년 기회비용, 매달 복리로 굴립니다</span></span>
+            <span style="display:flex;align-items:center;gap:4px">
+              <input class="num" id="retNum" type="number" inputmode="decimal" min="0" max="30" step="0.5" value="7" aria-labelledby="retLbl" style="width:72px">
+              <span class="hint" style="margin:0">%</span>
+            </span>
+          </div>
+
+          <div class="row" style="border-bottom:0;display:block;padding-top:12px">
+            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px">
+              <span class="lbl"><b>깨어있는 시간</b><span>실제로 깨어있는 시간</span></span>
+              <span class="mono" id="awakeOut" style="font-size:14px">16.0시간</span>
+            </div>
+            <input type="range" id="awakeRange" min="10" max="20" step="0.5" value="16" aria-label="하루 깨어있는 시간">
+            <div class="gauge-foot">
+              <span id="awakeHint">10&ndash;20시간</span>
+              <span class="mono" id="awakeShare">화면에 21.9%</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ 어디에 썼나 ============ -->
+        <section class="panel" aria-labelledby="brkTitle">
+          <div class="panel-head">
+            <h2 id="brkTitle">어디에 썼나</h2>
+            <span class="tag">분</span>
+          </div>
+          <div class="brk">
+            <div class="brk-row" data-cat="short">
+              <div class="brk-top">
+                <button class="sw" type="button" role="switch" aria-checked="true" data-toggle="short" aria-label="숏폼 켜기 또는 끄기"></button>
+                <span class="cap"><b>숏폼</b><small>릴스 · 틱톡 · 쇼츠</small></span>
+              </div>
+              <span class="fw"><input id="spShort" type="number" inputmode="numeric" min="0" max="1440" step="5" aria-label="숏폼 분"><span class="u">분</span></span>
+              <div class="qadd" role="group" aria-label="숏폼 분 빠른 추가">
+                <button type="button" data-add="short" data-min="15">+15분</button>
+                <button type="button" data-add="short" data-min="30">+30분</button>
+              </div>
+            </div>
+            <div class="brk-row" data-cat="video">
+              <div class="brk-top">
+                <button class="sw" type="button" role="switch" aria-checked="true" data-toggle="video" aria-label="영상 켜기 또는 끄기"></button>
+                <span class="cap"><b>영상</b><small>유튜브 · 넷플릭스</small></span>
+              </div>
+              <span class="fw"><input id="spVideo" type="number" inputmode="numeric" min="0" max="1440" step="5" aria-label="영상 분"><span class="u">분</span></span>
+              <div class="qadd" role="group" aria-label="영상 분 빠른 추가">
+                <button type="button" data-add="video" data-min="15">+15분</button>
+                <button type="button" data-add="video" data-min="30">+30분</button>
+              </div>
+            </div>
+            <div class="brk-row" data-cat="social">
+              <div class="brk-top">
+                <button class="sw" type="button" role="switch" aria-checked="true" data-toggle="social" aria-label="SNS 켜기 또는 끄기"></button>
+                <span class="cap"><b>SNS</b><small>X · 인스타그램</small></span>
+              </div>
+              <span class="fw"><input id="spSocial" type="number" inputmode="numeric" min="0" max="1440" step="5" aria-label="SNS 분"><span class="u">분</span></span>
+              <div class="qadd" role="group" aria-label="SNS 분 빠른 추가">
+                <button type="button" data-add="social" data-min="15">+15분</button>
+                <button type="button" data-add="social" data-min="30">+30분</button>
+              </div>
+            </div>
+            <div class="brk-row" data-cat="other">
+              <div class="brk-top">
+                <button class="sw" type="button" role="switch" aria-checked="true" data-toggle="other" aria-label="기타 앱 켜기 또는 끄기"></button>
+                <span class="cap"><b>기타 앱</b><small>카톡 · 게임 · 뉴스</small></span>
+              </div>
+              <span class="fw"><input id="spOther" type="number" inputmode="numeric" min="0" max="1440" step="5" aria-label="기타 앱 분"><span class="u">분</span></span>
+              <div class="qadd" role="group" aria-label="기타 앱 분 빠른 추가">
+                <button type="button" data-add="other" data-min="15">+15분</button>
+                <button type="button" data-add="other" data-min="30">+30분</button>
+              </div>
+            </div>
+          </div>
+          <div class="brk-total">
+            <span>화면 시간 합계</span>
+            <b><span id="spTotal">3:30</span></b>
+          </div>
+        </section>
+
+        <!-- ============ 일일 기록 ============ -->
+        <section class="panel" id="logPanel" aria-labelledby="logTitle">
+          <div class="panel-head">
+            <h2 id="logTitle">일일 기록</h2>
+            <span class="tag" id="streakTag">연속 0일</span>
+          </div>
+
+          <div class="row" style="padding-top:0">
+            <span class="lbl" id="dateLbl"><b>날짜</b><span id="dateNote">오늘</span></span>
+            <span class="datefield" style="flex:1;justify-content:flex-end;min-width:150px">
+              <input type="date" id="logDate" aria-labelledby="dateLbl">
+              <button class="btn-line" id="logToday" type="button" style="appearance:none;cursor:pointer;height:34px;padding:0 10px;border-radius:3px;background:transparent;border:1px solid var(--line2);color:var(--dim);font-size:11px;font-family:var(--sans)">오늘</button>
+            </span>
+          </div>
+
+          <div class="loggrid">
+            <label><span class="cap" style="font-size:10.5px;color:var(--dim)">화면 시간(분)</span>
+              <span class="fw" style="display:flex;align-items:center;gap:5px;background:var(--bg);border:1px solid var(--line2);border-radius:3px;padding:7px 9px">
+                <input id="logScreen" type="number" inputmode="numeric" min="0" max="1440" step="5" aria-label="선택한 날의 화면 시간(분)" style="flex:1;min-width:0;background:transparent;border:0;color:var(--ink);font-family:var(--mono);font-size:15px;text-align:right;padding:0">
+                <span class="u" style="font-size:10px;color:var(--dim)">분</span>
+              </span>
+            </label>
+            <label><span class="cap" style="font-size:10.5px;color:var(--dim)">지킨 시간(분)</span>
+              <span class="fw" style="display:flex;align-items:center;gap:5px;background:var(--bg);border:1px solid var(--line2);border-radius:3px;padding:7px 9px">
+                <input id="logSaved" type="number" inputmode="numeric" min="0" max="1440" step="5" aria-label="선택한 날에 지켜낸 시간(분)" style="flex:1;min-width:0;background:transparent;border:0;color:var(--ink);font-family:var(--mono);font-size:15px;text-align:right;padding:0">
+                <span class="u" style="font-size:10px;color:var(--dim)">분</span>
+              </span>
+            </label>
+          </div>
+
+          <div class="logact">
+            <button class="btn-soft" id="logSave" type="button">이 날 저장</button>
+            <button class="btn-line" id="logClear" type="button">지우기</button>
+          </div>
+
+          <p class="hint" id="logNote" style="margin-top:9px"></p>
+        </section>
+
+        <!-- ============ 월간 보기 ============ -->
+        <section class="panel" aria-labelledby="calTitleH">
+          <div class="panel-head">
+            <h2 id="calTitleH">월간 보기</h2>
+            <span class="tag" id="calCount">0일 기록</span>
+          </div>
+
+          <div class="cal-head">
+            <div class="cal-nav">
+              <button class="arrow" id="calPrev" type="button" aria-label="이전 달">&#9664;</button>
+              <span class="cal-title" id="calTitle">2026년 12월</span>
+              <button class="arrow" id="calNext" type="button" aria-label="다음 달">&#9654;</button>
+            </div>
+            <button class="jump" id="calJump" type="button">이번 달</button>
+          </div>
+
+          <div class="cal" id="calGrid" role="group" aria-label="월간 스크린타임 달력"></div>
+
+          <div class="cal-legend">
+            <span><i style="background:var(--good)"></i>지킴</span>
+            <span><i style="background:var(--hot)"></i>태움, 방어 없음</span>
+            <span><i style="background:transparent;box-shadow:inset 0 0 0 1px var(--line2)"></i>기록 없음</span>
+          </div>
+
+          <dl class="sum">
+            <div><span class="k">태운 돈</span><span class="v" id="sumBurn">&mdash;</span></div>
+            <div><span class="k">지킨 돈</span><span class="v" id="sumSave">&mdash;</span></div>
+            <div><span class="k">하루 평균 화면</span><span class="v" id="sumAvg">&mdash;</span></div>
+            <div><span class="k">평균 화면 비중</span><span class="v" id="sumShare">&mdash;</span></div>
+          </dl>
+          <p class="hint" id="sumNote" style="margin-top:9px">날짜를 누르면 일일 기록으로 불러옵니다.</p>
+        </section>
+      </div>
+
+      <!-- ============ 영수증 (감열 프린터) ============ -->
+      <div class="col-r">
+        <div class="printer" id="printer">
+          <div class="printer-top">
+            <span class="printer-led" aria-hidden="true"></span>
+            <span class="printer-brand">MINMAX10 &middot; 감열 58MM</span>
+            <button class="printer-sfx" id="soundBtn" type="button" aria-pressed="false" aria-label="출력 효과음" title="출력 효과음">효과음 끄기</button>
+            <span class="printer-state" id="printerState" role="status" aria-live="polite">대기</span>
+          </div>
+          <div class="printer-slot" aria-hidden="true"></div>
+          <div class="paper-stage" id="paperStage">
+            <div class="paper-stage-inner" id="paperStageInner">
+              <article class="receipt" id="receipt" aria-label="팩폭 영수증"></article>
+            </div>
+          </div>
+        </div>
+        <p class="print-meta" id="printMeta"></p>
+        <p class="receipt-note">
+          진짜 감열 영수증처럼 슬롯에서 뽑혀 나옵니다 &mdash; 화면 시간이 길수록 영수증도 길어집니다. PNG로 저장해 그대로 올려보세요.
+        </p>
+
+        <div class="actionbar">
+          <div class="actionbar-inner">
+            <button class="btn btn-primary" id="printBtn" type="button">
+              <svg width="17" height="17" viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M4.5 5.5V2.2h8v3.3M4.5 12.2H2.8a1 1 0 0 1-1-1V6.9a1 1 0 0 1 1-1h11.4a1 1 0 0 1 1 1v4.3a1 1 0 0 1-1 1h-1.7"/>
+                <path d="M4.5 9.2h8v5.6h-8zM12.4 8.1h.7"/>
+              </svg>
+              <span id="printBtnLbl">영수증 출력</span>
+            </button>
+            <button class="btn btn-ghost" id="saveBtn" type="button" aria-label="영수증을 PNG로 저장" title="영수증을 PNG로 저장">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M8 1.5v8m0 0L4.8 6.3M8 9.5l3.2-3.2M2.5 11.5v1.8a1.2 1.2 0 0 0 1.2 1.2h8.6a1.2 1.2 0 0 0 1.2-1.2v-1.8"/>
+              </svg>
+            </button>
+            <a class="btn btn-ghost btn-x" id="xShare" href="https://x.com/intent/tweet" target="_blank" rel="noopener" aria-label="이 영수증을 X에 공유" title="X에 공유">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.5L6.2 22H3l7.3-8.4L1.6 2H8l4.4 5.9L18.9 2Zm-1.1 18h1.7L7.1 3.7H5.3L17.8 20Z"/></svg>
+            </a>
+            <button class="btn btn-ghost" id="copyBtn" type="button" aria-expanded="false" aria-controls="sharePanel" aria-label="공유 문구 보기" title="공유 문구">
+              <svg width="17" height="17" viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <rect x="5.5" y="2.5" width="9" height="10" rx="1.4"/>
+                <path d="M11 14.5H3.9A1.4 1.4 0 0 1 2.5 13V5.5"/>
+              </svg>
+            </button>
+            <button class="btn btn-ghost" id="linkBtn" type="button" aria-label="공유 링크 복사" title="공유 링크 복사">
+              <svg width="17" height="17" viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M7.1 9.9a3 3 0 0 0 4.2 0l2-2a3 3 0 0 0-4.2-4.2l-1 1"/>
+                <path d="M9.9 7.1a3 3 0 0 0-4.2 0l-2 2a3 3 0 0 0 4.2 4.2l1-1"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="share-panel" id="sharePanel" hidden>
+          <div class="share-head">
+            <span class="t">공유 문구</span>
+            <span class="h">길게 눌러 복사</span>
+            <button type="button" id="shareClose">닫기</button>
+          </div>
+          <p class="share-text" id="shareText">&mdash;</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tail">
+      <a class="prompt-link" id="xShareTail" href="https://x.com/intent/tweet" target="_blank" rel="noopener">이 영수증 X에 올리기 &rarr;</a>
+      <span class="tail-sep" aria-hidden="true">·</span>
+      <a class="prompt-link" href="../en/burn-receipt.html">English version</a>
+      <span class="tail-sep" aria-hidden="true">·</span>
+      <a class="prompt-link" href="../en/subscription-bleed.html">BLEED.EXE</a>
+      <span class="tail-sep" aria-hidden="true">·</span>
+      <a class="prompt-link" href="./">인디 랩</a>
+    </div>
+    <p class="source">
+      30일과 365일 환산은 오늘의 화면 시간을 그대로 30일·365일로 늘린 값입니다. 실수령 시급 = 세전 급여 &divide; 2,080시간(주 40시간 &times; 52주), 월급은 실수령액 그대로 씁니다.<br>
+      57%는 6주 실험에서 측정된 앱 열기 감소폭입니다(280명, 2023). 누구나 정확히 그만큼 줄지는 않습니다. 기록한 날은 위 시급으로 계산합니다.
+    </p>
+
+    <section class="fg-burn" aria-labelledby="fg-burn-title">
+      <p class="fg-burn-kicker">정착 가이드 · AnswerPick on Gumroad</p>
+      <h2 id="fg-burn-title">한국 정착, 2026년판.</h2>
+      <div class="fg-burn-grid">
+        <a class="fg-burn-card" href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">
+          <span class="fg-burn-meta">플레이북 · 71쪽 PDF · $13</span>
+          <span class="fg-burn-name">Korea First 30 Days — 정착·생존 플레이북</span>
+          <span class="fg-burn-desc">ARC, 휴대폰, 은행 계좌, 집, 보험, 세금을 실제로 되는 순서대로. 체크리스트 12개, 항목 194개, 2026년 실제 수수료와 한국어 현장 대본 수록.</span>
+          <span class="fg-burn-go">Gumroad에서 보기 →</span>
+        </a>
+        <a class="fg-burn-card" href="https://ansorpick.gumroad.com/l/korea-business-sourcing-precheck-kit" target="_blank" rel="noopener">
+          <span class="fg-burn-meta">사전 점검 키트 · 38쪽 PDF + 105항목 CSV · $22</span>
+          <span class="fg-burn-name">Korea Business &amp; Sourcing Pre-Check Kit</span>
+          <span class="fg-burn-desc">송금하기 전에: 통과·주의·실패 기준이 붙은 8개 관문 105개 점검표, 공급사 검증, 인허가, 착지 원가.</span>
+          <span class="fg-burn-go">Gumroad에서 보기 →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="modal" id="guide" hidden>
+  <div class="modal-scrim" data-close></div>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="guideTitle" aria-describedby="guideDesc">
+    <div class="dialog-bar">
+      <h2 id="guideTitle">안내 / 자주 묻는 질문</h2>
+      <button type="button" class="dialog-x" data-close aria-label="안내 닫기">&#10005;</button>
+    </div>
+    <div class="dialog-body" id="guideDesc">
+      <p class="dialog-lede">계산 네 가지와 가정 하나. 시급을 넣고 오늘 본 화면 시간을 넣으면 영수증이 나옵니다. 아무것도 서버로 나가지 않습니다. <span class="dialog-caret" aria-hidden="true">&#9660;</span></p>
+
+      <section class="guide-sec" aria-labelledby="methodTitle">
+        <h3 id="methodTitle">계산 방법 &mdash; 작은 분들이 모이는 곳은 하루입니다</h3>
+
+        <div class="m-item">
+          <p class="m-num">i.</p>
+          <div>
+            <h4>급여가 시급이 됩니다</h4>
+            <p>연봉은 실효세율을 뺀 뒤 2,080시간(주 40시간 &times; 52주)으로 나눕니다. 월급은 실수령액 그대로, 시급은 세전 시급에서 세금을 뺀 값입니다. 화면의 모든 숫자가 이 실수령 시급으로 계산됩니다.</p>
+          </div>
+        </div>
+
+        <div class="m-item">
+          <p class="m-num">ii.</p>
+          <div>
+            <h4>분이 돈이 됩니다</h4>
+            <p>켜둔 항목(숏폼·영상·SNS·기타 앱)의 분을 더합니다. 분 &divide; 60 &times; 실수령 시급이 오늘의 손실입니다. 꺼둔 항목은 모든 합계에서 빠지고, 영수증에는 떼어냈을 때 돌아오는 몫이 따로 인쇄됩니다.</p>
+          </div>
+        </div>
+
+        <div class="m-item">
+          <p class="m-num">iii.</p>
+          <div>
+            <h4>30일, 365일, 그리고 5년</h4>
+            <p>월·연 환산은 오늘의 화면 시간을 30일과 365일로 늘린 값입니다. 5년 기회비용은 이번 달 손실을 입력한 수익률로 60개월 동안 매달 넣고 월 복리로 굴린 금액입니다: 월 납입 &times; ((1 + r/12)<sup>60</sup> &minus; 1) &divide; (r/12). 수익률이 0%면 5년치 납입액 그대로입니다.</p>
+          </div>
+        </div>
+
+        <div class="m-item">
+          <p class="m-num">iv.</p>
+          <div>
+            <h4>57% 컷과 시간대별 내역</h4>
+            <p>57%는 6주 실험에서 측정된 앱 열기 감소폭입니다(280명, 2023). 누구나 정확히 그만큼 줄지는 않으니 약속이 아니라 기준선으로 보세요. 시간대별 내역은 화면 시간을 1시간 단위로 한 줄씩 청구하기 때문에, 오래 볼수록 영수증이 길어지고 프린터도 오래 뽑습니다.</p>
+          </div>
+        </div>
+
+        <p class="formula"><span>오늘의 손실</span> = (화면 분 &divide; 60) &times; 실수령 시급</p>
+        <p class="formula"><span>5년 투자</span> = 월 납입 &times; ((1 + r/12)<sup>60</sup> &minus; 1) &divide; (r/12)</p>
+        <p class="formula"><span>떼어내면</span> = (끈 항목 분 &divide; 60) &times; 시급 &times; 365 &middot; 근무일 = 연간 시간 &divide; 8</p>
+
+        <div class="guide-notes">
+          <div>
+            <h4>이게 무엇인지</h4>
+            <p>이미 매일 쓰고 있는 숫자를 한 번 더 보는 방법입니다. 스크린타임 보고서는 하루 단위로 읽게 되어 있지만, 영수증은 그날들이 쌓인 값을 보여줍니다. 이 페이지가 쓸모 있는 순간은 다음 탭을 열기 전인 오늘 밤입니다 &mdash; 폰을 보는 모든 분이 낭비라는 규칙은 아닙니다.</p>
+          </div>
+          <div>
+            <h4>이게 아닌 것</h4>
+            <p>투자 조언이 아니고, 화면의 수익률을 실제로 얻을 수 있다는 주장도 아닙니다. 고정 수익률을 산수에 적용한 값일 뿐이고, 시장은 떨어지고 수수료와 세금이 붙습니다. 폰으로 보는 시간 중에는 하루에서 가장 값싼 좋은 것도 있습니다. 여기서 말하는 건 시간과 그 뒤의 돈은 실제라는 것, 그리고 그 값어치가 있는지는 본인이 정해야 한다는 것뿐입니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="guide-sec faq" aria-labelledby="faqTitle">
+        <h3 id="faqTitle">자주 묻는 질문 &mdash; 물어볼 만한 것들</h3>
+
+        <details>
+          <summary>오늘의 손실은 어떻게 계산되나요?</summary>
+          <p>실수령 시급 &times; (화면 분 &divide; 60)입니다. 연봉은 세전 연봉 &times; (1 &minus; 실효세율) &divide; 2,080, 월급은 실수령액 그대로, 시급은 세전 시급 &times; (1 &minus; 실효세율)로 계산합니다. 켜둔 항목만 합산합니다.</p>
+        </details>
+        <details>
+          <summary>추천 하루와 +15분/+30분 버튼은 무슨 기능인가요?</summary>
+          <p>추천 하루는 네 항목을 한 번에 채웁니다 &mdash; 둠스크롤(숏폼 2시간, 영상 1시간, SNS 1시간), 심야 정주행(숏폼 1시간 30분, 영상 2시간), 출퇴근길(영상 45분, SNS 45분, 기타 30분), 미니멀(총 30분). 누르면 꺼둔 항목도 모두 다시 켜지고, 각 항목 아래 +15분/+30분 버튼은 그 항목만 늘립니다. 입력값은 전부 다시 고칠 수 있습니다.</p>
+        </details>
+        <details>
+          <summary>항목을 끄면 어떻게 되나요?</summary>
+          <p>오늘의 손실, 게이지, 환산, 5년 기회비용에서 빠지고, 영수증에 &lsquo;떼어내면&rsquo; 섹션으로 1년에 돌아오는 돈과 근무일이 인쇄됩니다. 적어둔 분은 남아 있어 다시 켜면 그대로 돌아옵니다.</p>
+        </details>
+        <details>
+          <summary>5년 기회비용은 정확히 무엇인가요?</summary>
+          <p>이번 달 손실(하루 손실 &times; 30)을 입력한 수익률로 60개월 동안 매달 넣고 월 복리로 굴린 금액입니다. 수익률이 0%면 5년치 납입액과 같습니다. 고정 수익률을 적용한 산수이며 예측이 아닙니다: 어떤 투자도 매년 같은 수익률을 주지 않고, 수수료와 세금은 빠져 있습니다.</p>
+        </details>
+        <details>
+          <summary>57%라는 숫자는 뭔가요?</summary>
+          <p>6주 실험에서 방해되는 앱에 스크린타임 제한을 걸었을 때 앱 열기가 줄어든 폭입니다(280명, 2023). 예측이 아니라 참고치이므로, 영수증에는 57% 컷과 함께 직접 꺼둔 항목의 몫도 따로 인쇄됩니다.</p>
+        </details>
+        <details>
+          <summary>공유 링크에는 무엇이 담기나요?</summary>
+          <p>통화, 급여 기준, 급여, 세율, 깨어있는 시간, 항목별 분, 켜고 끈 상태, 기대 수익률이 주소 안에 적힙니다. 링크를 열면 같은 영수증이 그대로 다시 나옵니다. 아무것도 업로드하지 않고, 일일 기록은 이 브라우저에만 남습니다.</p>
+        </details>
+        <details>
+          <summary>김치찌개·월세 같은 환산 가격은 정확한가요?</summary>
+          <p>흔한 품목의 대략적인 가격입니다. 영수증이 진짜처럼 읽히도록 넣어둔 값이고, 도시마다 다르고 바뀝니다. 시급과 시간, 합계는 직접 넣은 값으로 계산합니다.</p>
+        </details>
+        <details>
+          <summary>일일 기록은 어디에 저장되나요?</summary>
+          <p>이 브라우저의 localStorage에 날짜별로 저장됩니다. 서버로 보내지 않습니다. 1080&times;1350 PNG도 같은 숫자로 기기 안에서 그립니다.</p>
+        </details>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="cv" width="1080" height="1350" hidden></canvas>
+
+<footer class="kfoot">
+  <div class="kfoot-in">
+    <p class="kfoot-word" aria-hidden="true">앤서픽</p>
+    <nav class="kfoot-nav" aria-label="푸터 메뉴">
+      <a href="../">설문 목록</a>
+      <a href="../guides/">매거진</a>
+      <a href="./">인디 랩</a>
+      <a href="../cases/">해외 인디 사례</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../en/burn-receipt.html">English version</a>
+    </nav>
+    <p class="kfoot-legal">
+      © 2026 앤서픽. MINMAX10 · 서울에서 만드는 독립 사이트입니다. 숫자는 이 브라우저 안에서 계산되고 일일 기록은 이 브라우저 저장소에만 남습니다. 서버로 보내는 것은 없습니다.<br>
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
+    </p>
+    <p class="kfoot-badges" aria-label="디렉토리 등재 배지">
+      <a href="https://curlship.com" target="_blank" rel="noopener"><img src="https://curlship.com/badge.svg" alt="Listed on CurlShip" width="120" height="20" loading="lazy"></a>
+      <a href="https://botpages.net/" target="_blank" rel="noopener"><img src="https://botpages.net/badge-dark.svg" alt="BotPages" width="74" height="20" loading="lazy"></a>
+      <a href="https://x402-list.com/services/answerpick-x402-api?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=embed" target="_blank" rel="noopener"><img src="https://x402-list.com/badge/answerpick-x402-api.svg?data=uptime" alt="AnswerPick x402 API uptime on x402-list" width="217" height="28" loading="lazy"></a>
+    </p>
+  </div>
+</footer>
+
+<script src="burn-receipt.js?v=20261223a"></script>
+</body>
+</html>

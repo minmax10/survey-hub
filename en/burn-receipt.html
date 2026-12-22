@@ -16,7 +16,7 @@
 <meta name="google-adsense-account" content="ca-pub-1010841568199131">
 <link rel="canonical" href="https://minmax10.com/en/burn-receipt.html">
 <link rel="alternate" hreflang="en" href="https://minmax10.com/en/burn-receipt.html">
-<link rel="alternate" hreflang="ko" href="https://minmax10.com/indie/">
+<link rel="alternate" hreflang="ko" href="https://minmax10.com/indie/burn-receipt.html">
 <link rel="alternate" hreflang="x-default" href="https://minmax10.com/en/burn-receipt.html">
 
 <meta property="og:type" content="website">
@@ -45,7 +45,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Black+Han+Sans&family=Pretendard:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="burn-receipt.css?v=20261223a">
+<link rel="stylesheet" href="burn-receipt.css?v=20261223b">
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
@@ -73,7 +73,11 @@
         "Daily log and monthly calendar kept in localStorage",
         "1080x1350 receipt PNG download",
         "Thermal-printer feed animation that prints a bill scaled to your screen time, with optional print sound",
-        "Time split and hour ledger itemised on the receipt"
+        "Time split and hour ledger itemised on the receipt",
+        "One-press loadouts and +15m / +30m quick-add buttons per app category",
+        "On/off switch per category with the yearly money and workdays a cut gives back",
+        "Five-year opportunity cost at an adjustable return rate, compounded monthly",
+        "Share link that restores every input, and a Guide / FAQ panel"
       ]
     },
     {
@@ -97,7 +101,7 @@
       <a href="/en/subscription-bleed.html"><span class="nb">02</span>Subscriptions</a>
       <a href="/en/burn-receipt.html" aria-current="page"><span class="nb">03</span>Burn receipt</a>
       <a href="/cases/" hreflang="ko">Indie cases</a>
-      <a class="is-ko" href="/" hreflang="ko">Korean</a>
+      <a class="is-ko" href="/indie/burn-receipt.html" hreflang="ko">Korean</a>
     </div>
   </div>
 </nav>
@@ -111,7 +115,10 @@
       </svg>
       <span><b>Burn Receipt</b></span>
     </div>
-    <div class="clock mono" id="clock">--.-- --:--</div>
+    <div class="topbar-r">
+      <button class="topbtn" id="guideBtn" type="button" aria-haspopup="dialog" aria-controls="guide">Guide / FAQ</button>
+      <div class="clock mono" id="clock">--.-- --:--</div>
+    </div>
   </header>
 
   <main>
@@ -145,6 +152,18 @@
             <div><dt>In 365 days</dt><dd id="roYear">0</dd></div>
             <div><dt>Days gone / yr</dt><dd id="roDays">0</dd></div>
           </dl>
+          <div class="opp">
+            <div class="opp-c">
+              <span class="opp-k">5-yr invested at <b id="oppRate">7.0</b>%</span>
+              <b class="opp-v" id="oppWorth">$0</b>
+              <span class="opp-s" id="oppGrow">+$0 growth</span>
+            </div>
+            <div class="opp-c">
+              <span class="opp-k">If you cut off-items</span>
+              <b class="opp-v good" id="cutBack">+$0/yr</b>
+              <span class="opp-s" id="cutDays">switch a row OFF</span>
+            </div>
+          </div>
         </section>
 
         <!-- ============ presets ============ -->
@@ -153,6 +172,13 @@
           <button class="preset" type="button" data-preset="1"><span class="pl">Short-form binge</span><span class="pv">5:00</span></button>
           <button class="preset" type="button" data-preset="2"><span class="pl">Weekend bender</span><span class="pv">7:00</span></button>
           <button class="preset" type="button" data-preset="3"><span class="pl">Digital minimalist</span><span class="pv">1:00</span></button>
+        </section>
+        <p class="preset-cap">Loadouts <span>&middot; one press fills the day</span></p>
+        <section class="presets loadouts" aria-label="Screen time loadouts">
+          <button class="preset lo" type="button" data-loadout="doomscroll"><span class="pl">DOOMSCROLL</span><span class="pv">4:00</span></button>
+          <button class="preset lo" type="button" data-loadout="latenight"><span class="pl">LATE NIGHT</span><span class="pv">3:30</span></button>
+          <button class="preset lo" type="button" data-loadout="commuter"><span class="pl">COMMUTER</span><span class="pv">2:00</span></button>
+          <button class="preset lo" type="button" data-loadout="minimal"><span class="pl">MINIMAL</span><span class="pv">0:30</span></button>
         </section>
 
         <!-- ============ rate card ============ -->
@@ -200,6 +226,14 @@
 
           <p class="hint" id="payHint" style="margin-top:8px"></p>
 
+          <div class="row">
+            <span class="lbl"><b id="retLbl">Return rate</b><span>Opportunity cost, compounded monthly over 5 years</span></span>
+            <span style="display:flex;align-items:center;gap:4px">
+              <input class="num" id="retNum" type="number" inputmode="decimal" min="0" max="30" step="0.5" value="7" aria-labelledby="retLbl" style="width:72px">
+              <span class="hint" style="margin:0">%</span>
+            </span>
+          </div>
+
           <div class="row" style="border-bottom:0;display:block;padding-top:12px">
             <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px">
               <span class="lbl"><b>Awake hours a day</b><span>Hours you are actually up</span></span>
@@ -220,18 +254,50 @@
             <span class="tag">Minutes</span>
           </div>
           <div class="brk">
-            <label><span class="cap">Short-form<br>Reels · TikTok · Shorts</span>
+            <div class="brk-row" data-cat="short">
+              <div class="brk-top">
+                <button class="sw" type="button" role="switch" aria-checked="true" data-toggle="short" aria-label="Short-form on or off"></button>
+                <span class="cap"><b>Short-form</b><small>Reels · TikTok · Shorts</small></span>
+              </div>
               <span class="fw"><input id="spShort" type="number" inputmode="numeric" min="0" max="1440" step="5" aria-label="Short-form minutes"><span class="u">min</span></span>
-            </label>
-            <label><span class="cap">Video<br>YouTube · Netflix</span>
+              <div class="qadd" role="group" aria-label="Quick add Short-form minutes">
+                <button type="button" data-add="short" data-min="15">+15m</button>
+                <button type="button" data-add="short" data-min="30">+30m</button>
+              </div>
+            </div>
+            <div class="brk-row" data-cat="video">
+              <div class="brk-top">
+                <button class="sw" type="button" role="switch" aria-checked="true" data-toggle="video" aria-label="Video on or off"></button>
+                <span class="cap"><b>Video</b><small>YouTube · Netflix</small></span>
+              </div>
               <span class="fw"><input id="spVideo" type="number" inputmode="numeric" min="0" max="1440" step="5" aria-label="Video minutes"><span class="u">min</span></span>
-            </label>
-            <label><span class="cap">Social<br>X · Instagram</span>
+              <div class="qadd" role="group" aria-label="Quick add Video minutes">
+                <button type="button" data-add="video" data-min="15">+15m</button>
+                <button type="button" data-add="video" data-min="30">+30m</button>
+              </div>
+            </div>
+            <div class="brk-row" data-cat="social">
+              <div class="brk-top">
+                <button class="sw" type="button" role="switch" aria-checked="true" data-toggle="social" aria-label="Social on or off"></button>
+                <span class="cap"><b>Social</b><small>X · Instagram</small></span>
+              </div>
               <span class="fw"><input id="spSocial" type="number" inputmode="numeric" min="0" max="1440" step="5" aria-label="Social minutes"><span class="u">min</span></span>
-            </label>
-            <label><span class="cap">Other apps<br>Chat · games · news</span>
+              <div class="qadd" role="group" aria-label="Quick add Social minutes">
+                <button type="button" data-add="social" data-min="15">+15m</button>
+                <button type="button" data-add="social" data-min="30">+30m</button>
+              </div>
+            </div>
+            <div class="brk-row" data-cat="other">
+              <div class="brk-top">
+                <button class="sw" type="button" role="switch" aria-checked="true" data-toggle="other" aria-label="Other apps on or off"></button>
+                <span class="cap"><b>Other apps</b><small>Chat · games · news</small></span>
+              </div>
               <span class="fw"><input id="spOther" type="number" inputmode="numeric" min="0" max="1440" step="5" aria-label="Other app minutes"><span class="u">min</span></span>
-            </label>
+              <div class="qadd" role="group" aria-label="Quick add Other app minutes">
+                <button type="button" data-add="other" data-min="15">+15m</button>
+                <button type="button" data-add="other" data-min="30">+30m</button>
+              </div>
+            </div>
           </div>
           <div class="brk-total">
             <span>Total screen time</span>
@@ -355,6 +421,12 @@
                 <path d="M11 14.5H3.9A1.4 1.4 0 0 1 2.5 13V5.5"/>
               </svg>
             </button>
+            <button class="btn btn-ghost" id="linkBtn" type="button" aria-label="Copy share link" title="Copy share link">
+              <svg width="17" height="17" viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M7.1 9.9a3 3 0 0 0 4.2 0l2-2a3 3 0 0 0-4.2-4.2l-1 1"/>
+                <path d="M9.9 7.1a3 3 0 0 0-4.2 0l-2 2a3 3 0 0 0 4.2 4.2l1-1"/>
+              </svg>
+            </button>
           </div>
         </div>
 
@@ -402,6 +474,107 @@
   </main>
 </div>
 
+<div class="modal" id="guide" hidden>
+  <div class="modal-scrim" data-close></div>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="guideTitle" aria-describedby="guideDesc">
+    <div class="dialog-bar">
+      <h2 id="guideTitle">Guide / FAQ</h2>
+      <button type="button" class="dialog-x" data-close aria-label="Close the guide">&#10005;</button>
+    </div>
+    <div class="dialog-body" id="guideDesc">
+      <p class="dialog-lede">Four sums and one assumption. Set your pay, set the day&rsquo;s screen time, and the receipt prices it. Nothing leaves your browser. <span class="dialog-caret" aria-hidden="true">&#9660;</span></p>
+
+      <section class="guide-sec" aria-labelledby="methodTitle">
+        <h3 id="methodTitle">Method &mdash; the day is where the small minutes go</h3>
+
+        <div class="m-item">
+          <p class="m-num">i.</p>
+          <div>
+            <h4>Pay becomes an hourly rate</h4>
+            <p>Annual pay has the effective tax rate taken off and is divided by 2,080 working hours (40 h &times; 52 weeks). Monthly pay is treated as take-home. Hourly pay is used as given, minus tax. That is the net rate every figure on the page uses.</p>
+          </div>
+        </div>
+
+        <div class="m-item">
+          <p class="m-num">ii.</p>
+          <div>
+            <h4>Minutes become money</h4>
+            <p>Screen time is added across the categories you leave ON: short-form, video, social and other apps. Minutes &divide; 60 &times; the net hourly rate is today&rsquo;s loss. Anything switched OFF is left out of every total, and shown on its own line as what cutting it gives back.</p>
+          </div>
+        </div>
+
+        <div class="m-item">
+          <p class="m-num">iii.</p>
+          <div>
+            <h4>Thirty and 365 days, and five years</h4>
+            <p>Monthly and yearly figures project today&rsquo;s screen time across 30 and 365 days. The five-year figure invests this month&rsquo;s loss every month for 60 months at the return rate you set, compounded monthly: monthly &times; ((1 + r/12)<sup>60</sup> &minus; 1) &divide; (r/12). At 0% it is simply five years of payments.</p>
+          </div>
+        </div>
+
+        <div class="m-item">
+          <p class="m-num">iv.</p>
+          <div>
+            <h4>The 57% cut and the hour ledger</h4>
+            <p>The 57% line is the drop in app opens measured in one sec&rsquo;s six-week study (280 participants, 2023). Nobody gets exactly that &mdash; it is a reference haircut, not a promise. The hour ledger bills each hour of screen time on its own line, so a longer day makes a longer bill and the printer feeds for longer.</p>
+          </div>
+        </div>
+
+        <p class="formula"><span>today&rsquo;s loss</span> = (screen minutes &divide; 60) &times; net hourly rate</p>
+        <p class="formula"><span>5-yr invested</span> = monthly &times; ((1 + r/12)<sup>60</sup> &minus; 1) &divide; (r/12)</p>
+        <p class="formula"><span>cut back</span> = (minutes switched OFF &divide; 60) &times; net rate &times; 365 &middot; workdays = yearly hours &divide; 8</p>
+
+        <div class="guide-notes">
+          <div>
+            <h4>What this is</h4>
+            <p>A second look at a number you already spend every day. Screen-time reports are built to be read one day at a time; the bill is what those days add up to. The useful moment for this page is tonight, before the next tab opens &mdash; not as a rule that every minute on a phone is waste.</p>
+          </div>
+          <div>
+            <h4>What this is not</h4>
+            <p>Not financial advice, and not a claim that the return rate on the page is available to you. It is a fixed rate applied to arithmetic; real markets fall, fees bite and tax follows. Some of the time on your phone is the cheapest good thing in a day. The only argument here is that the hours and the money behind them are real, and that you are the one who should decide whether they are worth it.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="guide-sec faq" aria-labelledby="faqTitle">
+        <h3 id="faqTitle">FAQ &mdash; questions worth asking</h3>
+
+        <details>
+          <summary>How is today&rsquo;s loss calculated?</summary>
+          <p>Net hourly rate &times; (screen minutes &divide; 60). The net rate for annual pay is gross pay &times; (1 &minus; tax) &divide; 2,080; monthly pay is taken as net; hourly pay is gross &times; (1 &minus; tax). Only the categories switched ON count.</p>
+        </details>
+        <details>
+          <summary>What do the loadouts and quick-add buttons do?</summary>
+          <p>A loadout sets all four categories at once to a typical day &mdash; DOOMSCROLL (short-form 2 h, video 1 h, social 1 h), LATE NIGHT (1 h 30 short-form, 2 h video), COMMUTER (45 m video, 45 m social, 30 m other) or MINIMAL (30 m total) &mdash; and switches every row back ON. The +15m / +30m buttons under each row add minutes to that category alone. Every field stays editable.</p>
+        </details>
+        <details>
+          <summary>What happens when I switch a category OFF?</summary>
+          <p>It is removed from today&rsquo;s loss, the gauge, the projections and the five-year figure, and the receipt prints &ldquo;If you cut off-items&rdquo; with the yearly money and workdays that come back. Its minutes are kept so you can switch it back ON without retyping.</p>
+        </details>
+        <details>
+          <summary>What exactly is the five-year opportunity cost?</summary>
+          <p>This month&rsquo;s loss (today &times; 30), paid into an investment every month at the return rate you set, compounded monthly for 60 months. At 0% it is just five years of payments. It is the arithmetic of a fixed rate, not a forecast: no investment pays the same return every year, and fees and tax are excluded.</p>
+        </details>
+        <details>
+          <summary>What is the 57% figure?</summary>
+          <p>The drop in app opens measured in one sec&rsquo;s six-week study (280 participants, 2023) when people put a screen-time limit on distracting apps. It is a reference, not a prediction, so the receipt shows both the 57% line and your own toggled-off rows.</p>
+        </details>
+        <details>
+          <summary>What is in the share link?</summary>
+          <p>The currency, pay basis, pay, tax rate, awake hours, the four category minutes, which rows are ON or OFF, and the return rate &mdash; written in the address itself. Open the link and the same receipt comes back. Nothing is uploaded, and the daily log stays in this browser only.</p>
+        </details>
+        <details>
+          <summary>Are the estimate figures (coffee, rent) accurate?</summary>
+          <p>They are typical prices for common items, there so the receipt reads like a real one. Prices vary by city and change; the clock, the hourly rate and the totals are yours.</p>
+        </details>
+        <details>
+          <summary>Where does my daily log go?</summary>
+          <p>Into this browser&rsquo;s localStorage under a per-day key. It is never uploaded. The 1080&times;1350 PNG is drawn on your device from the same numbers.</p>
+        </details>
+      </section>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <canvas id="cv" width="1080" height="1350" hidden></canvas>
 
@@ -423,6 +596,6 @@
   </div>
 </footer>
 
-<script src="burn-receipt.js?v=20261223a"></script>
+<script src="burn-receipt.js?v=20261223b"></script>
 </body>
 </html>
