@@ -290,6 +290,11 @@ OVERRIDES: dict[str, dict] = {
     "kasa-homepage-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
     # 서울시 엠보팅 정책투표 — 엠보팅 로그인 후 투표
     "seoul-creative-execution-vote-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    # 2026-12-22 10:01 회차 신규 등재분 — 원문에서 확인한 개인정보 범위
+    # 서울시 엠보팅 100262: 약관·서울시민 서약 동의 + 휴대폰 문자 인증, 이름·연락처 입력(개인정보 수집·이용 및 제3자 제공 동의)
+    "seoul-safecity-satisfaction-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    # 부천시 네이버 폼: 이름·연락처·주소 입력 + 개인정보 수집·이용 동의
+    "bucheon-carbon-neutral-news-vote-2026": {"privacy": {"label": "성명·연락처·주소", "level": "wide", "login": True, "fields": ["성명", "연락처", "주소"]}},
 }
 
 
