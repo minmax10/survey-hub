@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:30:00+09:00",
+  "updated": "2026-12-22T21:55:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,801 @@
     }
   ],
   "items": [
+    {
+      "id": "climate-now-audiobook-poem-comment-2026",
+      "title": "기후변화 나우 오디오북 시 감상평 댓글 이벤트 — 네이버페이 5천원권 20명",
+      "organizer": "기후변화 나우",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "네이버페이 5,000원권",
+      "winners": "20명",
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "deadlineNote": "2026-12-22 ~ 2027-01-05 (당첨자 발표 2027-01-13)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "기후변화 나우 인스타그램 프로필 하이라이트에서 12월 오디오북 영상을 봅니다",
+        "기후에너지환경부 유튜브 채널을 구독합니다",
+        "가장 인상 깊었던 시와 그 이유를 영상 댓글로 남깁니다"
+      ],
+      "summary": "기후변화 나우가 2027년 1월 5일까지 오디오북 시 감상평 댓글 이벤트를 진행합니다. 12월 오디오북 영상을 본 뒤 가장 인상 깊었던 시와 이유를 댓글로 남기면 추첨으로 20명에게 네이버페이 5천원권을 줍니다. 당첨자는 2027년 1월 13일 발표합니다.",
+      "tip": "기후에너지환경부 유튜브 구독과 영상 댓글 작성을 모두 마쳐야 합니다. 고른 시 제목과 느낀 점을 한두 문장으로 적으세요.",
+      "url": "https://www.youtube.com/watch?v=L2b42xU1E6Y&t=62s",
+      "sourceNote": "이벤트하우스 323707 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "lotte-rentalcar-santa-hidden-car-2026",
+      "title": "롯데렌터카 G car 산타마을 숨은 차량 찾기 이벤트 — G car 4시간 무료 이용권+투썸 티라미수 10명·GS25 1만원권 20명",
+      "organizer": "롯데렌터카 G car",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "G car 4시간 무료 이용권+투썸플레이스 떠먹는 티라미수(10명), GS25 모바일상품권 1만원권(20명)",
+      "winners": "30명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "2026-12-22 ~ 12-28 (당첨자 발표 2027-01-05)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "G car 인스타그램을 팔로우합니다",
+        "이미지 속 숨은 차량을 찾습니다",
+        "차량의 총 대수를 친구 태그와 함께 댓글로 남깁니다"
+      ],
+      "summary": "롯데렌터카 G car가 12월 28일까지 산타마을 숨은 차량 찾기 이벤트를 진행합니다. 인스타그램을 팔로우하고 이미지 속 숨은 차량 대수를 친구 태그와 함께 댓글로 남기면 추첨으로 30명에게 G car 4시간 무료 이용권+투썸 티라미수(10명)와 GS25 모바일상품권 1만원권(20명)을 줍니다. 당첨자는 2027년 1월 5일 발표합니다.",
+      "tip": "차량 대수를 정확히 세어 적고 함께 맞혀볼 친구를 댓글에 태우세요.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323706",
+      "sourceNote": "이벤트하우스 323706 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "fire-agency-safety-facility-photo-2026",
+      "title": "소방청 우리동네 소방시설 인증샷 이벤트 — 투썸 소금 프레첼 베이글+아메리카노 119명",
+      "organizer": "소방청",
+      "category": "gift",
+      "tag": "캡처 인증",
+      "reward": "투썸플레이스 소금 프레첼 베이글+아메리카노",
+      "winners": "119명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "2026-12-22 ~ 12-31 (당첨자 발표 2027-01-08)",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "119명",
+        "count": 119
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "hard",
+        "label": "까다로움",
+        "note": "자격 확인·제출 절차 있음"
+      },
+      "eligibility": [
+        "주변 소화기 등 소방안전시설을 찾아 직접 촬영합니다",
+        "소방청 카카오톡 채널을 친구 추가합니다",
+        "네이버폼에 인증사진과 참여 정보를 제출합니다"
+      ],
+      "summary": "소방청이 12월 31일까지 우리동네 소방시설 인증샷 이벤트를 진행합니다. 주변 소화기 등 소방안전시설을 직접 촬영하고 소방청 카카오톡 채널을 친구 추가한 뒤 네이버폼으로 인증사진과 참여 정보를 제출하면 추첨으로 119명에게 투썸플레이스 소금 프레첼 베이글+아메리카노를 줍니다. 당첨자는 2027년 1월 8일 개별 안내합니다.",
+      "tip": "사진은 반드시 직접 촬영한 것이어야 합니다. 카카오톡 채널 친구 추가 화면도 함께 준비해 두세요.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323702",
+      "sourceNote": "이벤트하우스 323702 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "sandbox-kr-video-comment-2026",
+      "title": "산업융합 규제샌드박스 영상 감상평 댓글 이벤트 — 올리브영 모바일상품권 5천원권 100명",
+      "organizer": "산업융합 규제샌드박스",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "올리브영 모바일 상품권 5,000원권",
+      "winners": "100명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "2026-12-22 ~ 12-28 (당첨자 발표 12-31)",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "산업융합 규제샌드박스 인스타그램을 팔로우하고 유튜브를 구독합니다",
+        "규제샌드박스 영상 2편을 시청합니다",
+        "인상 깊은 장면 또는 희망 신기술을 각각 댓글로 남기고 구글폼으로 참여 인증을 제출합니다"
+      ],
+      "summary": "산업융합 규제샌드박스가 12월 28일까지 영상 감상평 댓글 이벤트를 진행합니다. 인스타그램 팔로우와 유튜브 구독 후 영상 2편에 각각 댓글을 남기고 구글폼으로 참여 인증을 제출하면 추첨으로 100명에게 올리브영 모바일 상품권 5천원권을 줍니다. 당첨자는 12월 31일 개별 통지합니다.",
+      "tip": "두 영상 모두 댓글을 남겨야 하고 구글폼 인증까지 제출해야 응모로 인정됩니다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323701",
+      "sourceNote": "이벤트하우스 323701 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "gkl-santa-gift-count-quiz-2026",
+      "title": "GKL 그랜드코리아레저 산타 치비언 선물 개수 퀴즈 — 메가MGC커피 5천원권 50명",
+      "organizer": "GKL 그랜드코리아레저",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "메가MGC커피 모바일 금액권 5,000원권",
+      "winners": "50명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-22 ~ 12-27 (당첨자 발표 12-31)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "GKL 공식 인스타그램을 팔로우합니다",
+        "영상 끝까지 보고 떨어뜨린 선물 개수를 확인합니다",
+        "프로필 링크에서 12월 2회차 이벤트를 골라 구글폼에 정답과 개인정보를 입력합니다"
+      ],
+      "summary": "GKL 그랜드코리아레저가 12월 27일까지 산타 치비언 선물 개수 맞히기 이벤트를 진행합니다. 인스타그램을 팔로우하고 영상을 끝까지 본 뒤 떨어뜨린 선물 개수를 구글폼에 입력하면 추첨으로 50명에게 메가MGC커피 5천원권을 줍니다. 당첨자는 12월 31일 발표합니다.",
+      "tip": "개인정보 수집 동의 후 제출해야 하며, 정답은 영상 속 선물 개수입니다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323700",
+      "sourceNote": "이벤트하우스 323700 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "naju-policy-preference-survey-2026",
+      "title": "나주시 정책 선호도 조사 이벤트 — 나주한우 세트 10명·이삭토스트 5천원권 200명",
+      "organizer": "나주시",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "나주한우 세트(10명), 이삭토스트 모바일 상품권 5,000원권(200명)",
+      "winners": "210명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "2026-12-21 ~ 12-28 (당첨자 발표 12-30)",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "210명",
+        "count": 210
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "나주시 공식 인스타그램을 팔로우하고 이벤트 게시물에 좋아요를 누릅니다",
+        "카드뉴스 QR코드로 설문에 접속해 주요 정책 22개 중 4개를 선택합니다",
+        "개인정보 수집에 동의해 설문을 제출하고 2027년 나주시 응원 댓글을 작성합니다"
+      ],
+      "summary": "나주시가 12월 28일까지 정책 선호도 조사 이벤트를 진행합니다. 인스타그램을 팔로우하고 카드뉴스 QR코드로 설문에 참여해 주요 정책 22개 중 4개를 고른 뒤 응원 댓글을 남기면 추첨으로 210명에게 나주한우 세트(10명)와 이삭토스트 5천원권(200명)을 줍니다. 당첨자는 12월 30일 발표합니다.",
+      "tip": "설문 제출과 응원 댓글 작성을 모두 마쳐야 합니다. 친구를 태그하면 당첨 확률이 올라간다고 안내됩니다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323699",
+      "sourceNote": "이벤트하우스 323699 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "pocheon-kakao-channel-chicken-2026",
+      "title": "포천시 카카오톡 친구추가 이벤트 — 60계치킨 2만원권 40명·메가MGC커피 아이스아메리카노 33명",
+      "organizer": "포천시",
+      "category": "gift",
+      "tag": "캡처 인증",
+      "reward": "60계치킨 모바일 금액권 2만원권(40명), 메가MGC커피 아이스 아메리카노(33명)",
+      "winners": "73명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-22 ~ 12-27 (당첨자 발표 12-29)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "73명",
+        "count": 73
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "캡처·인증 첨부 필요"
+      },
+      "eligibility": [
+        "포천시청 카카오톡 채널을 친구추가합니다",
+        "친구추가 완료 화면을 캡처합니다",
+        "네이버폼에 인증사진과 정보를 제출합니다"
+      ],
+      "summary": "포천시가 12월 27일까지 카카오톡 친구추가 이벤트를 진행합니다. 포천시청 카카오톡 채널을 친구추가하고 완료 화면을 캡처해 네이버폼에 인증사진과 정보를 제출하면 추첨으로 73명에게 60계치킨 2만원권(40명)과 메가MGC커피 아이스아메리카노(33명)를 줍니다. 당첨자는 12월 29일 포천시 공식 SNS에 발표합니다.",
+      "tip": "친구추가 직후 캡처해 두세요. 네이버폼 제출까지 마쳐야 응모로 인정됩니다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323698",
+      "sourceNote": "이벤트하우스 323698 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "koroad-safety-rule-comment-2026",
+      "title": "한국도로교통공단 교통안전 수칙 자랑 댓글 이벤트 — 모바일 편의점 상품권 1만원권 40명",
+      "organizer": "한국도로교통공단",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "모바일 편의점 상품권 1만원권",
+      "winners": "40명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-22 ~ 12-27 (당첨자 발표 12-29)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "40명",
+        "count": 40
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "한국도로교통공단 인스타그램을 팔로우합니다",
+        "이벤트 게시물에 좋아요를 누르고 공유합니다",
+        "올해 잘 지킨 교통안전 수칙을 댓글로 남기고 지인 2명 이상을 태그합니다"
+      ],
+      "summary": "한국도로교통공단이 12월 27일까지 교통안전 수칙 자랑 댓글 이벤트를 진행합니다. 인스타그램을 팔로우하고 게시물에 좋아요·공유한 뒤 올해 잘 지킨 교통안전 수칙을 지인 2명 이상 태그와 함께 댓글로 남기면 추첨으로 40명에게 모바일 편의점 상품권 1만원권을 줍니다. 당첨자는 12월 29일 발표합니다.",
+      "tip": "댓글에 지인 2명 이상을 꼭 태그해야 합니다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323697",
+      "sourceNote": "이벤트하우스 323697 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "osong-beauty-expo-slogan-vote-2026",
+      "title": "오송화장품뷰티산업엑스포 2027 슬로건 투표 이벤트 — 커피 기프티콘 30명",
+      "organizer": "오송화장품뷰티산업엑스포",
+      "category": "gift",
+      "tag": "투표",
+      "reward": "커피 기프티콘",
+      "winners": "30명",
+      "deadline": "2026-12-23T23:59:00+09:00",
+      "deadlineNote": "2026-12-22 ~ 12-23 (당첨자 발표 12-24)",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "오송화장품뷰티엑스포 인스타그램(@osong_beauty)을 팔로우하고 게시물에 좋아요를 누릅니다",
+        "2027년 엑스포 슬로건 후보 3개 중 마음에 드는 번호를 댓글로 남깁니다"
+      ],
+      "summary": "오송화장품뷰티산업엑스포가 12월 23일까지 2027년 엑스포 슬로건 투표 이벤트를 진행합니다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 후보 슬로건 3개 중 마음에 드는 번호를 댓글로 남기면 추첨으로 30명에게 커피 기프티콘을 줍니다. 당첨자는 12월 24일 계정 공지와 개별 DM으로 안내합니다.",
+      "tip": "댓글을 남겨야만 참여가 확인됩니다. 번호와 함께 짧은 이유를 덧붙이면 좋습니다.",
+      "url": "https://www.instagram.com/p/DhOt-kgtaka/",
+      "sourceNote": "인스타그램 @osong_beauty 게시물(2026-12-22 확인) · 이벤트하우스 323696"
+    },
+    {
+      "id": "seoul-youth-mongddang-signup-2026",
+      "title": "서울시 청년몽땅정보통 신규가입 이벤트 — 올리브영 기프트카드 1만원권 80명",
+      "organizer": "서울시 청년성장특별시",
+      "category": "gift",
+      "tag": "캡처 인증",
+      "reward": "올리브영 기프트카드 1만원권",
+      "winners": "80명",
+      "deadline": "2026-12-23T23:59:00+09:00",
+      "deadlineNote": "2026-12-14 ~ 12-23 (당첨자 발표 12-30)",
+      "estimatedMinutes": 10,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "80명",
+        "count": 80
+      },
+      "privacy": {
+        "label": "성명·연락처·캡처",
+        "level": "wide",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처",
+          "캡처 이미지"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "캡처·인증 첨부 필요"
+      },
+      "eligibility": [
+        "청년몽땅정보통 서울시 통합회원에 신규가입하고 1회 이상 로그인한 화면을 캡처합니다",
+        "청년성장특별시 인스타그램을 팔로우하고 이벤트 게시물에 좋아요·참여댓글을 남깁니다",
+        "프로필 구글폼에 로그인해 인증사진과 정보를 제출합니다"
+      ],
+      "summary": "서울시 청년성장특별시가 12월 23일까지 청년몽땅정보통 신규가입 이벤트를 진행합니다. 청년몽땅정보통 서울시 통합회원에 신규가입해 로그인 화면을 캡처하고 인스타그램 팔로우·좋아요·댓글을 남긴 뒤 구글폼으로 인증하면 추첨으로 80명에게 올리브영 기프트카드 1만원권을 줍니다. 당첨자는 12월 30일 발표합니다.",
+      "tip": "기존 서울시 통합회원이 아니라 이번에 새로 가입한 사람이 대상입니다. 가입 후 로그인 화면을 캡처해 두세요.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323694",
+      "sourceNote": "이벤트하우스 323694 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "kpf-media-quiz-2026",
+      "title": "한국언론진흥재단 12월 미디어 퀴즈 이벤트 — 써브웨이 1만원권 35명",
+      "organizer": "한국언론진흥재단",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "써브웨이 1만원권",
+      "winners": "35명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-21 ~ 12-27 (당첨자 발표 2027-01-04)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "35명",
+        "count": 35
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "한국언론진흥재단 인스타그램(@kpf__official)을 팔로우합니다",
+        "이벤트 게시물에 좋아요를 누릅니다",
+        "인플루언서 광고 관련 퀴즈 정답을 댓글로 남깁니다"
+      ],
+      "summary": "한국언론진흥재단이 12월 27일까지 12월 미디어 퀴즈 이벤트를 진행합니다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 인플루언서 광고 관련 퀴즈의 정답을 댓글로 남기면 추첨으로 35명에게 써브웨이 1만원권을 줍니다. 당첨자는 2027년 1월 4일 발표합니다.",
+      "tip": "퀴즈는 게시물 카드뉴스에 있습니다. 정답을 정확히 확인하고 댓글로 남기세요.",
+      "url": "https://www.instagram.com/p/DhNpHJmtkMU/",
+      "sourceNote": "인스타그램 @kpf__official 게시물(2026-12-22 확인) · 이벤트하우스 323693"
+    },
+    {
+      "id": "koipa-sns-satisfaction-2026",
+      "title": "한국지식재산보호원 SNS 콘텐츠 만족도 설문 — 아이스 아메리카노 L 100명",
+      "organizer": "한국지식재산보호원",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "아이스 아메리카노 L 모바일 교환권",
+      "winners": "100명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-18 ~ 12-27 (당첨자 발표 2027-01-04)",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "한국지식재산보호원 공식 SNS를 팔로우합니다",
+        "SNS 콘텐츠 만족도 조사에 응답합니다",
+        "네이버폼 설문을 작성해 제출합니다"
+      ],
+      "summary": "한국지식재산보호원이 12월 27일까지 SNS 콘텐츠 만족도 조사 이벤트를 진행합니다. 공식 SNS를 팔로우하고 네이버폼 설문에 응답해 제출하면 추첨으로 100명에게 아이스 아메리카노 L 모바일 교환권을 줍니다. 당첨자는 2027년 1월 4일 발표합니다.",
+      "tip": "설문은 네이버폼에서 진행됩니다. 만족도 문항에 솔직하게 답한 뒤 제출하세요.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323692",
+      "sourceNote": "이벤트하우스 323692 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "kdhn-dasomi-quiz-2026",
+      "title": "한국지역난방공사 따소미 결산 퀴즈 이벤트 — 신세계상품권 10만원 1명·투썸 스초생 프레지에 24명",
+      "organizer": "한국지역난방공사",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "신세계상품권 10만원(1명), 투썸플레이스 스초생 프레지에(24명)",
+      "winners": "25명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "2026-12-15 ~ 12-25 (당첨자 발표 12-29)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "25명",
+        "count": 25
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "캡처·인증 첨부 필요"
+      },
+      "eligibility": [
+        "한국지역난방공사 인스타그램 또는 페이스북을 팔로우합니다",
+        "따소미 결산 퀴즈 정답을 댓글로 남깁니다",
+        "팔로우 및 댓글 인증샷을 캡처해 구글폼으로 제출합니다"
+      ],
+      "summary": "한국지역난방공사가 12월 25일까지 따소미 결산 퀴즈 이벤트를 진행합니다. 인스타그램 또는 페이스북을 팔로우하고 결산 퀴즈 정답을 댓글로 남긴 뒤 인증샷을 구글폼으로 제출하면 추첨으로 25명에게 신세계상품권 10만원(1명)과 투썸플레이스 스초생 프레지에(24명)를 줍니다. 당첨자는 12월 29일 발표합니다.",
+      "tip": "댓글과 구글폼 인증샷 제출을 모두 마쳐야 합니다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323691",
+      "sourceNote": "이벤트하우스 323691 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "innopolis-gwatse-comment-2026",
+      "title": "연구개발특구진흥재단 과.트.세 정주행 댓글 이벤트 — 네이버페이 5천원권 20명",
+      "organizer": "연구개발특구진흥재단",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "네이버페이 5,000원권",
+      "winners": "20명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-21 ~ 12-27 (당첨자 발표 12-29)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "연구개발특구진흥재단 유튜브 채널을 구독합니다",
+        "영상에 좋아요를 누르고 감상평 댓글을 작성합니다",
+        "폼으로 참여 정보를 제출합니다"
+      ],
+      "summary": "연구개발특구진흥재단이 12월 27일까지 '과.트.세' 정주행 댓글 이벤트를 진행합니다. 유튜브를 구독하고 영상에 좋아요와 감상평 댓글을 남긴 뒤 폼을 제출하면 추첨으로 20명에게 네이버페이 5천원권을 줍니다. 당첨자는 12월 29일 발표합니다.",
+      "tip": "영상 댓글과 폼 제출을 모두 마쳐야 응모로 인정됩니다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323690",
+      "sourceNote": "이벤트하우스 323690 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "ebs-education-youth-council-comment-2026",
+      "title": "EBS 교양 청소년의회 특집 시청 소감 이벤트 — 올리브영 5천원권 15명",
+      "organizer": "EBS 교양",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "올리브영 5,000원권",
+      "winners": "15명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-21 ~ 12-27 (당첨자 발표 12-31)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "15명",
+        "count": 15
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "EBS 교양 유튜브 채널을 구독합니다",
+        "청소년의회 특집 영상을 보고 시청 소감 댓글을 작성합니다",
+        "폼으로 참여 정보를 제출합니다"
+      ],
+      "summary": "EBS 교양이 12월 27일까지 청소년의회 특집 시청 소감 이벤트를 진행합니다. 유튜브를 구독하고 특집 영상을 본 뒤 시청 소감 댓글을 남기고 폼을 제출하면 추첨으로 15명에게 올리브영 5천원권을 줍니다. 당첨자는 12월 31일 발표합니다.",
+      "tip": "소감은 영상 내용을 구체적으로 언급해 한두 문장으로 쓰세요.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323688",
+      "sourceNote": "이벤트하우스 323688 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "hankooktire-youtube-quiz-2026",
+      "title": "한국타이어 유튜브 퀴즈 이벤트 — 아메리카노 기프티콘 24명",
+      "organizer": "한국타이어",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "아메리카노 기프티콘",
+      "winners": "24명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "2026-12-21 ~ 12-29 (당첨자 발표 12-31)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "24명",
+        "count": 24
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "한국타이어 유튜브 채널을 구독합니다",
+        "영상에 좋아요를 누릅니다",
+        "퀴즈 정답을 댓글로 작성합니다"
+      ],
+      "summary": "한국타이어가 12월 29일까지 유튜브 퀴즈 이벤트를 진행합니다. 유튜브를 구독하고 영상에 좋아요를 누른 뒤 퀴즈 정답을 댓글로 남기면 추첨으로 24명에게 아메리카노 기프티콘을 줍니다. 당첨자는 12월 31일 발표합니다.",
+      "tip": "정답은 영상 안에서 확인할 수 있습니다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323686",
+      "sourceNote": "이벤트하우스 323686 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "seohae-gu-cheer-comment-2026",
+      "title": "인천광역시 서해구 칭찬·응원 릴레이 이벤트 — BHC 골드킹 상품권 20명",
+      "organizer": "인천광역시 서해구",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "BHC 골드킹 상품권",
+      "winners": "20명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "2026-12-21 ~ 12-27 (당첨자 발표 2027-01-04)",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "인천광역시 서해구 유튜브 채널을 구독합니다",
+        "서해구를 칭찬하거나 응원하는 댓글을 작성합니다",
+        "폼으로 참여 정보를 제출합니다"
+      ],
+      "summary": "인천광역시 서해구가 12월 27일까지 칭찬·응원 릴레이 이벤트를 진행합니다. 유튜브를 구독하고 서해구를 칭찬·응원하는 댓글을 남긴 뒤 폼을 제출하면 추첨으로 20명에게 BHC 골드킹 상품권을 줍니다. 당첨자는 2027년 1월 4일 발표합니다.",
+      "tip": "댓글과 폼 제출을 모두 마쳐야 응모로 인정됩니다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323685",
+      "sourceNote": "이벤트하우스 323685 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "snuh-gangnam-youtube-comment-2026",
+      "title": "강남 서울대학교병원 유튜브 영상 감상평 이벤트 — 투썸 아메리카노 10명",
+      "organizer": "강남 서울대학교병원",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "투썸플레이스 아메리카노",
+      "winners": "10명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "2026-12-18 ~ 12-24 (당첨자 발표 12-28)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": true,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "강남 서울대학교병원 유튜브 채널을 구독합니다",
+        "영상에 좋아요를 누릅니다",
+        "감상평을 남기고 폼을 제출합니다"
+      ],
+      "summary": "강남 서울대학교병원이 12월 24일까지 유튜브 영상 감상평 이벤트를 진행합니다. 유튜브를 구독하고 영상에 좋아요를 누른 뒤 감상평과 폼을 제출하면 추첨으로 10명에게 투썸플레이스 아메리카노를 줍니다. 당첨자는 12월 28일 발표합니다.",
+      "tip": "영상 감상평과 폼 제출을 모두 마쳐야 합니다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323684",
+      "sourceNote": "이벤트하우스 323684 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "yangju-winter-story-comment-2026",
+      "title": "양주시 양주 겨울 이야기 선플 이벤트 — 치킨 상품권 20명",
+      "organizer": "양주시",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "치킨 상품권",
+      "winners": "20명",
+      "deadline": "2026-12-23T23:59:00+09:00",
+      "deadlineNote": "2026-12-21 ~ 12-23 (당첨자 발표 12-24)",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "양주시 유튜브 채널의 '양주 겨울 이야기' 영상을 봅니다",
+        "영상에 선플(긍정 댓글)을 작성합니다"
+      ],
+      "summary": "양주시가 12월 23일까지 '양주 겨울 이야기' 선플 이벤트를 진행합니다. 유튜브의 양주 겨울 이야기 영상을 보고 선플 댓글을 남기면 추첨으로 20명에게 치킨 상품권을 줍니다. 당첨자는 12월 24일 발표합니다.",
+      "tip": "짧아도 영상과 관련된 다정한 댓글을 남기세요.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323683",
+      "sourceNote": "이벤트하우스 323683 상세 확인(2026-12-22 21:48 신규)"
+    },
+    {
+      "id": "baemin-youtube-comment-2026",
+      "title": "배달의민족 영상 시청 소감 댓글 이벤트 — 커피 기프티콘 10명",
+      "organizer": "배달의민족",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "커피 기프티콘",
+      "winners": "10명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "2026-12-18 ~ 12-25 (당첨자 발표 12-30)",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "배달의민족 유튜브 채널을 구독합니다",
+        "영상에 좋아요를 누릅니다",
+        "영상 시청 소감 댓글을 작성합니다"
+      ],
+      "summary": "배달의민족이 12월 25일까지 유튜브 영상 시청 소감 댓글 이벤트를 진행합니다. 유튜브를 구독하고 영상에 좋아요를 누른 뒤 시청 소감 댓글을 남기면 추첨으로 10명에게 커피 기프티콘을 줍니다. 당첨자는 12월 30일 발표합니다.",
+      "tip": "영상에서 본 장면을 언급해 짧은 소감을 남기세요.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=323681",
+      "sourceNote": "이벤트하우스 323681 상세 확인(2026-12-22 21:48 신규)"
+    },
     {
       "id": "ajou-startup-awareness-survey-2026",
       "title": "아주대학교 창업활성화 인식 및 창업지원 수요조사 — 모바일 커피 기프티콘 5,000원권 100명",

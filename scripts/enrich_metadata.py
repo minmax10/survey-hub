@@ -297,6 +297,31 @@ OVERRIDES: dict[str, dict] = {
     "bucheon-carbon-neutral-news-vote-2026": {"privacy": {"label": "성명·연락처·주소", "level": "wide", "login": True, "fields": ["성명", "연락처", "주소"]}},
     # 2026-12-22 12:01 회차 신규 등재분 — 인스타그램 댓글 이벤트(계정 로그인만, 별도 개인정보 입력 없음)
     "maisondgourmet-butter-reel-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    # 2026-12-22 21:51 회차 신규 등재분(이벤트하우스 21:48 신규 20건) — 상세 공고에서 확인한 개인정보 범위
+    # 인스타그램 댓글·투표형(계정 로그인만)
+    "osong-beauty-expo-slogan-vote-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "kpf-media-quiz-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "koroad-safety-rule-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "lotte-rentalcar-santa-hidden-car-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    # 유튜브 댓글·구독형(계정 로그인만)
+    "climate-now-audiobook-poem-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "hankooktire-youtube-quiz-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "yangju-winter-story-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "baemin-youtube-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    # 폼·설문 제출형(성명·연락처 입력 + 계정 로그인)
+    "fire-agency-safety-facility-photo-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "sandbox-kr-video-comment-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "gkl-santa-gift-count-quiz-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "naju-policy-preference-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "pocheon-kakao-channel-chicken-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "koipa-sns-satisfaction-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "kdhn-dasomi-quiz-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "innopolis-gwatse-comment-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "ebs-education-youth-council-comment-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "seohae-gu-cheer-comment-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "snuh-gangnam-youtube-comment-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    # 청년몽땅정보통 신규가입 화면 캡처 + 구글폼 정보 제출
+    "seoul-youth-mongddang-signup-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": True, "fields": ["성명", "연락처", "캡처 이미지"]}},
 }
 
 
