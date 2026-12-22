@@ -281,6 +281,15 @@ OVERRIDES: dict[str, dict] = {
     "cmc-homepage-renewal-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
     # 2026-12-22: 구글폼 만족도 조사 — 응답 제출 시 연락처 입력
     "hot2seoul-sports-portal-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}},
+    # 2026-12-22 09:01 회차 신규 등재분 — 원문에서 확인한 개인정보 범위
+    # 보건복지부 공지: 댓글 캡처 이미지를 구글 폼에 제출(구글 폼 로그인 필요)
+    "kbiohealth-2027-wish-comment-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    # 다정공감 공주 플랫폼 로그인 후 만족도 조사 참여(공주시 카카오스토리 공지)
+    "gongju-gonggam-platform-survey-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    # 우주항공청: 정부 통합인증 또는 비회원 본인확인 로그인, 이름·휴대전화 번호 수집
+    "kasa-homepage-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    # 서울시 엠보팅 정책투표 — 엠보팅 로그인 후 투표
+    "seoul-creative-execution-vote-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
 }
 
 
