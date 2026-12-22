@@ -9,7 +9,7 @@
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
 
 <title>Screen Time Burn Receipt: what your scrolling costs at your real wage</title>
-<meta name="description" content="Today's screen time, priced at your real net hourly rate: so many coffees, so many days of rent, so many hours of your life. Break the day down by app type, log every day on a calendar, and save the receipt as a 1080x1350 PNG. Free, no sign-up, nothing leaves the browser.">
+<meta name="description" content="Today's screen time, priced at your real net hourly rate: so many coffees, so many days of rent, so many hours of your life. Press Print Receipt and the bill feeds out of the thermal slot, as long as your screen time says. Break the day down by app type, log every day on a calendar, and save the receipt as a 1080x1350 PNG. Free, no sign-up, nothing leaves the browser.">
 <meta name="keywords" content="screen time calculator, cost of screen time, doomscrolling cost, phone addiction calculator, real hourly wage, screen time receipt, digital wellbeing tools">
 <meta name="author" content="AnswerPick">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -45,11 +45,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Black+Han+Sans&family=Pretendard:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="burn-receipt.css?v=20261220a">
+<link rel="stylesheet" href="burn-receipt.css?v=20261223a">
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
-<!-- GA4: CSP 때문에 인라인 대신 외부 파일로 큐를 채운다 -->
+<!-- GA4: CSP blocks inline scripts, so an external file fills the queue -->
 <script src="../js/ga.js"></script>
 <script type="application/ld+json">
 {
@@ -71,7 +71,9 @@
         "Screen time split across short-form, video, social and other apps",
         "Awake-hours share of the day",
         "Daily log and monthly calendar kept in localStorage",
-        "1080x1350 receipt PNG download"
+        "1080x1350 receipt PNG download",
+        "Thermal-printer feed animation that prints a bill scaled to your screen time, with optional print sound",
+        "Time split and hour ledger itemised on the receipt"
       ]
     },
     {
@@ -309,20 +311,40 @@
         </section>
       </div>
 
-      <!-- ============ receipt ============ -->
+      <!-- ============ receipt (thermal printer) ============ -->
       <div class="col-r">
-        <article class="receipt" id="receipt" aria-label="Burn receipt"></article>
+        <div class="printer" id="printer">
+          <div class="printer-top">
+            <span class="printer-led" aria-hidden="true"></span>
+            <span class="printer-brand">MINMAX10 &middot; THERMAL 58MM</span>
+            <button class="printer-sfx" id="soundBtn" type="button" aria-pressed="false" aria-label="Print sound" title="Print sound">SFX OFF</button>
+            <span class="printer-state" id="printerState" role="status" aria-live="polite">READY</span>
+          </div>
+          <div class="printer-slot" aria-hidden="true"></div>
+          <div class="paper-stage" id="paperStage">
+            <div class="paper-stage-inner" id="paperStageInner">
+              <article class="receipt" id="receipt" aria-label="Burn receipt"></article>
+            </div>
+          </div>
+        </div>
+        <p class="print-meta" id="printMeta"></p>
         <p class="receipt-note">
-          Drawn inside the app. Save the PNG and post it as it is.
+          Feeds out of the slot like a real thermal bill &mdash; longer screen time, longer bill. Save the PNG and post it as it is.
         </p>
 
         <div class="actionbar">
           <div class="actionbar-inner">
-            <button class="btn btn-primary" id="saveBtn" type="button">
+            <button class="btn btn-primary" id="printBtn" type="button">
+              <svg width="17" height="17" viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M4.5 5.5V2.2h8v3.3M4.5 12.2H2.8a1 1 0 0 1-1-1V6.9a1 1 0 0 1 1-1h11.4a1 1 0 0 1 1 1v4.3a1 1 0 0 1-1 1h-1.7"/>
+                <path d="M4.5 9.2h8v5.6h-8zM12.4 8.1h.7"/>
+              </svg>
+              <span id="printBtnLbl">Print Receipt</span>
+            </button>
+            <button class="btn btn-ghost" id="saveBtn" type="button" aria-label="Save receipt as PNG" title="Save receipt as PNG">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
                 <path d="M8 1.5v8m0 0L4.8 6.3M8 9.5l3.2-3.2M2.5 11.5v1.8a1.2 1.2 0 0 0 1.2 1.2h8.6a1.2 1.2 0 0 0 1.2-1.2v-1.8"/>
               </svg>
-              Save receipt PNG
             </button>
             <a class="btn btn-ghost btn-x" id="xShare" href="https://x.com/intent/tweet" target="_blank" rel="noopener" aria-label="Share this receipt on X" title="Share on X">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.5L6.2 22H3l7.3-8.4L1.6 2H8l4.4 5.9L18.9 2Zm-1.1 18h1.7L7.1 3.7H5.3L17.8 20Z"/></svg>
@@ -400,6 +422,6 @@
   </div>
 </footer>
 
-<script src="burn-receipt.js?v=20261213a"></script>
+<script src="burn-receipt.js?v=20261223a"></script>
 </body>
 </html>

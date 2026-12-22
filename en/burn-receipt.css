@@ -370,6 +370,85 @@ input[type="date"]:focus{outline:none;border-color:var(--hot)}
 .sum .k{font-size:9.5px;color:var(--dim);letter-spacing:.06em;text-transform:uppercase}
 .sum .v{display:block;margin-top:3px;font-family:var(--mono);font-size:14px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
+/* ---------- thermal printer housing + feed ---------- */
+.printer{
+  position:relative;max-width:420px;margin:0 auto;
+  scroll-margin-top:14px;
+}
+.printer-top{
+  display:flex;align-items:center;gap:8px;
+  padding:10px 13px;
+  background:linear-gradient(180deg,#27272D,#16161A);
+  border:1px solid var(--line2);border-bottom:0;
+  border-radius:14px 14px 0 0;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09), 0 10px 22px -14px rgba(0,0,0,.75);
+}
+.printer-led{
+  width:7px;height:7px;border-radius:50%;flex:none;
+  background:#37B87C;box-shadow:0 0 8px rgba(55,184,124,.8);
+  transition:background-color .2s, box-shadow .2s;
+}
+.printer.is-printing .printer-led{background:#FFB020;box-shadow:0 0 10px rgba(255,176,32,.9);animation:ledBlink .3s linear infinite}
+.printer.is-printed .printer-led{background:#37B87C;box-shadow:0 0 8px rgba(55,184,124,.8)}
+@keyframes ledBlink{0%,45%{opacity:1}50%,100%{opacity:.25}}
+.printer-brand{
+  flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#A9A69E;
+}
+.printer-sfx{
+  appearance:none;cursor:pointer;flex:none;
+  padding:3px 6px;border-radius:3px;
+  background:transparent;border:1px solid #3B3B44;color:#8D8A82;
+  font-family:var(--mono);font-size:8.5px;letter-spacing:.1em;line-height:1.2;
+  transition:border-color .12s, color .12s, background-color .12s;
+}
+.printer-sfx:hover{border-color:#FFB020;color:#EDEBE4}
+.printer-sfx[aria-pressed="true"]{border-color:#FFB020;color:#FFB020;background:rgba(255,176,32,.08)}
+.printer-sfx:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+.printer-state{
+  flex:none;font-family:var(--mono);font-size:8.5px;letter-spacing:.14em;color:#8D8A82;
+  min-width:52px;text-align:right;
+}
+.printer.is-printing .printer-state{color:#FFB020}
+.printer.is-printed .printer-state{color:#37B87C}
+.printer-slot{
+  position:relative;height:16px;
+  background:linear-gradient(180deg,#0B0B0D 0%,#15151A 60%,#202026 100%);
+  border:1px solid var(--line2);border-top:0;
+  border-radius:0 0 7px 7px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.04), 0 8px 18px -12px rgba(0,0,0,.85);
+  overflow:hidden;
+}
+.printer-slot::before{
+  content:"";position:absolute;left:5%;right:5%;top:5px;height:4px;border-radius:2px;
+  background:#000;
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.95), 0 1px 0 rgba(255,255,255,.08);
+  transition:box-shadow .2s;
+}
+.printer.is-printing .printer-slot::before{
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.95), 0 0 10px rgba(255,196,92,.7);
+}
+.printer.is-printing{animation:printerShake .12s linear infinite}
+@keyframes printerShake{0%{transform:translate3d(0,0,0)}50%{transform:translate3d(.3px,-.25px,0)}100%{transform:translate3d(-.25px,.2px,0)}}
+.paper-stage{
+  overflow:hidden;height:0;
+  margin:0 -14px;padding:0 14px;
+  transition-property:height;
+  transition-duration:0ms;
+  transition-timing-function:cubic-bezier(.22,.48,.46,.96);
+  will-change:height;
+}
+.paper-stage-inner{padding:11px 0 28px}
+.print-meta{
+  max-width:420px;margin:8px auto 0;text-align:center;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--dim);min-height:14px;
+}
+.print-meta.is-live{color:#FFB020}
+@media (prefers-color-scheme: light){
+  .printer-top{background:linear-gradient(180deg,#2E2D2A,#1B1A18);border-color:#111}
+}
+
 /* ---------- receipt ---------- */
 .col-r{margin-top:26px}
 .receipt{
@@ -552,8 +631,8 @@ input[type="date"]:focus{outline:none;border-color:var(--hot)}
 }
 
 /* ===========================================================
-   앤서픽 페이지로 옮기며 추가한 부분 — 상단 이동 막대, X 공유,
-   하단 꼬리, 사이트 푸터. (도구 본체 스타일은 위와 동일)
+   Added for the AnswerPick page: top nav bar, X share,
+   tail links, site footer. (Tool styles above are unchanged.)
    =========================================================== */
 .enbar{ border-bottom:1px solid var(--line); background:var(--bg); }
 .enbar-in{ max-width:1060px; margin:0 auto; padding:10px 16px; display:flex; align-items:center; justify-content:space-between; gap:14px; }
@@ -570,7 +649,7 @@ input[type="date"]:focus{outline:none;border-color:var(--hot)}
 @media (max-width:620px){
   .enbar-in{ flex-direction:column; align-items:flex-start; gap:6px; }
   .enbar-links{ width:100%; gap:13px; padding-bottom:2px; }
-  /* 좁은 화면에서는 언어 전환 링크를 푸터에만 둔다. */
+  /* Narrow screens keep the language link in the footer only. */
   .enbar-links a.is-ko{ display:none; }
 }
 .btn-x{ color:var(--ink); text-decoration:none; }

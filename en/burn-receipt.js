@@ -58,6 +58,15 @@
     { label: 'Digital minimalist', min: 60, w: [20, 30, 20, 30] }
   ];
 
+  var SPLIT_META = [
+    { key: 'short', label: 'Short-form' },
+    { key: 'video', label: 'Video' },
+    { key: 'social', label: 'Social' },
+    { key: 'other', label: 'Other apps' }
+  ];
+
+  var PAPER_MM = 58; /* width of the thermal roll, for the printed bill length */
+
   var KEY = {
     cur: 'burn_cur', basis: 'burn_basis', pay: 'burn_pay', tax: 'burn_tax',
     awake: 'burn_awake',
@@ -262,7 +271,8 @@
    'logPanel','logDate','logToday','logScreen','logSaved','logSave','logClear','logNote','streakTag','dateNote',
    'calTitle','calCount','calPrev','calNext','calJump','calGrid',
    'sumBurn','sumSave','sumAvg','sumShare','sumNote',
-   'receipt','saveBtn','copyBtn','sharePanel','shareText','shareClose','xShare','xShareTail','toast','cv'
+   'receipt','saveBtn','copyBtn','sharePanel','shareText','shareClose','xShare','xShareTail','toast','cv',
+   'printer','paperStage','paperStageInner','printerState','printMeta','printBtn','printBtnLbl','soundBtn'
   ].forEach(function (id) { el[id] = document.getElementById(id); });
 
   var prefersReduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -638,6 +648,29 @@
     }
 
     L.push('<hr class="r-rule">');
+    L.push('<div class="r-sec">Where the time went</div>');
+    for (var si = 0; si < SPLIT_META.length; si++) {
+      var sp = SPLIT_META[si];
+      var sm = S.split[sp.key];
+      L.push(kv(sp.label, hm(sm) + ' &middot; ' + money(R.perMin * sm, { dec: c.dec })));
+    }
+
+    /* One receipt line per hour of screen time, so the bill gets longer
+       the more you scrolled (and the feed takes longer to print it). */
+    if (R.minutes > 0) {
+      L.push('<hr class="r-rule">');
+      L.push('<div class="r-sec">Hour ledger &middot; billed by the hour</div>');
+      var left = R.minutes;
+      var blocks = Math.min(24, Math.ceil(R.minutes / 60));
+      for (var hi = 1; hi <= blocks; hi++) {
+        var bm = Math.min(60, left);
+        left -= bm;
+        L.push(kv('Hour ' + pad(hi) + (bm < 60 ? ' <span class="pr">' + hm(bm) + '</span>' : ''),
+          money(R.perMin * bm, { dec: c.dec }), 'ledger'));
+      }
+    }
+
+    L.push('<hr class="r-rule">');
     L.push('<div class="r-sec">With a 57% cut</div>');
     L.push(kv('Back per day', '+' + money(R.saveDay, { dec: c.dec }), 'plus'));
     L.push(kv('Back per year', '+' + money(R.saveYear, { dec: c.dec }), 'plus'));
@@ -652,6 +685,7 @@
       '<div class="via">@minmax10_en · minmax10.com/en</div></div>');
 
     el.receipt.innerHTML = L.join('');
+    if (!printing) paintPrintMeta(false);
 
     if (flash) {
       el.receipt.classList.remove('r-flash');
@@ -696,6 +730,150 @@
       el.sharePanel.hidden = true;
       el.copyBtn.setAttribute('aria-expanded', 'false');
     }
+  }
+
+  /* ================= thermal printer: feed the bill ================= */
+  var printedOnce = false, printing = false, printTimer = null, pendingPrint = null;
+  var soundOn = false, audioCtx = null;
+
+  /* paper is a 58 mm roll: a taller bill is a longer strip of paper */
+  function billCm() {
+    var w = el.receipt.offsetWidth || 400;
+    var h = el.receipt.offsetHeight || 0;
+    return h / w * PAPER_MM / 10;
+  }
+  function feedMsFor() {
+    var sec = 0.9 + (totalMin() / 60) * 0.36 + billCm() * 0.012;
+    return Math.round(clamp(sec, 1.1, 7.5) * 1000);
+  }
+  function paintPrintMeta(live) {
+    if (!el.printMeta) return;
+    el.printMeta.textContent = 'Bill ' + billCm().toFixed(1) + ' cm \u00b7 feed ' +
+      (feedMsFor() / 1000).toFixed(1) + ' s \u00b7 ' + hm(totalMin()) + ' on screen' + (live ? ' \u00b7 printing' : '');
+    el.printMeta.classList.toggle('is-live', !!live);
+  }
+
+  /* ---- optional print sound (Web Audio, no files) ---- */
+  function ensureAudio() {
+    try {
+      if (!audioCtx) {
+        var C = window.AudioContext || window.webkitAudioContext;
+        if (!C) return null;
+        audioCtx = new C();
+      }
+      if (audioCtx.state === 'suspended' && audioCtx.resume) audioCtx.resume();
+    } catch (e) { return null; }
+    return audioCtx;
+  }
+  function tone(ctx, at, freq, len, vol) {
+    try {
+      var o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'square'; o.frequency.value = freq;
+      g.gain.setValueAtTime(0.0001, at);
+      g.gain.exponentialRampToValueAtTime(vol, at + 0.008);
+      g.gain.exponentialRampToValueAtTime(0.0001, at + len);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(at); o.stop(at + len + 0.02);
+    } catch (e) {}
+  }
+  function playBlip() {
+    var ctx = ensureAudio(); if (!ctx) return;
+    try { tone(ctx, ctx.currentTime + 0.01, 1320, 0.07, 0.05); } catch (e) {}
+  }
+  function playDoneBeep() {
+    var ctx = ensureAudio(); if (!ctx) return;
+    try {
+      var t = ctx.currentTime + 0.02;
+      tone(ctx, t, 1760, 0.055, 0.05);
+      tone(ctx, t + 0.09, 1760, 0.055, 0.05);
+    } catch (e) {}
+  }
+  function playPrintSound(ms) {
+    var ctx = ensureAudio(); if (!ctx) return;
+    try {
+      var now = ctx.currentTime + 0.01, dur = Math.max(0.3, ms / 1000);
+      var len = Math.floor(ctx.sampleRate * 1.1);
+      var buf = ctx.createBuffer(1, len, ctx.sampleRate);
+      var d = buf.getChannelData(0);
+      for (var i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+      var src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
+      var hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 900;
+      var bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 2300; bp.Q.value = 0.7;
+      var buzz = ctx.createGain(); buzz.gain.value = 0.55;
+      var lfo = ctx.createOscillator(); lfo.type = 'square'; lfo.frequency.value = 52;
+      var lfoAmt = ctx.createGain(); lfoAmt.gain.value = 0.55;
+      lfo.connect(lfoAmt); lfoAmt.connect(buzz.gain);
+      var master = ctx.createGain();
+      master.gain.setValueAtTime(0.0001, now);
+      master.gain.exponentialRampToValueAtTime(0.085, now + 0.06);
+      master.gain.setValueAtTime(0.085, Math.max(now + 0.07, now + dur - 0.08));
+      master.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      src.connect(hp); hp.connect(bp); bp.connect(buzz); buzz.connect(master); master.connect(ctx.destination);
+      src.start(now); lfo.start(now);
+      var stopAt = now + dur + 0.03;
+      src.stop(stopAt); lfo.stop(stopAt);
+      src.onended = function () { try { master.disconnect(); } catch (e) {} };
+      tone(ctx, stopAt + 0.02, 1760, 0.055, 0.05);
+      tone(ctx, stopAt + 0.11, 1760, 0.055, 0.05);
+    } catch (e) {}
+  }
+
+  /* ---- feed animation ---- */
+  function stageHeight() { return el.paperStageInner.offsetHeight; }
+
+  function finishPrint() {
+    printing = false;
+    el.printer.classList.remove('is-printing');
+    el.printer.classList.add('is-printed');
+    el.printerState.textContent = 'PRINTED';
+    el.paperStage.style.transitionDuration = '0ms';
+    el.paperStage.style.height = 'auto';
+    if (el.printBtnLbl) el.printBtnLbl.textContent = 'Re-print Bill';
+    paintPrintMeta(false);
+  }
+
+  function printBill(opts) {
+    opts = opts || {};
+    if (printing) return false;
+    clearTimeout(printTimer);
+    printing = true;
+    printedOnce = true;
+    renderReceipt(false);
+    var H = stageHeight();
+    var dur = prefersReduce ? 0 : feedMsFor();
+
+    el.printer.classList.remove('is-printed');
+    el.printer.classList.add('is-printing');
+    el.printerState.textContent = 'PRINTING';
+    paintPrintMeta(true);
+
+    el.paperStage.style.transitionDuration = '0ms';
+    el.paperStage.style.height = '0px';
+    void el.paperStage.offsetHeight;
+
+    if (dur === 0) {
+      if (opts.sound && soundOn) playDoneBeep();
+      finishPrint();
+      return true;
+    }
+    el.paperStage.style.transitionDuration = dur + 'ms';
+    el.paperStage.style.height = H + 'px';
+    if (opts.sound && soundOn) playPrintSound(dur);
+    printTimer = setTimeout(finishPrint, dur + 90);
+    return true;
+  }
+
+  function autoPrint() {
+    if (printedOnce || printing) return;
+    printBill({ sound: false });
+  }
+
+  function setSound(on) {
+    soundOn = !!on;
+    el.soundBtn.setAttribute('aria-pressed', String(soundOn));
+    el.soundBtn.textContent = soundOn ? 'SFX ON' : 'SFX OFF';
+    if (soundOn) { ensureAudio(); playBlip(); }
+    toast(soundOn ? 'Print sound on' : 'Print sound off');
   }
 
   /* ================= PNG 1080 × 1350 ================= */
@@ -1123,6 +1301,21 @@
     toast('Receipt ready · use the share sheet to save');
   });
 
+  el.printBtn.addEventListener('click', function () {
+    if (soundOn) ensureAudio();
+    if (printing || pendingPrint) return;
+    var r = el.printer.getBoundingClientRect();
+    var inView = r.top < window.innerHeight * 0.8 && r.bottom > 60;
+    if (inView) { printBill({ sound: soundOn }); return; }
+    try { el.printer.scrollIntoView({ behavior: prefersReduce ? 'auto' : 'smooth', block: 'start' }); } catch (e) {}
+    pendingPrint = setTimeout(function () {
+      pendingPrint = null;
+      printBill({ sound: soundOn });
+    }, prefersReduce ? 40 : 430);
+  });
+
+  el.soundBtn.addEventListener('click', function () { setSound(!soundOn); });
+
   el.copyBtn.addEventListener('click', function () { openShare(el.sharePanel.hidden); });
   el.shareClose.addEventListener('click', function () { openShare(false); el.copyBtn.focus(); });
 
@@ -1144,6 +1337,20 @@
   renderAll(false);
   setTimeout(function () { if (!prefersReduce) animateTo(compute().today); else paintNumber(); }, 60);
 
+  /* feed the bill on open: right away on desktop, when scrolled into view on phones */
+  if (window.matchMedia && window.matchMedia('(min-width: 900px)').matches) {
+    setTimeout(autoPrint, 700);
+  } else if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) { io.disconnect(); autoPrint(); return; }
+      }
+    }, { threshold: 0.3 });
+    io.observe(el.printer);
+  } else {
+    setTimeout(autoPrint, 1400);
+  }
+
   /* hooks for verification */
   window.__burn = {
     state: function () { return S; },
@@ -1159,6 +1366,11 @@
       saveDay();
     },
     setCal: function (y, m) { calY = y; calM = m; renderCalendar(); },
-    readLog: readLog
+    readLog: readLog,
+    print: function (opts) { return printBill(opts); },
+    isPrinting: function () { return printing; },
+    printed: function () { return printedOnce; },
+    billCm: billCm,
+    feedMs: feedMsFor
   };
 })();
