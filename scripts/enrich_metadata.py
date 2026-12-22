@@ -295,6 +295,8 @@ OVERRIDES: dict[str, dict] = {
     "seoul-safecity-satisfaction-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
     # 부천시 네이버 폼: 이름·연락처·주소 입력 + 개인정보 수집·이용 동의
     "bucheon-carbon-neutral-news-vote-2026": {"privacy": {"label": "성명·연락처·주소", "level": "wide", "login": True, "fields": ["성명", "연락처", "주소"]}},
+    # 2026-12-22 12:01 회차 신규 등재분 — 인스타그램 댓글 이벤트(계정 로그인만, 별도 개인정보 입력 없음)
+    "maisondgourmet-butter-reel-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
 }
 
 
