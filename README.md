@@ -1,5 +1,7 @@
 # 앤서픽 (AnswerPick)
 
+[![AnswerPick x402 API uptime on x402-list](https://x402-list.com/badge/answerpick-x402-api.svg?data=uptime)](https://x402-list.com/services/answerpick-x402-api?utm_source=badge&utm_medium=referral&utm_campaign=embed)
+
 공공기관·기업이 공개한 **설문조사 · 경품 이벤트 · 유료 리서치**를 모아 마감 임박 순으로 보여 주는 정적 웹사이트입니다.
 GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애드센스 광고 슬롯이 준비되어 있습니다.
 

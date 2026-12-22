@@ -754,6 +754,7 @@ def footer_html(head: dict) -> str:
     <p class="footer-badges" aria-label="디렉토리 등재 배지">
       <a href="https://curlship.com" target="_blank" rel="noopener"><img src="https://curlship.com/badge.svg" alt="Listed on CurlShip" width="120" height="20" loading="lazy"></a>
       <a href="https://botpages.net/" target="_blank" rel="noopener"><img src="https://botpages.net/badge-dark.svg" alt="BotPages" width="74" height="20" loading="lazy"></a>
+      <a href="https://x402-list.com/services/answerpick-x402-api?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=embed" target="_blank" rel="noopener"><img src="https://x402-list.com/badge/answerpick-x402-api.svg?data=uptime" alt="AnswerPick x402 API uptime on x402-list" width="217" height="28" loading="lazy"></a>
     </p>
   </div>
 </footer>
