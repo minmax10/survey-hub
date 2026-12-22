@@ -322,6 +322,37 @@ OVERRIDES: dict[str, dict] = {
     "snuh-gangnam-youtube-comment-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
     # 청년몽땅정보통 신규가입 화면 캡처 + 구글폼 정보 제출
     "seoul-youth-mongddang-signup-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": True, "fields": ["성명", "연락처", "캡처 이미지"]}},
+    # 2026-12-23 00:01 회차 신규 등재분(한푼줍줍 12-22 신규 27건) — 공고에서 확인한 개인정보 범위
+    # 인스타그램 댓글·퀴즈·유튜브 댓글형(계정 로그인만)
+    "cheese-tree-yearend-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "mawang-balance-game-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "lotteworld-busan-cookie-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "kopo-christmas-sock-quiz-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "yogurtworld-strawberry-tiramisu-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "gs25-postbox-gift-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "mowoo-mungsumugang-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "haetae-washyaorong-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "hilton-gyeongju-yearend-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "venetus-yearend-plan-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "groundtech-santa-coffee-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "gaettongbae-chicken-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "malgeunmule-christmas-table-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "neurun-voicephishing-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "theedit-heartwarmer-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "koreareg-maze-event-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "fineinfo-data-squad-webgame-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "cheonan-museum-character-naming-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "naver-ai-bird-signup-2026": {"privacy": {"label": "네이버 로그인", "level": "login", "login": True, "fields": []}},
+    "seoul-love-yearend-gift-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    # 소통24 로그인 후 투표·설문
+    "mafra-agri-rnd-vote-2026": {"privacy": {"label": "소통24 로그인", "level": "login", "login": True, "fields": []}},
+    "hira-audit-satisfaction-survey-2026": {"privacy": {"label": "소통24 로그인", "level": "login", "login": True, "fields": []}},
+    # 폼·설문 제출형(성명·연락처 입력 + 계정 로그인)
+    "gyeryong-2027-newyear-comment-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": True, "fields": ["성명", "연락처", "캡처 이미지"]}},
+    "knrad-cleanuri-friend-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": True, "fields": ["성명", "연락처", "캡처 이미지"]}},
+    "goodday-busan-christmasoda-2026": {"privacy": {"label": "성명·연락처(DM 안내)", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "mofa-sns-satisfaction-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
+    "nabo-fiscal-quiz-2026-12": {"privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}},
 }
 
 
