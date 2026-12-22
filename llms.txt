@@ -9,6 +9,9 @@
 - [Summary feed](https://minmax10.com/data/surveys.json): JSON summary of open items for crawlers and same-origin pages (id, title, org, category, reward, deadline, summary, pageUrl).
 - [Guides](https://minmax10.com/guides/): Korean explainers on surveys, privacy and small money routines.
 - [Korea life troubleshooting: 51 fixes](https://minmax10.com/en/korea-troubleshooter.html): English guide (searchable in English or Korean) to everyday Korean screens — 3D Secure, 본인인증, boiler 외출 mode, 종량제 봉투, ARC and health insurance, parcels, emergency numbers — with the exact Korean button names.
+- [Korea phone & bank verification](https://minmax10.com/en/korea-phone-bank-verification.html): Short guide to the ARC → own-name phone line → PASS/SMS → bank account order, the card's 개인확인 메시지 (3D Secure), and the ₩1,000,000 limit account.
+- [Korea housing deposit checklist](https://minmax10.com/en/korea-housing-deposit-checklist.html): Short guide to the registry extract (등기부등본), the 15-day change-of-residence report, 확정일자, the lease report and the HUG guarantee.
+- [Korea without an ARC: delivery, transit & SIM](https://minmax10.com/en/korea-delivery-transit-without-arc.html): Short guide to a passport prepaid SIM, T-money, the short-term Climate Card, WOWPASS, Baemin guest orders and k.ride before the ARC.
 - [API and data usage](https://minmax10.com/api-access.html): What may be quoted, what is not, and how to request a key.
 
 ## Paid API (x402 v2, USDC on Base)

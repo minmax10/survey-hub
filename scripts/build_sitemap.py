@@ -53,6 +53,9 @@ def main() -> int:
         url_entry(SITE_URL + "en/korea-first-30-days-checklist.html", today, "weekly", "0.7"),
         url_entry(SITE_URL + "en/korea-sourcing-precheck-guide.html", today, "weekly", "0.7"),
         url_entry(SITE_URL + "en/korea-troubleshooter.html", today, "weekly", "0.7"),
+        url_entry(SITE_URL + "en/korea-phone-bank-verification.html", today, "weekly", "0.7"),
+        url_entry(SITE_URL + "en/korea-housing-deposit-checklist.html", today, "weekly", "0.7"),
+        url_entry(SITE_URL + "en/korea-delivery-transit-without-arc.html", today, "weekly", "0.7"),
     ]
     for item in open_items:
         entries.append(url_entry(f"{SITE_URL}events/{item['id']}.html", today, "daily", "0.7"))
