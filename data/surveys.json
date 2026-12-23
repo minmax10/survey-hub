@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:15:00+09:00",
+  "updated": "2026-12-23T22:55:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,1838 @@
     }
   ],
   "items": [
+    {
+      "id": "soop-streamer-share-2026",
+      "title": "2026 SOOP 스트리머 대상 소문내기 이벤트 — 컬쳐랜드 상품권 2만원권 (10명)",
+      "organizer": "컬쳐랜드",
+      "category": "gift",
+      "tag": "SNS",
+      "reward": "컬쳐랜드 상품권 2만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-26T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.26",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "컬쳐랜드 인스타그램 게시물을 확인합니다",
+        "친구를 태그하거나 스토리로 공유해 참여합니다",
+        "게시물에 안내된 방식으로 참여 여부를 남깁니다"
+      ],
+      "summary": "컬쳐랜드가 2026.12.26까지 '2026 SOOP 스트리머 대상 소문내기 이벤트' 이벤트를 진행합니다. 인스타그램 공유 방식으로 참여하면 추첨으로 컬쳐랜드 상품권 2만원권 (10명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhRuBSsAErg",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "gugak-chosung-quiz-2026",
+      "title": "국악사전 인물편 공개 기념 초성 퀴즈 — 커피 기프티콘 50명",
+      "organizer": "국립국악원",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "커피 기프티콘 (50명)",
+      "winners": "50명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "국악사전 인물편에서 내 이름 또는 별명과 초성이 같은 인물 표제어를 찾습니다",
+        "찾은 표제어명과 국악사전 링크를 구글폼에 입력합니다",
+        "개인정보 수집에 동의하고 휴대전화번호를 입력해 제출합니다"
+      ],
+      "summary": "국립국악원이 12월 27일까지 국악사전 인물편 공개 기념 초성 퀴즈를 진행합니다. 내 이름이나 별명의 초성과 같은 국악인 표제어를 국악사전에서 찾아 링크와 함께 제출하면 추첨으로 50명에게 커피 기프티콘을 줍니다.",
+      "tip": "별명으로 참여하면 이름도 함께 적어야 합니다. 표제어 이름과 국악사전 링크를 정확히 입력하세요.",
+      "url": "https://www.gugak.go.kr/site/program/board/basicboard/view?boardid=49340&boardtypeid=58&lang=ko&menuid=001005006001&pagesize=10",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "yeongju-festival-vote-2026",
+      "title": "2027 당신의 영주 축제 취향은? 투표 — 투썸 5,000원 쿠폰 96명",
+      "organizer": "영주시",
+      "category": "gift",
+      "tag": "투표",
+      "reward": "투썸플레이스 커피 쿠폰 5,000원 (96명)",
+      "winners": "96명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.24",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "96명",
+        "count": 96
+      },
+      "privacy": {
+        "label": "연락처",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "2027년에 가장 기대되는 영주 축제를 고릅니다",
+        "영주 축제 소식을 접하는 경로와 가본 축제·가본 이유를 선택합니다",
+        "휴대폰 번호를 입력하고 개인정보 수집에 동의해 제출합니다"
+      ],
+      "summary": "영주시가 12월 24일까지 2027년 영주 축제를 준비하기 위한 취향 투표를 진행합니다. 좋아하는 축제와 가본 이유를 골라 제출하면 추첨으로 96명에게 투썸플레이스 5,000원 쿠폰을 줍니다.",
+      "tip": "1인 1회만 참여할 수 있고, 휴대폰 번호는 경품 발송에만 쓰입니다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFaB-C2s7vJQ04jhDgnQ0i5eHxaTVt_kPyiyuDzobDQScaEQ/viewform",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "dmz-saengsaengnuri-newyear-quiz-2026",
+      "title": "2027 새해맞이 퀴즈 이벤트 — 커피 기프티콘 5,000원권 · 편의점 기프티콘 5,000원권 (15명)",
+      "organizer": "DMZ 생생누리",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "커피 기프티콘 5,000원권 · 편의점 기프티콘 5,000원권 (15명)",
+      "winners": "15명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "15명",
+        "count": 15
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "DMZ 생생누리 인스타그램 게시물을 확인합니다",
+        "게시물의 퀴즈 정답을 댓글로 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "DMZ 생생누리가 2026.12.27까지 '2027 새해맞이 퀴즈 이벤트' 이벤트를 진행합니다. 인스타그램 퀴즈 정답 방식으로 참여하면 추첨으로 커피 기프티콘 5,000원권 · 편의점 기프티콘 5,000원권 (15명)을(를) 받을 수 있습니다.",
+      "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhRSpEHh6gi",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "eoneososeang-english-character-2026",
+      "title": "언어세상 영어원서 최애 캐릭터 선발대회 이벤트 — 메가MGC커피 아메리카노 기프티콘 (10명)",
+      "organizer": "언어세상",
+      "category": "gift",
+      "tag": "SNS",
+      "reward": "메가MGC커피 아메리카노 기프티콘 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.29",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "언어세상 인스타그램 게시물을 확인합니다",
+        "게시물에 안내된 방식(팔로우·댓글·태그)으로 참여합니다",
+        "당첨 연락을 받을 수 있도록 계정을 공개로 두세요"
+      ],
+      "summary": "언어세상가 2026.12.29까지 '언어세상 영어원서 최애 캐릭터 선발대회 이벤트' 이벤트를 진행합니다. 인스타그램에서 참여 방식으로 참여하면 추첨으로 메가MGC커피 아메리카노 기프티콘 (10명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhO3aqJHbUU/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "eungddeok-awards-comment-2026",
+      "title": "응떡 2026 어워즈 최애 메뉴 댓글 이벤트 — 응떡 1만원권 (5명)",
+      "organizer": "응급실국물떡볶이",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "응떡 1만원권 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.29",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "응급실국물떡볶이 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "응급실국물떡볶이가 2026.12.29까지 '응떡 2026 어워즈 최애 메뉴 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 응떡 1만원권 (5명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPy7o8qg2H/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "shinhan-now-comment-2026",
+      "title": "신한금융 12월 신한 NOW 댓글 이벤트 — 투썸플레이스 1만원 모바일쿠폰 (5명)",
+      "organizer": "신한금융그룹",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "투썸플레이스 1만원 모바일쿠폰 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.29",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "신한금융그룹 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "신한금융그룹가 2026.12.29까지 '신한금융 12월 신한 NOW 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 투썸플레이스 1만원 모바일쿠폰 (5명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPk2qNnxFx/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "brita-winter-running-comment-2026",
+      "title": "브리타 나만의 겨울 러닝 루틴 댓글 이벤트 — 버거킹 와퍼주니어세트 (4명)",
+      "organizer": "브리타",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "버거킹 와퍼주니어세트 (4명)",
+      "winners": "4명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.30",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "4명",
+        "count": 4
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "브리타 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "브리타가 2026.12.30까지 '브리타 나만의 겨울 러닝 루틴 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 버거킹 와퍼주니어세트 (4명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhRgT_gjJWk/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "hyundai-jumpschool-benefit-comment-2026",
+      "title": "현대점프스쿨 14기 최애 혜택 댓글 이벤트 — 스타벅스 아메리카노 기프티콘 (50명)",
+      "organizer": "현대점프스쿨(현대자동차그룹)",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "스타벅스 아메리카노 기프티콘 (50명)",
+      "winners": "50명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.29",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "현대점프스쿨(현대자동차그룹) 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "현대점프스쿨(현대자동차그룹)가 2026.12.29까지 '현대점프스쿨 14기 최애 혜택 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 스타벅스 아메리카노 기프티콘 (50명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhRzqGSRvmN",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "latte-las-yeomju-meal-comment-2026",
+      "title": "라테라스 염주점 3만원 식사권 댓글 이벤트 — 라테라스 염주점 3만원 식사권 (5명)",
+      "organizer": "향구푸디",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "라테라스 염주점 3만원 식사권 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.29",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "향구푸디 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "향구푸디가 2026.12.29까지 '라테라스 염주점 3만원 식사권 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 라테라스 염주점 3만원 식사권 (5명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhKF335xlif",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "starfield-cheongju-visit-2027",
+      "title": "[스타필드] 스타필드 빌리지 청주 방문 인증 이벤트 — 이벤트 상품: 스타벅스 아메리카노 Tall (50명)",
+      "organizer": "스타필드",
+      "category": "gift",
+      "tag": "SNS",
+      "reward": "이벤트 상품: 스타벅스 아메리카노 Tall (50명)",
+      "winners": "50명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~01.10",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "스타필드 인스타그램 게시물을 확인합니다",
+        "게시물에 안내된 방식(팔로우·댓글·태그)으로 참여합니다",
+        "당첨 연락을 받을 수 있도록 계정을 공개로 두세요"
+      ],
+      "summary": "스타필드가 2027.01.10까지 '[스타필드] 스타필드 빌리지 청주 방문 인증 이벤트' 이벤트를 진행합니다. 인스타그램에서 참여 방식으로 참여하면 추첨으로 이벤트 상품: 스타벅스 아메리카노 Tall (50명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhNAC8rz-x9/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "shinil-appliance-awards-comment-2026",
+      "title": "신일전자 최애가전 어워즈 댓글 이벤트 — 메가커피 아메리카노 기프티콘 (20명)",
+      "organizer": "신일전자",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "메가커피 아메리카노 기프티콘 (20명)",
+      "winners": "20명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.29",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "신일전자 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "신일전자가 2026.12.29까지 '신일전자 최애가전 어워즈 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 메가커피 아메리카노 기프티콘 (20명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPtBoMIDuw",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "sk-impact-booster-cheer-comment-2026",
+      "title": "SK임팩트부스터 올도완 응원 댓글 이벤트 — 메가MGC커피 3,000원 교환권 (50명)",
+      "organizer": "SK임팩트부스터",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "메가MGC커피 3,000원 교환권 (50명)",
+      "winners": "50명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "SK임팩트부스터 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "SK임팩트부스터가 2026.12.27까지 'SK임팩트부스터 올도완 응원 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 메가MGC커피 3,000원 교환권 (50명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhHILOrjqY7/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "franklin-christmas-comment-2026",
+      "title": "프랭클린 메리 프랭크리스마스 댓글 이벤트 — 프랭클린 물티슈 3박스 (5명), 프랭클린 × 프랑브아즈 주방세제 (10명), 커피 기프티콘 (20명)",
+      "organizer": "프랭클린",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "프랭클린 물티슈 3박스 (5명), 프랭클린 × 프랑브아즈 주방세제 (10명), 커피 기프티콘 (20명)",
+      "winners": "35명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "35명",
+        "count": 35
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "프랭클린 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "프랭클린가 2026.12.27까지 '프랭클린 메리 프랭크리스마스 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 프랭클린 물티슈 3박스 (5명), 프랭클린 × 프랑브아즈 주방세제 (10명), 커피 기프티콘 (20명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPpWERqDzL/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "kurly-yearend-menu-share-2026",
+      "title": "컬리 연말 메뉴 공유 이벤트 — 컬리 적립금 2만 원 (10명)",
+      "organizer": "컬리",
+      "category": "gift",
+      "tag": "SNS",
+      "reward": "컬리 적립금 2만 원 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "컬리 인스타그램 게시물을 확인합니다",
+        "친구를 태그하거나 스토리로 공유해 참여합니다",
+        "게시물에 안내된 방식으로 참여 여부를 남깁니다"
+      ],
+      "summary": "컬리가 2026.12.27까지 '컬리 연말 메뉴 공유 이벤트' 이벤트를 진행합니다. 인스타그램 공유 방식으로 참여하면 추첨으로 컬리 적립금 2만 원 (10명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPrnaqk815/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "moef-2027-policy-quiz-2026",
+      "title": "재정경제부 2027 경제정책방향 퀴즈 이벤트 — 커피 쿠폰 (10명)",
+      "organizer": "재정경제부",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "커피 쿠폰 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "재정경제부 인스타그램 게시물을 확인합니다",
+        "게시물의 퀴즈 정답을 댓글로 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "재정경제부가 2026.12.27까지 '재정경제부 2027 경제정책방향 퀴즈 이벤트' 이벤트를 진행합니다. 인스타그램 퀴즈 정답 방식으로 참여하면 추첨으로 커피 쿠폰 (10명)을(를) 받을 수 있습니다.",
+      "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPjy8Oveha/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "geumsan-santa-gift-comment-2026",
+      "title": "금산 산타의 크리스마스 선물 보따리 댓글 이벤트 — 배스킨라빈스 파인트 (10명)",
+      "organizer": "금산문화관광축제재단",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "배스킨라빈스 파인트 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "금산문화관광축제재단 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "금산문화관광축제재단가 2026.12.27까지 '금산 산타의 크리스마스 선물 보따리 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 배스킨라빈스 파인트 (10명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPLvsfmJI1/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "xoxo-hotdog-quiz-2026",
+      "title": "XOXO 산타 핫또를 찾아라! 퀴즈 이벤트 — 네이버페이 포인트 5,000원 (50명)",
+      "organizer": "XOXO핫도그앤커피",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "네이버페이 포인트 5,000원 (50명)",
+      "winners": "50명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "XOXO핫도그앤커피 인스타그램 게시물을 확인합니다",
+        "게시물의 퀴즈 정답을 댓글로 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "XOXO핫도그앤커피가 2026.12.27까지 'XOXO 산타 핫또를 찾아라! 퀴즈 이벤트' 이벤트를 진행합니다. 인스타그램 퀴즈 정답 방식으로 참여하면 추첨으로 네이버페이 포인트 5,000원 (50명)을(를) 받을 수 있습니다.",
+      "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPcIVcIPI5/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "kolon-song-singer-comment-2026",
+      "title": "코오롱송 어울리는 가수 추천 댓글 이벤트 — 네이버페이 포인트 1만원권 (10명)",
+      "organizer": "코오롱",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "네이버페이 포인트 1만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "코오롱 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "코오롱가 2026.12.27까지 '코오롱송 어울리는 가수 추천 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 네이버페이 포인트 1만원권 (10명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPWK7oz0Uj/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "pocheon-kakao-friend-2026",
+      "title": "포천시 카카오톡 채널 친구 추가 이벤트 — 60계치킨 모바일 금액권 2만 원권 (40명), 메가MGC커피 아이스 아메리카노 (33명)",
+      "organizer": "포천시",
+      "category": "gift",
+      "tag": "SNS",
+      "reward": "60계치킨 모바일 금액권 2만 원권 (40명), 메가MGC커피 아이스 아메리카노 (33명)",
+      "winners": "73명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "73명",
+        "count": 73
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "포천시 인스타그램 게시물을 확인합니다",
+        "게시물에 안내된 방식(팔로우·댓글·태그)으로 참여합니다",
+        "당첨 연락을 받을 수 있도록 계정을 공개로 두세요"
+      ],
+      "summary": "포천시가 2026.12.27까지 '포천시 카카오톡 채널 친구 추가 이벤트' 이벤트를 진행합니다. 인스타그램에서 참여 방식으로 참여하면 추첨으로 60계치킨 모바일 금액권 2만 원권 (40명), 메가MGC커피 아이스 아메리카노 (33명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhO3K2IM8CH/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "aurora-world-dongji-comment-2026",
+      "title": "동지 팥죽 호불호 댓글 이벤트 — 메가커피 5천원권 (3명)",
+      "organizer": "오로라월드",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "메가커피 5천원권 (3명)",
+      "winners": "3명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.29",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "3명",
+        "count": 3
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "오로라월드 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "오로라월드가 2026.12.29까지 '동지 팥죽 호불호 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 메가커피 5천원권 (3명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPVTKNExUb",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "nomadjinpet-christmas-comment-2026",
+      "title": "꺼내먹냥 크리스마스 댓글 이벤트 — 메가커피 5천원권 (10명)",
+      "organizer": "노마진펫",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "메가커피 5천원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.28",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "노마진펫 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "노마진펫가 2026.12.28까지 '꺼내먹냥 크리스마스 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 메가커피 5천원권 (10명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPdHNmTcKU",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "gyeongjuworld-yearend-comment-2026",
+      "title": "경주월드 연말 덕담 댓글 이벤트 — 경주월드 파크이용권 (1인 2매) (3명)",
+      "organizer": "경주월드",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "경주월드 파크이용권 (1인 2매) (3명)",
+      "winners": "3명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.29",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "3명",
+        "count": 3
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "경주월드 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "경주월드가 2026.12.29까지 '경주월드 연말 덕담 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 경주월드 파크이용권 (1인 2매) (3명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhRgT27zKIB",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "busan-english-g20-comment-2026",
+      "title": "[G20 부산 유치 응원 댓글 이벤트] 🌊 세계의 정상들을 부산에서! 🌏 — 따뜻한 커피 (10명)",
+      "organizer": "부산영어방송 Busan English Broadcasting",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "따뜻한 커피 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "부산영어방송 Busan English Broadcasting 유튜브 채널을 구독합니다",
+        "영상에 댓글을 남깁니다",
+        "채널이 공개된 상태인지 확인하세요"
+      ],
+      "summary": "부산영어방송 Busan English Broadcasting가 2026.12.27까지 '[G20 부산 유치 응원 댓글 이벤트] 🌊 세계의 정상들을 부산에서! 🌏' 이벤트를 진행합니다. 유튜브에서 참여 방식으로 참여하면 추첨으로 따뜻한 커피 (10명)을(를) 받을 수 있습니다.",
+      "tip": "유튜브 구독과 댓글 작성 후 채널을 공개 상태로 두세요.",
+      "url": "https://www.youtube.com/watch?v=JBSQx_jvTMg",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "eosikbaekse-fish-quiz-2026",
+      "title": "어식백세 12월 이달의 수산물 돋보기 퀴즈 이벤트 — CU 모바일상품권 1만 원권 (10명)",
+      "organizer": "어식백세",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "CU 모바일상품권 1만 원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "네이버 로그인",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "로그인 후 참여"
+      },
+      "eligibility": [
+        "어식백세 네이버 블로그 게시물을 확인합니다",
+        "게시물의 정답을 댓글로 남기고, 안내된 폼이 있으면 제출합니다",
+        "네이버 로그인 후 댓글을 작성합니다"
+      ],
+      "summary": "어식백세가 2026.12.27까지 '어식백세 12월 이달의 수산물 돋보기 퀴즈 이벤트' 이벤트를 진행합니다. 온라인 폼 댓글·퀴즈 정답 방식으로 참여하면 추첨으로 CU 모바일상품권 1만 원권 (10명)을(를) 받을 수 있습니다.",
+      "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
+      "url": "https://blog.naver.com/korfish01/224511363049",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "modetour-quiz-2026",
+      "title": "모두투어 ㅂㅎ는 어디일까요? 퀴즈 이벤트 — 달바 톤업/수분 선크림 선물세트 (2명), 투썸플레이스 애플망고 말차라떼 (8명)",
+      "organizer": "모두투어",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "달바 톤업/수분 선크림 선물세트 (2명), 투썸플레이스 애플망고 말차라떼 (8명)",
+      "winners": "10명",
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.24",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "네이버 로그인",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "모두투어 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "모두투어가 2026.12.24까지 '모두투어 ㅂㅎ는 어디일까요? 퀴즈 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 달바 톤업/수분 선크림 선물세트 (2명), 투썸플레이스 애플망고 말차라떼 (8명)을(를) 받을 수 있습니다.",
+      "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
+      "url": "https://blog.naver.com/modetourcom/224527500427",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "modetour-brand-award-comment-2026",
+      "title": "모두투어 대한민국브랜드대상 수상 축하 댓글 이벤트 — 고디바 다크 초콜릿 케이크 (2명), 맥도날드 슈비버거 세트 (8명)",
+      "organizer": "모두투어",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "고디바 다크 초콜릿 케이크 (2명), 맥도날드 슈비버거 세트 (8명)",
+      "winners": "10명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.28",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "네이버 로그인",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "모두투어 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "모두투어가 2026.12.28까지 '모두투어 대한민국브랜드대상 수상 축하 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 고디바 다크 초콜릿 케이크 (2명), 맥도날드 슈비버거 세트 (8명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://blog.naver.com/modetourcom/224527503817",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "honggeum-insurance-praise-comment-2027",
+      "title": "연말 이벤트 2탄 셀프 칭찬 댓글 이벤트 — SPC 상품권 3만원 (댓글 하트 TOP 2) (2명)",
+      "organizer": "홍금보험",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "SPC 상품권 3만원 (댓글 하트 TOP 2) (2명)",
+      "winners": "2명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~01.03",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "2명",
+        "count": 2
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "홍금보험 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "홍금보험가 2027.01.03까지 '연말 이벤트 2탄 셀프 칭찬 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 SPC 상품권 3만원 (댓글 하트 TOP 2) (2명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhPpi10hbNc",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "officedepot-yearend-survey-2026",
+      "title": "[2026 연말 이벤트] 올해 사무실에서 가장 잘 쓴 아이템은? — 네이버페이 1만원권 (10명)",
+      "organizer": "오피스디포",
+      "category": "gift",
+      "tag": "설문",
+      "reward": "네이버페이 1만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.29",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "네이버 로그인",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "로그인 후 참여"
+      },
+      "eligibility": [
+        "오피스디포 네이버 블로그 게시물을 확인합니다",
+        "게시물의 설문 링크로 이동해 질문에 답합니다",
+        "네이버 로그인 후 참여합니다"
+      ],
+      "summary": "오피스디포가 2026.12.29까지 '[2026 연말 이벤트] 올해 사무실에서 가장 잘 쓴 아이템은?' 이벤트를 진행합니다. 설문 응답 방식으로 참여하면 추첨으로 네이버페이 1만원권 (10명)을(를) 받을 수 있습니다.",
+      "tip": "필수 문항과 개인정보 수집 동의를 모두 완료해야 응모로 인정됩니다.",
+      "url": "https://blog.naver.com/officedepot_blog/224527524393",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "nps-webzine-reader-voice-2026",
+      "title": "웹진 〈내 곁에 국민연금〉 2026년 하반기호 독자 목소리 — 베이커리 기프티콘 10명",
+      "organizer": "국민연금공단",
+      "category": "gift",
+      "tag": "기타",
+      "reward": "베이커리 기프티콘 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.25",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "성명·연락처·이메일",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처",
+          "이메일"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "웹진 206호를 읽고 리뷰·소감·기대감을 자유롭게 적습니다",
+        "만족도, 즐겨보는 콘텐츠, 다뤘으면 하는 주제, 선호 형태에 답합니다",
+        "이름·연락처·이메일을 입력하고 개인정보 수집·제3자 제공에 동의해 제출합니다"
+      ],
+      "summary": "국민연금공단이 12월 25일까지 웹진 〈내 곁에 국민연금〉 2026년 하반기호 독자 목소리 이벤트를 진행합니다. 웹진 리뷰와 개선 의견을 남기면 추첨으로 10명에게 베이커리 기프티콘을 줍니다.",
+      "tip": "주관식 리뷰 문항이 필수라 빈칸으로 두면 제출되지 않습니다. 웹진 이벤트 4종 중복 당첨은 불가합니다.",
+      "url": "https://www.npswebzine.kr/html/vol206/event-04.php",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "brita-halfbath-comment-2026",
+      "title": "브리타 나만의 반신욕 루틴 댓글 이벤트 — 투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 (5명)",
+      "organizer": "브리타",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.25",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "브리타 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "브리타가 2026.12.25까지 '브리타 나만의 반신욕 루틴 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 (5명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhE5-PzE6_e/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "simass-santa-memo-quiz-2026",
+      "title": "시매쓰 산타의 선물 메모 정답 댓글 이벤트 — [스타벅스] 모바일 기프티콘 1만원권 (10명)",
+      "organizer": "시매쓰",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "[스타벅스] 모바일 기프티콘 1만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.25",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "시매쓰 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "시매쓰가 2026.12.25까지 '시매쓰 산타의 선물 메모 정답 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 [스타벅스] 모바일 기프티콘 1만원권 (10명)을(를) 받을 수 있습니다.",
+      "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhC1QqUj_Xs/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "englishplus-christmas-comment-2026",
+      "title": "잉글리쉬플러스 수다방 크리스마스 댓글 이벤트 — 메가커피 아메리카노 (5명)",
+      "organizer": "잉글리쉬플러스",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "메가커피 아메리카노 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.25",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "잉글리쉬플러스 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "잉글리쉬플러스가 2026.12.25까지 '잉글리쉬플러스 수다방 크리스마스 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 메가커피 아메리카노 (5명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg_9ry9D6Tc/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "cheonnyeon-moisture-comment-2026",
+      "title": "천년동안 연말 수분 습관 점수 댓글 이벤트 — 천년동안 350ml 1팩 (5명), 스타벅스 카페 아메리카노 모바일 기프티콘 (10명)",
+      "organizer": "천년동안",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "천년동안 350ml 1팩 (5명), 스타벅스 카페 아메리카노 모바일 기프티콘 (10명)",
+      "winners": "15명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.25",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "15명",
+        "count": 15
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "천년동안 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "천년동안가 2026.12.25까지 '천년동안 연말 수분 습관 점수 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 천년동안 350ml 1팩 (5명), 스타벅스 카페 아메리카노 모바일 기프티콘 (10명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg_lm6rh_xV/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "jinju-satoori-quiz-2026",
+      "title": "진주문화관광재단 진주사투리 퀴즈 이벤트 — 올리브영 상품권 1만 원권 (10명)",
+      "organizer": "진주문화관광재단",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "올리브영 상품권 1만 원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.25",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "진주문화관광재단 인스타그램을 팔로우하고 게시물에 좋아요를 누릅니다",
+        "게시물의 퀴즈 정답을 댓글로 남깁니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "진주문화관광재단가 2026.12.25까지 '진주문화관광재단 진주사투리 퀴즈 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·댓글·퀴즈 정답 방식으로 참여하면 추첨으로 올리브영 상품권 1만 원권 (10명)을(를) 받을 수 있습니다.",
+      "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg82lD-mW8A/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "jeongsanghun-skyline-luge-2026",
+      "title": "정상훈 비정상훈 스카이라인루지 구독자 이벤트 — 스카이라인루지(부산/통영) 이용권 1인 2매 (5명)",
+      "organizer": "정상훈 비정상훈",
+      "category": "gift",
+      "tag": "SNS",
+      "reward": "스카이라인루지(부산/통영) 이용권 1인 2매 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.25",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "정상훈 비정상훈 유튜브 채널을 구독합니다",
+        "영상 설명에 안내된 추가 절차가 있으면 진행합니다",
+        "구독 화면을 확인해 두면 당첨 확인에 도움이 됩니다"
+      ],
+      "summary": "정상훈 비정상훈가 2026.12.25까지 '정상훈 비정상훈 스카이라인루지 구독자 이벤트' 이벤트를 진행합니다. 유튜브 구독 방식으로 참여하면 추첨으로 스카이라인루지(부산/통영) 이용권 1인 2매 (5명)을(를) 받을 수 있습니다.",
+      "tip": "유튜브 구독과 댓글 작성 후 채널을 공개 상태로 두세요.",
+      "url": "https://www.youtube.com/watch?v=8glAz79rVxM",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "cuckoo-homeparty-comment-2026",
+      "title": "연말 홈파티 원픽 댓글 이벤트 — 요아정 생과일가득 그릭조합",
+      "organizer": "쿠쿠",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "요아정 생과일가득 그릭조합",
+      "winners": "미공지",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "미공지"
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "쿠쿠 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "쿠쿠가 2026.12.27까지 '연말 홈파티 원픽 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 요아정 생과일가득 그릭조합을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhM9DojE-Ho",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "vinoparadise-wine-comment-2026",
+      "title": "비노파라다이스 홀리데이 와인 댓글 이벤트 — 메가MGC커피 HOT 아메리카노 (10명)",
+      "organizer": "비노파라다이스",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "메가MGC커피 HOT 아메리카노 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.25",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "비노파라다이스 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "비노파라다이스가 2026.12.25까지 '비노파라다이스 홀리데이 와인 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우 방식으로 참여하면 추첨으로 메가MGC커피 HOT 아메리카노 (10명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg_evj6mdlv/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "mento-december-12ways-comment-2026",
+      "title": "멘토 12월을 보내는 12가지 방법 댓글 이벤트 — 신세계백화점 상품권 5만 원권 (3명)",
+      "organizer": "멘토",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "신세계백화점 상품권 5만 원권 (3명)",
+      "winners": "3명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "3명",
+        "count": 3
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "멘토 인스타그램 게시물을 확인합니다",
+        "게시물에 요구되는 댓글을 남깁니다",
+        "팔로우·좋아요 등 나머지 조건은 게시물 안내를 따릅니다"
+      ],
+      "summary": "멘토가 2026.12.27까지 '멘토 12월을 보내는 12가지 방법 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 댓글 방식으로 참여하면 추첨으로 신세계백화점 상품권 5만 원권 (3명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg9cYbKCNP4/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "kyowon-kyogam-comment-2026",
+      "title": "교원그룹 취향 KYO감 인생 웹툰 댓글 이벤트 — 투썸플레이스 아메리카노 R (30명)",
+      "organizer": "교원그룹",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "투썸플레이스 아메리카노 R (30명)",
+      "winners": "30명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "교원그룹 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "교원그룹가 2026.12.27까지 '교원그룹 취향 KYO감 인생 웹툰 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·댓글 방식으로 참여하면 추첨으로 투썸플레이스 아메리카노 R (30명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg8591oAeZB/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "frebel-cubi-history-comment-2026",
+      "title": "프뢰벨 큐비 한국사 기대평 댓글 이벤트 — 이삭토스트 1만원권 (10명)",
+      "organizer": "프뢰벨",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "이삭토스트 1만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "프뢰벨 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "프뢰벨가 2026.12.27까지 '프뢰벨 큐비 한국사 기대평 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 이삭토스트 1만원권 (10명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg82pS-DTop/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "sparkplus-10th-comment-2026",
+      "title": "스파크플러스 10주년 목표·다짐 댓글 이벤트 — 네이버페이 2만원권 (10명)",
+      "organizer": "스파크플러스",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "네이버페이 2만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "스파크플러스 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "스파크플러스가 2026.12.27까지 '스파크플러스 10주년 목표·다짐 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 네이버페이 2만원권 (10명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg6aWx0oOim/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "duxmedy-holiday-friend-comment-2026",
+      "title": "닥스메디 홀리데이 고마운 친구 댓글 이벤트 — 신세계 5만원 상품권 (1명), 신세계 1만원 상품권 (3명), 신세계 5천원 상품권 (4명)",
+      "organizer": "닥스메디",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "신세계 5만원 상품권 (1명), 신세계 1만원 상품권 (3명), 신세계 5천원 상품권 (4명)",
+      "winners": "8명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "8명",
+        "count": 8
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "닥스메디 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "닥스메디가 2026.12.27까지 '닥스메디 홀리데이 고마운 친구 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 신세계 5만원 상품권 (1명), 신세계 1만원 상품권 (3명), 신세계 5천원 상품권 (4명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg6Ka3-CESH/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "kbank-money-quiz-2026",
+      "title": "케이뱅크 돈 희로애락 리포트 퀴즈 이벤트 — 맘스터치 싸이버거 세트 (50명)",
+      "organizer": "케이뱅크",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "맘스터치 싸이버거 세트 (50명)",
+      "winners": "50명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "케이뱅크 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "케이뱅크가 2026.12.27까지 '케이뱅크 돈 희로애락 리포트 퀴즈 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 맘스터치 싸이버거 세트 (50명)을(를) 받을 수 있습니다.",
+      "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg7NKQdIP21/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "coway-lulu-bidet-comment-2026",
+      "title": "코웨이 룰루 더매너 비데 댓글 이벤트 — 네이버페이 1만원권 (20명)",
+      "organizer": "코웨이",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "네이버페이 1만원권 (20명)",
+      "winners": "20명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "코웨이 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "코웨이가 2026.12.27까지 '코웨이 룰루 더매너 비데 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 네이버페이 1만원권 (20명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/Dg7I2GIBWBA/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "nokian-tire-year-quiz-2026",
+      "title": "노키안타이어 탄생 연도 퀴즈 이벤트 — 투썸플레이스 아메리카노 기프티콘 (10명)",
+      "organizer": "노키안타이어코리아",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "투썸플레이스 아메리카노 기프티콘 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "노키안타이어코리아 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "노키안타이어코리아가 2026.12.27까지 '노키안타이어 탄생 연도 퀴즈 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 투썸플레이스 아메리카노 기프티콘 (10명)을(를) 받을 수 있습니다.",
+      "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
+      "url": "https://www.instagram.com/p/DgeBwTRxBJ4/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "korea-garlic-hunt-2026",
+      "title": "한국마늘연합회 국산 마늘을 찾아라 이벤트 — 메가커피 모바일 금액권 5,000원권 (20명)",
+      "organizer": "한국마늘연합회",
+      "category": "gift",
+      "tag": "SNS",
+      "reward": "메가커피 모바일 금액권 5,000원권 (20명)",
+      "winners": "20명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.27",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "한국마늘연합회 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "한국마늘연합회가 2026.12.27까지 '한국마늘연합회 국산 마늘을 찾아라 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·좋아요·댓글 방식으로 참여하면 추첨으로 메가커피 모바일 금액권 5,000원권 (20명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DgeHGyVEktL/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
+    {
+      "id": "visang-onlione-study-comment-2026",
+      "title": "비상교육 온리원 레슨 공부 고민 댓글 이벤트 — GS25 모바일 상품권 2천원권 (25명)",
+      "organizer": "비상교육 온리원",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "GS25 모바일 상품권 2천원권 (25명)",
+      "winners": "25명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 공개 등재(2026-12-23 오후 신규) · ~12.25",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "25명",
+        "count": 25
+      },
+      "privacy": {
+        "label": "로그인 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "짧은 문항"
+      },
+      "eligibility": [
+        "비상교육 온리원 인스타그램을 팔로우합니다",
+        "게시물에 안내된 방식으로 참여합니다",
+        "게시물 안내에 추가 조건이 있으면 함께 확인합니다"
+      ],
+      "summary": "비상교육 온리원가 2026.12.25까지 '비상교육 온리원 레슨 공부 고민 댓글 이벤트' 이벤트를 진행합니다. 인스타그램 팔로우·댓글 방식으로 참여하면 추첨으로 GS25 모바일 상품권 2천원권 (25명)을(를) 받을 수 있습니다.",
+      "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
+      "url": "https://www.instagram.com/p/DhCFbQLD9b_/",
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 22:40 신규)"
+    },
     {
       "id": "kaeri-sns-satisfaction-survey-2026",
       "title": "한국원자력연구원 SNS 만족도 설문 이벤트 — 배달의민족 1만원 상품권 50명",
@@ -733,7 +2565,7 @@
       "summary": "법제처가 12월 29일까지 2026년 알기 쉬운 입법예고 만족도 조사를 진행합니다. 설문에 참여한 분 중 추첨으로 10명에게 커피 기프티콘을 줍니다.",
       "tip": "경품 발송을 위해 설문 안의 개인정보 수집 항목(성명·휴대전화번호)을 반드시 작성해야 합니다.",
       "url": "https://forms.gle/pa7EFZL894hpsiGj8",
-      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 06:00 신규) · 2026-12-23 09:4x 구글폼 제출 완료(황선우/01084138898)"
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-23 06:00 신규)"
     },
     {
       "id": "yeoljeong-gukbap-share-follow-2026",
@@ -3280,7 +5112,7 @@
       "summary": "한국만화영상진흥원이 12월 27일까지 2027년 SNS 운영을 위한 의견을 묻는 설문을 진행합니다. 응답자 중 추첨으로 20명에게 아메리카노 커피 쿠폰을 줍니다.",
       "tip": "주관식 개선 의견을 비워 두지 말고 구체적으로 한 가지씩 적으면 좋습니다. 휴대전화번호는 인바이드에 제공됩니다.",
       "url": "https://form.naver.com/response/OpDyFxnDr2",
-      "sourceNote": "딸깍워크 신규 등재(2026-12-23) · 2026-12-23 09:5x 네이버폼 제출 완료(01084138898)"
+      "sourceNote": "딸깍워크 신규 등재(2026-12-23)"
     },
     {
       "id": "kisdi-keyple-2036-tech-2026",
@@ -3881,7 +5713,7 @@
       "summary": "마왕족발이 12월 31일까지 마왕 밸런스게임 댓글 이벤트를 진행합니다. 공식 계정을 팔로우하고 '마왕' 또는 '마와' 중 한 명을 골라 이유와 함께 댓글로 남기면 추첨으로 50명에게 메가커피 HOT 아메리카노 기프티콘을 줍니다. 당첨자는 2027년 1월 8일 게시물로 발표합니다.",
       "tip": "고른 이유를 한두 문장으로 덧붙이면 좋습니다. 비공개 계정은 당첨 대상에서 제외됩니다.",
       "url": "https://www.instagram.com/p/Dg_rXAFD-Yu",
-      "sourceNote": "한푼줍줍 공개 등재(2026-12-22 08:04 신규) · 2026-12-23 00:05 @seon_daily26 댓글 응모 완료"
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-22 08:04 신규)"
     },
     {
       "id": "naver-ai-bird-signup-2026",
@@ -4613,7 +6445,7 @@
       "summary": "굿데이부산이 12월 27일까지 크리스마스 소원 댓글 이벤트를 진행합니다. 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 이루고 싶은 크리스마스 소원을 댓글로 남기면 추첨으로 15명에게 배달의민족 2만원권(5명)과 1만원권(10명)을 줍니다. 당첨자는 12월 29일 스토리·개별 DM으로 발표합니다.",
       "tip": "소원은 성인 참여·비공개 계정 제외 조건을 참고해 자연스럽게 적으세요. 당첨 시 DM으로 개인정보를 요청할 수 있습니다.",
       "url": "https://www.instagram.com/goodday_busan/p/DhOtMKFyNH3/",
-      "sourceNote": "한푼줍줍 공개 등재(2026-12-22 23:40 신규) · 2026-12-23 00:11 @seon_daily26 댓글 응모 완료"
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-22 23:40 신규)"
     },
     {
       "id": "mofa-sns-satisfaction-survey-2026",
@@ -4692,7 +6524,7 @@
       "summary": "맑은물에가 12월 31일까지 크리스마스 테이블 메뉴 댓글 이벤트를 진행합니다. 공식 계정을 팔로우하고 1~3번 메뉴 중 크리스마스 테이블에 가장 올리고 싶은 메뉴의 번호를 댓글로 남기면 추첨으로 10명에게 스타벅스 기프트카드 1만원을 줍니다. 당첨자는 2027년 1월 11일 댓글로 발표합니다.",
       "tip": "메뉴 번호를 댓글에 남겨야 응모로 인정됩니다. DM 수신 거부 시 당첨 대상에서 제외될 수 있습니다.",
       "url": "https://www.instagram.com/p/DhEsEv9m2UX",
-      "sourceNote": "한푼줍줍 공개 등재(2026-12-22 23:40 신규) · 2026-12-23 00:09 @seon_daily26 댓글 응모 완료"
+      "sourceNote": "한푼줍줍 공개 등재(2026-12-22 23:40 신규)"
     },
     {
       "id": "fineinfo-data-squad-webgame-2026",
@@ -15241,47 +17073,6 @@
       "sourceNote": "국가유산진흥원 K.CRAFT 공식 인스타그램(@k.heritage.craft) 게시물 확인(2026-12-19)"
     },
     {
-      "id": "yangsan-metro-opening-quiz-2026",
-      "title": "양산시 양산도시철도 개통일 맞히기 — 편의점 모바일 상품권 1만원 200명",
-      "organizer": "양산시",
-      "category": "gift",
-      "tag": "퀴즈",
-      "reward": "10,000원 상당 편의점 모바일 상품권",
-      "winners": "200명",
-      "deadline": "2026-12-23T18:00:00+09:00",
-      "deadlineNote": "2026-12-18 18:00 ~ 12-23 18:00 (당첨자 발표 12-28)",
-      "estimatedMinutes": 1,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "200명",
-        "count": 200
-      },
-      "privacy": {
-        "label": "연락처",
-        "level": "contact",
-        "login": true,
-        "fields": [
-          "연락처"
-        ]
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "로그인 후 참여"
-      },
-      "eligibility": [
-        "인스타그램을 쓰는 누구나 참여할 수 있습니다",
-        "양산시 공식 인스타그램(@yangsancity)을 팔로우합니다",
-        "양산도시철도(노포~북정)의 개통일을 맞혀 네이버폼(naver.me/xiL4CBJY)에 정답과 참여자 정보를 제출합니다",
-        "동일 휴대폰 번호·계정으로 중복 응모하면 무효 처리됩니다"
-      ],
-      "summary": "양산시가 12월 23일 18시까지 '양산도시철도 개통일 맞히기' 이벤트를 진행합니다. 공식 인스타그램(@yangsancity)을 팔로우하고 양산도시철도(노포~북정)의 개통일을 맞혀 네이버폼에 정답과 참여자 정보를 제출하면 추첨으로 200명에게 편의점 모바일 상품권 1만 원을 줍니다. 당첨자는 12월 28일 개별 문자로 안내합니다.",
-      "tip": "정답은 양산시 공식 채널에 올라온 양산도시철도 개통 계획에서 확인하세요. 네이버폼 제출이 필요해 네이버 로그인 상태가 편합니다. 당첨 안내가 문자로 오므로 휴대폰 번호를 정확히 적으세요.",
-      "url": "https://www.instagram.com/p/DhFHhHlRyYO/",
-      "sourceNote": "한푼줍줍 상세와 양산시 공식 인스타그램(@yangsancity) 게시물 확인(2026-12-19)"
-    },
-    {
       "id": "korad-sns-satisfaction-2026",
       "title": "2026 KORAD SNS 만족도조사 이벤트 — 모바일 기프티콘 1만 원 40명",
       "organizer": "한국원자력환경공단(KORAD)",
@@ -17694,46 +19485,6 @@
       "url": "https://form.naver.com/response/JWE3vkc5d1B"
     },
     {
-      "id": "shinan-bonsai-garden-naming-2026",
-      "title": "[신안군] 1004섬 분재정원 새 이름 공모전",
-      "organizer": "신안군 동부정원관리사업소",
-      "category": "gift",
-      "tag": "공모전",
-      "reward": "최우수 100만원",
-      "winners": "최우수 1명·우수 1명·장려 2명",
-      "deadline": "2026-12-23T18:00:00+09:00",
-      "deadlineNote": "2026-11-24 ~ 12-23 18:00",
-      "estimatedMinutes": 20,
-      "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "최우수 1명·우수 1명·장려 2명",
-        "count": 2
-      },
-      "privacy": {
-        "label": "성명·이메일",
-        "level": "contact",
-        "login": false,
-        "fields": [
-          "성명",
-          "이메일"
-        ]
-      },
-      "difficulty": {
-        "level": "hard",
-        "label": "까다로움",
-        "note": "20분 분량"
-      },
-      "eligibility": [
-        "만 18세 이상 전국민 누구나 참여할 수 있고, 1인 1건만 낼 수 있습니다",
-        "분재정원의 역사·예술성·자연환경·미래비전을 담은 부르기 쉬운 새 명칭을 제안서 서식에 적습니다",
-        "첨부된 제안서(hwpx)를 작성해 지정 이메일로 보내면 접수되고, 결과는 2027년 2월 군 누리집 공지와 개별 통보로 나옵니다"
-      ],
-      "summary": "신안군이 압해읍 1004섬 분재정원의 새 이름을 공모합니다. 분재원과 유리온실, 애기동백 숲, 초화원, 분재기념관, 저녁노을미술관이 모인 13.96ha 복합문화공간으로, 그 정체성과 비전을 담은 명칭을 찾는 공모전입니다. 최우수 100만원, 우수 50만원, 장려 2명 각 20만원을 시상합니다.",
-      "tip": "심사는 명칭과 그 의미를 함께 보므로, 분재(盆栽)와 1004섬·노을·정원이라는 지역 소재를 붙인 이름에 짧은 설명을 달면 읽히기 쉽습니다. 제출은 이메일 접수이고 1인 1건이라 한 번만 낼 수 있으니 서식과 접수처를 공고문에서 확인한 뒤 보내세요.",
-      "url": "https://www.shinan.go.kr/home/www/openinfo/participation_07/participation_07_04/show/40385"
-    },
-    {
       "id": "ipa-sns-satisfaction-survey-2026",
       "title": "[인천항만공사] 2026 SNS 만족도 조사",
       "organizer": "인천항만공사",
@@ -17852,83 +19603,6 @@
       "summary": "제주관광공사가 12월 한 달 동안 여는 데이터 퀴즈 이벤트입니다. 제주관광빅데이터플랫폼 자료실에 올라온 2025년 방문관광객 실태조사 보고서를 열어 여행 고려요인, 동반 유형, 교통수단, 체류 기간, 만족스러운 활동을 묻는 5문항의 답을 찾아 제출합니다. 만점자 가운데 50명에게 네이버페이 포인트 1만원을 보냅니다.",
       "tip": "정답은 모두 플랫폼 자료실의 보고서 표에 있습니다. 통계편에서는 22~23쪽 〈표 1-5〉 여행 고려요인 1순위, 41쪽 〈표 1-16〉 동반 유형, 59쪽 〈표 1-24〉 주로 이용한 교통수단을 보고, 분석편에서는 89쪽 〈표 2-2〉 연도별 체류 기간과 96쪽 〈표 2-13〉 만족스러웠던 참여 활동을 보면 됩니다. 보고서는 자료실에서 내려받거나 미리보기로 확인할 수 있고, 네이버폼은 네이버 로그인 없이 제출됩니다. 퀴즈 만점자만 추첨 대상이니 5문항을 모두 맞히세요.",
       "url": "https://form.naver.com/response/6HNYBNx9kx1"
-    },
-    {
-      "id": "policy-talk-k-q4-vote-2026",
-      "title": "2026 4분기 정책소통 혁신사례 국민심사 (내가 뽑은 정책소통K)",
-      "organizer": "국무조정실 정책소통K",
-      "category": "gift",
-      "tag": "투표",
-      "reward": "갤럭시 워치9·갤럭시 버즈4 프로·아이스 아메리카노",
-      "winners": "700~1,004명",
-      "deadline": "2026-12-23T18:00:00+09:00",
-      "deadlineNote": "2026-12-09 ~ 12-23 18:00 · 당첨자 발표 12-29(개별 연락)",
-      "estimatedMinutes": 2,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "700~1,004명",
-        "count": 1004
-      },
-      "privacy": {
-        "label": "성명·연락처·성별",
-        "level": "wide",
-        "login": false,
-        "fields": [
-          "성명",
-          "연락처",
-          "성별"
-        ]
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "짧은 문항"
-      },
-      "eligibility": [
-        "전 국민 누구나(별도 자격 조건 없음)",
-        "48개 중앙행정기관 사례 중 전문가 심사로 선별된 10개 부처 사례를 장관급·차관급 부문에서 각 1개씩 선택",
-        "성명·연락처(경품 발송용)·성별·연령대 입력, 개인정보 수집 동의"
-      ],
-      "summary": "국무조정실이 운영하는 정책소통K가 한 해 정책 소통 사례를 국민 투표로 고르는 심사입니다. 48개 중앙행정기관 사례 가운데 전문가 심사를 거친 10개 부처 사례가 후보로 올라와 있고, 장관급과 차관급 부문에서 하나씩 고르면 응모가 끝납니다. 참여자에게는 갤럭시 워치9과 버즈4 프로, 아이스 아메리카노를 추첨으로 줍니다.",
-      "tip": "사례 상세 페이지의 '국민 심사하러 가기'를 누르면 네이버 폼이 열리고 2분이면 끝납니다. 참여자가 5,000명을 넘으면 아메리카노가 700명에서 1,000명으로 늘어나니 기간 안에 참여하면 됩니다. 5만 원 이상 경품은 제세공과금을 당첨자가 부담합니다.",
-      "url": "https://form.naver.com/response/4xuXAnzHhCB"
-    },
-    {
-      "id": "sople-k-export-market-vote-2026",
-      "title": "앞으로 가장 기대되는 K-수출 유망 시장은? (소플투표)",
-      "organizer": "대한상공회의소 소플(SOPL)",
-      "category": "vote",
-      "tag": "투표",
-      "reward": "네이버페이(참여자 전원)",
-      "winners": "참여자 전원",
-      "deadline": "2026-12-23T18:00:00+09:00",
-      "deadlineNote": "2026-12-09 ~ 12-23 18:00 (소플 투표 페이지 표기) · 당첨자 발표일 미입력",
-      "estimatedMinutes": 2,
-      "winChance": {
-        "level": "unknown",
-        "label": "공고 참조",
-        "note": "참여자 전원"
-      },
-      "privacy": {
-        "label": "로그인 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "로그인 후 참여"
-      },
-      "eligibility": [
-        "대한민국 누구나(소플 계정 로그인 후 투표)",
-        "글로벌 사우스 시장 안에서 가장 공략해야 할 지역 1곳 선택",
-        "투표만 하면 참여자 전원 네이버페이 지급(공고 표기)"
-      ],
-      "summary": "대한상공회의소의 정책 참여 플랫폼 '소플'이 여는 12월 소플투표입니다. 아세안·인도·중동·라틴아메리카·아프리카 가운데 앞으로 가장 기대되는 K-수출 시장을 고르는 한 문항짜리 투표로, 공고상 참여자 전원에게 네이버페이를 준다고 표기돼 있습니다.",
-      "tip": "슈퍼투데이 공고에는 '참여자 전원'으로 적혀 있지만 실제 지급은 소플 계정 포인트·네이버페이 교환 방식일 수 있으니 투표 전 소플의 지급 안내를 한 번 확인하세요. 마감은 12월 23일 오후 6시입니다.",
-      "url": "https://sople.me/survey/355262?boardType=ISSUE_PICK_VOTE"
     },
     {
       "id": "incheon-public-design-survey-2026",
