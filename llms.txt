@@ -12,6 +12,7 @@
 - [Korea phone & bank verification](https://minmax10.com/en/korea-phone-bank-verification.html): Short guide to the ARC → own-name phone line → PASS/SMS → bank account order, the card's 개인확인 메시지 (3D Secure), and the ₩1,000,000 limit account.
 - [Korea housing deposit checklist](https://minmax10.com/en/korea-housing-deposit-checklist.html): Short guide to the registry extract (등기부등본), the 15-day change-of-residence report, 확정일자, the lease report and the HUG guarantee.
 - [Korea without an ARC: delivery, transit & SIM](https://minmax10.com/en/korea-delivery-transit-without-arc.html): Short guide to a passport prepaid SIM, T-money, the short-term Climate Card, WOWPASS, Baemin guest orders and k.ride before the ARC.
+- [The Money Mood Report 2026 — Part 1](https://minmax10.com/en/kbank-2026-financial-emotion-part1.html): English feature series on K Bank's 2026 Financial Life Emotion Report (5,000 adults aged 20–69, August 2026): joy 39.2%, sorrow 37.6%, anger 14.1%, pleasure 9.1%, the method, age gaps and household-vs-economy moods. [Part 2](https://minmax10.com/en/kbank-2026-financial-emotion-part2.html) covers each mood's data; [Part 3](https://minmax10.com/en/kbank-2026-financial-emotion-part3.html) the 2027 forecast and money plans.
 - [API and data usage](https://minmax10.com/api-access.html): What may be quoted, what is not, and how to request a key.
 
 ## Paid API (x402 v2, USDC on Base)
