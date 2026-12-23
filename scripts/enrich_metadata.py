@@ -353,6 +353,13 @@ OVERRIDES: dict[str, dict] = {
     "goodday-busan-christmasoda-2026": {"privacy": {"label": "성명·연락처(DM 안내)", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
     "mofa-sns-satisfaction-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}},
     "nabo-fiscal-quiz-2026-12": {"privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}},
+    # 2026-12-23 14:00 회차 신규 등재분(이벤트하우스 323811~323815) — 공고에서 확인한 개인정보 범위
+    "kaeri-sns-satisfaction-survey-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": True, "fields": ["성명", "연락처", "캡처 이미지"]}},
+    # KIEP 캡션: 중복 참여(휴대폰 번호 기준) 불가 → 네이버폼 설문 + 휴대전화번호
+    "kiep-sns-satisfaction-survey-2026": {"privacy": {"label": "연락처", "level": "contact", "login": True, "fields": ["연락처"]}},
+    "educoca-instagram-follow-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": True, "fields": ["성명", "연락처", "캡처 이미지"]}},
+    "hsad-fandom-video-comment-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": True, "fields": ["성명", "연락처", "캡처 이미지"]}},
+    "climate-now-lights-out-photo-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
 }
 
 
