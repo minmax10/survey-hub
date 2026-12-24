@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:01:04+09:00",
+ "updated": "2026-12-24T13:18:30+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -160,6 +160,43 @@
    "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
    "url": "https://www.eventhouse.kr/sites/catalog.php?no=323881",
    "sourceNote": "이벤트하우스 신규 등재(2026-12-24, no 323881)"
+  },
+  {
+   "id": "mpm-recommend-site-feedback-2027",
+   "title": "인사혁신처 국민추천제 누리집 개선점 제보 이벤트 — 커피 1만원 (100명)",
+   "organizer": "인사혁신처",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "커피 쿠폰 1만원 (100명)",
+   "winners": "100명",
+   "deadline": "2027-01-31T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재 2026-12-24 · ~2027.01.31",
+   "estimatedMinutes": 2,
+   "eligibility": [
+    "인사혁신처 국민추천제 누리집을 둘러보고 개선점 제보",
+    "네이버 블로그 이벤트 게시물 안내 방식으로 참여"
+   ],
+   "summary": "인사혁신처가 2027년 1월 31일까지 국민추천제 누리집 개선점을 제보받는다. 참여자 중 100명에게 커피 1만원 쿠폰을 준다.",
+   "tip": "네이버 블로그 게시물을 통해 참여한다.",
+   "url": "https://blog.naver.com/mirae_saram/224498301174",
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
+   },
+   "privacy": {
+    "label": "네이버 로그인",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "깨알줍줍 공개 등재(2026-12-24) · 인사혁신처"
   },
   {
    "id": "ri-ev-evaluation",
@@ -1522,6 +1559,43 @@
    "sourceNote": "이벤트하우스 신규 등재(2026-12-24, no 323873)"
   },
   {
+   "id": "visit-dubai-wishlist-2027",
+   "title": "두바이관광청 12월 이벤트 — 2027 두바이 여행 위시리스트 남기기 (신세계 5만원 등 총 41명)",
+   "organizer": "VISIT DUBAI",
+   "category": "gift",
+   "tag": "설문",
+   "reward": "신세계백화점 상품권 5만원권 1명 외 총 41명",
+   "winners": "41명",
+   "deadline": "2027-01-06T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재 · ~2027.01.06",
+   "estimatedMinutes": 3,
+   "eligibility": [
+    "네이버 블로그 이벤트 게시물에서 네이버 설문·투표 참여",
+    "2027 두바이 여행 위시리스트 작성"
+   ],
+   "summary": "두바이관광청이 2027년 1월 6일까지 '2027 두바이 여행 위시리스트 남기기' 이벤트를 연다. 네이버 설문·투표에 참여하면 신세계백화점 상품권 5만원권 등 총 41명에게 경품을 준다.",
+   "tip": "네이버 블로그 게시물을 거쳐 네이버 설문으로 연결된다.",
+   "url": "https://blog.naver.com/dubaitourism/224528645353",
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "41명",
+    "count": 41
+   },
+   "privacy": {
+    "label": "네이버 로그인",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "sourceNote": "이벤트모아 등재 · 두바이관광청"
+  },
+  {
    "id": "seoul-on-mvoting-open-2026",
    "title": "서울온 엠보팅 오픈 기념 이벤트 — 커피 쿠폰 1,000명",
    "organizer": "서울특별시",
@@ -2210,6 +2284,46 @@
    "tip": "경품이 실물 꾸러미라 네이버폼에 받을 주소를 적어야 합니다. 이유는 부산 겨울 여행지 이름과 함께 한 줄이면 충분합니다.",
    "url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000204002001000&ueb_seq=733",
    "sourceNote": "비짓부산 공식 공지와 이벤트 소개 블로그 확인(2026-12-20)"
+  },
+  {
+   "id": "seoul-model-taxpayer-survey-2027",
+   "title": "서울특별시 모범납세자 만족도 설문조사 — 메가커피 아메리카노 (250명)",
+   "organizer": "서울특별시",
+   "category": "gift",
+   "tag": "설문",
+   "reward": "메가커피 아메리카노 쿠폰 (250명)",
+   "winners": "250명",
+   "deadline": "2027-01-04T18:00:00+09:00",
+   "deadlineNote": "이벤트모아 등재 · ~2027.01.04 18:00 · 엠보팅 진행",
+   "estimatedMinutes": 3,
+   "eligibility": [
+    "서울시 엠보팅(mvoting) 설문 응답",
+    "성명·연락처 등 참여 정보 입력"
+   ],
+   "summary": "서울특별시가 2027년 1월 4일까지 엠보팅에서 모범납세자 만족도 설문을 받는다. 응답자 중 250명을 추첨해 메가커피 아메리카노 쿠폰을 준다.",
+   "tip": "엠보팅에서 진행되며 경품 발송을 위한 개인정보 입력 동의가 포함된다.",
+   "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100378",
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "250명",
+    "count": 250
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "sourceNote": "이벤트모아 등재 · 서울특별시 엠보팅"
   },
   {
    "id": "gimhae-airport-destination-quiz-2026",
@@ -3045,6 +3159,42 @@
    "tip": "참여 조건(팔로우·좋아요·댓글 형식)은 게시물 원문 안내를 확인하세요.",
    "url": "https://www.eventhouse.kr/sites/catalog.php?no=323916",
    "sourceNote": "이벤트하우스 신규 등재(2026-12-24, no 323916)"
+  },
+  {
+   "id": "mokpo-univ-hanbook-quiz-2027",
+   "title": "국립목포대학교 도서관 2026 한책 독서퀴즈 — 1만원 상당 모바일 쿠폰",
+   "organizer": "국립목포대학교 도서관",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "1만원 상당 모바일 쿠폰",
+   "winners": "공고 참조",
+   "deadline": "2027-01-03T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재 · ~2027.01.03",
+   "estimatedMinutes": 3,
+   "eligibility": [
+    "한책 선정 도서를 읽고 독서퀴즈에 응모",
+    "온라인 응모 폼(ksurv.kr) 제출"
+   ],
+   "summary": "국립목포대학교 도서관이 2027년 1월 3일까지 2026 한책 독서퀴즈를 진행한다. 한책으로 선정된 도서를 읽고 퀴즈에 응모하면 1만원 상당 모바일 쿠폰을 준다.",
+   "tip": "응모 전 한책 도서와 문제 안내를 확인해야 한다.",
+   "url": "https://ksurv.kr/aEM5PTg8Ng",
+   "winChance": {
+    "level": "unknown",
+    "label": "공고 참조",
+    "note": "공고 참조"
+   },
+   "privacy": {
+    "label": "공고 참조",
+    "level": "unknown",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "이벤트모아 등재 · 국립목포대학교 도서관"
   },
   {
    "id": "hallym-medical-center-health-bingo-2027",
@@ -6682,6 +6832,325 @@
    "sourceNote": "이벤트하우스 신규 등재(2026-12-24, no 323913)"
   },
   {
+   "id": "ekr-webzine-quiz-2026",
+   "title": "한국농어촌공사 웹진 《흙사랑 물사랑》 11+12월호 독자 퀴즈 — 배달의민족 5만원 (2명)·투썸 5천원 (20명)",
+   "organizer": "한국농어촌공사",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "배달의민족 5만원권 (2명) · 투썸플레이스 5천원권 (20명)",
+   "winners": "22명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재 2026-12-22 · ~12.31",
+   "estimatedMinutes": 2,
+   "eligibility": [
+    "웹진 이벤트 페이지에서 4지선다 1문항 정답 선택",
+    "구글폼에 성함·휴대전화번호 입력 후 제출",
+    "개인정보 수집 동의"
+   ],
+   "summary": "한국농어촌공사가 12월 31일까지 웹진 《흙사랑 물사랑》 11+12월호 독자 퀴즈를 연다. 4지선다 1문항에 답하고 구글폼을 제출하면 추첨으로 배달의민족 5만원권 2명, 투썸 5천원권 20명을 준다.",
+   "tip": "정답은 ② 옥구서부수리조합(1908년 공사의 뿌리가 된 조직). 로그인 없이 참여한다.",
+   "url": "https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html",
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "22명",
+    "count": 22
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "깨알줍줍 공개 등재(2026-12-22)"
+  },
+  {
+   "id": "kr-railway-ox-quiz-2026",
+   "title": "국가철도공단 「철길로 미래로」 11+12월호 OX 퀴즈 — 네이버페이 2만원권 (10명)",
+   "organizer": "국가철도공단",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "네이버페이 2만원권 (10명)",
+   "winners": "10명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재 2026-12-22 · ~12.31",
+   "estimatedMinutes": 2,
+   "eligibility": [
+    "웹진 OX 퀴즈 5문항을 모두 맞히기",
+    "성함·연락처와 개인정보 동의 입력",
+    "마지막에 5자리 숫자 보안문자(캡차) 입력"
+   ],
+   "summary": "국가철도공단이 웹진 「철길로 미래로」 11+12월호 OX 퀴즈를 12월 31일까지 진행한다. 5문항을 모두 맞히면 응모 폼이 열리고, 추첨으로 10명에게 네이버페이 2만원권을 준다.",
+   "tip": "정답은 X·O·X·O·X. 마지막 단계에 숫자 보안문자 입력이 있다.",
+   "url": "https://kr.enewsstory.com/131/sub3_7.html",
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "깨알줍줍 공개 등재(2026-12-22)"
+  },
+  {
+   "id": "hangeul-museum-newsletter-quiz-2026",
+   "title": "'한박웃음' 2026년 12월호 참여 행사 — 소식지 읽고 정답 맞히기 (네이버페이 5,000원권 20명)",
+   "organizer": "국립한글박물관",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "네이버페이 포인트 5,000원권 (20명)",
+   "winners": "20명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "국립한글박물관 웹진 160호 참여행사 ① · 12.04~12.31",
+   "estimatedMinutes": 3,
+   "eligibility": [
+    "웹진 참여 페이지에서 글자판 퀴즈 3문항을 문항당 30초 안에 정답 선택",
+    "세 문항 모두 맞히면 열리는 구글폼에 성함·휴대폰 번호 입력",
+    "개인정보 제공 동의"
+   ],
+   "summary": "국립한글박물관 웹진 《한박웃음》 12월호가 이달의 한글문화인물 공병우 박사에 관한 3문항 글자판 퀴즈를 연다. 30초 안에 문항마다 정답을 맞히고 구글폼을 제출하면 추첨으로 20명에게 네이버페이 5,000원권을 준다.",
+   "tip": "정답은 세벌식·공안과·컴퓨터. 시간이 지나도 횟수 제한 없이 다시 도전할 수 있다.",
+   "url": "https://www.hangeul.go.kr/webzine/202612/sub3_1.html",
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "깨알줍줍 공개 등재(2026-12-22) · 국립한글박물관 웹진 160호"
+  },
+  {
+   "id": "hangeul-museum-monthly-scene-2026",
+   "title": "'한박웃음' 2026년 12월호 참여 행사 — 뒤집어라, 이달의 장면 (메가MGC커피 3,000원권 20명)",
+   "organizer": "국립한글박물관",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "메가MGC커피 모바일 금액권 3,000원권 (20명)",
+   "winners": "20명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "국립한글박물관 웹진 160호 참여행사 ② · 12.04~12.31",
+   "estimatedMinutes": 3,
+   "eligibility": [
+    "4행 4열 카드 16장(8쌍) 짝맞추기를 60초 안에 성공",
+    "성공 후 열리는 구글폼에 성함·휴대폰 번호 입력",
+    "개인정보 제공 동의"
+   ],
+   "summary": "국립한글박물관 웹진 《한박웃음》 12월호의 '뒤집어라, 이달의 장면'은 지면 사진 8쌍을 60초 안에 맞히는 카드 게임이다. 성공하면 응모 폼이 열리고, 추첨으로 20명에게 메가MGC커피 3,000원권을 준다.",
+   "tip": "실패해도 횟수 제한 없이 다시 도전할 수 있고, 시작할 때마다 카드 배치가 새로 섞인다.",
+   "url": "https://www.hangeul.go.kr/webzine/202612/sub3_2.html",
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "깨알줍줍 공개 등재(2026-12-22) · 국립한글박물관 웹진 160호"
+  },
+  {
+   "id": "bworld-renewal-event-2026",
+   "title": "SK브로드밴드 B world 리뉴얼 기념 경품 이벤트 — 맥북 에어 M5·다이슨 에어랩 등 총 106명",
+   "organizer": "SK브로드밴드 B world",
+   "category": "gift",
+   "tag": "이벤트",
+   "reward": "맥북 에어 M5(512G)·다이슨 에어랩·네이버페이 5만원·배달의민족 3만원 등 (총 106명)",
+   "winners": "106명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재 2026-12-23 · ~12.31",
+   "estimatedMinutes": 1,
+   "eligibility": [
+    "B world 리뉴얼 이벤트 페이지에서 이름·연락처 입력 (1인 1회)",
+    "만 14세 이상 및 개인정보 수집·이용 동의"
+   ],
+   "summary": "SK브로드밴드가 B world 리뉴얼을 기념해 12월 31일까지 경품 이벤트를 연다. 이름과 연락처를 입력하면 맥북 에어 M5, 다이슨 에어랩, 네이버페이 5만원권 등 총 106명에게 경품을 준다.",
+   "tip": "로그인 없이 이름·연락처만 입력하면 되는 1분짜리 응모. 1인 1회만 참여된다.",
+   "url": "https://www.bworld.co.kr/benefit/event/bworld-renewal-entry",
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "106명",
+    "count": 106
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "깨알줍줍 공개 등재(2026-12-23)"
+  },
+  {
+   "id": "mpm-recommend-first-sentence-2026",
+   "title": "「우리가 쓰는 국민추천제 첫 문장」 홍보문구 공모 — 커피 1만원 165명·최우수 10만원 2명",
+   "organizer": "인사혁신처",
+   "category": "gift",
+   "tag": "공모",
+   "reward": "커피 기프티콘 1만원 (165명) · 최우수 10만원 상당 (2명) · 우수 5만원 상당 (3명)",
+   "winners": "170명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "정책브리핑 등재 · 11.30~12.31",
+   "estimatedMinutes": 5,
+   "eligibility": [
+    "네이버폼에 국민추천제 대표 문구(20자 내외)·부가 문구(50자 내외)·작성 사유 제출",
+    "성명·연락처 입력 및 개인정보 동의"
+   ],
+   "summary": "인사혁신처가 12월 31일까지 국민추천제 홍보문구 공모를 연다. 대표 문구와 부가 문구, 제안 사유를 네이버폼으로 제출하면 추첨으로 165명에게 커피 1만원 쿠폰, 최우수·우수작에는 상금을 준다.",
+   "tip": "당선작은 국민추천제 홍보에 활용된다. 로그인 없이 네이버폼으로 제출한다.",
+   "url": "https://form.naver.com/response/8KdmBcTRjYg",
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "170명",
+    "count": 170
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "sourceNote": "정책브리핑 등재 · 인사혁신처 국민추천제"
+  },
+  {
+   "id": "cafe25-hugday-tag-comment-2026",
+   "title": "GS25 카페25 허그데이 친구 태그 댓글 이벤트 — GS25 모바일 상품권 3,000원권 (100명)",
+   "organizer": "GS25",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "GS25 모바일 상품권 3,000원권 (100명)",
+   "winners": "100명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "쿨즈 등재 · 12.14~12.31 · 발표 2027.01.13",
+   "estimatedMinutes": 1,
+   "eligibility": [
+    "이벤트 게시물 댓글에 가장 안아주고 싶은 사람을 태그",
+    "안아주고 싶은 이유를 함께 남기기",
+    "DM으로 공유하면 당첨 확률 UP"
+   ],
+   "summary": "GS25가 카페25 허그데이를 맞아 12월 31일까지 '지금 가장 안아주고 싶은 사람'을 태그하고 이유를 남기는 댓글 이벤트를 연다. 추첨으로 100명에게 GS25 모바일 상품권 3,000원권을 준다.",
+   "tip": "친구를 태그해야 참여가 인정된다. 당첨자 발표는 1월 13일.",
+   "url": "https://www.instagram.com/p/Dg6IN9SRfT5/",
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
+   },
+   "privacy": {
+    "label": "로그인 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "쿨즈 등재 · GS25 인스타그램"
+  },
+  {
+   "id": "shinhan-starbucks-festa-2026",
+   "title": "신한은행×스타벅스 스페셜 페스타 — 아메리카노 365잔 등 총 1,080명",
+   "organizer": "신한은행",
+   "category": "gift",
+   "tag": "이벤트",
+   "reward": "스타벅스 아메리카노 365잔 등 총 1,080명",
+   "winners": "1,080명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "쿨즈 등재 · ~12.31",
+   "estimatedMinutes": 3,
+   "eligibility": [
+    "신한은행 계좌 연결 미션 참여",
+    "인스타그램 이벤트 게시물 참여"
+   ],
+   "summary": "신한은행과 스타벅스가 12월 31일까지 스페셜 페스타를 연다. 계좌 연결 미션과 인스타그램 참여를 완료하면 추첨으로 아메리카노 365잔 등 총 1,080명에게 경품을 준다.",
+   "tip": "계좌 연결 미션이 있어 신한은행 앱 로그인과 계좌 연동이 필요하다.",
+   "url": "https://www.instagram.com/p/Dgq_RC0JF8_/",
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "1,080명",
+    "count": 1080
+   },
+   "privacy": {
+    "label": "신한은행 앱 로그인",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "sourceNote": "쿨즈 등재 · 신한은행 인스타그램"
+  },
+  {
    "id": "geumgang-fine-dust-ox-quiz-2026",
    "title": "제8차 미세먼지 계절관리제 시민과 함께하는 OX 퀴즈 — 추첨 50명",
    "organizer": "금강유역환경청",
@@ -9271,6 +9740,84 @@
    "sourceNote": "이벤트하우스 신규 등재(2026-12-24, no 323911)"
   },
   {
+   "id": "koem-edu-center-survey-2026",
+   "title": "해양환경공단 국가해양환경 온라인 교육센터 이용만족도·교육과정 설문조사 — 커피 90명·케이크 10명",
+   "organizer": "해양환경공단",
+   "category": "gift",
+   "tag": "설문",
+   "reward": "커피 쿠폰 90명 · 케이크 쿠폰 10명",
+   "winners": "100명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재 2026-12-18 · ~12.29",
+   "estimatedMinutes": 6,
+   "eligibility": [
+    "네이버폼 설문 응답(약 6분)",
+    "국가해양환경 온라인 교육센터 이용 경험·만족도 문항",
+    "성명·연락처 입력 및 개인정보 동의"
+   ],
+   "summary": "해양환경공단이 12월 29일까지 국가해양환경 온라인 교육센터(플랫폼) 이용 만족도와 교육과정 수요를 묻는다. 응답자 중 커피 쿠폰 90명, 케이크 쿠폰 10명을 추첨한다.",
+   "tip": "로그인 없이 네이버폼으로 참여한다. 만족도 문항이 많고 마지막에 개인정보 동의와 이름·연락처를 받는다.",
+   "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "sourceNote": "깨알줍줍 공개 등재(2026-12-18)"
+  },
+  {
+   "id": "mof-busan-coastal-vote-2026",
+   "title": "해양수산부 2027년 부산연안활동 대상지 선정 투표 — 기프티콘 추첨 (10명)",
+   "organizer": "해양수산부",
+   "category": "gift",
+   "tag": "투표",
+   "reward": "기프티콘 (추첨 10명)",
+   "winners": "10명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "국민생각함 등재 · ~12.29 24:00",
+   "estimatedMinutes": 2,
+   "eligibility": [
+    "국민생각함(epeople) 로그인 후 투표 참여",
+    "2027년 부산연안활동 대상지 후보 중 1곳 선택"
+   ],
+   "summary": "해양수산부가 국민생각함에서 2027년 부산연안활동 대상지 선정 투표를 12월 29일까지 진행한다. 투표자 중 10명을 추첨해 기프티콘을 준다.",
+   "tip": "국민생각함 로그인(간편인증)이 필요하다.",
+   "url": "https://www.epeople.go.kr/nep/thk/vote/selectVoteDetailPage.npaid?ideaRegNo=1AE-2612-0000438&ideaTyCd=3A020030&ideaStepCd=3A030010",
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "국민생각함 로그인",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인 후 참여"
+   },
+   "sourceNote": "국민생각함 등재 · 해양수산부"
+  },
+  {
    "id": "aded-health-supplement-fgd-2026",
    "title": "건강기능식품 좌담회 참여자 모집",
    "organizer": "리서치 패널(aded)",
@@ -11722,6 +12269,47 @@
    "tip": "정답을 댓글로 남기고, 오답은 추첨에서 제외될 수 있으니 게시물의 힌트를 확인하세요.",
    "url": "https://www.eventhouse.kr/sites/catalog.php?no=323915",
    "sourceNote": "이벤트하우스 신규 등재(2026-12-24, no 323915)"
+  },
+  {
+   "id": "coast-mof-coastal-quiz-2026",
+   "title": "해양수산부 연안포털 연안상식 퀴즈 이벤트 — 모바일 기프티콘 5,000원권 (100명)",
+   "organizer": "해양수산부",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "모바일 기프티콘 5,000원권 (100명 추첨)",
+   "winners": "100명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재 2026-12-23 · 연안포털 기간 12.17~12.28 (마감 시각 미표기)",
+   "estimatedMinutes": 2,
+   "eligibility": [
+    "연안포털 이벤트 페이지에서 4지선다 퀴즈 정답 번호 선택",
+    "이름·휴대전화 번호 입력 후 개인정보 수집에 동의하고 등록",
+    "정답 ④ 해수욕장 시설 이용료 (힌트보기: 해수욕장 안전·이용정보 지도)"
+   ],
+   "summary": "해양수산부가 연안포털의 해수욕장 안전·이용정보 서비스를 알리기 위해 12월 28일까지 연안상식 퀴즈를 연다. 4지선다 1문항의 정답과 이름·휴대전화 번호를 입력하면 추첨으로 100명에게 모바일 기프티콘 5,000원권을 준다.",
+   "tip": "로그인 없이 참여한다. 퀴즈 그림의 힌트보기를 누르면 해수욕장 안전정보 지도가 열려 정답을 확인할 수 있다.",
+   "url": "https://coast.mof.go.kr/coastScene/event/quiz.do",
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
+   },
+   "privacy": {
+    "label": "성명·연락처",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "깨알줍줍 공개 등재(2026-12-23) · 해양수산부 연안포털"
   },
   {
    "id": "hnibr-sns-satisfaction-survey-2026",
@@ -18060,6 +18648,167 @@
    "sourceNote": "이벤트하우스 신규 등재(2026-12-24, no 323852)"
   },
   {
+   "id": "visit-gangwon-sns-survey-2026",
+   "title": "2026년 비짓강원 SNS 만족도 설문조사 — 투썸플레이스 아메리카노 (20명)",
+   "organizer": "강원특별자치도 비짓강원",
+   "category": "gift",
+   "tag": "설문",
+   "reward": "투썸플레이스 아메리카노 기프티콘 (20명)",
+   "winners": "20명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재 2026-12-18 · ~12.27",
+   "estimatedMinutes": 4,
+   "eligibility": [
+    "네이버폼 설문 응답(약 4분, 9단계)",
+    "성명·연락처·이메일 입력 및 개인정보 동의",
+    "비짓강원 SNS 채널 이용 경험·만족도·개선 의견 응답"
+   ],
+   "summary": "강원특별자치도 비짓강원이 12월 27일까지 SNS 채널 만족도 설문을 진행한다. 네이버폼에 응답하면 추첨으로 20명에게 투썸플레이스 아메리카노 기프티콘을 준다.",
+   "tip": "여행 정보 채널, 콘텐츠 만족도, 추천 의향까지 9단계로 묻는다. 로그인 없이 참여한다.",
+   "url": "https://form.naver.com/response/12Gs1ftPefJ",
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "성명·연락처·이메일",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처",
+     "이메일"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 응답"
+   },
+   "sourceNote": "깨알줍줍 공개 등재(2026-12-18)"
+  },
+  {
+   "id": "nia-onewindow-survey-2026",
+   "title": "국가통합데이터플랫폼 원-윈도우 홈페이지 만족도 조사 — 모바일 상품권 (100명)",
+   "organizer": "한국지능정보사회진흥원(NIA)",
+   "category": "gift",
+   "tag": "설문",
+   "reward": "모바일 상품권 (100명)",
+   "winners": "100명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재 2026-12-18 · ~12.27",
+   "estimatedMinutes": 10,
+   "eligibility": [
+    "구글폼 설문 응답(약 10분, 리커트 27문항·주관식 3건)",
+    "성함·휴대폰 번호·성별·연령대·직업 입력",
+    "개인정보 수집 동의"
+   ],
+   "summary": "한국지능정보사회진흥원이 국가통합데이터플랫폼 원-윈도우 홈페이지 이용자 만족도를 12월 27일까지 조사한다. 응답자 100명을 추첨해 모바일 상품권을 준다.",
+   "tip": "로그인 없이 구글폼으로 진행하지만 문항이 많아 10분 정도 걸린다. 마지막에 인구통계와 성명·연락처를 받는다.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform",
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
+   },
+   "privacy": {
+    "label": "성명·연락처·성별·연령대·직업",
+    "level": "wide",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처",
+     "성별",
+     "연령대",
+     "직업"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "10분 분량"
+   },
+   "sourceNote": "깨알줍줍 공개 등재(2026-12-18)"
+  },
+  {
+   "id": "gs25-hall-of-fame-naming-2026",
+   "title": "GS25 2027 우리동네GS 명예의 전당 상 이름 짓기 댓글 이벤트 — GS25 모바일 상품권 3,000원권 (100명)",
+   "organizer": "GS25",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "GS25 모바일 상품권 3,000원권 (100명)",
+   "winners": "100명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "이벤트로 등재 · 12.21~12.27 · 발표 2027.01.05",
+   "estimatedMinutes": 1,
+   "eligibility": [
+    "GS25 인스타그램(@gs25_official) 팔로우",
+    "게시물 댓글로 2027년에 받고 싶은 우리동네GS 명예의 전당 상 이름 남기기"
+   ],
+   "summary": "GS25가 12월 27일까지 2027년 우리동네GS 명예의 전당 상 이름 아이디어를 댓글로 받는다. 참여자 중 100명에게 GS25 모바일 상품권 3,000원권을 준다.",
+   "tip": "센스 있는 네이밍일수록 당첨 확률이 높다고 안내한다. 당첨자 발표는 1월 5일.",
+   "url": "https://www.instagram.com/p/DhMdlmMp77T/",
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
+   },
+   "privacy": {
+    "label": "로그인 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "이벤트로 등재 · GS25 인스타그램"
+  },
+  {
+   "id": "climate-council-newyear-pledge-2026",
+   "title": "국가기후위기대응위원회 새해 탄소중립 실천 다짐 댓글 이벤트 — 모바일 문화상품권 1만원 (총 80명)",
+   "organizer": "국가기후위기대응위원회",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "모바일 문화상품권 1만원권 (블로그·인스타그램 합산 총 80명)",
+   "winners": "80명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "이벤트로 등재 · 12.17~12.27 · 발표 12.28",
+   "estimatedMinutes": 2,
+   "eligibility": [
+    "기후대응위 공식 인스타그램(@2050cnc) 팔로우",
+    "이벤트 게시물 댓글에서 GIF 버튼으로 PCCCR 그득이 스티커를 검색해 선택",
+    "스티커 댓글에 답글로 새해 탄소중립 실천 다짐 작성"
+   ],
+   "summary": "국가기후위기대응위원회가 그득이 온라인 스티커 배포 기념으로 12월 27일까지 새해 탄소중립 실천 다짐 댓글 이벤트를 연다. 스티커 댓글에 다짐을 답글로 달면 총 80명에게 모바일 문화상품권 1만원권을 준다.",
+   "tip": "지정 게시물 댓글에서만 인정되고 동일 계정은 1회만 응모된다. 당첨자 발표일까지 팔로우를 유지해야 한다.",
+   "url": "https://www.instagram.com/p/DhCDixiJK_W/",
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "80명",
+    "count": 80
+   },
+   "privacy": {
+    "label": "로그인 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "이벤트로 등재 · 국가기후위기대응위원회 인스타그램"
+  },
+  {
    "id": "gangnam-culture-foundation-pr-survey-2026",
    "title": "강남문화재단 「2026년 12월 홍보 이벤트 만족도 조사」",
    "organizer": "강남문화재단",
@@ -20465,6 +21214,80 @@
    "sourceNote": "이벤트하우스 신규 등재(2026-12-24, no 323823)"
   },
   {
+   "id": "twosome-holiday-friendshot-2026",
+   "title": "투썸플레이스 홀리데이 우정샷 댓글 이벤트(STEP 3) — 스초생 케이크 (3명)",
+   "organizer": "투썸플레이스",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "스초생 케이크 (3명)",
+   "winners": "3명",
+   "deadline": "2026-12-25T23:59:00+09:00",
+   "deadlineNote": "쿨즈 등재 · ~12.25",
+   "estimatedMinutes": 1,
+   "eligibility": [
+    "이벤트 게시물 댓글 참여",
+    "게시물 안내 STEP 3 조건 확인"
+   ],
+   "summary": "투썸플레이스가 12월 25일까지 홀리데이 우정샷 댓글 이벤트를 진행한다. 참여자 중 3명을 추첨해 스초생 케이크를 준다.",
+   "tip": "당첨 인원이 3명으로 적은 편이다.",
+   "url": "https://www.instagram.com/p/DhFRevHAG-N/",
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "3명",
+    "count": 3
+   },
+   "privacy": {
+    "label": "로그인 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "짧은 문항"
+   },
+   "sourceNote": "쿨즈 등재 · 투썸플레이스 인스타그램"
+  },
+  {
+   "id": "krispykreme-letter-event-2026",
+   "title": "크리스피크림 도넛 친구와 편지 주고받기 인증 이벤트 — GRS 1만원권 (40명)",
+   "organizer": "크리스피크림 도넛",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "GRS 1만원권 (40명)",
+   "winners": "40명",
+   "deadline": "2026-12-25T23:59:00+09:00",
+   "deadlineNote": "쿨즈 등재 · ~12.25",
+   "estimatedMinutes": 2,
+   "eligibility": [
+    "이벤트 게시물의 인증 방식 확인 후 인스타그램 인증",
+    "친구와 편지 주고받기 인증"
+   ],
+   "summary": "크리스피크림 도넛이 12월 25일까지 친구와 편지 주고받기 인증 이벤트를 연다. 인증 참여자 중 40명에게 GRS 1만원권을 준다.",
+   "tip": "인증샷·태그 등 게시물 안내 방식을 확인해야 한다.",
+   "url": "https://www.instagram.com/p/Dgo-96-vMHb/",
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "40명",
+    "count": 40
+   },
+   "privacy": {
+    "label": "로그인 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "캡처·인증 첨부 필요"
+   },
+   "sourceNote": "쿨즈 등재 · 크리스피크림 도넛 인스타그램"
+  },
+  {
    "id": "nps-webzine-ox-quiz-2026",
    "title": "웹진 〈내 곁에 국민연금〉 2026년 하반기호 OX 퀴즈",
    "organizer": "국민연금공단",
@@ -22213,7 +23036,8 @@
    "summary": "서울시가 12월 24일 낮 12시까지 2026 창의실행 온라인 사전투표를 진행합니다. 공무원이 제안한 창의행정 정책 12건 중 가장 공감하는 정책을 최대 3개 고르면, 참여자 중 100명을 추첨해 모바일 상품권을 줍니다.",
    "tip": "서울시 엠보팅 로그인이 필요하고, 최소 1개에서 최대 3개까지 선택해야 합니다.",
    "url": "https://mvoting.seoul.go.kr/100318",
-   "sourceNote": "서울시 엠보팅 정책투표 100318(2026-12-22 확인) · 한푼줍줍"
+   "sourceNote": "서울시 엠보팅 정책투표 100318(2026-12-22 확인) · 한푼줍줍",
+   "archivedAt": "2026-12-24T13:18:30+09:00"
   },
   {
    "id": "foodlife-flti-gift-2026",

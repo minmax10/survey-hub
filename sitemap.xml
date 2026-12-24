@@ -85,12 +85,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://minmax10.com/events/seoul-creative-execution-vote-2026.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://minmax10.com/events/kasa-homepage-survey-2026.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
@@ -350,6 +344,18 @@
   </url>
   <url>
     <loc>https://minmax10.com/events/nps-webzine-chosung-quiz-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/twosome-holiday-friendshot-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/krispykreme-letter-event-2026.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -722,6 +728,30 @@
   </url>
   <url>
     <loc>https://minmax10.com/events/gangnam-culture-foundation-pr-survey-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/visit-gangwon-sns-survey-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/nia-onewindow-survey-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/gs25-hall-of-fame-naming-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/climate-council-newyear-pledge-2026.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -1711,6 +1741,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://minmax10.com/events/coast-mof-coastal-quiz-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://minmax10.com/events/santamaeul-hidden-gcar-2026.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
@@ -2090,6 +2126,18 @@
   </url>
   <url>
     <loc>https://minmax10.com/events/aded-health-supplement-fgd-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/koem-edu-center-survey-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/mof-busan-coastal-vote-2026.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -2492,6 +2540,54 @@
   </url>
   <url>
     <loc>https://minmax10.com/events/geumgang-fine-dust-ox-quiz-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/ekr-webzine-quiz-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/kr-railway-ox-quiz-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/hangeul-museum-newsletter-quiz-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/hangeul-museum-monthly-scene-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/bworld-renewal-event-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/mpm-recommend-first-sentence-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/cafe25-hugday-tag-comment-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/shinhan-starbucks-festa-2026.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3061,6 +3157,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://minmax10.com/events/mokpo-univ-hanbook-quiz-2027.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://minmax10.com/events/eh323863-gift-2026.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
@@ -3193,6 +3295,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://minmax10.com/events/seoul-model-taxpayer-survey-2027.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://minmax10.com/events/busan-prescription-survey-2026.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
@@ -3296,6 +3404,12 @@
   </url>
   <url>
     <loc>https://minmax10.com/events/seoul-on-mvoting-open-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/visit-dubai-wishlist-2027.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -3512,6 +3626,12 @@
   </url>
   <url>
     <loc>https://minmax10.com/events/ri-ev-evaluation.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minmax10.com/events/mpm-recommend-site-feedback-2027.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
