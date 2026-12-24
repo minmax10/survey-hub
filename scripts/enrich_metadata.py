@@ -446,6 +446,80 @@ OVERRIDES: dict[str, dict] = {
     "panasonic-goodbye2026-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
     "galax-follow-event2-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": False, "fields": ["성명", "연락처", "캡처 이미지"]}},
     "mois-innovation-review-vote-2026": {"privacy": {"label": "소통24 로그인", "level": "login", "login": True, "fields": []}},
+    # 페리카나 크리스마스 양념 vs 후라이드 댓글 이벤트 — 페리카나치킨 4만
+    "pelicana-xmas-chicken-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우+댓글 1개"}},
+    # 광안천지식당 새해 첫 끼 메뉴 고르기 이벤트 — 배달의민족 상품권 2만원
+    "gwangan-chunji-newyear-menu-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    # 오늘의산지 연말 특별 팔로우 이벤트 — 메가커피 아메리카노 (50명)
+    "today-area-yearend-follow-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우+댓글"}},
+    # 하나투어 "우리 언제 갈까?" 말로만 했던 여행지 댓글 이벤트 — 메가M
+    "hanatour-where-shall-we-go-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우+댓글"}},
+    # 이사부크루즈 공식 인스타그램 연말 팔로우 EVENT — 올리브영 모바일 
+    "isabu-cruise-yearend-follow-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우+댓글"}},
+    # aT atstory EP.39 크리스마스? 기대 안돼! 댓글 이벤트 — 
+    "atstory-ep39-xmas-plan-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우+댓글"}},
+    # KT 모두의 AI 이음큐브 퀴즈 댓글 이벤트 — CU 모바일상품권 3만원
+    "kt-ieumcube-quiz-cu-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·퀴즈 댓글"}},
+    # 대한민국 산림청 크리스마스 이벤트 연말 계획 댓글 — 커피 기프티콘 (2
+    "forest-service-xmas-plan-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우+댓글"}},
+    # 프렐린 연말 선물하고 싶은 겨울 아우터 댓글 이벤트 — 배스킨라빈스 1만
+    "prelin-winter-outer-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·친구 태그 댓글"}},
+    # 한국자산관리공사 키우미 리메리크리스마스 댓글 이벤트 — 크리스피크림 도넛
+    "kamco-kiwoomi-xmas-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·친구 태그 댓글"}},
+    # 예가람저축은행 2027 핑크스파이더스 응원 댓글 이벤트 — 홍콩반점 짜장
+    "yegaram-spiders-cheer-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·친구 태그 댓글"}},
+    # 파주 프리미엄아울렛 크리스마스 댓글 이벤트 — 신세계상품권 5천원권 (1
+    "premiumoutlets-paju-santa-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·친구 태그"}},
+    # 2026 메디잡 고객만족도 조사 — 네이버페이 포인트 5,000원 (10
+    "medijob-satisfaction-survey-2026": {"privacy": {"label": "메디잡 회원 정보", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "회원 로그인 후 설문"}},
+    # 서울문화재단 올해의 스파크(SPAC) 어땠나요? 설문 이벤트 — 추첨 상
+    "seoul-foundation-spac-survey-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "로그인 후 설문"}},
+    # NRC TV 우문연답 Ep.11 배터리 패권 댓글 이벤트 — 네이버페이 
+    "nrc-tv-ep11-comment-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "유튜브 댓글+폼 인증"}},
+    # 백일독서 유튜브 구독 이벤트 — 메가커피 핫초코 기프티콘 (10명)
+    "baekil-reading-hotchoco-2026": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "구독+댓글"}},
+    # KAIST Epilogue: 2026 댓글 이벤트 — 베스킨라빈스 싱글킹
+    "kaist-epilogue-2026-comment": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "구독·좋아요·댓글"}},
+    # 인생주막 연말 사연 노래 제작 선물 이벤트 — 맞춤 제작 노래 + 투썸 
+    "insaeng-jumak-yearend-story-2026": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "유튜브 댓글"}},
+    # 무림페이퍼 제7회 KOREAN CUP 종이비행기대회 가족 추억 댓글 이벤
+    "murim-paper-family-page-2026": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "유튜브 댓글"}},
+    # 에스원 대체자 영상 시리즈 6화 공개 이벤트 — 투썸 스트로베리 초콜릿 
+    "s1-corporation-alterego-ep6-2026": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "영상 댓글+좋아요"}},
+    # 한국건설기술연구원 KICT 무비톡 재난영화 댓글·설문 이벤트 — 백화점 
+    "kict-movietalk-disaster-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": False, "fields": ["성명", "연락처", "캡처 이미지"]}, "difficulty": {"level": "normal", "label": "보통", "note": "댓글+설문+캡처"}},
+    # 보이소 TV 12월 영상 댓글 이벤트 — 메가커피 아메리카노 (총 200
+    "boiso-tv-fairytale-comment-2026": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "유튜브 댓글"}},
+    # 틈새줍줍 첫 구독자 이벤트 — 커피 기프티콘 (3명)
+    "teumsae-jupjup-first-subscriber-2026": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "구독·좋아요·댓글"}},
+    # 장수돌침대 2026 고생한 나에게 별 다섯개 리뷰 이벤트 — 편의점·네이
+    "jangsoodol-bed-review-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우 2곳+리뷰 인증"}},
+    # 제주현대미술관 이거 내 이모지야 댓글 이벤트 — 다이소 5천원 상품권 (
+    "jeju-moca-emoji-comment-2026": {"privacy": {"label": "페이스북 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "페이스북 팔로우·좋아요·댓글"}},
+    # 린나이몰 카톡 친구 맺고 연말 선물 받자 — 올리브영 모바일 상품권 5천
+    "rinnaimall-kakao-friend-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": False, "fields": ["성명", "연락처", "캡처 이미지"]}, "difficulty": {"level": "normal", "label": "보통", "note": "카톡 채널+캡처+폼"}},
+    # 고용노동부 고드래곤 연말 이벤트 — 메가MGC커피 핫초코 (5명)
+    "moel-godragon-yearend-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우+정책 댓글"}},
+    # 멕시카나 절대 몰래 먹을 수 없는 치킨 퀴즈 이벤트 — 고추화삭 e쿠폰 
+    "mexicana-chicken-quiz-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·리포스트·태그·정답"}},
+    # CU 라즈베리머랭롤 출시 맛 제안 댓글 이벤트 — CU 5천원권 (10명
+    "cu-raspberry-meringue-roll-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글 1개"}},
+    # SK텔레콤 에이닷올 한마디 댓글 이벤트 — CGV 1만원권 (20명)
+    "skt-adotall-oneword-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글 1개"}},
+    # LG유플러스 착한 어른 찾기 크리스마스 댓글 이벤트 — 바디세트 등 (2
+    "lgu-plus-kind-adult-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글 1개"}},
+    # 무신사 스탠다드 리커버리 홀리데이 에디션 댓글 이벤트 — 리커버리 웨어 
+    "musinsa-standard-recovery-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글 1개"}},
+    # GS25 연말 홈파티 메이트 모집 댓글 이벤트 — GS25 모바일상품권 
+    "gs25-homeparty-mate-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글·친구 태그"}},
+    # 세븐일레븐 길리안 초코케이크 친구 태그 댓글 이벤트 — 세븐일레븐 1만원
+    "seveneleven-guylian-cake-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글·친구 태그"}},
+    # 냅냅 타임딜 희망상품 댓글 이벤트 — 투썸플레이스 아이스 아메리카노 R 
+    "naepnaep-timedeal-coffee-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우+댓글"}},
+    # 한국여성경제인협회 SHEO 영상 감상평 이벤트 — 네이버페이 5천원 상품
+    "kwef-sheo-video-review-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": False, "fields": ["성명", "연락처", "캡처 이미지"]}, "difficulty": {"level": "normal", "label": "보통", "note": "구독·댓글·캡처 제출"}},
+    # 2026 경남관광 AI 콘텐츠 공모전 투표 이벤트 — 아마존 기프트카드 
+    "gyeongnam-ai-content-vote-2026": {"privacy": {"label": "페이스북 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "페이스북 투표"}},
 }
 
 
