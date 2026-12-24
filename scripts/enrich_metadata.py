@@ -430,6 +430,22 @@ OVERRIDES: dict[str, dict] = {
     "twosome-holiday-friendshot-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
     "krispykreme-letter-event-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
     "mpm-recommend-site-feedback-2027": {"privacy": {"label": "네이버 로그인", "level": "login", "login": True, "fields": []}},
+    "austria-tourism-biscuit-quiz-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "goodnite-nightshift-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "seveneleven-xmas-chicken-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "forest-healing-xmas-wish-comment-2026": {"privacy": {"label": "인스타그램 아이디·연락처", "level": "contact", "login": True, "fields": ["인스타그램 아이디", "연락처"]}},
+    "sisterann-santa-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "ibk-xmas-wish-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "parkmoonchi-29cm-yearend-comment-2026": {"privacy": {"label": "유튜브 로그인", "level": "login", "login": True, "fields": []}},
+    "ggm-maru-content-share-2026": {"privacy": {"label": "공유 인증 제출", "level": "login", "login": True, "fields": []}},
+    "kwater-sns-survey-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": False, "fields": ["성명", "연락처", "캡처 이미지"]}},
+    "befm-lcc-busan-comment-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}},
+    "gwangmyeong-bike-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}},
+    "jikstech-mbn-design-quiz-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}},
+    "jayworks-yearend-share-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "panasonic-goodbye2026-comment-2026": {"privacy": {"label": "로그인 계정", "level": "login", "login": True, "fields": []}},
+    "galax-follow-event2-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": False, "fields": ["성명", "연락처", "캡처 이미지"]}},
+    "mois-innovation-review-vote-2026": {"privacy": {"label": "소통24 로그인", "level": "login", "login": True, "fields": []}},
 }
 
 
