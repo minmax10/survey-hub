@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:16:49+09:00",
+  "updated": "2026-12-24T22:53:45+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,1198 @@
     }
   ],
   "items": [
+    {
+      "id": "hy-merry-qucurimas-comment-2026",
+      "title": "hy 인스타그램 메리 (야)쿠리스마스 댓글 이벤트 — 네이버페이 포인트 5천원 (30명)",
+      "organizer": "hy",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "네이버페이 포인트 5천원 (30명)",
+      "winners": "30명",
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 21:02) · ~12.25 · 발표 2027-01-04 (개별 DM + 댓글·프로필 링크)",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "hy 인스타그램 공식 계정 팔로우",
+        "게시물 좋아요",
+        "댓글로 '메리 쿠리스마스' 남기기"
+      ],
+      "summary": "hy가 12월 25일까지 크리스마스 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 메리 쿠리스마스 문구를 댓글로 남기면 추첨으로 30명에게 네이버페이 포인트 5천원을 준다.",
+      "tip": "지정 문구가 정해져 있어 그대로 남겨야 한다. 당첨자는 1월 4일 개별 DM과 댓글, 프로필 링크로 안내한다.",
+      "url": "https://www.instagram.com/p/DhU1LgkoOC2/",
+      "sourceNote": "이벤트모아 등재(2026-12-24 21:02) · hy 인스타그램"
+    },
+    {
+      "id": "cu-fried-udon-topping-comment-2026",
+      "title": "CU 튀김우동에 튀김이 많으면 기대평 댓글 이벤트 — CU 모바일상품권 5천원권 (10명)",
+      "organizer": "CU",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "CU 모바일상품권 5천원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 21:02) · ~12.31 · 발표 2027-01-07",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·댓글 1개"
+      },
+      "eligibility": [
+        "CU 공식 인스타그램 팔로우",
+        "튀김우동 상품에 대한 기대평을 댓글로 남기기"
+      ],
+      "summary": "CU가 12월 31일까지 튀김우동 신제품 기대평 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 상품에 대한 기대평을 댓글로 남기면 추첨으로 10명에게 CU 모바일상품권 5천원권을 준다.",
+      "tip": "댓글 내용은 자유롭게 한 줄만 쓰면 된다. 당첨자는 1월 7일 발표한다.",
+      "url": "https://www.instagram.com/p/DhU1O-LMRzF/",
+      "sourceNote": "이벤트모아 등재(2026-12-24 21:02) · CU 인스타그램"
+    },
+    {
+      "id": "ssg-strawberry-gift-comment-2026",
+      "title": "SSG.COM 올해 크리스마스에는 딸기로 댓글 이벤트 — 투썸 떠먹는 스초생 케이크 (5명)",
+      "organizer": "SSG.COM",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "투썸 떠먹는 스초생 케이크 77 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 21:02) · ~12.27 · 발표 2027-01-04",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·댓글 1개"
+      },
+      "eligibility": [
+        "@ssg.com_grocery 계정 팔로우",
+        "선물하고 싶은 딸기 품종을 골라 댓글 달기"
+      ],
+      "summary": "SSG.COM 제철먹거리가 12월 27일까지 딸기 댓글 이벤트를 연다. 계정을 팔로우하고 선물하고 싶은 딸기 품종을 댓글로 고르면 추첨으로 5명에게 투썸 떠먹는 스초생 케이크를 준다.",
+      "tip": "댓글에 딸기 품종 이름을 그대로 적으면 된다. 당첨자는 2027년 1월 4일 발표한다.",
+      "url": "https://www.instagram.com/p/DhU1Lkvk4Pr/",
+      "sourceNote": "이벤트모아 등재(2026-12-24 21:02) · SSG.COM 인스타그램"
+    },
+    {
+      "id": "momstouch-achievement-comment-2026",
+      "title": "맘스터치 올해의 성취 댓글 이벤트 — 맘스터치 모바일 금액권 5천원권 (5명)",
+      "organizer": "맘스터치",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "맘스터치 모바일 금액권 5천원권 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 20:27) · ~12.30 · 발표 2027-01-06",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "맘스터치 공식 인스타그램 팔로우",
+        "게시물 좋아요 또는 친구 공유",
+        "올 한 해 성취한 일을 댓글로 남기기"
+      ],
+      "summary": "맘스터치가 12월 30일까지 한 해 성취 댓글 이벤트를 연다. 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 올 한 해 성취한 일을 댓글로 남기면 추첨으로 5명에게 모바일 금액권 5천원권을 준다.",
+      "tip": "사소한 성취도 괜찮다고 안내하고 있어 부담 없이 한 줄 쓰면 된다. 당첨자는 1월 6일 발표한다.",
+      "url": "https://www.instagram.com/p/DhFXVlixVvM",
+      "sourceNote": "이벤트모아 등재(2026-12-24 20:27) · 맘스터치 인스타그램"
+    },
+    {
+      "id": "mfds-webdrama-oneday-comment-2026",
+      "title": "식약처 마약 예방 캠페인 웹드라마 「오늘 하루만」 영상 댓글 이벤트 — 네이버페이 5천원 (100명)",
+      "organizer": "식품의약품안전처",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "네이버페이 5천원 (100명)",
+      "winners": "100명",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 21:02) · 12.24~2027.01.06 · 발표 2027-01-11",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "성명·연락처·캡처",
+        "level": "wide",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처",
+          "캡처 이미지"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "유튜브 댓글·폼 제출"
+      },
+      "eligibility": [
+        "식약처 웹드라마 「오늘 하루만」 시청",
+        "유튜브 영상 댓글에 공감·응원 댓글 남기기",
+        "유튜브 핸들과 댓글 캡처를 구글폼으로 제출"
+      ],
+      "summary": "식품의약품안전처가 2027년 1월 6일까지 마약 예방 캠페인 웹드라마 「오늘 하루만」 댓글 이벤트를 연다. 유튜브 영상에 응원 댓글을 남기고 핸들과 댓글 캡처를 응모 폼에 제출하면 추첨으로 100명에게 네이버페이 5천원을 준다.",
+      "tip": "유튜브 댓글 캡처와 핸들이 함께 보여야 하고 성함·연락처도 적는다. 유튜브 계정 로그인이 필요하다.",
+      "url": "https://www.instagram.com/p/DhU1Lv0mcdG/",
+      "sourceNote": "이벤트모아 등재(2026-12-24 21:02) · 식품의약품안전처 인스타그램"
+    },
+    {
+      "id": "nobrandkorea-xmas-worry-comment-2026",
+      "title": "노브랜드 인스타그램 완벽한 그녀에게도 고민이 이벤트 — 이마트 상품권 5,000원권 (10명)",
+      "organizer": "노브랜드",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "이마트 상품권 5,000원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 18:47) · ~12.29 · 발표 2027-01-04",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·친구 태그 댓글"
+      },
+      "eligibility": [
+        "@nobrandkorea.official 팔로우",
+        "게시물 좋아요",
+        "친구 태그와 함께 댓글 남기기"
+      ],
+      "summary": "노브랜드가 12월 29일까지 크리스마스 댓글 이벤트를 연다. 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 친구를 태그해 댓글을 남기면 추첨으로 10명에게 이마트 상품권 5,000원권을 준다.",
+      "tip": "친구 태그가 있어야 응모가 된다. 당첨자는 2027년 1월 4일 발표한다.",
+      "url": "https://www.instagram.com/p/DhU47i8hzAL/",
+      "sourceNote": "이벤트모아 등재(2026-12-24 18:47) · 노브랜드 인스타그램"
+    },
+    {
+      "id": "makinoya-xmas-together-tag-2026",
+      "title": "마키노차야 크리스마스 함께할 사람 태그 이벤트 — 마키노차야 5만원권 (2명)",
+      "organizer": "마키노차야",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "마키노차야 5만원권 (2명)",
+      "winners": "2명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 19:22) · ~12.31 · 발표 2027-01-05",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "2명",
+        "count": 2
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·친구 태그 댓글"
+      },
+      "eligibility": [
+        "마키노차야 인스타그램 팔로우",
+        "크리스마스에 함께할 사람을 태그해 댓글 남기기"
+      ],
+      "summary": "마키노차야가 12월 31일까지 크리스마스 함께할 사람 태그 이벤트를 연다. 게시물에 함께할 사람을 태그하고 댓글을 남기면 추첨으로 2명에게 마키노차야 5만원권을 준다.",
+      "tip": "당첨 인원이 2명으로 적다. 당첨자는 1월 5일 발표한다.",
+      "url": "https://www.instagram.com/p/DhUz54tRLCn",
+      "sourceNote": "이벤트모아 등재(2026-12-24 19:22) · 마키노차야 인스타그램"
+    },
+    {
+      "id": "neca-shimcheong-quiz-2026",
+      "title": "한국보건의료연구원 NECA 심청전 다시 쓰기 퀴즈 이벤트 — BBQ 황금올리브치킨+콜라 (25명)",
+      "organizer": "한국보건의료연구원",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "BBQ 황금올리브치킨+콜라 1.25L (25명)",
+      "winners": "25명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 19:49) · ~12.30 · 발표 2027-01-06",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "25명",
+        "count": 25
+      },
+      "privacy": {
+        "label": "네이버 블로그 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "영상 시청·퀴즈 댓글"
+      },
+      "eligibility": [
+        "NECA 블로그 게시글의 본편 영상 시청",
+        "영상 아래 댓글에 초성 퀴즈 정답 남기기"
+      ],
+      "summary": "한국보건의료연구원이 12월 30일까지 심청전 다시 쓰기 퀴즈 이벤트를 연다. 게시글에 걸린 본편 영상을 보고 초성 퀴즈의 정답을 댓글로 남기면 추첨으로 25명에게 BBQ 황금올리브치킨과 콜라 1.25L를 준다.",
+      "tip": "정답은 본편 영상에 나온다. 네이버 블로그 로그인이 필요하고 당첨자는 1월 6일 발표한다.",
+      "url": "https://blog.naver.com/necahta/224529525709",
+      "sourceNote": "이벤트모아 등재(2026-12-24 19:49) · 한국보건의료연구원 블로그"
+    },
+    {
+      "id": "koreg-yunsubin-ep3-comment-2026",
+      "title": "신용보증재단중앙회 신입사원 윤수빈 3편 댓글 이벤트 — 커피 기프티콘 (20명)",
+      "organizer": "신용보증재단중앙회",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "커피 기프티콘 (20명)",
+      "winners": "20명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 19:49) · ~12.31 · 발표 2027-01-04",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "네이버 블로그 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "블로그 댓글"
+      },
+      "eligibility": [
+        "신용보증재단중앙회 블로그 게시글 확인",
+        "영상 시청 후 댓글 남기기",
+        "블로그 구독"
+      ],
+      "summary": "신용보증재단중앙회가 12월 31일까지 신입사원 윤수빈 시리즈 3편 댓글 이벤트를 연다. 게시글의 영상을 보고 댓글을 남기면 추첨으로 20명에게 커피 기프티콘을 준다.",
+      "tip": "네이버 블로그 로그인이 필요하다. 당첨자는 1월 4일 발표한다.",
+      "url": "https://blog.naver.com/koreg480/224529301457",
+      "sourceNote": "이벤트모아 등재(2026-12-24 19:49) · 신용보증재단중앙회 블로그"
+    },
+    {
+      "id": "befm-kimjohan-ep5-comment-2026",
+      "title": "부산영어방송 김조한의 처음 듣는 이야긴데 EP.5 댓글 이벤트 — 커피 쿠폰 (10명)",
+      "organizer": "부산영어방송",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "커피 쿠폰 한 잔씩 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 19:49) · ~12.30 · 발표 2027-01-05",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "구독·댓글"
+      },
+      "eligibility": [
+        "부산영어방송 유튜브 구독",
+        "영상 시청",
+        "퀴즈 답과 댓글 남기기"
+      ],
+      "summary": "부산영어방송이 12월 30일까지 김조한의 처음 듣는 이야긴데 EP.5 댓글 이벤트를 연다. 유튜브 채널을 구독하고 영상을 본 뒤 퀴즈 답과 댓글을 남기면 추첨으로 10명에게 커피 쿠폰을 준다.",
+      "tip": "유튜브 로그인이 필요하다. 당첨자는 1월 5일 발표한다.",
+      "url": "https://www.youtube.com/watch?v=MPY3nRgEKNA",
+      "sourceNote": "이벤트모아 등재(2026-12-24 19:49) · 부산영어방송 유튜브"
+    },
+    {
+      "id": "golfdad-ep104-comment-2026",
+      "title": "골프치는아빠 EP.104 댓글 이벤트 — 아메리카노 3잔 (3명)·원포인트레슨 (1명)",
+      "organizer": "골프치는아빠",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "아이스 카페 아메리카노 3잔 (3명) · 1대1 원포인트레슨+클럽피팅 이용권 (1명)",
+      "winners": "4명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 19:49) · ~12.30 · 발표 2026-12-31",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "4명",
+        "count": 4
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "구독·좋아요·댓글"
+      },
+      "eligibility": [
+        "골프치는아빠 유튜브 채널 구독",
+        "좋아요 누르기",
+        "영상 댓글 이벤트 참여"
+      ],
+      "summary": "골프치는아빠가 12월 30일까지 EP.104 댓글 이벤트를 연다. 유튜브 채널을 구독하고 좋아요를 누른 뒤 영상에 댓글을 남기면 추첨으로 4명에게 아메리카노 기프티콘과 원포인트레슨 이용권을 준다.",
+      "tip": "유튜브 로그인이 필요하고 당첨자는 12월 31일 발표한다.",
+      "url": "https://www.youtube.com/watch?v=7M_kIcAA3RE",
+      "sourceNote": "이벤트모아 등재(2026-12-24 19:49) · 골프치는아빠 유튜브"
+    },
+    {
+      "id": "befm-busan-coastline-comment-2026",
+      "title": "부산영어방송 부산의 해안선 댓글 이벤트 — 따뜻한 커피 (5명)",
+      "organizer": "부산영어방송",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "따뜻한 커피 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 19:49) · ~12.29 · 발표 미공지",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "유튜브 댓글"
+      },
+      "eligibility": [
+        "부산영어방송 유튜브 영상 시청",
+        "댓글로 소감 남기기"
+      ],
+      "summary": "부산영어방송이 12월 29일까지 부산 해안선 영상 댓글 이벤트를 연다. 영상을 보고 댓글로 소감을 남기면 추첨으로 5명에게 따뜻한 커피를 준다.",
+      "tip": "유튜브 로그인이 필요하다. 발표일은 공지되지 않았다.",
+      "url": "https://www.youtube.com/watch?v=M9PWfEUbSzk",
+      "sourceNote": "이벤트모아 등재(2026-12-24 19:49) · 부산영어방송 유튜브"
+    },
+    {
+      "id": "bonghwa-santamarket-subs-2026",
+      "title": "봉화군 분천 산타마을 개장식 구독 이벤트 — CU 5천원권·투썸 1만원권·BBQ 세트 (100명)",
+      "organizer": "봉화군",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "CU 편의점 5천원권 · 투썸플레이스 1만원권 · BBQ 황금올리브치킨 세트 (100명)",
+      "winners": "100명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 19:49) · ~12.27 · 발표 미공지",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "구독·댓글·폼 제출"
+      },
+      "eligibility": [
+        "봉화군 유튜브 채널 구독",
+        "개장식 스케치 영상에 크리스마스 소원 댓글 남기기",
+        "네이버폼에 양식 작성"
+      ],
+      "summary": "봉화군이 12월 27일까지 분천 산타마을 개장식 구독 이벤트를 연다. 유튜브 채널을 구독하고 영상에 크리스마스 소원 댓글을 남긴 뒤 네이버폼을 작성하면 추첨으로 100명에게 CU·투썸·BBQ 모바일 상품권을 준다.",
+      "tip": "유튜브 구독과 댓글, 폼 제출까지 세 단계다. 네이버폼은 로그인 없이 열린다.",
+      "url": "https://www.youtube.com/watch?v=pfTPt5jbp3M",
+      "sourceNote": "이벤트모아 등재(2026-12-24 19:49) · 봉화군 유튜브"
+    },
+    {
+      "id": "keci-jinsu-date-quiz-2026",
+      "title": "한국환경보전원 진수의 3:1 데이트 퀴즈 이벤트 — 메가MGC커피 아메리카노 (20명)",
+      "organizer": "한국환경보전원",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "메가MGC커피 아이스 아메리카노 모바일쿠폰 (20명)",
+      "winners": "20명",
+      "deadline": "2027-01-17T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 19:49) · ~2027.01.17 · 발표 2027-01-21",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "성명·연락처·캡처",
+        "level": "wide",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처",
+          "캡처 이미지"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "구독·좋아요·사진 인증"
+      },
+      "eligibility": [
+        "한국환경보전원 유튜브 구독",
+        "게시물 좋아요",
+        "영상 시청 후 퀴즈 댓글·인증"
+      ],
+      "summary": "한국환경보전원이 2027년 1월 17일까지 진수의 3:1 데이트 퀴즈 이벤트를 연다. 유튜브를 구독하고 좋아요를 누른 뒤 영상을 보고 퀴즈 댓글과 인증을 남기면 추첨으로 20명에게 메가MGC커피 아메리카노 쿠폰을 준다.",
+      "tip": "사진 인증과 구독 인증이 필요하다. 당첨자는 2027년 1월 21일 발표한다.",
+      "url": "https://www.youtube.com/watch?v=kqllY5VOG1A",
+      "sourceNote": "이벤트모아 등재(2026-12-24 19:49) · 한국환경보전원 유튜브"
+    },
+    {
+      "id": "imuri-am87-5haengsi-2026",
+      "title": "이무리 앱코키보드 5행시 이벤트 — 치킨 1마리 + 앱코 AM87 HE 키보드 (2명)",
+      "organizer": "이무리",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "치킨 1마리 + 앱코 AM87 HE 키보드 2대",
+      "winners": "2명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 20:23) · ~12.28 · 발표 미공지",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "2명",
+        "count": 2
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "5행시 댓글"
+      },
+      "eligibility": [
+        "이무리 유튜브 구독",
+        "영상 시청",
+        "앱코키보드 5행시 댓글 남기기"
+      ],
+      "summary": "이무리가 12월 28일까지 앱코 AM87 HE 타건 비교 영상 5행시 이벤트를 연다. 영상에 앱코키보드 5행시를 댓글로 남기면 추첨으로 2명에게 치킨 1마리와 키보드를 준다.",
+      "tip": "유튜브 로그인이 필요하다. 발표일은 공지되지 않았다.",
+      "url": "https://www.youtube.com/watch?v=5hzqZJs8bYw",
+      "sourceNote": "이벤트모아 등재(2026-12-24 20:23) · 이무리 유튜브"
+    },
+    {
+      "id": "imuri-am87-asmr-comment-2026",
+      "title": "이무리 레전드 5행시 TOP 5 댓글 이벤트 — 치킨 기프티콘 (1명) + 앱코 키보드",
+      "organizer": "이무리",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "좋아요 1등 치킨 기프티콘 (1명) + 추첨 앱코 AM87 HE 키보드 2대",
+      "winners": "3명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 19:49) · ~12.28 · 발표 미공지",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "3명",
+        "count": 3
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "구독·댓글"
+      },
+      "eligibility": [
+        "이무리 유튜브 구독",
+        "영상 좋아요·댓글 참여",
+        "멤버십 또는 구독자 조건 확인"
+      ],
+      "summary": "이무리가 12월 28일까지 앱코 AM87 HE ASMR 영상 댓글 이벤트를 연다. 영상에 댓글을 남기고 좋아요를 받으면 치킨 기프티콘과 키보드를 추첨으로 준다.",
+      "tip": "좋아요 1등은 치킨, 추첨으로 키보드를 준다. 유튜브 로그인이 필요하다.",
+      "url": "https://www.youtube.com/watch?v=blI-6RdFw3s",
+      "sourceNote": "이벤트모아 등재(2026-12-24 19:49) · 이무리 유튜브"
+    },
+    {
+      "id": "alzza-memory-ssd-xmas-2026",
+      "title": "알짜정보 크리스마스 게임 이벤트 — 네이버페이 포인트 5,000원 (30명) 등",
+      "organizer": "돈되는 꽁짜정보 알짜정보",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "KLEVV DDR5 메모리 (1명) · ADATA SSD 512GB (1명) · 네이버페이 포인트 5,000원 (30명)",
+      "winners": "32명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 20:21) · ~12.31 · 발표 미공지",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "32명",
+        "count": 32
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "댓글 확인·응모"
+      },
+      "eligibility": [
+        "유튜브 영상 시청",
+        "댓글에 응모처 확인 후 참여"
+      ],
+      "summary": "돈되는 꽁짜정보 알짜정보가 12월 31일까지 크리스마스 게임 이벤트를 연다. 유튜브 영상을 보고 댓글에 안내된 응모처에서 참여하면 추첨으로 32명에게 메모리·SSD와 네이버페이 포인트 5,000원을 준다.",
+      "tip": "응모처가 댓글에 따로 안내돼 있어 확인이 필요하다. 유튜브 로그인이 필요하다.",
+      "url": "https://www.youtube.com/watch?v=PWg9kzFG4-w",
+      "sourceNote": "이벤트모아 등재(2026-12-24 20:21) · 알짜정보 유튜브"
+    },
+    {
+      "id": "cj-lifesapiens-ep7-comment-2026",
+      "title": "CJ 라이프사피엔스 EP.7 댓글 이벤트 — 위닉스 가습기·굽네치킨·배스킨라빈스 (9명)",
+      "organizer": "CJ",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "위닉스 가습기 (1명) · 굽네치킨+피자+콜라 (3명) · 배스킨라빈스 싱글킹 (5명)",
+      "winners": "9명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 20:23) · ~12.31 · 발표 2027-01-08",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "9명",
+        "count": 9
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "구독·댓글"
+      },
+      "eligibility": [
+        "CJ 유튜브 영상 시청",
+        "구독 후 댓글 남기기"
+      ],
+      "summary": "CJ가 12월 31일까지 라이프사피엔스 EP.7 댓글 이벤트를 연다. 유튜브 영상을 보고 구독과 댓글을 남기면 추첨으로 9명에게 위닉스 가습기, 굽네치킨 세트, 배스킨라빈스 아이스크림을 준다.",
+      "tip": "유튜브 로그인이 필요하다. 당첨자는 2027년 1월 8일 발표한다.",
+      "url": "https://www.youtube.com/watch?v=AzV1EAu8HXU",
+      "sourceNote": "이벤트모아 등재(2026-12-24 20:23) · CJ 유튜브"
+    },
+    {
+      "id": "nipa-insight-tree-quiz-2026",
+      "title": "NIPA 2026년 마지막 인사이트 퀴즈, 인사이트 트리를 완성하라 — 신세계상품권 1만원권 (30명)",
+      "organizer": "정보통신산업진흥원 (NIPA)",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "신세계상품권 1만원권 (30명)",
+      "winners": "30명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 20:00) · ~12.31 · 발표 2027-01-08",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "성명·연락처·캡처",
+        "level": "wide",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처",
+          "캡처 이미지"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "이웃추가·비밀댓글·폼 제출"
+      },
+      "eligibility": [
+        "NIPA 블로그 이웃추가",
+        "인사이트 글을 읽고 정답을 비밀댓글로 남기기",
+        "이웃추가·댓글 캡처를 구글폼으로 제출"
+      ],
+      "summary": "정보통신산업진흥원이 12월 31일까지 인사이트 트리 퀴즈 이벤트를 연다. 블로그 이웃을 추가하고 인사이트 글의 정답을 비밀댓글로 남긴 뒤 캡처와 성함·연락처를 구글폼으로 제출하면 추첨으로 30명에게 신세계상품권 1만원권을 준다.",
+      "tip": "블로그 이웃추가와 비밀댓글, 캡처 제출이 모두 필요하다. 당첨자는 1월 8일 발표한다.",
+      "url": "https://www.facebook.com/NIPA.KR/posts/pfbid02G2WpcyGXgnaegQVq3bZMW2ZCmTAMSvvqznS2sKhesfmjbCbLoNjw1PN4HdXMk3Atl",
+      "sourceNote": "이벤트모아 등재(2026-12-24 20:00) · NIPA 페이스북"
+    },
+    {
+      "id": "scnu-youth-culture-space-survey-2026",
+      "title": "국립순천대 글로컬대학사업단 2026년 청년 문화공간 이용 만족도 조사 — 커피쿠폰 (40명)",
+      "organizer": "국립순천대학교 글로컬대학사업단",
+      "category": "survey",
+      "tag": "만족도",
+      "reward": "커피쿠폰 (40명)",
+      "winners": "40명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 20:00) · ~12.31 · 발표 미공지",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "40명",
+        "count": 40
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "순천대 글로컬대학사업단 공지 확인",
+        "네이버폼 설문 응답",
+        "개인정보 제공 동의"
+      ],
+      "summary": "국립순천대학교 글로컬대학사업단이 12월 31일까지 2026년 청년 문화공간 이용 만족도 조사를 진행한다. 네이버폼 설문에 응답하고 개인정보 제공에 동의하면 추첨으로 40명에게 커피쿠폰을 준다.",
+      "tip": "대학본부 앞 녹지공간을 이용한 청년을 대상으로 한 조사다. 네이버폼은 로그인 없이 열린다.",
+      "url": "https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?mi=1131&nttSn=281334194",
+      "sourceNote": "이벤트모아 등재(2026-12-24 20:00) · 국립순천대학교 공지"
+    },
+    {
+      "id": "kogas-gas-xx-quiz-2026",
+      "title": "한국가스공사 가스는 ○○다 퀴즈 이벤트 — 모바일 배달앱 상품권 1만원권 (120명)",
+      "organizer": "한국가스공사 (KOGAS)",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "모바일 배달앱 상품권 1만원권 (120명)",
+      "winners": "120명",
+      "deadline": "2026-12-31T18:00:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 20:21) · 12.24~12.31 18:00 · 발표 미공지",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "120명",
+        "count": 120
+      },
+      "privacy": {
+        "label": "네이버 블로그 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "퀴즈·네이버폼 제출"
+      },
+      "eligibility": [
+        "한국가스공사 블로그 퀴즈 확인",
+        "이미지 QR코드로 네이버폼 접속",
+        "정답 제출"
+      ],
+      "summary": "한국가스공사가 12월 31일 오후 6시까지 가스는 ○○다 퀴즈 이벤트를 연다. 블로그에 실린 카드뉴스의 퀴즈 정답을 QR코드로 접속한 네이버폼에 제출하면 추첨으로 120명에게 모바일 배달앱 상품권 1만원권을 준다.",
+      "tip": "네이버폼이 로그인을 요구한다. 정답은 카드뉴스 안에 있다.",
+      "url": "https://blog.naver.com/kogasblog/224529709584",
+      "sourceNote": "이벤트모아 등재(2026-12-24 20:21) · 한국가스공사 블로그"
+    },
+    {
+      "id": "yuhan-psychology-program-2026",
+      "title": "유한대학교 심리교육 프로그램 안내 이벤트 — 로지텍 세트 등 (12명)",
+      "organizer": "유한대학교",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "로지텍 PEBBLE 2 COMBO (1명) 외 텀블러·보조배터리·키링 USB (12명)",
+      "winners": "12명",
+      "deadline": "2027-01-15T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 20:23) · ~2027.01.15 · 발표 2027-01-18",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "12명",
+        "count": 12
+      },
+      "privacy": {
+        "label": "네이버 블로그 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "블로그 참여"
+      },
+      "eligibility": [
+        "유한대학교 블로그 게시글 확인",
+        "심리교육 프로그램 소개 글 읽고 참여"
+      ],
+      "summary": "유한대학교가 2027년 1월 15일까지 나를 알고 나를 돌보는 심리교육 프로그램 경품 이벤트를 연다. 블로그 게시글의 안내에 따라 참여하면 추첨으로 12명에게 로지텍 키보드·마우스 세트와 텀블러, 보조배터리 등을 준다.",
+      "tip": "네이버 블로그 로그인이 필요하다. 당첨자는 2027년 1월 18일 발표한다.",
+      "url": "https://blog.naver.com/yuhancollege/224519206530",
+      "sourceNote": "이벤트모아 등재(2026-12-24 20:23) · 유한대학교 블로그"
+    },
+    {
+      "id": "bhc-yangnyeomking-tree-story-2026",
+      "title": "bhc 양념킹 트리 꾸미기 스토리 이벤트 — bhc 3만원권 (5명)",
+      "organizer": "bhc치킨",
+      "category": "gift",
+      "tag": "SNS 이벤트",
+      "reward": "bhc 3만원권 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 20:28) · ~12.31 · 발표 2027-01-05",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·스토리 공유"
+      },
+      "eligibility": [
+        "bhc치킨 인스타그램 팔로우",
+        "양념킹 트리 꾸미기 스토리 공유",
+        "스토리 인증"
+      ],
+      "summary": "bhc치킨이 12월 31일까지 양념킹 트리 꾸미기 스토리 이벤트를 연다. 공식 인스타그램을 팔로우하고 트리를 꾸민 뒤 스토리로 공유하면 추첨으로 5명에게 bhc 3만원권을 준다.",
+      "tip": "스토리 공유 단계가 있어 인스타그램 앱이 필요하다. 당첨자는 1월 5일 발표한다.",
+      "url": "https://www.instagram.com/p/DhU1DZ_PbeN",
+      "sourceNote": "이벤트모아 등재(2026-12-24 20:28) · bhc치킨 인스타그램"
+    },
+    {
+      "id": "ibk-ione-bank-cert-comment-2026",
+      "title": "IBK i-ONE Bank 대한민국이 인정했어요 댓글 이벤트 — 메가커피 아이스 아메리카노 (5명)",
+      "organizer": "IBK기업은행",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "메가커피 아이스 아메리카노 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 21:02) · ~12.29 · 발표 2026-12-30",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·친구 태그 댓글"
+      },
+      "eligibility": [
+        "goodibk 인스타그램 팔로우",
+        "친구 태그와 함께 댓글 남기기"
+      ],
+      "summary": "IBK기업은행이 12월 29일까지 i-ONE Bank 수상 기념 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 친구를 태그해 댓글을 남기면 추첨으로 5명에게 메가커피 아이스 아메리카노를 준다.",
+      "tip": "친구 태그가 필요하다. 당첨자는 12월 30일 발표한다.",
+      "url": "https://www.instagram.com/p/DhUxnwegcGL/",
+      "sourceNote": "이벤트모아 등재(2026-12-24 21:02) · IBK기업은행 인스타그램"
+    },
+    {
+      "id": "stonemusic-yearend-gift-2026",
+      "title": "스톤뮤직 연말 선물 이벤트 — CGV 영화 티켓 4장 (2명)",
+      "organizer": "스톤뮤직엔터테인먼트",
+      "category": "gift",
+      "tag": "SNS 이벤트",
+      "reward": "CGV 영화 티켓 4장 (2명·1인 2장)",
+      "winners": "2명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 21:02) · ~12.31 · 발표 2026-12-31",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "2명",
+        "count": 2
+      },
+      "privacy": {
+        "label": "성명·연락처·캡처",
+        "level": "wide",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처",
+          "캡처 이미지"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·사진 인증·폼 제출"
+      },
+      "eligibility": [
+        "스톤뮤직 인스타그램 팔로우·구독",
+        "게시물 좋아요",
+        "사진 인증 후 구글폼 제출"
+      ],
+      "summary": "스톤뮤직이 12월 31일까지 연말 선물 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 인증 사진과 정보를 구글폼으로 제출하면 추첨으로 2명에게 CGV 영화 티켓 4장을 준다.",
+      "tip": "사진 인증과 구글폼 제출이 필요하다. 국내 거주자만 참여할 수 있다.",
+      "url": "https://www.instagram.com/p/DhUxXKGATA6/",
+      "sourceNote": "이벤트모아 등재(2026-12-24 21:02) · 스톤뮤직 인스타그램"
+    },
+    {
+      "id": "jamsilsamsung-eye-christmas-comment-2026",
+      "title": "잠실삼성안과 크리스마스 댓글 이벤트 — 스타벅스 아메리카노 Tall (30명)",
+      "organizer": "잠실삼성안과",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "스타벅스 카페 아메리카노 Tall 모바일 교환권 (30명)",
+      "winners": "30명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 22:00) · ~2027.01.03 · 발표 2027-01-05",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "유튜브 댓글"
+      },
+      "eligibility": [
+        "잠실삼성안과 유튜브 영상 시청",
+        "소감이나 느낌을 댓글로 남기기"
+      ],
+      "summary": "잠실삼성안과가 2027년 1월 3일까지 크리스마스 댓글 이벤트를 연다. 유튜브 영상을 보고 소감을 댓글로 남기면 추첨으로 30명에게 스타벅스 아메리카노 Tall 교환권을 준다.",
+      "tip": "유튜브 로그인이 필요하다. 당첨자는 1월 5일 발표한다.",
+      "url": "https://www.youtube.com/watch?v=-S1UyfTgtKs",
+      "sourceNote": "이벤트모아 등재(2026-12-24 22:00) · 잠실삼성안과 유튜브"
+    },
+    {
+      "id": "hanandul-chicken-winter-festa-2026",
+      "title": "한앤둘치킨 WINTER 페스타 카카오채널 응모 이벤트 — 치킨상품권 15,000원 (20명)",
+      "organizer": "한앤둘치킨",
+      "category": "gift",
+      "tag": "응모",
+      "reward": "치킨상품권 15,000원 (20명)",
+      "winners": "20명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 22:00) · ~12.31 · 발표 2027-01-06",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "카카오톡 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "카카오 채널 추가·폼 작성"
+      },
+      "eligibility": [
+        "한앤둘치킨 카카오톡 채널 추가",
+        "응모폼 작성(12월 응모분)"
+      ],
+      "summary": "한앤둘치킨이 12월 31일까지 WINTER 페스타 응모 이벤트를 연다. 카카오톡 채널을 추가하고 응모폼을 작성하면 추첨으로 20명에게 치킨상품권 15,000원을 준다.",
+      "tip": "카카오톡 채널 추가가 필요하다. 당첨자는 1월 6일 발표한다.",
+      "url": "https://www.threads.com/@onentwo_official/post/DhRqtRIIfEZ",
+      "sourceNote": "이벤트모아 등재(2026-12-24 22:00) · 한앤둘치킨 스레드"
+    },
+    {
+      "id": "nrich-yt-30k-subs-event-2026",
+      "title": "국립문화유산연구원 유튜브 구독자 3만 이벤트 — 커피 기프티콘 200개 등 (210명)",
+      "organizer": "국립문화유산연구원",
+      "category": "gift",
+      "tag": "유튜브댓글",
+      "reward": "커피 모바일 기프티콘 (200명) · 보조배터리 (5명) · 연꽃무늬 고블렛잔 (5명)",
+      "winners": "210명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 22:00) · ~12.31 · 발표 2027-01-07",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "210명",
+        "count": 210
+      },
+      "privacy": {
+        "label": "성명·연락처·캡처",
+        "level": "wide",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처",
+          "캡처 이미지"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "구독·댓글·폼 제출"
+      },
+      "eligibility": [
+        "국립문화유산연구원 유튜브·인스타그램 구독",
+        "좋아하는 유튜브 영상에 댓글 남기기",
+        "인증 화면을 구글폼으로 제출"
+      ],
+      "summary": "국립문화유산연구원이 12월 31일까지 유튜브 구독자 3만 기념 이벤트를 연다. 유튜브와 인스타그램을 구독하고 좋아하는 영상에 댓글을 남긴 뒤 인증 화면을 구글폼으로 제출하면 추첨으로 210명에게 커피 기프티콘과 보조배터리, 고블렛잔을 준다.",
+      "tip": "구독 인증 캡처와 구글폼 제출이 필요하다. 당첨자는 1월 7일 발표한다.",
+      "url": "https://www.facebook.com/nrichpr/posts/pfbid021S8uKXiGfNRuEK632iL4T4Eq3PBrJhUJk2WKSzdnszDwEftkBQbceKByGwLwQ9zEl",
+      "sourceNote": "이벤트모아 등재(2026-12-24 22:00) · 국립문화유산연구원 페이스북"
+    },
+    {
+      "id": "db-mini-cancer-balancegame-2026",
+      "title": "DB손해보험 미니암 밸런스게임 이벤트 — 네이버페이 2천원권 즉석 추첨 (1,000명)",
+      "organizer": "DB손해보험",
+      "category": "gift",
+      "tag": "설문·투표",
+      "reward": "네이버페이 2천원권 즉석 추첨 (1,000명)",
+      "winners": "1,000명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 22:00) · ~12.31 · 즉석 추첨",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "1,000명",
+        "count": 1000
+      },
+      "privacy": {
+        "label": "성명·연락처",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "밸런스게임 5문항"
+      },
+      "eligibility": [
+        "DB손해보험 이벤트 페이지 접속",
+        "밸런스게임 5가지 질문에 답하기",
+        "선택 유형 확인 후 즉석 룰렛 참여"
+      ],
+      "summary": "DB손해보험이 12월 31일까지 미니암 밸런스게임 이벤트를 연다. 밸런스게임 5가지 질문에 답하고 선택 유형을 확인한 뒤 즉석 룰렛에 참여하면 1,000명에게 네이버페이 2천원권을 준다.",
+      "tip": "당첨 인원이 1,000명으로 크고 즉석 추첨 방식이다. 연락처 등 개인정보 입력이 필요할 수 있다.",
+      "url": "https://www.facebook.com/idbins/posts/pfbid02aJWTZJNAHDBkGmesJuTwH4StByZf5VH7r2VBNLWr4KeNxEcdpNma5XDwrcLhbJ1kl",
+      "sourceNote": "이벤트모아 등재(2026-12-24 22:00) · DB손해보험 페이스북"
+    },
+    {
+      "id": "heritage-care-pair-quiz-2026",
+      "title": "국가유산돌봄사업 짝꿍 찾기 퀴즈 이벤트 — CU 모바일 상품권 5,000원권 (30명)",
+      "organizer": "국가유산돌봄사업",
+      "category": "gift",
+      "tag": "퀴즈",
+      "reward": "CU 모바일 상품권 5,000원권 (30명)",
+      "winners": "30명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-24 22:00) · ~12.28 · 발표 2026-12-30",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "네이버 블로그 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "이웃추가·댓글 정답"
+      },
+      "eligibility": [
+        "국가유산돌봄 네이버 블로그 이웃 추가",
+        "이벤트 게시글 좋아요",
+        "댓글에 퀴즈 정답 남기기"
+      ],
+      "summary": "국가유산돌봄사업이 12월 28일까지 짝꿍 찾기 퀴즈 이벤트를 연다. 네이버 블로그 이웃을 추가하고 게시글에 좋아요를 누른 뒤 댓글로 퀴즈 정답을 남기면 추첨으로 30명에게 CU 모바일 상품권 5,000원권을 준다.",
+      "tip": "네이버 블로그 로그인이 필요하다. 당첨자는 12월 30일 발표한다.",
+      "url": "https://www.facebook.com/permalink.php?id=100078632244099&story_fbid=pfbid029ejGSjjeE69R3Zqk67visC2h3Hy72n7HTDz4T86dYvigdXo9Rzcm9DnHHwEefsRZl",
+      "sourceNote": "이벤트모아 등재(2026-12-24 22:00) · 국가유산돌봄사업 페이스북"
+    },
+    {
+      "id": "bella-toeic-ets-book-giveaway-2026",
+      "title": "벨라토익 ETS 토익 기출문제집 나눔 댓글 이벤트 — LC·RC 기출문제집 (8명)",
+      "organizer": "벨라토익 (YBM북스 협찬)",
+      "category": "gift",
+      "tag": "댓글",
+      "reward": "ETS 토익 기출문제집 5 LC (4명) · RC (4명)",
+      "winners": "8명",
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 신규 등재(2026-12-24 12:44) · ~12.28 · 발표 2026-12-29",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "8명",
+        "count": 8
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·댓글 1개"
+      },
+      "eligibility": [
+        "벨라토익 인스타그램 팔로우",
+        "이벤트 게시물에 댓글 남기기"
+      ],
+      "summary": "벨라토익이 12월 28일까지 ETS 토익 기출문제집 나눔 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 댓글을 남기면 추첨으로 8명에게 LC·RC 기출문제집을 준다.",
+      "tip": "YBM북스 협찬 도서 증정 이벤트다. 당첨자는 12월 29일 발표한다.",
+      "url": "https://www.instagram.com/p/DhTAQLqyGWp/",
+      "sourceNote": "한푼줍줍 신규 등재(2026-12-24 12:44) · 벨라토익 인스타그램"
+    },
     {
       "id": "bigissue-kukak-2027-newyear-concert-2026",
       "title": "국립국악관현악단 2027 신년음악회 관람권 이벤트 — 1인 2매 (5명)",

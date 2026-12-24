@@ -523,8 +523,39 @@ OVERRIDES: dict[str, dict] = {
     # 빅이슈코리아 국립국악관현악단 2027 신년음악회 관람권 이벤트 — 1인 2매 (5명)
     "bigissue-kukak-2027-newyear-concert-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·댓글·스토리 공유"}},
     # 노스페이스에디션 간직할 물건 댓글 이벤트 — 경량 아우터 (1명)·커피쿠폰 3만원권 (5명)
-    "northface-edition-keep-item-comment-2026": {"privacy": {"label": "네이버 블로그 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "블로그 이웃·댓글"}},
+    "northface-edition-keep-item-comment-2026": {"privacy": {"label": "네이버 블로그 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "블로그 이웃·댓글"}},    "hy-merry-qucurimas-comment-2026": {"privacy": {'label': '인스타그램 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '팔로우·좋아요·댓글'}},
+    "cu-fried-udon-topping-comment-2026": {"privacy": {'label': '인스타그램 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '팔로우·댓글 1개'}},
+    "ssg-strawberry-gift-comment-2026": {"privacy": {'label': '인스타그램 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '팔로우·댓글 1개'}},
+    "momstouch-achievement-comment-2026": {"privacy": {'label': '인스타그램 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '팔로우·좋아요·댓글'}},
+    "mfds-webdrama-oneday-comment-2026": {"privacy": {'label': '성명·연락처·캡처', 'level': 'wide', 'login': False, 'fields': ['성명', '연락처', '캡처 이미지']}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '유튜브 댓글·폼 제출'}},
+    "nobrandkorea-xmas-worry-comment-2026": {"privacy": {'label': '인스타그램 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '팔로우·친구 태그 댓글'}},
+    "makinoya-xmas-together-tag-2026": {"privacy": {'label': '인스타그램 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '팔로우·친구 태그 댓글'}},
+    "neca-shimcheong-quiz-2026": {"privacy": {'label': '네이버 블로그 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '영상 시청·퀴즈 댓글'}},
+    "koreg-yunsubin-ep3-comment-2026": {"privacy": {'label': '네이버 블로그 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '블로그 댓글'}},
+    "befm-kimjohan-ep5-comment-2026": {"privacy": {'label': '유튜브 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '구독·댓글'}},
+    "golfdad-ep104-comment-2026": {"privacy": {'label': '유튜브 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '구독·좋아요·댓글'}},
+    "befm-busan-coastline-comment-2026": {"privacy": {'label': '유튜브 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '유튜브 댓글'}},
+    "bonghwa-santamarket-subs-2026": {"privacy": {'label': '유튜브 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '구독·댓글·폼 제출'}},
+    "keci-jinsu-date-quiz-2026": {"privacy": {'label': '성명·연락처·캡처', 'level': 'wide', 'login': False, 'fields': ['성명', '연락처', '캡처 이미지']}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '구독·좋아요·사진 인증'}},
+    "imuri-am87-5haengsi-2026": {"privacy": {'label': '유튜브 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '5행시 댓글'}},
+    "imuri-am87-asmr-comment-2026": {"privacy": {'label': '유튜브 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '구독·댓글'}},
+    "alzza-memory-ssd-xmas-2026": {"privacy": {'label': '유튜브 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '댓글 확인·응모'}},
+    "cj-lifesapiens-ep7-comment-2026": {"privacy": {'label': '유튜브 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '구독·댓글'}},
+    "nipa-insight-tree-quiz-2026": {"privacy": {'label': '성명·연락처·캡처', 'level': 'wide', 'login': False, 'fields': ['성명', '연락처', '캡처 이미지']}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '이웃추가·비밀댓글·폼 제출'}},
+    "scnu-youth-culture-space-survey-2026": {"privacy": {'label': '성명·연락처', 'level': 'contact', 'login': False, 'fields': ['성명', '연락처']}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '설문 응답'}},
+    "kogas-gas-xx-quiz-2026": {"privacy": {'label': '네이버 블로그 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '퀴즈·네이버폼 제출'}},
+    "yuhan-psychology-program-2026": {"privacy": {'label': '네이버 블로그 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '블로그 참여'}},
+    "bhc-yangnyeomking-tree-story-2026": {"privacy": {'label': '인스타그램 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '팔로우·스토리 공유'}},
+    "ibk-ione-bank-cert-comment-2026": {"privacy": {'label': '인스타그램 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '팔로우·친구 태그 댓글'}},
+    "stonemusic-yearend-gift-2026": {"privacy": {'label': '성명·연락처·캡처', 'level': 'wide', 'login': False, 'fields': ['성명', '연락처', '캡처 이미지']}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '팔로우·사진 인증·폼 제출'}},
+    "jamsilsamsung-eye-christmas-comment-2026": {"privacy": {'label': '유튜브 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '유튜브 댓글'}},
+    "hanandul-chicken-winter-festa-2026": {"privacy": {'label': '카카오톡 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '카카오 채널 추가·폼 작성'}},
+    "nrich-yt-30k-subs-event-2026": {"privacy": {'label': '성명·연락처·캡처', 'level': 'wide', 'login': False, 'fields': ['성명', '연락처', '캡처 이미지']}, "difficulty": {'level': 'normal', 'label': '보통', 'note': '구독·댓글·폼 제출'}},
+    "db-mini-cancer-balancegame-2026": {"privacy": {'label': '성명·연락처', 'level': 'contact', 'login': False, 'fields': ['성명', '연락처']}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '밸런스게임 5문항'}},
+    "heritage-care-pair-quiz-2026": {"privacy": {'label': '네이버 블로그 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '이웃추가·댓글 정답'}},
+    "bella-toeic-ets-book-giveaway-2026": {"privacy": {'label': '인스타그램 계정', 'level': 'login', 'login': True, 'fields': []}, "difficulty": {'level': 'easy', 'label': '쉬움', 'note': '팔로우·댓글 1개'}},
 }
+
 
 
 def item_texts(item: dict) -> list[str]:
