@@ -520,6 +520,10 @@ OVERRIDES: dict[str, dict] = {
     "kwef-sheo-video-review-2026": {"privacy": {"label": "성명·연락처·캡처", "level": "wide", "login": False, "fields": ["성명", "연락처", "캡처 이미지"]}, "difficulty": {"level": "normal", "label": "보통", "note": "구독·댓글·캡처 제출"}},
     # 2026 경남관광 AI 콘텐츠 공모전 투표 이벤트 — 아마존 기프트카드 
     "gyeongnam-ai-content-vote-2026": {"privacy": {"label": "페이스북 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "페이스북 투표"}},
+    # 빅이슈코리아 국립국악관현악단 2027 신년음악회 관람권 이벤트 — 1인 2매 (5명)
+    "bigissue-kukak-2027-newyear-concert-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·댓글·스토리 공유"}},
+    # 노스페이스에디션 간직할 물건 댓글 이벤트 — 경량 아우터 (1명)·커피쿠폰 3만원권 (5명)
+    "northface-edition-keep-item-comment-2026": {"privacy": {"label": "네이버 블로그 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "블로그 이웃·댓글"}},
 }
 
 
