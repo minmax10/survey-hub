@@ -38,7 +38,8 @@ GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있고, 구글 애�
 ├── scripts/
 │   ├── collect_notices.py      # 여러 사이트 최신 공고 수집 → 정규화·중복 제거·마감 정리
 │   ├── collectors/             # 사이트별 파서 모듈(moapick·eventhouse·thinkcontest·ppomppu·suto)
-│   ├── enrich_metadata.py      # 모든 공고에 당첨확률·소요시간·개인정보·난이도 채우기
+│   ├── enrich_metadata.py      # 모든 공고에 당첨확률·소요시간·개인정보·참여 절차 메모 채우기
+│   ├── home_report.py          # 01 실측 리포트(조건별 숫자 + 펼침 공고 목록) 갱신 — build_event_pages.py 가 호출
 │   ├── build_event_pages.py    # events/<id>.html 생성 + 마감 페이지 유지(아카이브)
 │   ├── restore_deleted_events.py # git 이력에서 지워진 공고를 아카이브로 복원(종료 안내 페이지)
 │   ├── build_sitemap.py        # sitemap.xml 재생성(공고 페이지 자동 반영)
@@ -106,7 +107,7 @@ python3 scripts/build_jsonld.py
 ### 공고 페이지(`/events/<id>.html`)와 매거진(`/guides/`)
 
 - 카드를 누르면 `events/<id>.html` 로 이동합니다. 페이지는 `scripts/build_event_pages.py` 가 `data/surveys.json` 으로 만듭니다(직접 고치지 마세요 — 다음 빌드에 덮어씁니다).
-- 페이지 구성: 보안 메타 헤더(CSP 등, `guides/index.html` 값을 그대로 복사) · 애드센스 `<head>` 로더 · canonical/OG/Twitter · JSON-LD(WebPage·Breadcrumb·Organization, 접수 시작일을 알 수 있으면 Event) · 당첨확률/소요/개인정보/난이도 요약 · 요약·참여 조건·참여 팁·참여 전 확인 · 공식 링크(`rel="noopener noreferrer") · 실전 가이드 카드 2편 · 지금 참여 가능한 비슷한 이벤트 카드 4개.
+- 페이지 구성: 보안 메타 헤더(CSP 등, `guides/index.html` 값을 그대로 복사) · 애드센스 `<head>` 로더 · canonical/OG/Twitter · JSON-LD(WebPage·Breadcrumb·Organization, 접수 시작일을 알 수 있으면 Event) · 당첨확률/소요/개인정보/참여 조건 요약 · 요약·참여 조건·참여 팁·참여 전 확인 · 공식 링크(`rel="noopener noreferrer") · 실전 가이드 카드 2편 · 지금 참여 가능한 비슷한 이벤트 카드 4개.
 - 제목·설명은 `seo_title`/`seo_description` 이 만든다. `제목 — 경품·당첨 인원·마감` 형태로 검색 스니펫에서 바로 값이 보이게 하고, 공고별로 다르게 쓰고 싶으면 `surveys.json` 항목에 `seoTitle`·`seoDescription` 을 넣으면 그 값이 우선한다.
 - 마감돼 `surveys.json` 에서 빠진 공고는 `data/event_archive.json` 에 남는다. `build_event_pages.py` 가 그 공고의 `events/<id>.html` 을 지우지 않고 "해당 설문·이벤트는 마감(종료)되었습니다" 안내 + `지금 진행 중인 설문·이벤트 보러가기` 버튼 + 지금 접수 중인 공고 4건으로 다시 그려 HTTP 200 으로 유지한다(검색 유입 자산 보존). 목록·`sitemap.xml` 에는 넣지 않는다.
 - 2026-12-11 이전 회차가 `events/<id>.html` 을 직접 지워 아카이브에 기록이 없는 공고는 `python3 scripts/restore_deleted_events.py` 로 `data/surveys.json` 의 git 이력에서 되살린다(같은 종료 안내 페이지로 생성).
@@ -127,7 +128,7 @@ python3 scripts/collect_notices.py --limit 20
 
 # 2) 후보 중 실을 공고를 주최 기관 원문에서 확인하고 data/surveys.json 에 추가
 
-# 3) 미리보기 4종(당첨확률·소요시간·개인정보·난이도) 채우기
+# 3) 미리보기(당첨확률·소요시간·개인정보·참여 절차 메모) 채우기
 python3 scripts/enrich_metadata.py
 
 # 4) 공고 페이지·구조화 데이터·사이트맵

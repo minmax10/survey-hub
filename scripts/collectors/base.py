@@ -337,7 +337,7 @@ def parse_minutes(text: str) -> int | None:
 
 
 # ---------------------------------------------------------------------------
-# 개인정보 요구 범위 · 참여 난이도
+# 개인정보 요구 범위 · 참여 절차 메모
 # ---------------------------------------------------------------------------
 
 _PRIVACY_FIELDS = [
@@ -461,7 +461,7 @@ _RESEARCH_TAGS = {"좌담회", "인터뷰", "모집"}
 
 
 def guess_difficulty(tag: str, minutes: int | None, privacy: dict, *texts: str) -> dict:
-    """참여 단계·로그인·자격 조건으로 나눈 참고 난이도(사실 표시가 아님)."""
+    """참여 단계·로그인·자격 조건으로 나눈 참여 절차 메모(등급 표시가 아니라 화면에 보여 줄 실제 단계 설명)."""
     joined = " ".join(clean_text(text) for text in texts if text)
     login = bool(privacy.get("login"))
 

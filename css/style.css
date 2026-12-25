@@ -2233,18 +2233,81 @@ a.tab.is-magazine:hover { color: var(--ink); }
 }
 .report-body p { margin: 0 0 10px; color: var(--ink-2); font-size: 13.5px; line-height: 1.8; }
 .report-body p strong { color: var(--ink); font-weight: 600; }
-.report-lines { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--rule-soft); }
-.report-lines li {
+/* 조건별 펼침 목록: 행을 누르면 해당 공고가 바로 아래에 열린다 */
+.report-lines { border-top: 1px solid var(--rule-soft); }
+.report-line { border-bottom: 1px solid var(--rule-soft); }
+.report-line > summary {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 12px;
-  padding: 8px 0;
-  border-bottom: 1px solid var(--rule-soft);
+  padding: 9px 0;
   color: var(--ink-2);
   font-size: 12.5px;
+  line-height: 1.55;
+  cursor: pointer;
+  list-style: none;
+  -webkit-tap-highlight-color: transparent;
 }
-.report-lines b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.report-line > summary::-webkit-details-marker { display: none; }
+.report-line > summary:hover { color: var(--ink); }
+.report-line .rl-label { min-width: 0; }
+.report-line .rl-side { display: inline-flex; align-items: baseline; gap: 3px; flex: none; }
+.report-line .rl-count { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.report-line .rl-unit { color: var(--ink-3); font-size: 11px; }
+.report-line .rl-chev {
+  width: 12px;
+  height: 12px;
+  margin-left: 5px;
+  align-self: center;
+  flex: none;
+  color: var(--ink-3);
+  transition: transform .18s ease, color .18s ease;
+}
+.report-line[open] > summary { color: var(--ink); }
+.report-line[open] > summary .rl-chev { transform: rotate(180deg); color: var(--accent); }
+.rl-panel { padding: 0 0 12px; }
+.rl-criteria { margin: 0 0 4px; color: var(--ink-3); font-size: 11px; line-height: 1.55; }
+.rl-list { margin: 0; padding: 0; list-style: none; }
+.rl-item + .rl-item { border-top: 1px dashed var(--rule-soft); }
+.rl-item a { display: block; padding: 8px 0; text-decoration: none; }
+.rl-item a:hover .rl-title { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.rl-title { display: block; color: var(--ink); font-size: 12.5px; font-weight: 500; line-height: 1.55; }
+.rl-meta {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-3);
+  font-size: 11px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.rl-empty { margin: 4px 0 0; color: var(--ink-3); font-size: 12px; }
+.rl-more > summary {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 11px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--ink-2);
+  font-size: 11.5px;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.rl-more > summary::-webkit-details-marker { display: none; }
+.rl-more > summary:hover { border-color: var(--ink); color: var(--ink); }
+.rl-more .rl-more-open { display: none; }
+.rl-more[open] > summary .rl-more-closed { display: none; }
+.rl-more[open] > summary .rl-more-open { display: inline; }
+.rl-more > summary + .rl-list { margin-top: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  .report-line[open] > .rl-panel { animation: rl-open .18s ease-out; }
+}
+@keyframes rl-open {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: none; }
+}
 .report-note { margin: 12px 0 0; color: var(--ink-3); font-size: 11.5px; line-height: 1.7; }
 .report-note a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 900px) {
@@ -2462,6 +2525,7 @@ a.tab.is-magazine { color: var(--ink-2); }
 .meta-chip b { font-weight: 500; color: var(--ink-2); }
 .meta-chip.is-chance::before { display: none; }
 .meta-chip.is-level[data-level="hard"] b { color: var(--accent); }
+.meta-chip.is-condition b { color: var(--accent); }
 .eligibility { grid-column: 2; grid-row: 5; margin: 6px 0 0; color: var(--ink-3); font-size: 11.5px; }
 .item-reward,
 .hub-reward {
@@ -2762,8 +2826,10 @@ a.tab.is-magazine { color: var(--ink-2); }
 .page-head .stamp { font-family: var(--font-sans); }
 .ledger dt { font-size: 13.5px; }
 .report-body p { font-size: 14px; line-height: 1.85; }
-.report-lines li { font-size: 13px; }
-.report-lines b { font-family: var(--display); font-weight: 400; letter-spacing: 0; }
+.report-line > summary { font-size: 13px; }
+.report-line .rl-count { font-family: var(--display); font-weight: 400; letter-spacing: 0; }
+.rl-title { font-size: 13px; }
+.rl-meta { font-size: 11.5px; }
 .report-stats .k,
 .report-stats .sub { font-family: var(--font-sans); }
 .report-stats b {

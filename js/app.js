@@ -176,6 +176,49 @@
     return 'survey';
   }
 
+  /* 실제 조건 (등급·난이도 대신): scripts/home_report.py 의 condition_tags 와 같은 규칙 */
+  var ATTACH_RE = /캡처|첨부|인증샷|구독\s*인증|이미지\s*업로드/;
+  var INPERSON_RE = /대면|현장|본사|방문/;
+  var CONSULT_RE = /좌담회/;
+  var ONLINE_RE = /온라인/;
+
+  function conditionText(item) {
+    return [
+      item.title || '',
+      item.summary || '',
+      item.tip || '',
+      item.winners || '',
+      (item.eligibility || []).join(' ')
+    ].join(' ');
+  }
+
+  function conditionTags(item) {
+    var text = conditionText(item);
+    var tags = [];
+    if (item.category === 'research' && (INPERSON_RE.test(text) || (CONSULT_RE.test(text) && !ONLINE_RE.test(text)))) {
+      tags.push('대면 방문');
+    }
+    if (ATTACH_RE.test(text)) tags.push('캡처·첨부');
+    var note = (item.difficulty && item.difficulty.note) || '';
+    if (/자격|스크리닝/.test(note)) tags.push('자격 확인');
+    var privacy = item.privacy || {};
+    var fields = privacy.fields || [];
+    if (privacy.login) tags.push('로그인 필요');
+    if (fields.indexOf('주소') !== -1 || String(privacy.label || '').indexOf('주소') !== -1) tags.push('주소까지');
+    var contactOnly = fields.length > 0 && fields.every(function (field) {
+      return field === '성명' || field === '연락처';
+    });
+    if (contactOnly) tags.push('이름·연락처');
+    return tags;
+  }
+
+  /** 카드의 '조건' 칩에는 개인정보 칩이 이미 보여 주는 항목을 빼고 실제 걸리는 조건만 */
+  function cardConditionTags(item) {
+    return conditionTags(item).filter(function (tag) {
+      return tag === '대면 방문' || tag === '캡처·첨부' || tag === '자격 확인';
+    });
+  }
+
   function filterItems(items, options, now) {
     return items.filter(function (item) {
       if (options.category !== ALL && item.category !== options.category) return false;
@@ -528,12 +571,12 @@
         ])
       );
     }
-    var difficulty = item.difficulty || null;
-    if (difficulty && difficulty.label) {
+    var conditionTagsOnCard = cardConditionTags(item);
+    if (conditionTagsOnCard.length) {
       chips.push(
-        el('li', { className: 'meta-chip is-level', dataset: { level: difficulty.level || 'normal' } }, [
-          el('span', { className: 'k', text: '난이도' }),
-          el('b', { text: difficulty.label })
+        el('li', { className: 'meta-chip is-condition' }, [
+          el('span', { className: 'k', text: '조건' }),
+          el('b', { text: conditionTagsOnCard.join(' · ') })
         ])
       );
     }
@@ -1219,9 +1262,11 @@
         item.privacy && item.privacy.login ? '로그인 필요' : ''
       ),
       factCell(
-        '참여 난이도',
-        item.difficulty && item.difficulty.label ? item.difficulty.label : '공고 참조',
-        item.difficulty && item.difficulty.note ? item.difficulty.note : ''
+        '참여 조건',
+        conditionTags(item).length
+          ? conditionTags(item).join(' · ')
+          : (item.difficulty && item.difficulty.note ? item.difficulty.note : '공고 참조'),
+        conditionTags(item).length && item.difficulty && item.difficulty.note ? item.difficulty.note : ''
       )
     ]);
 

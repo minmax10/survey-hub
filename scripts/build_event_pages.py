@@ -9,7 +9,7 @@
 - index.html 과 같은 보안 메타 헤더(CSP·Referrer-Policy·nosniff·Permissions-Policy)
   → guides/index.html 의 헤더를 그대로 읽어 와 사이트 전체가 같은 값을 쓰게 한다.
 - 애드센스 <head> 로더(ca-pub-1010841568199131), OG/Twitter/canonical, JSON-LD
-- 당첨확률·소요시간·개인정보·난이도 요약, 공고 상세·참여 팁·공식 링크(rel="noopener noreferrer")
+- 당첨확률·소요시간·개인정보·참여 조건 요약, 공고 상세·참여 팁·공식 링크(rel="noopener noreferrer")
 - 지금 참여 가능한 비슷한 이벤트 카드 4개 + 실전 가이드 카드 2편(내부 순환)
 - 마감돼 `surveys.json` 에서 빠진 공고도 `data/event_archive.json` 에 남겨 페이지를 404로
   날리지 않고 "해당 설문·이벤트는 마감(종료)되었습니다" 안내 + 지금 접수 중인 공고 4건으로
@@ -32,6 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from collectors import base  # noqa: E402
+import home_report  # noqa: E402
 
 DATA_PATH = ROOT / "data" / "surveys.json"
 # 마감돼 surveys.json 에서 빠진 공고도 페이지를 지우지 않고 여기에 남긴다(SEO 자산 보존).
@@ -533,9 +534,9 @@ def seo_description(item: dict, now) -> str:
         bits.append(f"당첨자 발표 {announce}")
     if item.get("estimatedMinutes"):
         bits.append(f"약 {item['estimatedMinutes']}분")
-    difficulty = (item.get("difficulty") or {}).get("label")
-    if difficulty:
-        bits.append(f"난이도 {difficulty}")
+    tags = home_report.condition_tags(item)
+    if tags:
+        bits.append(tags[0])
     lead = " · ".join(bits)
     if len(lead) > 150:
         return lead[:149].rsplit(" ", 1)[0] + "…"
@@ -788,7 +789,7 @@ def facts_html(item: dict, now, closed: bool = False) -> str:
     deadline_value = format_deadline(item.get("deadline")) if item.get("deadline") else "상시"
     chance = item.get("winChance") or {}
     privacy = item.get("privacy") or {}
-    difficulty = item.get("difficulty") or {}
+    cond_value, cond_sub = home_report.fact_condition(item)
     cells = [
         ("경품", item.get("reward") or "공고 참조", ""),
         ("당첨 인원", item.get("winners") or "공고 참조", ""),
@@ -796,7 +797,7 @@ def facts_html(item: dict, now, closed: bool = False) -> str:
         ("예상 소요", f"약 {item['estimatedMinutes']}분" if item.get("estimatedMinutes") else "공고 참조", ""),
         ("당첨확률", chance.get("label") or "공고 참조", chance.get("note") or ""),
         ("개인정보", privacy.get("label") or "공고 참조", "로그인 필요" if privacy.get("login") else ""),
-        ("참여 난이도", difficulty.get("label") or "공고 참조", difficulty.get("note") or ""),
+        ("참여 조건", cond_value, cond_sub),
     ]
     rows = []
     for cell in cells:
@@ -1018,7 +1019,7 @@ def page_html(item: dict, items: list[dict], head: dict, now, closed: bool = Fal
     # 예전에는 106개 페이지가 같은 300자 설명을 반복했다. 전체 설명은 허브(events/index.html)의
     # ‘표시 기준’ 한 곳에만 두고, 각 페이지에는 한 줄과 링크만 남긴다.
     indicator_note = (
-        '<span>당첨확률·소요 시간·난이도·개인정보는 공고 기재만으로 매긴 참고 표시입니다.</span> '
+        '<span>당첨확률·소요 시간·개인정보·참여 조건은 공고 기재만으로 정리한 참고 표시입니다.</span> '
         '<a href="index.html#indicators">표시 기준 보기</a>'
     )
 
@@ -1109,7 +1110,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
         for item in group:
             chance = (item.get("winChance") or {}).get("label", "공고 참조")
             privacy = (item.get("privacy") or {}).get("label", "공고 참조")
-            difficulty = (item.get("difficulty") or {}).get("label", "공고 참조")
+            cond_chip = home_report.card_condition_chip(item)
             label_dday, urgency = dday_label(item.get("deadline"), now)
             rows.append(
                 f'<li class="item is-card" data-cat="{esc(category)}" data-reward-type="{esc(reward_type_of(item))}">'
@@ -1122,7 +1123,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
                 f'<li class="meta-chip is-chance" data-level="{(item.get("winChance") or {}).get("level", "unknown")}"><span class="k">당첨확률</span><b>{esc(chance)}</b></li>'
                 f'<li class="meta-chip"><span class="k">소요</span><b>{esc("약 " + str(item["estimatedMinutes"]) + "분" if item.get("estimatedMinutes") else "공고 참조")}</b></li>'
                 f'<li class="meta-chip is-privacy"><span class="k">개인정보</span><b>{esc(privacy)}</b></li>'
-                f'<li class="meta-chip is-level" data-level="{(item.get("difficulty") or {}).get("level", "normal")}"><span class="k">난이도</span><b>{esc(difficulty)}</b></li>'
+                f'{cond_chip}'
                 f'</ul></div>'
                 f'<div class="item-foot"><span class="dday" data-urgency="{urgency}"><span class="num">{esc(label_dday)}</span>'
                 f'<span class="date">{esc(format_deadline(item.get("deadline")))}</span></span></div>'
@@ -1143,7 +1144,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
 <meta http-equiv="X-Content-Type-Options" content="{esc_attr(head['nosniff'])}">
 <meta http-equiv="Permissions-Policy" content="{esc_attr(head['permissions'])}">
 <title>공공기관 설문조사·기프티콘 이벤트 전체 목록 — 마감일·선착순·당첨자 발표 | {SITE_NAME}</title>
-<meta name="description" content="앤서픽에 정리한 공공기관·지자체 설문조사와 기프티콘·경품 이벤트 전체 목록입니다. 마감일, 선착순 여부, 당첨자 발표일, 당첨 인원과 개인정보 요구 범위, 참여 난이도를 함께 표시합니다.">
+<meta name="description" content="앤서픽에 정리한 공공기관·지자체 설문조사와 기프티콘·경품 이벤트 전체 목록입니다. 마감일, 선착순 여부, 당첨자 발표일, 당첨 인원과 개인정보 요구 범위, 로그인·캡처·첨부 같은 참여 조건을 함께 표시합니다.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{url}">
 <meta name="google-adsense-account" content="{ADS_CLIENT}">
@@ -1182,7 +1183,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
   <section class="wrap page-head">
     <p class="stamp"><span class="dot" aria-hidden="true"></span>{len(open_items)}건 응모 가능 · 마감된 {expired_count}건은 내렸습니다</p>
     <h1 id="page-title">공공기관 설문조사·기프티콘 이벤트 전체 목록</h1>
-    <p class="lede">만족도 조사, 퀴즈 정답 이벤트, 선착순 경품까지 — 공고마다 마감일과 당첨 인원, 당첨자 발표일, 개인정보 요구 범위, 참여 난이도를 함께 적었습니다. 제목을 누르면 공고별 페이지에서 참여 조건과 공식 링크를 볼 수 있습니다.</p>
+    <p class="lede">만족도 조사, 퀴즈 정답 이벤트, 선착순 경품까지 — 공고마다 마감일과 당첨 인원, 당첨자 발표일, 개인정보 요구 범위와 참여할 때 필요한 조건(로그인·캡처·첨부·대면 방문 등)을 함께 적었습니다. 제목을 누르면 공고별 페이지에서 참여 조건과 공식 링크를 볼 수 있습니다.</p>
   </section>
 
   <div class="toolbar" id="hubToolbar">
@@ -1238,8 +1239,8 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
     <p>
       당첨확률은 공고에 적힌 당첨 인원을 100명 이상·20~99명·20명 미만으로 나눈 참고 표시입니다.
       응모자 수는 공개되지 않으므로 확률을 계산하지 않습니다. 소요 시간은 문항 수와 단계로,
-      참여 난이도는 로그인·자격 확인·첨부 여부로 나눈 참고 표시이고, 개인정보 항목은 공고와 응답 폼에 적힌 것만 적었으며
-      적혀 있지 않으면 ‘공고 참조’로 둡니다.
+      참여 조건은 공고와 응답 폼에 적힌 로그인·이름·연락처·주소·캡처·첨부·대면 방문 여부만 옮겨 적었고,
+      개인정보 항목은 공고와 응답 폼에 적힌 것만 적었으며 적혀 있지 않으면 ‘공고 참조’로 둡니다.
     </p>
     <p class="hub-notes-links">
       <a href="../about.html#entry-check">응모 전 공통 확인 사항</a>
@@ -1248,7 +1249,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
     </p>
   </section>
 </main>
-<script src="../js/events.js?v=20261225a" defer></script>
+<script src="../js/events.js?v=20261226a" defer></script>
 {footer_html(head)}"""
 
 
@@ -1300,7 +1301,7 @@ def home_static_list(items: list[dict], now, limit: int = 12) -> str:
         category = item.get("category")
         chance = (item.get("winChance") or {}).get("label", "공고 참조")
         privacy = (item.get("privacy") or {}).get("label", "공고 참조")
-        difficulty = (item.get("difficulty") or {}).get("label", "공고 참조")
+        cond_chip = home_report.card_condition_chip(item)
         label_dday, urgency = dday_label(item.get("deadline"), now)
         rows.append(
             f'<li class="item is-card">'
@@ -1313,7 +1314,7 @@ def home_static_list(items: list[dict], now, limit: int = 12) -> str:
             f'<li class="meta-chip is-chance" data-level="{(item.get("winChance") or {}).get("level", "unknown")}"><span class="k">당첨확률</span><b>{esc(chance)}</b></li>'
             f'<li class="meta-chip"><span class="k">소요</span><b>{esc("약 " + str(item["estimatedMinutes"]) + "분" if item.get("estimatedMinutes") else "공고 참조")}</b></li>'
             f'<li class="meta-chip is-privacy"><span class="k">개인정보</span><b>{esc(privacy)}</b></li>'
-            f'<li class="meta-chip is-level" data-level="{(item.get("difficulty") or {}).get("level", "normal")}"><span class="k">난이도</span><b>{esc(difficulty)}</b></li>'
+            f'{cond_chip}'
             f'</ul></div>'
             f'<div class="item-foot"><span class="dday" data-urgency="{urgency}"><span class="num">{esc(label_dday)}</span>'
             f'<span class="date">{esc(format_deadline(item.get("deadline")))}</span></span></div>'
@@ -1351,6 +1352,8 @@ def refresh_home_static_list(items: list[dict], now, check_only: bool = False) -
 def build(check_only: bool = False, only: int | None = None) -> int:
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     items = data.get("items", [])
+    # 01 리포트(조건별 펼침 목록)에는 원래 category(overseas 포함)를 그대로 쓴다.
+    report_items = [dict(item) for item in items]
     # 데이터에 사이트가 모르는 category 값이 들어오면(예: 'survey') 허브 목록에서 빠져
     # 고아 페이지가 된다. 이벤트 페이지·허브에서는 설문·투표로 붙인다.
     for item in items:
@@ -1420,14 +1423,18 @@ def build(check_only: bool = False, only: int | None = None) -> int:
         elif hub_target.read_text(encoding="utf-8") != hub:
             print("  갱신 필요: events/index.html")
             stale += 1
-        elif refresh_home_static_list(items, now, check_only=True):
+        if refresh_home_static_list(items, now, check_only=True):
             print("  갱신 필요: index.html 정적 목록")
+            stale += 1
+        if home_report.refresh(INDEX_PATH, report_items, now, check_only=True):
+            print("  갱신 필요: index.html 01 리포트")
             stale += 1
         return 1 if stale else 0
 
     hub_target.write_text(hub, encoding="utf-8")
-    # 첫 화면(index.html)의 정적 목록도 같이 갱신한다.
+    # 첫 화면(index.html)의 정적 목록과 01 실측 리포트(조건별 펼침 목록)도 같이 갱신한다.
     refresh_home_static_list(items, now)
+    home_report.refresh(INDEX_PATH, report_items, now)
     save_archive(archive, now)
 
     # 마감된 페이지는 지우지 않는다. 아카이브에도 데이터에도 없는 파일만 알려 둔다.

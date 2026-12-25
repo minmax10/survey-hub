@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """`data/surveys.json` 의 모든 공고에 미리보기 4종 정보를 채운다.
 
-    당첨확률(winChance) · 소요시간(estimatedMinutes) · 개인정보 요구 범위(privacy) · 참여 난이도(difficulty)
+    당첨확률(winChance) · 소요시간(estimatedMinutes) · 개인정보 요구 범위(privacy) · 참여 절차 메모(difficulty)
 
     python3 scripts/enrich_metadata.py            # 채우고 저장
     python3 scripts/enrich_metadata.py --check    # 비어 있는 항목만 확인
@@ -13,7 +13,9 @@
 - 소요시간: 이미 적어 둔 estimatedMinutes 를 그대로 두고, 비어 있으면 공고문의 '약 N분' 표기만 옮긴다.
 - 개인정보: 참여 조건·요약·팁에 적힌 입력 항목(성명·연락처·이메일·주소 등)만 모은다.
   적힌 내용이 없으면 '공고 참조'로 두고, OVERRIDES 에서 원문을 확인한 값만 덮어쓴다.
-- 난이도: 단계 수·로그인·자격 확인·첨부 여부로 나눈 참고 표시.
+- 참여 절차 메모(difficulty): 단계 수·로그인·자격 확인·첨부 여부로 나눈 실제 단계 설명.
+  화면에는 등급(쉬움/보통/까다로움)을 쓰지 않고, 실제 조건(로그인 필요·이름·연락처·캡처·첨부·
+  대면 방문 등)과 이 메모만 보여 준다.
 """
 from __future__ import annotations
 
@@ -814,13 +816,13 @@ def main() -> int:
     print(f"공고 {len(items)}건에 미리보기 정보를 채웠습니다 → {DATA_PATH.relative_to(ROOT)}")
     print("  당첨확률:", dict(chance))
     print("  개인정보:", dict(privacy))
-    print("  난이도  :", dict(difficulty))
+    print("  조건 메모:", dict(difficulty))
     unknown = [item["id"] for item in items if item["privacy"]["label"] == "공고 참조"]
     print(f"  개인정보 '공고 참조' {len(unknown)}건")
 
     if args.report:
         print()
-        header = f"{'id':<38}{'당첨':<5}{'분':>4}  {'개인정보':<18}{'난이도':<6} 근거"
+        header = f"{'id':<38}{'당첨':<5}{'분':>4}  {'개인정보':<18}{'메모':<6} 근거"
         print(header)
         print("─" * 110)
         for item in items:
