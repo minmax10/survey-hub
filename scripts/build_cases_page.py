@@ -138,13 +138,14 @@ page = f"""<!DOCTYPE html>
 <body>
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="../">앤서픽</a>
-    <span class="brand-tag">인디 툴 · 해외 사례</span>
+    <a class="brand" href="/">앤서픽</a>
     <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="../">목록</a>
-      <a href="../guides/">매거진</a>
-      <a href="../indie/" aria-current="true">인디 랩</a>
-      <a href="../about.html">소개</a>
+      <a href="/">공고 목록</a>
+      <a href="/events/">전체 공고</a>
+      <a href="/guides/">매거진</a>
+      <a href="/indie/" aria-current="page">인디 랩</a>
+      <a href="/about.html">소개</a>
+      <a href="/en/" hreflang="en">English</a>
     </nav>
   </div>
 </header>
@@ -156,8 +157,8 @@ page = f"""<!DOCTYPE html>
     <p class="lede">
       레딧 r/SideProject·r/SaaS·r/indiehackers 게시물과 인디해커 본인이 쓴 글에서 직접 확인한 사례 {TOTAL}건입니다.
       각 사례를 ① 겪은 문제 ② 실제 해결 방법 ③ 원문에 적힌 성과로 나눠 정리했고, 숫자는 원문 표기를 그대로 옮겼습니다.
-      실패를 그대로 남긴 기록도 {FAILS}건 있습니다. 같은 방법이 같은 결과를 낸다는 뜻은 아니지만,
-      무엇을 먼저 고치고 무엇을 포기했는지는 꽤 일관되게 읽힙니다.
+      실패를 그대로 남긴 기록도 {FAILS}건 있습니다. 같은 방법이 늘 같은 결과를 내는 건 아니지만,
+      무엇을 먼저 고치고 무엇을 포기했는지는 비슷한 흐름이 보입니다.
     </p>
     <ul class="cases-facts">
       <li><b>{TOTAL}</b>건의 사례</li>

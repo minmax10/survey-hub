@@ -365,6 +365,22 @@ def firstcome_phrase(item: dict) -> str:
     return "선착순"
 
 
+def reward_type_of(item: dict) -> str:
+    """허브 빠른 필터용 경품 유형 — 첫 화면 app.js 의 rewardTypeOf 와 같은 규칙."""
+    reward = str(item.get("reward") or "")
+    if item.get("category") in ("research", "overseas"):
+        return "cash"
+    if re.search(r"포인트|네이버페이|페이|캐시|적립", reward):
+        return "point"
+    if re.search(r"상품권|금액권|온누리|문화상품권", reward):
+        return "voucher"
+    if re.search(r"기프티콘|쿠폰|교환권|커피|아메리카노|치킨|피자|케이크|아이스|음료|베이커리|디저트", reward):
+        return "gift"
+    if re.search(r"원|권|상품|박스|제품|화장품|세트", reward):
+        return "gift"
+    return "goods"
+
+
 def is_gift_reward(item: dict) -> bool:
     reward = item.get("reward") or ""
     return bool(GIFT_REWARD_RE.search(reward)) and not bool(PHYSICAL_REWARD_RE.search(reward))
@@ -722,14 +738,14 @@ def header_html() -> str:
 
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="../">{SITE_NAME}</a>
-    <span class="brand-tag">공공기관 설문·경품 이벤트 큐레이션</span>
+    <a class="brand" href="/">{SITE_NAME}</a>
     <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="../">공고 목록</a>
-      <a href="index.html">전체 공고</a>
-      <a href="../guides/">매거진</a>
-      <a href="../indie/">인디 랩</a>
-      <a href="../about.html">소개</a>
+      <a href="/">공고 목록</a>
+      <a href="/events/" aria-current="page">전체 공고</a>
+      <a href="/guides/">매거진</a>
+      <a href="/indie/">인디 랩</a>
+      <a href="/about.html">소개</a>
+      <a href="/en/" hreflang="en">English</a>
     </nav>
   </div>
 </header>
@@ -1079,7 +1095,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
         archive_html = (
             '<section class="hub-group hub-archive" id="closed"><h2>마감된 공고 <span class="hub-count">'
             f'{len(closed_items)}</span></h2>'
-            '<p class="note">마감된 공고도 검색으로 들어오는 경우가 있어 페이지를 지우지 않고 남겨 둡니다. '
+            '<p class="note">마감된 공고는 검색으로 들어올 수 있어 페이지를 지우지 않고 남겨 둡니다. '
             '최근 것부터 30건만 보여 줍니다.</p>'
             f'<ul class="archive-list">{"".join(rows)}</ul></section>'
         )
@@ -1096,7 +1112,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
             difficulty = (item.get("difficulty") or {}).get("label", "공고 참조")
             label_dday, urgency = dday_label(item.get("deadline"), now)
             rows.append(
-                f'<li class="item is-card">'
+                f'<li class="item is-card" data-cat="{esc(category)}" data-reward-type="{esc(reward_type_of(item))}">'
                 f'<div class="item-head"><span class="cat">{esc(CATEGORY_LABEL[category])}</span>'
                 f'<span class="dim" aria-hidden="true">·</span><span class="org">{esc(item.get("organizer", ""))}</span></div>'
                 f'<div class="item-content">'
@@ -1151,24 +1167,69 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
 <a class="skip-link" href="#main">목록 바로 보기</a>
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="../">{SITE_NAME}</a>
-    <span class="brand-tag">공공기관 설문·경품 이벤트 큐레이션</span>
+    <a class="brand" href="/">{SITE_NAME}</a>
     <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="../">공고 목록</a>
-      <a href="index.html" aria-current="page">전체 공고</a>
-      <a href="../guides/">매거진</a>
-      <a href="../indie/">인디 랩</a>
-      <a href="../about.html">소개</a>
+      <a href="/">공고 목록</a>
+      <a href="/events/" aria-current="page">전체 공고</a>
+      <a href="/guides/">매거진</a>
+      <a href="/indie/">인디 랩</a>
+      <a href="/about.html">소개</a>
+      <a href="/en/" hreflang="en">English</a>
     </nav>
   </div>
 </header>
 <main id="main">
   <section class="wrap page-head">
-    <p class="stamp"><span class="dot" aria-hidden="true"></span>{len(open_items)}건 응모 가능 · 마감 지난 {expired_count}건은 내려감</p>
+    <p class="stamp"><span class="dot" aria-hidden="true"></span>{len(open_items)}건 응모 가능 · 마감된 {expired_count}건은 내렸습니다</p>
     <h1 id="page-title">공공기관 설문조사·기프티콘 이벤트 전체 목록</h1>
     <p class="lede">만족도 조사, 퀴즈 정답 이벤트, 선착순 경품까지 — 공고마다 마감일과 당첨 인원, 당첨자 발표일, 개인정보 요구 범위, 참여 난이도를 함께 적었습니다. 제목을 누르면 공고별 페이지에서 참여 조건과 공식 링크를 볼 수 있습니다.</p>
   </section>
+
+  <div class="toolbar" id="hubToolbar">
+    <div class="toolbar-inner">
+      <div class="tabs" role="group" aria-label="카테고리 필터" id="hubCats">
+        <button class="tab" type="button" data-cat="all" aria-pressed="true">전체<span class="n" data-count="all">{len(open_items)}</span></button>
+        <button class="tab" type="button" data-cat="vote" aria-pressed="false">설문·투표<span class="n">–</span></button>
+        <button class="tab" type="button" data-cat="gift" aria-pressed="false">기프티콘·이벤트<span class="n">–</span></button>
+        <button class="tab" type="button" data-cat="research" aria-pressed="false">고단가 리서치<span class="n">–</span></button>
+      </div>
+      <div class="tools">
+        <div class="search-field">
+          <svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <circle cx="8.5" cy="8.5" r="5.5"></circle>
+            <path d="M13 13l4 4" stroke-linecap="round"></path>
+          </svg>
+          <label class="visually-hidden" for="hubSearch">공고 검색</label>
+          <input id="hubSearch" type="search" inputmode="search" autocomplete="off" placeholder="기관·제목·경품 검색">
+        </div>
+      </div>
+    </div>
+    <div class="toolbar-meta">
+      <span class="result-count" id="hubCount" aria-live="polite">전체 {len(open_items)}건</span>
+      <button class="link-btn" type="button" id="hubReset" hidden>필터 초기화</button>
+    </div>
+  </div>
+
+  <div class="wrap filter-bar" id="hubFilterBar">
+    <div class="filter-row" role="group" aria-label="경품 유형 필터">
+      <span class="filter-label">경품</span>
+      <div class="filter-chips" id="hubRewardChips">
+        <button class="filter-chip" type="button" data-reward="all" aria-pressed="true">전체<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-reward="gift" aria-pressed="false">기프티콘<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-reward="voucher" aria-pressed="false">상품권<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-reward="point" aria-pressed="false">포인트<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-reward="cash" aria-pressed="false">현금·사례비<span class="n">–</span></button>
+        <button class="filter-chip" type="button" data-reward="goods" aria-pressed="false">물건·기타<span class="n">–</span></button>
+      </div>
+    </div>
+  </div>
+
   <div class="wrap hub">
+    <div class="empty hub-empty" id="hubEmpty" hidden>
+      <strong>조건에 맞는 공고가 없습니다</strong>
+      <p class="empty-desc">검색어를 짧게 바꾸거나 필터를 초기화해 보세요.</p>
+      <div style="margin-top:14px"><button class="btn" type="button" id="hubEmptyReset">필터 초기화</button></div>
+    </div>
     {''.join(groups)}
     {archive_html}
   </div>
@@ -1187,6 +1248,7 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
     </p>
   </section>
 </main>
+<script src="../js/events.js?v=20261225a" defer></script>
 {footer_html(head)}"""
 
 

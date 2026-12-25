@@ -631,7 +631,9 @@
     if (state.rewardType !== ALL) extras.push(chipLabel('reward', state.rewardType));
     if (state.method !== ALL) extras.push(chipLabel('method', state.method));
     var query = state.query.trim();
-    if (extras.length) label += ' · ' + extras.join(' · ');
+    // 좁은 화면의 고정 막대에서는 칸이 좁아 종류를 덧붙이지 않고 건수만 보여 준다(고른 칩은 막대에 표시됨).
+    var narrow = window.matchMedia && window.matchMedia('(max-width: 760px)').matches;
+    if (extras.length && !narrow) label += ' · ' + extras.join(' · ');
     if (query) {
       dom.resultCount.textContent = label + ' · ‘' + query + '’ ' + visibleCount + '건';
     } else {
