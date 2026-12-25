@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:21:50+09:00",
+ "updated": "2026-12-25T19:27:51+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -1069,6 +1069,44 @@
    "tip": "200명 추첨으로 규모가 큰 편입니다. 참여 방법은 네이버 블로그 글 본문을 확인하세요.",
    "url": "https://blog.naver.com/mediacomplex/224525603176",
    "sourceNote": "한푼줍줍 상세 확인(2026-12-22)"
+  },
+  {
+   "id": "suhyup-insurance-christmas-gift-comment-2026",
+   "title": "Sh수협보험 가장 받고 싶은 크리스마스 선물은? — 올리브영 1만원권 (10명)",
+   "organizer": "Sh수협보험",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "올리브영 1만원권 (10명)",
+   "winners": "10명",
+   "deadline": "2027-01-11T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재(2026-12-25 17:59) · ~2027.01.11 · 발표 2027.01.15",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "Sh수협보험 인스타그램 팔로우",
+    "게시물 좋아요",
+    "가장 받고 싶은 크리스마스 선물 댓글"
+   ],
+   "summary": "Sh수협보험이 2027년 1월 11일까지 가장 받고 싶은 크리스마스 선물 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 어드벤트 캘린더 속 다섯 가지 선물 중 받고 싶은 것을 댓글로 남기면 추첨으로 10명에게 올리브영 1만원권을 준다.",
+   "tip": "당첨자 발표는 1월 15일. 발표 후에도 팔로우가 유지돼야 한다.",
+   "url": "https://www.instagram.com/p/DhXEO75Sukg/",
+   "sourceNote": "이벤트모아 등재(2026-12-25 17:59) · Sh수협보험 인스타그램"
   },
   {
    "id": "ri-skin-moisture-test",
@@ -10726,6 +10764,79 @@
    "sourceNote": "한푼줍줍 등재(2026-12-25) · Flashh"
   },
   {
+   "id": "suncheon-youth-life-survey-2026",
+   "title": "(설문조사 추가진행 12월 23일~31일) 순천시 청년의 삶 실태조사 — 편의점 기프티콘 5천원 (참여자 모두)",
+   "organizer": "순천시·국립순천대학교",
+   "category": "vote",
+   "tag": "설문",
+   "reward": "편의점 기프티콘 5천원 (참여자 모두 제공)",
+   "winners": "참여자 전원",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재(2026-12-25 17:59) · ~12.31 · 만 19~39세 청년",
+   "estimatedMinutes": 10,
+   "winChance": {
+    "level": "unknown",
+    "label": "공고 참조",
+    "note": "참여자 전원"
+   },
+   "privacy": {
+    "label": "공고 참조",
+    "level": "unknown",
+    "login": false,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 10분"
+   },
+   "eligibility": [
+    "순천시 청년(만 19~39세) 대상 설문",
+    "설문 응답 후 안내에 따라 제출"
+   ],
+   "summary": "순천시와 국립순천대가 12월 31일까지 순천시 청년의 삶 실태조사 설문을 추가 진행한다. 만 19~39세 청년이 설문에 응답하면 참여자 모두에게 편의점 기프티콘 5천원을 준다.",
+   "tip": "순천시 청년 대상 조사다. 참여자 전원에게 지급된다.",
+   "url": "https://w1.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?nttSn=281326246",
+   "sourceNote": "이벤트모아 등재(2026-12-25) · 순천시·국립순천대"
+  },
+  {
+   "id": "seoul-kmedi-yearend-subscribe-2026",
+   "title": "서울한방진흥센터 2026년 연말 구독자 이벤트 — 모바일 상품권 (80명)",
+   "organizer": "서울한방진흥센터",
+   "category": "gift",
+   "tag": "이벤트",
+   "reward": "모바일 상품권 (80명)",
+   "winners": "80명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재(2026-12-25 14:01) · ~12.31",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "80명",
+    "count": 80
+   },
+   "privacy": {
+    "label": "유튜브 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "유튜브 구독·댓글"
+   },
+   "eligibility": [
+    "서울한방진흥센터 유튜브 채널 구독",
+    "이벤트 영상 댓글"
+   ],
+   "summary": "서울한방진흥센터가 12월 31일까지 2026년 연말 구독자 이벤트를 연다. 유튜브 채널을 구독하고 이벤트 영상에 댓글을 남기면 추첨으로 80명에게 모바일 상품권을 준다.",
+   "tip": "유튜브 로그인이 필요하다.",
+   "url": "https://eventmoa.net/event/24717",
+   "sourceNote": "이벤트모아 등재(2026-12-25) · 서울한방진흥센터 유튜브"
+  },
+  {
    "id": "geumgang-fine-dust-ox-quiz-2026",
    "title": "제8차 미세먼지 계절관리제 시민과 함께하는 OX 퀴즈 — 추첨 50명",
    "organizer": "금강유역환경청",
@@ -12572,6 +12683,82 @@
    "tip": "스토리 공유까지 해야 참여로 인정된다. 당첨자는 12월 31일 발표한다.",
    "url": "https://www.instagram.com/p/DhWVUGQjQvn",
    "sourceNote": "이벤트모아 등재(2026-12-25 10:24) · 제이엠더블유 인스타그램"
+  },
+  {
+   "id": "hshyosung-yearend-wish-comment-2026",
+   "title": "HS효성더클래스 연말 소원 댓글 이벤트 — 스타벅스 e카드교환권 1만원 (20명)",
+   "organizer": "HS효성더클래스",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "스타벅스 e카드교환권 1만원권 (20명)",
+   "winners": "20명",
+   "deadline": "2026-12-30T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.30 · 발표 2027.01.04",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "HS효성더클래스 인스타그램 팔로우",
+    "게시물 좋아요",
+    "이루고 싶은 소원 댓글"
+   ],
+   "summary": "HS효성더클래스가 12월 30일까지 연말 소원 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 이루고 싶은 소원을 댓글로 남기면 추첨으로 20명에게 스타벅스 e카드교환권 1만원권을 준다.",
+   "tip": "당첨 인원이 20명. 발표는 2027년 1월 4일.",
+   "url": "https://www.instagram.com/p/DhR9p6ntKoE/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · HS효성더클래스 인스타그램"
+  },
+  {
+   "id": "kream-amasbin-draw-2026",
+   "title": "KREAM x 아마스빈 드로우 이벤트 — 아마스빈 5만원권 (100명)",
+   "organizer": "KREAM",
+   "category": "gift",
+   "tag": "이벤트",
+   "reward": "아마스빈 5만 원권 (100명)",
+   "winners": "100명",
+   "deadline": "2026-12-30T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.30",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "100명",
+    "count": 100
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "KREAM 인스타그램 팔로우",
+    "게시물 좋아요",
+    "드로우 이벤트 참여"
+   ],
+   "summary": "KREAM이 12월 30일까지 아마스빈 드로우 이벤트를 연다. 인스타그램 게시물의 안내에 따라 참여하면 추첨으로 100명에게 아마스빈 5만원권을 준다.",
+   "tip": "당첨 인원이 100명으로 많다.",
+   "url": "https://www.instagram.com/p/DhU16gONSLi/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · KREAM 인스타그램"
   },
   {
    "id": "eoli-snow-prediction-comment-2026",
@@ -15609,6 +15796,274 @@
    "tip": "네이버 블로그 로그인이 필요하다. 당첨자는 2027년 1월 8일 발표한다.",
    "url": "https://blog.naver.com/gr22nade/224529576634",
    "sourceNote": "한푼줍줍 등재(2026-12-25) · aT 네이버 블로그"
+  },
+  {
+   "id": "hwaseong-koriyo-consung-quiz-2026",
+   "title": "화성시문화관광재단 코리요 초성퀴즈 — 올리브영 기프트카드 1만원권 (20명)",
+   "organizer": "화성시문화관광재단",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "올리브영 기프트카드 1만원권 (20명)",
+   "winners": "20명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.29 · 발표 2027.01.04",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글·네이버폼"
+   },
+   "eligibility": [
+    "화성시문화관광재단 인스타그램 팔로우",
+    "게시물 좋아요",
+    "초성퀴즈 정답 댓글",
+    "댓글·좋아요 화면 캡처 후 네이버 폼 제출"
+   ],
+   "summary": "화성시문화관광재단이 12월 29일까지 코리요의 특별한 선물 초성퀴즈를 연다. 인스타그램을 팔로우하고 게시물에 좋아요와 정답 댓글을 남긴 뒤 인증 화면을 네이버 폼으로 제출하면 추첨으로 20명에게 올리브영 기프트카드 1만원권을 준다.",
+   "tip": "정답은 꿈의 무용단. 네이버 폼 제출은 네이버 로그인이 필요하다.",
+   "url": "https://www.instagram.com/p/DhPRFYvjihm/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 화성시문화관광재단 인스타그램"
+  },
+  {
+   "id": "moleg-saeryeong-level10-quiz-2026",
+   "title": "법제처 새령이 키우기 Level 10 퀴즈 — 네이버페이 포인트 쿠폰 5,000원권 (10명)",
+   "organizer": "법제처",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "네이버페이 포인트 쿠폰 5,000원권 (10명)",
+   "winners": "10명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.29 · 발표 12.30",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·퀴즈 댓글"
+   },
+   "eligibility": [
+    "법제처 인스타그램 팔로우",
+    "게시물 좋아요",
+    "새령이 키우기 Level 10 퀴즈 정답 댓글"
+   ],
+   "summary": "법제처가 12월 29일까지 새령이 키우기 Level 10 퀴즈 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 퀴즈 정답을 댓글로 남기면 추첨으로 10명에게 네이버페이 포인트 쿠폰 5,000원권을 준다.",
+   "tip": "정답은 국민 체감 중심. 당첨 인원이 10명.",
+   "url": "https://www.instagram.com/p/DhPcDv5psJJ/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 법제처 인스타그램"
+  },
+  {
+   "id": "michuhol-newyear-wish-comment-2026",
+   "title": "미추홀구 새해 덕담 댓글 이벤트 — 모바일 배달앱 상품권 1만원 (50명)",
+   "organizer": "인천 미추홀구",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "모바일 배달앱 상품권 1만원 (50명)",
+   "winners": "50명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.29 · 발표 12.31",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "50명",
+    "count": 50
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글·네이버폼"
+   },
+   "eligibility": [
+    "미추홀구 인스타그램 팔로우",
+    "게시물 좋아요",
+    "새해 덕담 댓글",
+    "인증 캡처 후 네이버 폼 제출"
+   ],
+   "summary": "인천 미추홀구가 12월 29일까지 새해 덕담 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요와 덕담 댓글을 남긴 뒤 네이버 폼으로 인증하면 추첨으로 50명에게 모바일 배달앱 상품권 1만원을 준다.",
+   "tip": "네이버 폼 제출은 네이버 로그인이 필요하다.",
+   "url": "https://www.instagram.com/p/DhUDI7ATroR/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 인천 미추홀구 인스타그램"
+  },
+  {
+   "id": "seypen-cj-chosung-quiz-2026",
+   "title": "세이펜 X CJ 연말감사제 초성 퀴즈 — 세이램프 (2명), 배달의민족 상품권 1만원권 (2명), 메가커피 기프티콘 (10명)",
+   "organizer": "세이펜",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "세이램프 (2명), 배달의민족 상품권 1만원권 (2명), 메가커피 기프티콘 (10명)",
+   "winners": "14명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.29 · 발표 12.29",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "14명",
+    "count": 14
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·초성 퀴즈 댓글"
+   },
+   "eligibility": [
+    "세이펜 인스타그램 팔로우",
+    "게시물 좋아요",
+    "초성 퀴즈 정답 댓글"
+   ],
+   "summary": "세이펜이 12월 29일까지 CJ 연말감사제 초성 퀴즈 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 초성 퀴즈 정답을 댓글로 남기면 추첨으로 세이램프, 배달의민족 1만원권, 메가커피 기프티콘을 준다.",
+   "tip": "당첨 인원은 총 14명. 발표는 12월 29일.",
+   "url": "https://www.instagram.com/p/DhNKS16o_e0/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 세이펜 인스타그램"
+  },
+  {
+   "id": "korea-history-museum-biroksobia-2026",
+   "title": "대한민국역사박물관 특별전 비록소비아 기대평 이벤트 — 네이버페이 포인트 5천원권 (10명)",
+   "organizer": "대한민국역사박물관",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "네이버페이 포인트 5천원권 (10명)",
+   "winners": "10명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.29",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "유튜브 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "유튜브 구독·댓글"
+   },
+   "eligibility": [
+    "대한민국역사박물관 유튜브 채널 구독",
+    "특별전 홍보영상 시청",
+    "영상에 전시 기대평 댓글"
+   ],
+   "summary": "대한민국역사박물관이 12월 29일까지 특별전 비록소비아 기대평 이벤트를 연다. 유튜브 채널을 구독하고 특별전 홍보영상을 본 뒤 기대평을 댓글로 남기면 추첨으로 10명에게 네이버페이 포인트 5천원권을 준다.",
+   "tip": "참여가 유튜브 영상 댓글이라 유튜브 로그인이 필요하다.",
+   "url": "https://www.instagram.com/p/DhPzaJWD9wN/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 대한민국역사박물관 인스타그램"
+  },
+  {
+   "id": "audi-dt-santa-comment-2026",
+   "title": "아우디 DT네트웍스 산타의 아우디 댓글 이벤트 — 신세계 상품권 5만원 (4명)",
+   "organizer": "아우디 DT네트웍스",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "신세계 상품권 5만원 (4명)",
+   "winners": "4명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.29 · 발표 12.30",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "4명",
+    "count": 4
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "아우디 DT네트웍스 인스타그램 팔로우",
+    "게시물 좋아요",
+    "산타의 아우디 관련 댓글"
+   ],
+   "summary": "아우디 DT네트웍스가 12월 29일까지 산타의 아우디 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글을 남기면 추첨으로 4명에게 신세계 상품권 5만원을 준다.",
+   "tip": "당첨 인원이 4명이지만 상품권 금액이 크다.",
+   "url": "https://www.instagram.com/p/DhPkt3egmVp/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 아우디 DT네트웍스 인스타그램"
+  },
+  {
+   "id": "celltrion-christmas-story-comment-2026",
+   "title": "셀트리온 잊지 못할 크리스마스 사연 댓글 이벤트 — 투썸플레이스 5천원권 (20명)",
+   "organizer": "셀트리온",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "투썸플레이스 5천원권 (20명)",
+   "winners": "20명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.29 · 발표 12.30",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "셀트리온 인스타그램 팔로우",
+    "게시물 좋아요",
+    "잊지 못할 크리스마스 사연 댓글"
+   ],
+   "summary": "셀트리온이 12월 29일까지 잊지 못할 크리스마스 사연 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 사연을 댓글로 남기면 추첨으로 20명에게 투썸플레이스 5천원권을 준다.",
+   "tip": "당첨 인원이 20명. 발표는 12월 30일.",
+   "url": "https://www.instagram.com/p/DhPeLMBx6Ma/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 셀트리온 인스타그램"
   },
   {
    "id": "aded-health-supplement-fgd-2026",
@@ -18829,6 +19284,650 @@
    "tip": "당첨 인원이 400명으로 많다. 설문 링크는 영상 설명란에 있다.",
    "url": "https://event.bapdodi.cloud/event/24619",
    "sourceNote": "이벤트모아 등재(2026-12-25 04:38) · 혜택한장 유튜브"
+  },
+  {
+   "id": "upost-wish-santa-2026",
+   "title": "우체국 우식이에게 소원을 말해봐 크리스마스 이벤트 — 투썸플레이스 카페라떼 R (20명)",
+   "organizer": "우체국(우정사업본부)",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "투썸플레이스 카페라떼 R (20명)",
+   "winners": "20명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 12.30",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "우체국 인스타그램 팔로우",
+    "게시물 좋아요",
+    "2027년 이루고 싶은 소원 댓글"
+   ],
+   "summary": "우정사업본부가 12월 28일까지 우식이에게 소원을 말해봐 크리스마스 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 2027년 소원을 댓글로 남기면 추첨으로 20명에게 투썸플레이스 카페라떼 R을 준다.",
+   "tip": "당첨 인원이 20명. 발표는 12월 30일.",
+   "url": "https://www.instagram.com/p/DhO87K_yAQK/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 우체국 인스타그램"
+  },
+  {
+   "id": "tlj-holiday-cake-strawberry-vs-choco-2026",
+   "title": "뚜레쥬르 홀리데이 케이크 딸기 vs 초코 댓글 이벤트 — 잔액관리 교환권 1만원권 (5명)",
+   "organizer": "뚜레쥬르",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "뚜레쥬르 잔액 관리 교환권 1만원권 (5명)",
+   "winners": "5명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 2027.01.04",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "뚜레쥬르 인스타그램 팔로우",
+    "게시물 좋아요",
+    "딸기·초코 중 골라 댓글"
+   ],
+   "summary": "뚜레쥬르가 12월 28일까지 홀리데이 케이크 딸기 vs 초코 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 더 끌리는 케이크를 댓글로 고르면 추첨으로 5명에게 뚜레쥬르 잔액 관리 교환권 1만원권을 준다.",
+   "tip": "당첨 인원이 5명으로 적다.",
+   "url": "https://www.instagram.com/p/DhRZeezhI3B/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 뚜레쥬르 인스타그램"
+  },
+  {
+   "id": "ibk-ttumse-knitting-comment-2026",
+   "title": "IBK기업은행 소상공인 뜨개 공방 뜸새 댓글 이벤트 — 투썸플레이스 떠먹는 아박 (5명)",
+   "organizer": "IBK기업은행",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "투썸플레이스 떠먹는 아박 (5명)",
+   "winners": "5명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 12.29",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "IBK기업은행 인스타그램 팔로우",
+    "게시물 좋아요",
+    "뜨개 공방 뜸새와 관련된 소원·응원 댓글"
+   ],
+   "summary": "IBK기업은행이 12월 28일까지 소상공인 뜨개 공방 뜸새 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 응원 댓글을 남기면 추첨으로 5명에게 투썸플레이스 떠먹는 아박을 준다.",
+   "tip": "당첨 인원이 5명. 발표는 12월 29일.",
+   "url": "https://www.instagram.com/p/DhRjvh0hyUw/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · IBK기업은행 인스타그램"
+  },
+  {
+   "id": "shilla-dutyfree-team-welcome-comment-2026",
+   "title": "신라면세점 &TEAM 환영 댓글 이벤트 — 올리브영 기프트카드 1만원권 (10명)",
+   "organizer": "신라면세점",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "올리브영 기프트카드 1만원권 (10명)",
+   "winners": "10명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 12.31",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "신라면세점 인스타그램 팔로우",
+    "게시물 좋아요",
+    "&TEAM 환영·응원 댓글"
+   ],
+   "summary": "신라면세점이 12월 28일까지 &TEAM 환영 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 환영 댓글을 남기면 추첨으로 10명에게 올리브영 기프트카드 1만원권을 준다.",
+   "tip": "당첨 인원이 10명. 발표는 12월 31일.",
+   "url": "https://www.instagram.com/p/DhPCbYRM8IN/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 신라면세점 인스타그램"
+  },
+  {
+   "id": "alzipmat-balance-game-comment-2026",
+   "title": "알집매트 밸런스 게임 댓글 이벤트 — 1만원 상품권 (10명)",
+   "organizer": "알집매트",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "1만원 상품권 (10명)",
+   "winners": "10명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "알집매트 인스타그램 팔로우",
+    "게시물 좋아요",
+    "밸런스 게임 선택 댓글"
+   ],
+   "summary": "알집매트가 12월 28일까지 밸런스 게임 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 밸런스 게임 선택을 댓글로 남기면 추첨으로 10명에게 1만원 상품권을 준다.",
+   "tip": "당첨 인원이 10명.",
+   "url": "https://www.instagram.com/p/DhO7OzQSU7y/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 알집매트 인스타그램"
+  },
+  {
+   "id": "busan-premium-outlet-christmas-comment-2026",
+   "title": "부산 프리미엄 아울렛 크리스마스 댓글 이벤트 — 신세계상품권 5천원권 (10명)",
+   "organizer": "부산 프리미엄 아울렛",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "신세계상품권 5천원권 (10명)",
+   "winners": "10명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 2027.01.04",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "부산 프리미엄 아울렛 인스타그램 팔로우",
+    "게시물 좋아요",
+    "크리스마스 댓글"
+   ],
+   "summary": "부산 프리미엄 아울렛이 12월 28일까지 크리스마스 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글을 남기면 추첨으로 10명에게 신세계상품권 5천원권을 준다.",
+   "tip": "당첨 인원이 10명. 발표는 2027년 1월 4일.",
+   "url": "https://www.instagram.com/p/DhPXBaRjwGb/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 부산 프리미엄 아울렛 인스타그램"
+  },
+  {
+   "id": "incheon-airport-dutyfree-airstar-comment-2026",
+   "title": "인천공항면세점 에어스타 윈터 프로모션 댓글 이벤트 — 투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 + 아메리카노 R (5명)",
+   "organizer": "인천공항면세점",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 + 아메리카노 R (5명)",
+   "winners": "5명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "인천공항면세점 인스타그램 팔로우",
+    "게시물 좋아요",
+    "프로모션 관련 댓글"
+   ],
+   "summary": "인천공항면세점이 12월 28일까지 에어스타 윈터 프로모션 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글을 남기면 추첨으로 5명에게 투썸 스트로베리 초콜릿 생크림과 아메리카노 R을 준다.",
+   "tip": "당첨 인원이 5명으로 적다.",
+   "url": "https://www.instagram.com/p/DhOu5uJEkeL/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 인천공항면세점 인스타그램"
+  },
+  {
+   "id": "hanscake-special-moment-comment-2026",
+   "title": "한스케익 올해의 특별한 순간 댓글 이벤트 — 미니 케이크 교환권 (3명)",
+   "organizer": "한스케익",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "미니 케이크 교환권 (3명)",
+   "winners": "3명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 12.30",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "3명",
+    "count": 3
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "한스케익 인스타그램 팔로우",
+    "게시물 좋아요",
+    "올해의 특별한 순간 댓글"
+   ],
+   "summary": "한스케익이 12월 28일까지 올해의 특별한 순간 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 올해 특별했던 순간을 댓글로 남기면 추첨으로 3명에게 미니 케이크 교환권을 준다.",
+   "tip": "당첨 인원이 3명으로 적다.",
+   "url": "https://www.instagram.com/p/DhO-5fnzWQX/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 한스케익 인스타그램"
+  },
+  {
+   "id": "bonggajangeo-yearend-quiz-2026",
+   "title": "봉가장어 연말 퀴즈 — 스타벅스 e카드 1만원권 (1명), 스타벅스 아메리카노 기프티콘 (3명)",
+   "organizer": "봉가장어",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "스타벅스 e카드 1만원권 (1명), 스타벅스 아메리카노 기프티콘 (3명)",
+   "winners": "4명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 12.29",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "4명",
+    "count": 4
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·퀴즈 댓글"
+   },
+   "eligibility": [
+    "봉가장어 인스타그램 팔로우",
+    "게시물 좋아요",
+    "연말 퀴즈 정답 댓글"
+   ],
+   "summary": "봉가장어가 12월 28일까지 연말 퀴즈 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 퀴즈 정답을 댓글로 남기면 추첨으로 스타벅스 e카드 1만원권 1명, 아메리카노 3명에게 준다.",
+   "tip": "당첨 인원이 총 4명으로 적다.",
+   "url": "https://www.instagram.com/p/DhND30fkkLC/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 봉가장어 인스타그램"
+  },
+  {
+   "id": "seoulfirst-dental-newyear-comment-2026",
+   "title": "서울퍼스트치과 새해 다짐 댓글 이벤트 — 컴포즈커피 아메리카노 쿠폰 (20명)",
+   "organizer": "서울퍼스트치과",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "컴포즈커피 아메리카노 쿠폰 (20명)",
+   "winners": "20명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 2027.01.05",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "서울퍼스트치과 인스타그램 팔로우",
+    "게시물 좋아요",
+    "새해 다짐 댓글"
+   ],
+   "summary": "서울퍼스트치과가 12월 28일까지 새해 다짐 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 새해 다짐을 댓글로 남기면 추첨으로 20명에게 컴포즈커피 아메리카노 쿠폰을 준다.",
+   "tip": "당첨 인원이 20명. 발표는 2027년 1월 5일.",
+   "url": "https://www.instagram.com/p/DhO976Zt2Mr/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 서울퍼스트치과 인스타그램"
+  },
+  {
+   "id": "pine-hanwha-thanks-comment-2026",
+   "title": "파인 올해도 수고했어 댓글 이벤트 — 투썸플레이스 아메리카노 R (10명)",
+   "organizer": "파인(한화자산운용)",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "투썸플레이스 아메리카노 R (10명)",
+   "winners": "10명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 2027.01.04",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "파인 인스타그램 팔로우",
+    "게시물 좋아요",
+    "올해 수고한 나에게 한마디 댓글"
+   ],
+   "summary": "한화자산운용 파인이 12월 28일까지 올해도 수고했어 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 응원 댓글을 남기면 추첨으로 10명에게 투썸플레이스 아메리카노 R을 준다.",
+   "tip": "당첨 인원이 10명. 발표는 2027년 1월 4일.",
+   "url": "https://www.instagram.com/p/DhOt4fUjgdC/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 파인 인스타그램"
+  },
+  {
+   "id": "signature-library-love-comment-2026",
+   "title": "시그니처 라이브러리 망한 사랑에 대하여 댓글 이벤트 — 신세계상품권 1만원권 (5명)",
+   "organizer": "시그니처 라이브러리",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "신세계상품권 1만원권 (5명)",
+   "winners": "5명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 12.31",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "시그니처 라이브러리 인스타그램 팔로우",
+    "게시물 좋아요",
+    "주제 관련 댓글"
+   ],
+   "summary": "시그니처 라이브러리가 12월 28일까지 망한 사랑에 대하여 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글을 남기면 추첨으로 5명에게 신세계상품권 1만원권을 준다.",
+   "tip": "당첨 인원이 5명. 발표는 12월 31일.",
+   "url": "https://www.instagram.com/p/DhPWIVompu5/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 시그니처 라이브러리 인스타그램"
+  },
+  {
+   "id": "happiness-alliance-box-story-2026",
+   "title": "행복얼라이언스 행복상자 선물 담기 스토리 이벤트 — GS25 모바일 상품권 5천원권 (10명)",
+   "organizer": "행복얼라이언스",
+   "category": "gift",
+   "tag": "이벤트",
+   "reward": "GS25 모바일 상품권 5천원권 (10명)",
+   "winners": "10명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "스토리 공유"
+   },
+   "eligibility": [
+    "행복얼라이언스 인스타그램 팔로우",
+    "행복상자 선물 담기 후 스토리 공유"
+   ],
+   "summary": "행복얼라이언스가 12월 28일까지 행복상자 선물 담기 스토리 이벤트를 연다. 인스타그램을 팔로우하고 행복상자에 선물을 담아 스토리로 공유하면 추첨으로 10명에게 GS25 모바일 상품권 5천원권을 준다.",
+   "tip": "스토리 공유 단계가 필요하다.",
+   "url": "https://www.instagram.com/p/DhPiiI6vK2_/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 행복얼라이언스 인스타그램"
+  },
+  {
+   "id": "ichibiya-cake-quiz-comment-2026",
+   "title": "이치비야 케이크 완성 퀴즈 댓글 이벤트 — 과일칩 4봉 세트 (3명), 모바일 기프티콘 5천원 (7명)",
+   "organizer": "이치비야",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "이치비야 과일칩 4봉 1세트 (3명), 모바일 기프티콘 5천원 (7명)",
+   "winners": "10명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 12.30",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·퀴즈 댓글"
+   },
+   "eligibility": [
+    "이치비야 인스타그램 팔로우",
+    "게시물 좋아요",
+    "케이크 완성 퀴즈 정답 댓글"
+   ],
+   "summary": "이치비야가 12월 28일까지 케이크 완성 퀴즈 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 퀴즈 정답을 댓글로 남기면 추첨으로 과일칩 세트 3명, 모바일 기프티콘 5천원 7명에게 준다.",
+   "tip": "당첨 인원은 총 10명. 발표는 12월 30일.",
+   "url": "https://www.instagram.com/p/DhPcbVMxlTL/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 이치비야 인스타그램"
+  },
+  {
+   "id": "skstoa-taste-shop-comment-2026",
+   "title": "SK스토아 나만의 취향상점 댓글 이벤트 — 네이버페이 포인트 5천원 (5명)",
+   "organizer": "SK스토아",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "네이버페이 포인트 5천원 (5명)",
+   "winners": "5명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 12.30",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "SK스토아 인스타그램 팔로우",
+    "게시물 좋아요",
+    "나만의 취향상점 댓글"
+   ],
+   "summary": "SK스토아가 12월 28일까지 나만의 취향상점 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글을 남기면 추첨으로 5명에게 네이버페이 포인트 5천원을 준다.",
+   "tip": "당첨 인원이 5명. 발표는 12월 30일.",
+   "url": "https://www.instagram.com/p/DhW-g_yBKWz/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · SK스토아 인스타그램"
+  },
+  {
+   "id": "maximport-christmas-coffee-comment-2026",
+   "title": "크리스마스에 받고 싶은 커피 댓글 이벤트 — 맥심플랜트 음료 1잔 (3명)",
+   "organizer": "맥심플랜트",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "맥심플랜트 음료 1잔 (3명)",
+   "winners": "3명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.28 · 발표 12.31",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "3명",
+    "count": 3
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "맥심플랜트 인스타그램 팔로우",
+    "게시물 좋아요",
+    "받고 싶은 커피 댓글"
+   ],
+   "summary": "맥심플랜트가 12월 28일까지 크리스마스에 받고 싶은 커피 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글을 남기면 추첨으로 3명에게 음료 1잔을 준다.",
+   "tip": "당첨 인원이 3명으로 적다.",
+   "url": "https://www.instagram.com/p/DhT-PB4jQtX",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 맥심플랜트 인스타그램"
+  },
+  {
+   "id": "sobang-2026-policy-survey",
+   "title": "2026년 소방청 주요정책 및 홍보 인식 설문조사(대국민용) — 배달의민족 5,000원 상품권 (200명)",
+   "organizer": "소방청",
+   "category": "vote",
+   "tag": "설문",
+   "reward": "배달의민족 5,000원 상품권 (200명)",
+   "winners": "200명",
+   "deadline": "2026-12-28T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재(2026-12-25 17:59) · ~12.28 · 대한민국 국민 대상",
+   "estimatedMinutes": 10,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "200명",
+    "count": 200
+   },
+   "privacy": {
+    "label": "네이버 로그인",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "로그인·설문"
+   },
+   "eligibility": [
+    "소통24(모두의 광장) 로그인",
+    "소방청 주요정책·홍보 인식 설문 응답"
+   ],
+   "summary": "소방청이 12월 28일까지 2026년 소방청 주요정책 및 홍보 인식 설문조사(대국민용)를 진행한다. 소통24에서 설문에 응답하면 추첨으로 200명에게 배달의민족 5,000원 상품권을 준다.",
+   "tip": "소통24 로그인이 필요하다. 참여자 3,152명.",
+   "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=bb5f4d23a9934705a0d69bf9efeba3d9",
+   "sourceNote": "이벤트모아 등재(2026-12-25) · 소방청 · 소통24 설문"
   },
   {
    "id": "hnibr-sns-satisfaction-survey-2026",
@@ -26302,6 +27401,237 @@
    "tip": "다유 회원 로그인이 필요하다. 당첨자는 12월 30일 발표한다.",
    "url": "https://dayu.kr/events/insta-follow",
    "sourceNote": "한푼줍줍 등재(2026-12-25) · 다유"
+  },
+  {
+   "id": "gkl-santa-chibion-quiz-2026",
+   "title": "GKL 12월 2회차 산타 치비언 퀴즈 — 메가MGC커피 모바일금액권 5천원권 (50명)",
+   "organizer": "그랜드코리아레저(GKL)",
+   "category": "gift",
+   "tag": "퀴즈",
+   "reward": "메가MGC커피 모바일금액권 5천원권 (50명)",
+   "winners": "50명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.27 · 발표 12.31",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "50명",
+    "count": 50
+   },
+   "privacy": {
+    "label": "성명·연락처·인스타그램 계정",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "연락처",
+     "인스타그램 아이디"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·퀴즈·구글폼 제출"
+   },
+   "eligibility": [
+    "GKL 치비언(@gkl.chibion) 인스타그램 팔로우",
+    "영상 속 산타 치비언이 떨어뜨린 선물 개수 세기",
+    "프로필 링크 구글폼에 정답·인스타 아이디·성함·연락처 제출"
+   ],
+   "summary": "GKL이 12월 27일까지 산타 치비언이 떨어뜨리는 선물 개수를 맞히는 퀴즈 이벤트를 연다. 공식 인스타그램을 팔로우하고 프로필 링크의 구글폼에 정답과 정보를 제출하면 추첨으로 50명에게 메가MGC커피 모바일금액권 5천원권을 준다.",
+   "tip": "정답은 12개. 구글폼에 성함·연락처를 적는다.",
+   "url": "https://www.instagram.com/p/DhP995ZpaXL/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 그랜드코리아레저 인스타그램"
+  },
+  {
+   "id": "kansai-airport-sorayan-comment-2026",
+   "title": "간사이 국제공항 소라얀 댓글 이벤트 — 네이버페이 포인트 1만원 (10명), 5천원 (10명)",
+   "organizer": "간사이 국제공항",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "네이버페이 포인트 1만원 (10명), 5천원 (10명)",
+   "winners": "20명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.27 · 발표 2027.01.04",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "간사이 국제공항 인스타그램 팔로우",
+    "게시물 좋아요",
+    "소라얀과 찍고 싶은 기념사진 번호·이유 댓글"
+   ],
+   "summary": "간사이 국제공항이 12월 27일까지 소라얀 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 소라얀과 찍고 싶은 기념사진 번호와 이유를 댓글로 남기면 추첨으로 네이버페이 포인트를 준다.",
+   "tip": "당첨 인원은 1만원권 10명과 5천원권 10명.",
+   "url": "https://www.instagram.com/p/DhM5FMcCfM1/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 간사이 국제공항 인스타그램"
+  },
+  {
+   "id": "nobrand-christmas-menu-comment-2026",
+   "title": "노브랜드 버거 크리스마스 메뉴 댓글 이벤트 — 트리플 맥앤치즈 세트 쿠폰 + 레몬 카스 제로 1박스 (5명)",
+   "organizer": "노브랜드 버거",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "트리플 맥앤치즈 2종 세트 쿠폰 + 레몬 카스 제로 1박스 (5명)",
+   "winners": "5명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.27 · 발표 12.29",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "노브랜드 버거 인스타그램 팔로우",
+    "게시물 좋아요",
+    "크리스마스에 먹고 싶은 메뉴 댓글"
+   ],
+   "summary": "노브랜드 버거가 12월 27일까지 크리스마스 메뉴 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 크리스마스에 먹고 싶은 메뉴를 댓글로 남기면 추첨으로 5명에게 트리플 맥앤치즈 세트 쿠폰과 레몬 카스 제로 1박스를 준다.",
+   "tip": "당첨 인원이 5명. 발표는 12월 29일.",
+   "url": "https://www.instagram.com/p/DhRnLzrEicD/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 노브랜드 버거 인스타그램"
+  },
+  {
+   "id": "shingihan-nara-christmas-wish-comment-2026",
+   "title": "신기한나라 크리스마스 소원 댓글 이벤트 — 멕시카나치킨 반반+콜라 (3명), 맥도날드 맥치킨 세트 (5명), 바나나우유 240ml (15명)",
+   "organizer": "신기한나라(한솔교육)",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "멕시카나치킨 반반+콜라 (3명), 맥도날드 맥치킨 세트 (5명), 바나나우유 240ml (15명)",
+   "winners": "23명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.27 · 발표 12.29",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "23명",
+    "count": 23
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "신기한나라 인스타그램 팔로우",
+    "게시물 좋아요",
+    "크리스마스 소원 댓글"
+   ],
+   "summary": "신기한나라가 12월 27일까지 크리스마스 소원 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 소원을 댓글로 남기면 추첨으로 멕시카나치킨 반반+콜라, 맥도날드 맥치킨 세트, 바나나우유를 준다.",
+   "tip": "당첨 인원은 총 23명. 발표는 12월 29일.",
+   "url": "https://www.instagram.com/p/DhRZmyFILpt/",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 신기한나라 인스타그램"
+  },
+  {
+   "id": "silvercross-yearend-cheer-comment-2026",
+   "title": "실버크로스 연말 응원 댓글 이벤트 — 투썸플레이스 떠먹는 화이트 스초생 + 아메리카노 (10명)",
+   "organizer": "실버크로스 코리아",
+   "category": "gift",
+   "tag": "댓글",
+   "reward": "투썸플레이스 떠먹는 화이트 스초생 + 아메리카노 (10명)",
+   "winners": "10명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-25) · ~12.27 · 발표 12.29",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "실버크로스 코리아 인스타그램 팔로우",
+    "게시물 좋아요",
+    "연말 응원 댓글"
+   ],
+   "summary": "실버크로스 코리아가 12월 27일까지 연말 응원 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 응원 댓글을 남기면 추첨으로 10명에게 투썸플레이스 떠먹는 화이트 스초생과 아메리카노를 준다.",
+   "tip": "당첨 인원이 10명. 발표는 12월 29일.",
+   "url": "https://www.instagram.com/p/DhRXaqSzL0S",
+   "sourceNote": "한푼줍줍 등재(2026-12-25) · 실버크로스 코리아 인스타그램"
+  },
+  {
+   "id": "cbcf-culture-ieum-10000-2026",
+   "title": "충북문화재단 문화이음창 친구 1만 명 돌파 감사 이벤트 — BHC 콰삭킹+콜라 1.25L 모바일 상품권 (65명)",
+   "organizer": "충북문화재단",
+   "category": "gift",
+   "tag": "이벤트",
+   "reward": "BHC 콰삭킹+콜라 1.25L 모바일 상품권 (65명)",
+   "winners": "65명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재(2026-12-25 17:59) · ~12.27",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "65명",
+    "count": 65
+   },
+   "privacy": {
+    "label": "네이버 로그인",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·댓글·폼"
+   },
+   "eligibility": [
+    "충북문화재단 문화이음창 팔로우·댓글",
+    "네이버 폼 제출"
+   ],
+   "summary": "충북문화재단이 12월 27일까지 문화이음창 친구 1만 명 돌파 감사 이벤트를 연다. 팔로우와 댓글을 남기고 네이버 폼으로 제출하면 추첨으로 65명에게 BHC 콰삭킹과 콜라 1.25L 모바일 상품권을 준다.",
+   "tip": "네이버 폼 로그인이 필요하다. 참여자 826명.",
+   "url": "https://form.naver.com/response/4cZxtLe7aKn",
+   "sourceNote": "이벤트모아 등재(2026-12-25) · 충북문화재단 · 네이버 폼"
   },
   {
    "id": "gangnam-culture-foundation-pr-survey-2026",
