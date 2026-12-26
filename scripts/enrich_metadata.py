@@ -764,6 +764,22 @@ OVERRIDES: dict[str, dict] = {
     "coupang-christmas-spot-diff-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·퀴즈 댓글"}},
     "samlip-hobang-master-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
     "gateman-christmas-wish-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "binggrae-softlab-hidden-butter-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·퀴즈 댓글"}},
+    "gmarket-yearend-grocery-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "namuh-yearend-type-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "zeekr-navigation-destination-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "popcornprism-yearend-thanks2-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글·리포스트"}},
+    "pureal-daily-award-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "trouve-furniture-bestseller-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "sobang-fire-safety-facility-cert-2026": {"privacy": {"label": "인스타그램 계정·인증 사진", "level": "login", "login": True, "fields": ["인증 사진"]}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·시설 사진 인증·폼 제출"}},
+    "sol-etf-aidc-connectivity-quiz-2026": {"privacy": {"label": "네이버 로그인", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "네이버 로그인 후 퀴즈 폼 제출"}},
+    "ktc-kakao-friend-event-2026": {"privacy": {"label": "카카오톡 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "카카오톡 채널 친구 추가"}},
+    "gjkimkoo-history-quiz-2026": {"privacy": {"label": "연락처", "level": "contact", "login": False, "fields": ["연락처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "3문항 퀴즈·보안문자 입력"}},
+    "korea-zinc-christmas-message-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·지인 태그·댓글"}},
+    "jimbori-goodbye-2026-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·스토리 업로드·댓글"}},
+    "indep-hall-webzine-quiz-2026": {"privacy": {"label": "공고 참조", "level": "unknown", "login": False, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "웹진 퀴즈 3문항"}},
+    "hansol-books-letter128-2026": {"privacy": {"label": "네이버 로그인", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "설문·신청"}},
+    "dimo-santa-slogan-2026": {"privacy": {"label": "네이버폼·캡처 제출", "level": "login", "login": True, "fields": ["캡처 이미지"]}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·슬로건 댓글·캡처 폼 제출"}},
 }
 
 
