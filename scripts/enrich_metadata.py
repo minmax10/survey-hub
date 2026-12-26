@@ -810,6 +810,23 @@ OVERRIDES: dict[str, dict] = {
     "kamco-debt-adjust-naming-2026": {"privacy": {"label": "네이버 로그인", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "네이버폼에 명칭 제안"}},
     "moef-polarization-policy-proposal-2026": {"privacy": {"label": "네이버 로그인", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "네이버폼에 정책 의견 제안"}},
     "hansol-books-letter132-2026": {"privacy": {"label": "네이버 로그인", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "표지 그림 퀴즈·응모"}},
+    # 2026-12-26 22:30 회차 신규 16건
+    "asobi-christmas-wish-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·소원 댓글"}},
+    "edupark-follow-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "juyang-yearend-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글만 작성"}},
+    "wannab-homecare-yearend-follow-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "herjay-yearend-follower-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "yeonghwa-jeondang-satisfaction-movie-2026": {"privacy": {"label": "구글폼·성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "구글폼 설문 약 7분"}},
+    "yeonghwa-jeondang-satisfaction-performance-2026": {"privacy": {"label": "구글폼·성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "구글폼 설문 약 7분"}},
+    "sweetmag-december-quiz-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "잡지 지면 퀴즈 3종·QR 폼"}},
+    "kcc-switzen-yearend-thanks-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·지인 태그 댓글"}},
+    "gangjin-county-sns-comment-2026": {"privacy": {"label": "SNS 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "SNS 구독 + 응원 댓글 10자 이상"}},
+    "franklin-2026-satisfaction-survey": {"privacy": {"label": "구글폼·성명·연락처·자사몰 ID", "level": "contact", "login": False, "fields": ["성명", "연락처", "자사몰 아이디"]}, "difficulty": {"level": "normal", "label": "보통", "note": "구매·사용 경험 설문 + 자사몰 ID"}},
+    "hansol-books-letter146-2026": {"privacy": {"label": "네이버 블로그 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "뉴스레터 이벤트 참여"}},
+    "redpeach-archive-contest-2026": {"privacy": {"label": "네이버 블로그 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "작품 PDF 제출 공모"}},
+    "busan-bukgu-kakao-channel-2026": {"privacy": {"label": "카카오톡 계정·네이버폼", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "카톡 채널 친구 추가·네이버폼 설문"}},
+    "yeosu-living-culture-survey-2026": {"privacy": {"label": "성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "네이버폼 설문 약 5분"}},
+    "platon-growth-diary-share-2026": {"privacy": {"label": "네이버 블로그 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "블로그 공유·댓글"}},
 }
 
 
