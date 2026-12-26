@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:55:00+09:00",
+  "updated": "2026-12-26T10:15:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -637,44 +637,6 @@
       "tip": "장애인 가족을 응원하는 누구나 참여할 수 있다. 1인 1회만 인정되며 오답은 제외된다.",
       "url": "http://www.snfs.or.kr/bbs/board.php?bo_table=4010&wr_id=372",
       "sourceNote": "한푼줍줍 등재(2026-12-26) · 성남시장애인가족지원센터"
-    },
-    {
-      "id": "suwon-ai-saebitbot-survey-2026",
-      "title": "수원시 'AI 새빛봇' 시범서비스 개시 이벤트 — 파리바게트 상품권 1만원권 (200명), 투썸 Hot 아메리카노 R 1잔 (200명)",
-      "organizer": "수원시",
-      "category": "survey",
-      "tag": "설문",
-      "reward": "파리바게트 상품권 1만원권 (200명), 투썸 Hot 아메리카노 R 1잔 (200명)",
-      "winners": "400명",
-      "deadline": "2026-12-30T23:59:00+09:00",
-      "deadlineNote": "한푼줍줍 등재(2026-12-26) · ~12.30 · 발표 2027.01.13",
-      "estimatedMinutes": 3,
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "400명",
-        "count": 400
-      },
-      "privacy": {
-        "label": "공고 참조",
-        "level": "unknown",
-        "login": false,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "normal",
-        "label": "보통",
-        "note": "새빛봇 질문·설문 제출·회원가입"
-      },
-      "eligibility": [
-        "수원시 'AI 새빛봇'에 질문하고 질문·답변 1건 복사",
-        "새빛톡톡 설문투표에 붙여넣고 이용소감·개선 의견 작성",
-        "새빛톡톡 회원가입(휴대폰번호 기준 1회)"
-      ],
-      "summary": "수원시가 12월 30일까지 'AI 새빛봇' 시범서비스 개시 이벤트를 연다. 수원시 홈페이지에서 AI 새빛봇에 궁금한 행정정보를 질문하고 질문·답변 1건을 새빛톡톡 설문투표에 붙여넣어 이용소감과 개선 의견을 제출하면 추첨으로 파리바게트 상품권 1만원권 200명, 투썸 Hot 아메리카노 R 200명을 준다.",
-      "tip": "새빛톡톡 회원가입이 필요하고 휴대폰번호 기준 1회만 당첨된다. 당첨 인원은 총 400명으로 많다.",
-      "url": "https://www.suwon.go.kr:22834/mpropose/srvy/view.do?key=2305050012&srvySn=261217",
-      "sourceNote": "한푼줍줍 등재(2026-12-26) · 수원시"
     },
     {
       "id": "ebs-customer-satisfaction-survey-2026",
