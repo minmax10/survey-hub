@@ -1263,3 +1263,41 @@ input.big-num:focus { border-bottom-color: var(--ink); }
 @media (max-width: 560px) {
   .foot-in { flex-direction: column; align-items: flex-start; gap: 14px; }
 }
+
+/* 19) Korea Field Guide bridge (en hub → /en/korea/) ----------- */
+.kfg-bridge-card {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
+  gap: 4px 26px; margin-top: clamp(16px, 2.4vw, 26px);
+  padding: 18px 22px;
+  border: 1px solid var(--rule-2); border-left: 3px solid var(--c-keep);
+  border-radius: 0 10px 10px 0; background: var(--card);
+  transition: border-color .16s ease, transform .16s ease;
+}
+.kfg-bridge-card:hover { border-color: var(--ink); transform: translateY(-2px); }
+.kfg-bridge-kicker {
+  grid-column: 1; font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--c-keep);
+}
+.kfg-bridge-title {
+  grid-column: 1; margin-top: 3px;
+  font-family: var(--serif); font-size: clamp(21px, 2.4vw, 28px);
+  line-height: 1.12; letter-spacing: -.01em; color: var(--ink);
+}
+.kfg-bridge-desc {
+  grid-column: 1; margin-top: 4px; max-width: 68ch;
+  font-size: 14px; line-height: 1.55; color: var(--ink-2);
+}
+.kfg-bridge-go {
+  grid-column: 2; grid-row: 1 / span 3; align-self: center;
+  font-size: 13.5px; font-weight: 600; color: var(--ink); white-space: nowrap;
+  border-bottom: 1px solid currentColor;
+}
+.kfg-bridge-card:hover .kfg-bridge-go { color: var(--accent); }
+@media (max-width: 720px) {
+  .kfg-bridge-card { grid-template-columns: 1fr; }
+  .kfg-bridge-go { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 8px; }
+}
+
+.fg-more { margin: 8px 0 0; font-size: 13.5px; font-weight: 600; }
+.fg-more a { color: var(--ink); border-bottom: 1px solid currentColor; }
+.fg-more a:hover { color: var(--accent); }

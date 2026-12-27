@@ -50,6 +50,7 @@ def main() -> int:
         url_entry(SITE_URL + "en/", today, "weekly", "0.7"),
         url_entry(SITE_URL + "en/subscription-bleed.html", today, "weekly", "0.7"),
         url_entry(SITE_URL + "en/meeting-cost-calculator.html", today, "weekly", "0.7"),
+        url_entry(SITE_URL + "en/korea/", today, "weekly", "0.8"),
         url_entry(SITE_URL + "en/korea-first-30-days-checklist.html", today, "weekly", "0.7"),
         url_entry(SITE_URL + "en/korea-sourcing-precheck-guide.html", today, "weekly", "0.7"),
         url_entry(SITE_URL + "en/korea-troubleshooter.html", today, "weekly", "0.7"),
