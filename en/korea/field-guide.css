@@ -290,8 +290,11 @@ a.kfg-start-card:hover .kfg-start-cta span { transform: translateX(3px); }
 }
 .kfg-guide:hover .kfg-guide-go { border-bottom-color: var(--ink); }
 
+@media (max-width: 1000px) {
+  .kfg-guides.is-three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 760px) {
-  .kfg-guides { grid-template-columns: 1fr; }
+  .kfg-guides, .kfg-guides.is-three { grid-template-columns: 1fr; }
 }
 
 /* ---------- the working kits -------------------------------- */
