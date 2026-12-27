@@ -857,6 +857,20 @@ OVERRIDES: dict[str, dict] = {
     "highend-motors-yearend-follow-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글·공유"}},
     "jeonghee-dongmyeong-meal-voucher-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글 참여"}},
 
+    # 2026-12-27 14:00 회차 신규 12건
+    "gipfel-2026-awards-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "utilpick-open-coffee-event-2026": {"privacy": {"label": "구글폼·이메일", "level": "contact", "login": False, "fields": ["이메일"]}, "difficulty": {"level": "easy", "label": "쉬움", "note": "구글폼 의견 한 줄"}},
+    "yojeummal-ability-test-1-2026": {"privacy": {"label": "구글폼·이름·휴대전화·이메일", "level": "contact", "login": False, "fields": ["이름", "휴대전화", "이메일"]}, "difficulty": {"level": "normal", "label": "보통", "note": "구글폼 퀴즈 15문항"}},
+    "soodal-multispray-quiz-2026": {"privacy": {"label": "네이버폼·성명·휴대폰·이메일", "level": "contact", "login": False, "fields": ["성명", "휴대폰", "이메일"]}, "difficulty": {"level": "easy", "label": "쉬움", "note": "네이버폼 퀴즈 1문항·정보 입력"}},
+    "kocca-global-game-trend-vol79-survey-2026": {"privacy": {"label": "휴대전화번호", "level": "contact", "login": False, "fields": ["휴대전화번호"]}, "difficulty": {"level": "normal", "label": "보통", "note": "설문 약 5분"}},
+    "kyowon-winter-reading-event-2026": {"privacy": {"label": "이름·휴대폰", "level": "contact", "login": False, "fields": ["이름", "휴대폰"]}, "difficulty": {"level": "normal", "label": "보통", "note": "검색 결과 숫자 3개 찾기"}},
+    "samsungcnt-jobseeker-cheer-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "좋아요·친구 태그 응원 댓글"}},
+    "seongwoo-picturebook-pick-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "leesabae-newyear-wish-comment-2026": {"privacy": {"label": "유튜브 계정·구글폼·성명·연락처", "level": "contact", "login": True, "fields": ["성명", "연락처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "유튜브 댓글·구글폼 제출"}},
+    "kkaeal-threads-event2-2026": {"privacy": {"label": "스레드·인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "kiat-i-tube-shortform-quiz-2026": {"privacy": {"label": "SNS 계정·구글폼·인증 캡처", "level": "login", "login": True, "fields": ["인증 캡처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "숏폼 3편 시청·댓글·캡처 제출"}},
+    "vegemil-webzine-q4-word-quiz-2026": {"privacy": {"label": "이름·휴대폰·이메일", "level": "contact", "login": False, "fields": ["이름", "휴대폰", "이메일"]}, "difficulty": {"level": "normal", "label": "보통", "note": "웹진 낱말 퀴즈 3문제"}},
+
 }
 
 

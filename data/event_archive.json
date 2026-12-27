@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:02:59+09:00",
+ "updated": "2026-12-27T14:29:10+09:00",
  "note": "마감돼 surveys.json 에서 빠진 공고 기록. events/<id>.html 을 지우지 않고 마감 페이지로 다시 그린다.",
  "items": [
   {
@@ -418,6 +418,45 @@
    "tip": "동화 공모전 원고 마감은 1월 31일이다.",
    "url": "https://blog.naver.com/hsoobook/224531764282",
    "sourceNote": "이벤트모아 등재(2026-12-26) · 한솔수북 블로그"
+  },
+  {
+   "id": "utilpick-open-coffee-event-2026",
+   "title": "유틸픽(UtilPick) 오픈 기념 커피 기프티콘 추첨 이벤트 — 커피 기프티콘 (추첨)",
+   "organizer": "유틸픽(UtilPick)",
+   "category": "gift",
+   "tag": "이벤트",
+   "reward": "커피 기프티콘 (추첨·인원 미표기)",
+   "winners": "미공지",
+   "deadline": "2027-01-31T23:59:00+09:00",
+   "deadlineNote": "이벤트모아·깨알줍줍 등재(2026-12-27) · ~2027.01.31 · 발표 02.01",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "unknown",
+    "label": "공고 참조",
+    "note": "미공지"
+   },
+   "privacy": {
+    "label": "구글폼·이메일",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "이메일"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "구글폼 의견 한 줄"
+   },
+   "eligibility": [
+    "구글폼에 당첨 안내 받을 이메일 주소 입력",
+    "유틸픽에서 사용해 본 도구나 개선 의견 한 줄 작성",
+    "개인정보 수집·이용 및 새 소식 수신 동의(필수)"
+   ],
+   "summary": "유틸픽이 사이트 오픈을 기념해 1월 31일까지 커피 기프티콘 추첨 이벤트를 연다. 구글폼에 이메일 주소와 도구 사용 후기·개선 의견 한 줄을 남기면 추첨으로 커피 기프티콘을 준다.",
+   "tip": "당첨 안내는 2월 1일 이메일 개별 안내. 스레드·X 공유 링크를 남기면 추첨 우대(선택).",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc2dyD9TGRw6r-q5XXY4wgVqrWFwDh3ayo19sPBkJL2U1yWpg/viewform",
+   "sourceNote": "이벤트모아 등재(2026-12-27) · 유틸픽(UtilPick)"
   },
   {
    "id": "ri-ev-evaluation",
@@ -985,6 +1024,84 @@
    "tip": "네이버 블로그 로그인이 필요하다. 당첨자는 2027년 1월 18일 발표한다.",
    "url": "https://blog.naver.com/yuhancollege/224519206530",
    "sourceNote": "이벤트모아 등재(2026-12-24 20:23) · 유한대학교 블로그"
+  },
+  {
+   "id": "yojeummal-ability-test-1-2026",
+   "title": "요즘말 능력고사 1탄, 나는 몇 점? — 커피 쿠폰 (추첨)",
+   "organizer": "브라보 마이 라이프(이투데이피엔씨)",
+   "category": "vote",
+   "tag": "퀴즈",
+   "reward": "커피 쿠폰 (추첨·인원 미표기)",
+   "winners": "미공지",
+   "deadline": "2027-01-15T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재(2026-12-27) · ~2027.01.15",
+   "estimatedMinutes": 4,
+   "winChance": {
+    "level": "unknown",
+    "label": "공고 참조",
+    "note": "미공지"
+   },
+   "privacy": {
+    "label": "구글폼·이름·휴대전화·이메일",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "이름",
+     "휴대전화",
+     "이메일"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "구글폼 퀴즈 15문항"
+   },
+   "eligibility": [
+    "신조어 객관식 15문항 풀기 (점수와 관계없이 누구나 응모 가능)",
+    "선물 이벤트 응모 선택 → 개인정보 수집 동의",
+    "이름·휴대전화 번호·이메일 주소 입력"
+   ],
+   "summary": "브라보 마이 라이프가 1월 15일까지 신조어 복습 퀴즈 '요즘말 능력고사 1탄'을 연다. 객관식 15문항을 풀고 선물 이벤트에 응모하면 추첨으로 커피 쿠폰을 준다.",
+   "tip": "점수와 상관없이 응모할 수 있다. 마케팅 정보 수신 동의는 선택 사항.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdiSTxQnnhkIXU3uq_OpbLplxnTb5DFetv1thHoOKIOplbnXQ/viewform",
+   "sourceNote": "깨알줍줍 등재(2026-12-27) · 브라보 마이 라이프"
+  },
+  {
+   "id": "kkaeal-threads-event2-2026",
+   "title": "깨알뉴스 인스타·스레드 연동 이벤트 2탄 — 메가MGC커피 아이스 아메리카노 (5명)",
+   "organizer": "깨알뉴스",
+   "category": "vote",
+   "tag": "SNS 이벤트",
+   "reward": "메가MGC커피 아이스 아메리카노 (5명)",
+   "winners": "5명",
+   "deadline": "2027-01-15T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재(2026-12-27) · ~2027.01.15 · 발표 01.16",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "5명",
+    "count": 5
+   },
+   "privacy": {
+    "label": "스레드·인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "깨알뉴스 계정 팔로우·게시물 좋아요",
+    "한 줄 댓글 작성"
+   ],
+   "summary": "깨알줍줍 운영 계정 깨알뉴스가 인스타·스레드 연동 2탄 이벤트를 연다. 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 한 줄 댓글을 남기면 추첨으로 5명에게 메가MGC커피 아이스 아메리카노를 준다.",
+   "tip": "스레드 게시물이 원문이다. 스레드 계정 로그인이 필요해 직접 참여로 남겼다.",
+   "url": "https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN",
+   "sourceNote": "이벤트모아 등재(2026-12-27) · 깨알뉴스 스레드"
   },
   {
    "id": "breadbarbershop-heart-cert-2026",
@@ -1857,6 +1974,47 @@
    "sourceNote": "이벤트하우스 신규 등재(2026-12-25, no 324004) · 베베페어 인스타그램 소문내기"
   },
   {
+   "id": "kyowon-winter-reading-event-2026",
+   "title": "교원 빨간펜 겨울독서 이벤트 — 숨겨진 비밀 암호를 찾아라! (도미노·투썸·스타벅스)",
+   "organizer": "교원 빨간펜",
+   "category": "vote",
+   "tag": "퀴즈",
+   "reward": "도미노 포테이토 피자+콜라 (10명)·투썸 스트로베리 초코 생크림 (5명)·스타벅스 카페라떼 (20명)",
+   "winners": "35명",
+   "deadline": "2027-01-10T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재(2026-12-27) · ~2027.01.10",
+   "estimatedMinutes": 3,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "35명",
+    "count": 35
+   },
+   "privacy": {
+    "label": "이름·휴대폰",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "이름",
+     "휴대폰"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "검색 결과 숫자 3개 찾기"
+   },
+   "eligibility": [
+    "이벤트 페이지에서 '겨울방학·스웨터·새해' 검색 결과 숫자 3개 찾기",
+    "이름·휴대폰 번호 입력 후 개인정보 동의",
+    "응모하기 제출"
+   ],
+   "summary": "교원 빨간펜이 1월 10일까지 겨울독서 이벤트를 연다. 빨간펜 전집 검색 페이지에서 '겨울방학·스웨터·새해' 검색 결과 숫자를 찾아 입력하고 이름·휴대폰 번호를 남기면 추첨으로 도미노 피자 10명, 투썸 케이크 5명, 스타벅스 카페라떼 20명에게 경품을 준다.",
+   "tip": "숫자 3개는 교원 빨간펜 도서 검색 페이지의 검색 결과 수에서 확인해야 한다.",
+   "url": "https://www.kyowonedu.com/KEP/EVT/2026/WINTERCODE.jsp",
+   "sourceNote": "깨알줍줍 등재(2026-12-27) · 교원 빨간펜"
+  },
+  {
    "id": "aded-burger-fgd-2026",
    "title": "패스트푸드 버거 관련 좌담회",
    "organizer": "리서치 패널(aded)",
@@ -2156,6 +2314,48 @@
    "tip": "1인 1회 참여. 수집하는 개인정보는 인스타그램 아이디뿐이고, 당첨 안내는 HUG 공식 인스타그램과 DM으로 온다.",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScgSVZiAuQOa5H44zxdcx5tj3K1AKP8kQZYl67k1FlW9zwoCQ/viewform",
    "sourceNote": "이벤트모아 등재(2026-12-25 17:32) · HUG 인스타그램·구글폼"
+  },
+  {
+   "id": "soodal-multispray-quiz-2026",
+   "title": "수달코리아 신제품 '멀티 스프레이' 출시 기념 퀴즈 — 스타벅스 5만원권 (3명)·3만원권 (5명)·멀티 스프레이 (100명)",
+   "organizer": "수달코리아",
+   "category": "vote",
+   "tag": "퀴즈",
+   "reward": "스타벅스 5만원권 3명·3만원권 5명·멀티 스프레이 100명",
+   "winners": "108명",
+   "deadline": "2027-01-08T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재(2026-12-27) · ~2027.01.08 · 발표 01.15",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "high",
+    "label": "높음",
+    "note": "108명",
+    "count": 108
+   },
+   "privacy": {
+    "label": "네이버폼·성명·휴대폰·이메일",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "성명",
+     "휴대폰",
+     "이메일"
+    ]
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "네이버폼 퀴즈 1문항·정보 입력"
+   },
+   "eligibility": [
+    "네이버폼에서 신제품 이름 맞히기 (정답: 멀티 스프레이)",
+    "멀티 스프레이를 사용할 곳 한 줄 작성",
+    "성함·휴대폰·이메일 입력 후 제출"
+   ],
+   "summary": "수달코리아가 신제품 '멀티 스프레이' 출시를 기념해 1월 8일까지 퀴즈 이벤트를 연다. 네이버폼에 정답과 사용 계획을 적으면 추첨으로 스타벅스 5만원권 3명, 3만원권 5명, 멀티 스프레이 100명에게 경품을 준다.",
+   "tip": "발표는 1월 15일. 네이버 로그인 없이 제출할 수 있다.",
+   "url": "https://form.naver.com/response/APdqZKtiNhC",
+   "sourceNote": "깨알줍줍 등재(2026-12-27) · 수달코리아"
   },
   {
    "id": "gwangmyeong-citizen-dialogue-survey-2027",
@@ -5472,6 +5672,44 @@
    "tip": "공식 응모는 강진군 페이스북 게시물 댓글로 진행된다.",
    "url": "https://www.facebook.com/gangjingun.page/posts/pfbid04yfyXswaoh6ewAqLn8NbtBN1VvTabdgLMbEmSRgZRGC4WQhaxrPYhXCSxW3P82dgl",
    "sourceNote": "이벤트모아 등재(2026-12-26) · 강진군청 페이스북"
+  },
+  {
+   "id": "samsungcnt-jobseeker-cheer-comment-2026",
+   "title": "삼성물산 상사부문 취준생 응원 댓글 이벤트 — 교보문고 1만원권 (20명)",
+   "organizer": "삼성물산 상사부문",
+   "category": "vote",
+   "tag": "댓글",
+   "reward": "교보문고 1만원권 (20명)",
+   "winners": "20명",
+   "deadline": "2027-01-03T23:59:00+09:00",
+   "deadlineNote": "이벤트로 등재(2026-12-27) · ~2027.01.03",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "좋아요·친구 태그 응원 댓글"
+   },
+   "eligibility": [
+    "게시물 좋아요 후 친구를 태그해 응원 댓글 작성",
+    "본인과 태그한 친구 모두 해당 계정 팔로우",
+    "스토리 공유 시 당첨 확률 UP(선택)"
+   ],
+   "summary": "삼성물산 상사부문이 1월 3일까지 취준생 응원 댓글 이벤트를 연다. 게시물에 좋아요를 누르고 친구를 태그해 응원 댓글을 남기면 추첨으로 20명에게 교보문고 1만원권을 준다.",
+   "tip": "친구 태그가 필수 조건이라 임의로 태그하지 않고 직접 참여로 남겼다.",
+   "url": "https://www.instagram.com/p/DgZWBTkNJLJ/",
+   "sourceNote": "이벤트로 등재(2026-12-27) · 삼성물산 상사부문 인스타그램"
   },
   {
    "id": "jeonghee-dongmyeong-meal-voucher-2026",
@@ -13872,6 +14110,86 @@
    "sourceNote": "한푼줍줍 등재(2026-12-27) · 프린트리 인스타그램"
   },
   {
+   "id": "kocca-global-game-trend-vol79-survey-2026",
+   "title": "한국콘텐츠진흥원 글로벌 게임산업 트렌드 Vol.79 만족도 조사 — 배달의민족 2만원권 (20명)·키캡 키링 (10명)",
+   "organizer": "한국콘텐츠진흥원(KOCCA)",
+   "category": "vote",
+   "tag": "설문",
+   "reward": "배달의민족 2만원권 (20명) · KOCCA LED 키캡 키링 (10명)",
+   "winners": "30명",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재(2026-12-27) · 2026.11.02 ~ 12.31",
+   "estimatedMinutes": 5,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "30명",
+    "count": 30
+   },
+   "privacy": {
+    "label": "휴대전화번호",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "휴대전화번호"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "설문 약 5분"
+   },
+   "eligibility": [
+    "응답자 정보(유입 경로·성별·연령·직업) 선택",
+    "전반·기사별 만족도와 관심도 응답, 자유 의견 작성",
+    "경품 응모 개인정보 동의 후 휴대전화번호 입력"
+   ],
+   "summary": "한국콘텐츠진흥원이 12월 31일까지 「글로벌 게임산업 트렌드」 Vol.79 만족도 조사를 연다. 설문에 응답하고 경품 응모에 동의하면 추첨으로 배달의민족 2만원권 20명, LED 키캡 키링 10명에게 경품을 준다.",
+   "tip": "한 사람 1회 응모. 키캡 키링 당첨자는 배송지 입력 링크를 문자로 안내한다.",
+   "url": "https://kocca.kr/global/2026_9+10/survey.html",
+   "sourceNote": "깨알줍줍 등재(2026-12-27) · 한국콘텐츠진흥원(KOCCA)"
+  },
+  {
+   "id": "vegemil-webzine-q4-word-quiz-2026",
+   "title": "정식품 웹진 4분기 낱말 퀴즈 — 백화점 상품권 5만원권 등 (추첨)",
+   "organizer": "정식품",
+   "category": "vote",
+   "tag": "퀴즈",
+   "reward": "모바일 백화점 상품권 5만원권 · 넬보스코 쿠키 3종 세트 · GS모바일 상품권 5,000원 (추첨)",
+   "winners": "미공지",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "deadlineNote": "깨알줍줍 등재(2026-12-27) · ~12.31 · 2027년 1분기 발표",
+   "estimatedMinutes": 5,
+   "winChance": {
+    "level": "unknown",
+    "label": "공고 참조",
+    "note": "미공지"
+   },
+   "privacy": {
+    "label": "이름·휴대폰·이메일",
+    "level": "contact",
+    "login": false,
+    "fields": [
+     "이름",
+     "휴대폰",
+     "이메일"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "웹진 낱말 퀴즈 3문제"
+   },
+   "eligibility": [
+    "정식품 웹진 Q4_2026 이벤트 페이지에서 낱말 퀴즈 3문제 풀기",
+    "이름·휴대폰·이메일 입력 후 제출"
+   ],
+   "summary": "정식품이 12월 31일까지 웹진 「건강한 사람들의 건강한 이야기」 4분기 낱말 퀴즈를 연다. 웹진에서 퀴즈 3문제의 정답을 찾아 이름·휴대폰·이메일과 함께 제출하면 추첨으로 백화점 상품권 5만원권 등의 경품을 준다.",
+   "tip": "당첨자 발표는 2027년 1분기. 웹진 이벤트 페이지는 스크립트로 열려 자동 응모를 진행하지 못했다.",
+   "url": "https://www.vegemil.co.kr/webzine/event/Q4_2026",
+   "sourceNote": "깨알줍줍 등재(2026-12-27) · 정식품 웹진"
+  },
+  {
    "id": "geumgang-fine-dust-ox-quiz-2026",
    "title": "제8차 미세먼지 계절관리제 시민과 함께하는 OX 퀴즈 — 추첨 50명",
    "organizer": "금강유역환경청",
@@ -16361,6 +16679,44 @@
    "tip": "공유와 '참여 완료' 댓글이 조건. 1인 1계정 응모. 발표는 12월 31일.",
    "url": "https://www.instagram.com/reel/Dg_6uFaSLXz/",
    "sourceNote": "한푼줍줍 등재(2026-12-27) · 하이엔드모터스 인스타그램"
+  },
+  {
+   "id": "seongwoo-picturebook-pick-comment-2026",
+   "title": "도서출판 성우 주니어 그림책 선택 댓글 이벤트 — 투썸플레이스 5천원권 (20명)",
+   "organizer": "도서출판 성우 주니어",
+   "category": "vote",
+   "tag": "댓글",
+   "reward": "투썸플레이스 5천원권 (20명)",
+   "winners": "20명",
+   "deadline": "2026-12-30T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재(2026-12-27) · ~12.30 · 발표 01.08",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "도서출판 성우 주니어 공식 인스타그램 팔로우",
+    "이벤트 게시물 좋아요",
+    "마음에 드는 그림책과 선택한 이유를 댓글로 작성 (릴라팝·꿈틀이 첫 과학·사랑해 중 택1)"
+   ],
+   "summary": "도서출판 성우 주니어가 12월 30일까지 새해 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤, 마음에 드는 그림책과 고른 이유를 댓글로 남기면 추첨으로 20명에게 투썸플레이스 5천원권을 준다.",
+   "tip": "친구 태그·공유·저장은 추가 당첨 기회. 발표는 1월 8일 개별 메시지. 원문 게시물은 슈퍼투데이 경유라 접속이 막혀 확인하지 못했다.",
+   "url": "https://eventmoa.net/event/24937",
+   "sourceNote": "이벤트모아 등재(2026-12-27) · 도서출판 성우 주니어"
   },
   {
    "id": "eoli-snow-prediction-comment-2026",
@@ -20038,6 +20394,87 @@
    "tip": "당첨자 발표는 2027년 1월 중. 1인 1계정만 인정된다.",
    "url": "https://www.instagram.com/p/DhAND4CNDsd/",
    "sourceNote": "한푼줍줍 등재(2026-12-27) · BNK경남은행 인스타그램"
+  },
+  {
+   "id": "leesabae-newyear-wish-comment-2026",
+   "title": "이사배 신년 댓글 이벤트 — 신세계 상품권 10만원권 (10명)",
+   "organizer": "이사배(RISABAE)",
+   "category": "vote",
+   "tag": "유튜브댓글",
+   "reward": "신세계 상품권 10만원권 (10명)",
+   "winners": "10명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재(2026-12-27) · ~12.29 · 발표 01.05",
+   "estimatedMinutes": 2,
+   "winChance": {
+    "level": "low",
+    "label": "낮음",
+    "note": "10명",
+    "count": 10
+   },
+   "privacy": {
+    "label": "유튜브 계정·구글폼·성명·연락처",
+    "level": "contact",
+    "login": true,
+    "fields": [
+     "성명",
+     "연락처"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "유튜브 댓글·구글폼 제출"
+   },
+   "eligibility": [
+    "이사배 유튜브 '풍요의 도깨비' 신년 영상에 올 한 해 잘한 일·2027년 소망 댓글 남기기",
+    "구글폼에 유튜브 닉네임과 댓글 내용·성함·연락처 입력",
+    "개인정보 활용 동의 후 제출"
+   ],
+   "summary": "이사배(RISABAE) 유튜브 채널이 12월 29일까지 신년 이벤트를 연다. '풍요의 도깨비' 영상에 올 한 해 잘한 일과 새해 소망을 댓글로 남기고 구글폼을 작성하면 추첨으로 10명에게 신세계 상품권 10만원권을 준다.",
+   "tip": "발표는 1월 5일 고정 댓글. 당첨자는 기간 내 정보를 입력하지 않으면 당첨이 취소된다.",
+   "url": "https://www.youtube.com/watch?v=5zToFoclKBs",
+   "sourceNote": "이벤트모아 등재(2026-12-27) · 이사배 유튜브"
+  },
+  {
+   "id": "kiat-i-tube-shortform-quiz-2026",
+   "title": "KIAT i-Tube 숏폼 비밀번호 퀴즈 이벤트 — 투썸 스초생 케이크 (10명)·올리브영 1만원권 (20명)",
+   "organizer": "KIAT 한국산업기술진흥원",
+   "category": "vote",
+   "tag": "퀴즈",
+   "reward": "투썸플레이스 스초생 케이크 (10명), 올리브영 기프트카드 1만원권 (20명)",
+   "winners": "30명",
+   "deadline": "2026-12-29T23:59:00+09:00",
+   "deadlineNote": "이벤트모아 등재(2026-12-27) · ~12.29 · 발표 12.30",
+   "estimatedMinutes": 5,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "30명",
+    "count": 30
+   },
+   "privacy": {
+    "label": "SNS 계정·구글폼·인증 캡처",
+    "level": "login",
+    "login": true,
+    "fields": [
+     "인증 캡처"
+    ]
+   },
+   "difficulty": {
+    "level": "normal",
+    "label": "보통",
+    "note": "숏폼 3편 시청·댓글·캡처 제출"
+   },
+   "eligibility": [
+    "공식 SNS 팔로우·좋아요",
+    "i-Tube 숏폼 3편 시청 후 세 자리 정답을 댓글로 남기기",
+    "구글폼에 인증 캡처 제출"
+   ],
+   "summary": "한국산업기술진흥원이 12월 29일까지 i-Tube 숏폼 비밀번호 퀴즈 이벤트를 연다. 공식 SNS를 팔로우하고 숏폼 3편을 본 뒤 세 자리 정답을 댓글로 남기고 구글폼에 인증 캡처를 제출하면 추첨으로 30명에게 경품을 준다.",
+   "tip": "댓글·인증 캡처 제출까지 해야 참여 완료. 발표는 12월 30일.",
+   "url": "https://www.facebook.com/share/p/1AK8qeRFSR",
+   "sourceNote": "이벤트모아 등재(2026-12-27) · KIAT 페이스북"
   },
   {
    "id": "aded-health-supplement-fgd-2026",
@@ -33041,6 +33478,43 @@
    "tip": "댓글 캡처본을 네이버폼에 제출해야 해서 직접 참여로 남겼다. 발표는 12월 30일.",
    "url": "https://www.instagram.com/p/DhB8xOukrg2/",
    "sourceNote": "한푼줍줍 등재(2026-12-26) · 디모 인스타그램·네이버 블로그"
+  },
+  {
+   "id": "gipfel-2026-awards-comment-2026",
+   "title": "기펠 2026 GIPFEL AWARDS 댓글 시상 이벤트 — 아이스 아메리카노 (20명)",
+   "organizer": "기펠(GIPFEL)",
+   "category": "vote",
+   "tag": "댓글",
+   "reward": "아이스 아메리카노 (20명)",
+   "winners": "20명",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "deadlineNote": "한푼줍줍 등재(2026-12-27) · ~12.27 · 발표 12.28",
+   "estimatedMinutes": 1,
+   "winChance": {
+    "level": "mid",
+    "label": "보통",
+    "note": "20명",
+    "count": 20
+   },
+   "privacy": {
+    "label": "인스타그램 계정",
+    "level": "login",
+    "login": true,
+    "fields": []
+   },
+   "difficulty": {
+    "level": "easy",
+    "label": "쉬움",
+    "note": "팔로우·좋아요·댓글"
+   },
+   "eligibility": [
+    "@gipfel_kr 인스타그램 팔로우 + 게시글 좋아요",
+    "4개 부문 중 하나를 골라 추천 이유를 댓글로 작성 (예: [추천] 제품명 / 한 줄 이유)"
+   ],
+   "summary": "기펠이 12월 27일까지 2026 GIPFEL AWARDS 댓글 시상 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시글에 좋아요를 누른 뒤, 4개 부문 중 하나를 골라 추천 이유를 댓글로 남기면 추첨으로 20명에게 아이스 아메리카노를 준다.",
+   "tip": "댓글은 '[추천] 제품명 / 한 줄 이유' 형식. 발표는 12월 28일.",
+   "url": "https://www.instagram.com/p/DhMUl1vGQdn/",
+   "sourceNote": "한푼줍줍 등재(2026-12-27) · 기펠(GIPFEL) 인스타그램"
   },
   {
    "id": "gangnam-culture-foundation-pr-survey-2026",
