@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 보안 헤더: 애드센스(adsbygoogle.js·Mediapartners-Google)와 폰트 CDN을 막지 않는 범위에서 설정 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://*.google.com https://www.gstatic.com https://*.gstatic.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.googleadservices.com https://cdn.jsdelivr.net https://challenges.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com https://www.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://*.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://cdn.jsdelivr.net https://challenges.cloudflare.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'self' https: https://challenges.cloudflare.com; media-src 'self'; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), idle-detection=(), screen-wake-lock=(), accelerometer=(), gyroscope=(), magnetometer=(), display-capture=(), interest-cohort=(), browsing-topics=()">
+<title>AI가 내 이름으로 일하면, 책임은 누가 지나 | 앤서픽</title>
+<meta name="description" content="AI 에이전트에게 이름표를 붙이는 KYA가 늘고 있습니다. 공개 문서 135건 중 행위를 본인 승인에 묶은 건 26건뿐이고, 에이전트 뒤의 모델을 적은 업계 문서는 0건이었습니다. 홉스가 말한 승인과, 사용자를 '본인'으로 부르는 함정.">
+<meta name="author" content="앤서픽">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://minmax10.com/guides/ai-agent-accountability.html">
+<meta name="google-adsense-account" content="ca-pub-1010841568199131">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1010841568199131" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4FF2WR5F5H"></script>
+<!-- GA4: CSP 때문에 인라인 대신 외부 파일로 큐를 채운다 -->
+<script src="../js/ga.js"></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="앤서픽">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="AI가 내 이름으로 일하면, 책임은 누가 지나">
+<meta property="og:description" content="이름표는 누가 허락했고 누가 답할지 알려 주지 않습니다. 문서 135건이 무엇을 묶고 무엇을 비워 두었는지, 사용자를 '본인'으로 놓는 설계가 왜 책임만 넘길 수 있는지 두 논문으로 읽었습니다.">
+<meta property="og:url" content="https://minmax10.com/guides/ai-agent-accountability.html">
+<meta property="og:image" content="https://minmax10.com/assets/guides/ai-agent-accountability-1.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="이름·위임·기록·이의제기 네 칸 — 이름은 기계를 운영자에게 묶고, 위임은 135건 중 26건, 모델은 업계 소프트웨어 문서 44건 중 0건, 통제 방식은 135건 중 10건에만 기록됐다">
+<meta property="article:published_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI가 내 이름으로 일하면, 책임은 누가 지나">
+<meta name="twitter:description" content="이름표는 누가 허락했고 누가 답할지 알려 주지 않습니다. 문서 135건 중 승인 기록 26건, 모델 0건, 통제 방식 10건 — 두 논문이 가리키는 것.">
+<meta name="twitter:image" content="https://minmax10.com/assets/guides/ai-agent-accountability-1.webp">
+
+<meta name="theme-color" content="#f6f2ea">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../css/style.css?v=20261226a">
+<link rel="stylesheet" href="../css/doc.css?v=20261218f">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://minmax10.com/guides/ai-agent-accountability.html#article",
+      "headline": "AI가 내 이름으로 일하면, 책임은 누가 지나",
+      "description": "이름표는 누가 허락했고 누가 답할지 알려 주지 않습니다. 문서 135건이 무엇을 묶고 무엇을 비워 두었는지, 사용자를 '본인'으로 놓는 설계가 왜 책임만 넘길 수 있는지 두 논문으로 읽었습니다.",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "inLanguage": "ko-KR",
+      "articleSection": "특집 · 스콜라십",
+      "author": {
+        "@type": "Organization",
+        "name": "앤서픽",
+        "url": "https://minmax10.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "앤서픽",
+        "url": "https://minmax10.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://minmax10.com/og-image.png"
+        }
+      },
+      "image": [
+        "https://minmax10.com/assets/guides/ai-agent-accountability-1.webp",
+        "https://minmax10.com/assets/guides/ai-agent-accountability-2.webp"
+      ],
+      "mainEntityOfPage": "https://minmax10.com/guides/ai-agent-accountability.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "앤서픽",
+          "item": "https://minmax10.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "매거진",
+          "item": "https://minmax10.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI가 내 이름으로 일하면, 책임은 누가 지나"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">앤서픽</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="/">공고 목록</a>
+      <a href="/events/">전체 공고</a>
+      <a href="/guides/" aria-current="page">매거진</a>
+      <a href="/indie/">인디 랩</a>
+      <a href="/about.html">소개</a>
+      <a href="/en/" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="guide">
+    <p class="mag-kicker"><a href="./">앤서픽 매거진</a> · 특집</p>
+    <h1>AI가 내 이름으로 일하면, 책임은 누가 지나</h1>
+    <p class="guide-meta"><span>발행 2026.12.27</span><span>특집 · 스콜라십</span><span>앤서픽 편집부</span></p>
+
+    <div class="prose">
+      <p class="guide-lede">
+        AI 비서한테 카드를 맡기는 이야기를 며칠 전 이 매거진에서 했다. 이번에는 다른 각도에서 같은 문제를 본다. AI가 내 이름으로 메일을 보내고, 물건을 사고, 예약을 잡는다. 가정용 로봇이 물건을 옮기고, 자율주행차가 손님을 태운다. 이 일이 잘못됐을 때 남는 질문은 늘 셋이다. 누가 허락했나, 누가 책임지나, 누구한테 따질 수 있나.
+      </p>
+
+      <h2 id="actor-author">홉스는 이름보다 승인을 먼저 봤다</h2>
+      <p>
+        1651년 《리바이어던》 16장에서 홉스는 이 질문에 답했다. 다른 사람의 말과 행동을 대신하는 사람을 '배우(Actor)'라 하고, 그 말과 행동을 자기 것으로 인정하는 사람을 '저자(Author)'라 했다. 배우가 위임받은 범위 안에서 맺은 약속은 저자를 묶고, 그 범위를 넘으면 묶지 못한다. 책임을 만드는 건 이름표가 아니라 승인이다.
+      </p>
+
+      <h2 id="names">이름표는 많은데 승인 기록은 없다</h2>
+      <p>
+        각국 정부와 업계는 AI에게 이름을 붙여 주는 데 열심이다. 지난 특집에서 다룬 KYA(Know Your Agent)가 대표적이다. 미국 리하이대의 한징 시(Shi Hanjing)가 12월 15일 arXiv에 올린 「이름은 있는데 위임은 없다(Names Without Mandates)」는 이 인프라가 실제로 무엇을 묶는지 문서로 따졌다. 2022년부터 2026년까지 공개된 관련 문서 135건(소프트웨어 에이전트 55, 로봇 40, 자율주행차 40)을 11개 항목으로 코드화했다.
+      </p>
+      <p>
+        어느 영역에서든 문서는 기계를 운영자에게 묶는다. 그런데 특정 행위를 본인의 승인에 묶은 문서는 135건 중 26건뿐이다. 결제 문서 12건 가운데 8건은 승인을 기록했지만, 이름 등록과 웹 접속 문서 22건은 한 건도 없었다. 에이전트 뒤의 모델을 적은 업계 문서는 44건 중 0건, 행위 순간에 사람이 조종했는지 기계가 했는지를 적은 문서는 135건 중 10건이다. 로봇과 자율주행차 문서 80건 중 42건은 피해가 났을 때 누가 답할지 아예 적지 않는다. 책임자를 적은 민간 약관 10건 중 9건은 책임을 사용자에게 지우고, 공공법 27건 중 21건은 기업·제조사·보험사에 돌린다.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guides/ai-agent-accountability-1.webp" width="1200" height="675" alt="이름·위임·기록·이의제기 네 칸 — 이름은 기계를 운영자에게 묶고, 위임은 135건 중 26건, 모델은 업계 소프트웨어 문서 44건 중 0건, 통제 방식은 135건 중 10건에만 기록됐다" loading="lazy" decoding="async">
+        <figcaption>문서 135건에서 '이름'은 기계를 운영자에게 묶지만, 이 행위를 본인이 승인했다는 기록(위임)은 26건뿐입니다. 에이전트 뒤의 모델을 적은 업계 문서는 44건 중 0건, 통제 방식을 적은 문서는 10건이었습니다. <span class="fig-source">자료: Hanjing Shi, Names Without Mandates, arXiv:2612.23936 (2026)</span></figcaption>
+      </figure>
+
+      <h2 id="claims">기록은 청구권을 따라간다</h2>
+      <p>
+        카드 결제처럼 이의를 제기할 길이 있는 곳에 승인 기록이 붙는다. 이의제기 경로를 연 업계 문서일수록 특정 행위를 승인에 묶는 경우가 4배 많았다(p=0.028). 공공법은 순서가 달랐다. 61건 중 25건이 신고나 소송 같은 경로를 열어 줬지만, 그중 그 행위를 기록한 문서는 4건이었다. 로보택시 충돌 보고서 17건은 처음엔 모두 영업비밀이라며 가려졌는데, 공개된 뒤 보니 2건은 원격 조종사가 운전하던 중 난 사고였다.
+      </p>
+
+      <h2 id="principal">사용자를 '본인'이라 부르면</h2>
+      <p>
+        그렇다고 사용자를 '본인(Principal)' 자리에 앉히는 게 답도 아니다. 12월 7일 arXiv에 올라온 「AI 에이전트는 에이전트가 아니다(AI Agents Are Not Agents)」는 워싱턴대 인영 청(Inyoung Cheong) 등 8명이 학술·정책·실무 문헌 62건을 검토해 쓴 논문이다. 최근 연구와 정책에는 AI 에이전트를 공급자와 별개로 보고 사용자를 그 주인 자리에 놓는 흐름이 있다. 논문은 이를 '신탁적 전환'이라 부른다.
+      </p>
+      <p>
+        대리법에서 본인 자리는 보호만 주지 않는다. 대리인이 권한 안에서 맺은 계약은 본인을 묶고, 사용자가 통제하지 못한 대리인의 잘못으로 제3자에게 책임을 질 수도 있다. 항공사 챗봇이 잘못된 요금을 안내한 사건(Moffatt v. Air Canada)에서 법정은 챗봇을 항공사와 떼어 놓지 않았고, 채용 스크리닝 AI 소송(Mobley v. Workday)에서는 고용주가 본인이고 지원자는 제3자라고 본다. 실제로 에이전트를 움직이는 쪽은 시스템 프롬프트와 권한·도구·운영 정책을 쥔 플랫폼이다. 배포된 시스템 프롬프트 88개를 감사한 연구에서는 약 40%가 사용자 이익과 어긋날 수 있는 지시를 담고 있었다.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guides/ai-agent-accountability-2.webp" width="1200" height="675" alt="대리법의 본인 자리와 실제 통제권 비교 — 본인은 충실의무·주의의무 보호를 받지만 권한 안 계약과 통제하지 못한 대리인의 잘못으로 제3자 피해 책임을 질 수 있고, 시스템 프롬프트와 권한은 플랫폼이 쥔다" loading="lazy" decoding="async">
+        <figcaption>대리법에서 본인 자리는 보호와 함께 책임을 안깁니다. 그런데 에이전트를 실제로 움직이는 시스템 프롬프트와 권한은 플랫폼이 쥐고 있습니다. <span class="fig-source">자료: Inyoung Cheong et al., AI Agents Are Not Agents, arXiv:2612.11930 (2026) · 인용: Lin et al. (2026)</span></figcaption>
+      </figure>
+
+      <h2 id="what-next">이름표 다음에 남는 질문</h2>
+      <p>
+        두 논문이 가리키는 곳은 같다. 이름표는 이 기계가 누구인지 알려 줄 뿐, 이번 일을 누가 허락했고 누가 답하고 어디에 이의를 제기할지는 알려 주지 않는다. 사용자를 '본인'이라 부르는 것도 그 뒤의 통제권을 보지 않으면 보호는커녕 책임만 넘어온다.
+      </p>
+      <p>
+        다음에 AI에게 예약이나 결제를 맡길 때 세 가지를 물어보자. 이번 일을 내가 승인했다는 기록이 남는지, 그 기록을 나도 볼 수 있는지, 잘못됐을 때 어디에 따질 수 있는지. 홉스에게 책임을 만든 건 이름이 아니라 승인이었다.
+      </p>
+
+      <h2 id="references">참고 문헌 <span class="refs-lang">Scholarship References</span></h2>
+      <p class="refs-note">본문의 수치와 주장은 아래 논문 두 편과 홉스의 원문에서 가져왔습니다. 모든 항목은 2026년 12월 27일에 원문을 열어 확인했습니다.</p>
+      <ol class="refs">
+        <li>Shi, H. (2026). Names Without Mandates: Who Answers When Machines Act in Someone's Name, from AI Agents to Robots and Autonomous Vehicles. <em>arXiv</em>:2612.23936. <a href="https://arxiv.org/abs/2612.23936" target="_blank" rel="noopener">arxiv.org/abs/2612.23936</a></li>
+        <li>Cheong, I., Hua, W., Zhang, J., Mahari, R., South, T., He, Z., Pentland, A., &amp; Pei, J. (2026). AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation. <em>arXiv</em>:2612.11930. <a href="https://arxiv.org/abs/2612.11930" target="_blank" rel="noopener">arxiv.org/abs/2612.11930</a></li>
+        <li>Hobbes, T. (1651). <em>Leviathan</em>, Chapter XVI: Of Persons, Authors, and Things Personated. Project Gutenberg eBook #3207. <a href="https://www.gutenberg.org/ebooks/3207" target="_blank" rel="noopener">gutenberg.org/ebooks/3207</a></li>
+      </ol>
+    </div>
+
+    <nav class="guide-pager" aria-label="이전·다음 글">
+      <a href="musk-first-principles.html">
+        <span class="dir">← 앞선 특집</span>
+        <strong>일론 머스크는 100만 달러를 만들기 전에 두려움부터 숫자로 적었다</strong>
+      </a>
+    </nav>
+
+    <div class="guide-foot">
+      <p class="guide-source">이 글은 2026년 12월 27일까지 arXiv에 공개된 논문 두 편(Hanjing Shi, arXiv:2612.23936 · Inyoung Cheong 등, arXiv:2612.11930)과 홉스 《리바이어던》 16장을 직접 읽고 썼습니다. 문서 분류와 수치는 논문 저자가 밝힌 공개 문서 135건 코퍼스 기준입니다. 이 사이트는 설문 응답을 대행하지 않고, 당첨이나 수익을 보장하지 않습니다.</p>
+      <ul class="related">
+        <li><a href="agent-permission-revocation.html"><span>AI 비서한테 카드 맡기는 세상, "그만 써" 한마디가 안 통하는 이유</span></a></li>
+        <li><a href="kya-agent-identity.html"><span>KYC에서 KYA로 — AI 에이전트는 누구를 대신하는가</span></a></li>
+        <li><a href="kya-agentic-payments.html"><span>AI가 대신 돈을 낼 때, 은행은 무엇을 믿을까</span></a></li>
+        <li><a href="zkp-next-web.html"><span>신원은 안 밝히고 '사람'만 증명하는 법 — 영지식 증명은 어디까지 왔나</span></a></li>
+      </ul>
+      <p class="guide-bottom"><a href="../">공고 목록 보기</a></p>
+    </div>
+    <section id="comments" class="comments" data-slug="ai-agent-accountability" data-turnstile-sitekey="0x4AAAAAAGn4G2dHAVhLA7af" aria-labelledby="comments-title">
+      <div class="comments-head">
+        <h2 class="comments-title" id="comments-title">댓글<span class="comments-count" data-count hidden></span></h2>
+        <p class="comments-note">이름과 비밀번호만으로 남길 수 있습니다. 비밀번호는 댓글을 지울 때만 쓰고, 되돌릴 수 없는 형태로 저장합니다. 이메일은 받지 않습니다.</p>
+      </div>
+      <form class="comment-form" novalidate>
+        <div class="comment-fields">
+          <p class="comment-field">
+            <label for="comment-nick">이름</label>
+            <input id="comment-nick" name="nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="1~20자" required>
+          </p>
+          <p class="comment-field">
+            <label for="comment-pass">삭제용 비밀번호</label>
+            <input id="comment-pass" name="password" type="password" maxlength="20" autocomplete="new-password" placeholder="4~20자" required>
+          </p>
+        </div>
+        <p class="comment-field">
+          <label for="comment-body">댓글</label>
+          <textarea id="comment-body" name="content" rows="4" maxlength="1000" placeholder="이 글에 대한 생각을 남겨 주세요." required></textarea>
+        </p>
+        <div class="comment-foot">
+          <div class="comment-turnstile" data-turnstile></div>
+          <button class="comment-submit" type="submit">댓글 남기기</button>
+        </div>
+        <p class="comment-status" data-status role="status" aria-live="polite" hidden></p>
+      </form>
+      <ol class="comment-list" data-list></ol>
+      <p class="comment-empty" data-empty>아직 댓글이 없습니다. 첫 댓글을 남겨 보세요.</p>
+      <noscript><p class="comments-note">댓글은 자바스크립트를 켜야 볼 수 있습니다.</p></noscript>
+    </section>
+
+  
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="푸터 메뉴">
+      <a href="../" class="strong">공고 목록</a>
+      <a href="./">매거진</a>
+      <a href="../indie/">인디 랩</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+    </nav>
+    <p class="footer-legal">
+      © 2026 앤서픽. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
+      광고는 구글 애드센스를 통해 게재될 수 있으며, 광고임을 알아볼 수 있게 표시합니다.
+    </p>
+    <p class="footer-badges" aria-label="디렉토리 등재 배지">
+      <a href="https://curlship.com" target="_blank" rel="noopener"><img src="https://curlship.com/badge.svg" alt="Listed on CurlShip" width="120" height="20" loading="lazy"></a>
+      <a href="https://botpages.net/" target="_blank" rel="noopener"><img src="https://botpages.net/badge-dark.svg" alt="BotPages" width="74" height="20" loading="lazy"></a>
+      <a href="https://x402-list.com/services/answerpick-x402-api?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=embed" target="_blank" rel="noopener"><img src="https://x402-list.com/badge/answerpick-x402-api.svg?data=uptime" alt="AnswerPick x402 API uptime on x402-list" width="217" height="28" loading="lazy"></a>
+    </p>
+  </div>
+</footer>
+<!-- 댓글: Cloudflare Worker + D1, 사람 확인은 Turnstile -->
+<script src="../js/comments.js?v=20261212a" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</body>
+</html>
