@@ -871,6 +871,18 @@ OVERRIDES: dict[str, dict] = {
     "kiat-i-tube-shortform-quiz-2026": {"privacy": {"label": "SNS 계정·구글폼·인증 캡처", "level": "login", "login": True, "fields": ["인증 캡처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "숏폼 3편 시청·댓글·캡처 제출"}},
     "vegemil-webzine-q4-word-quiz-2026": {"privacy": {"label": "이름·휴대폰·이메일", "level": "contact", "login": False, "fields": ["이름", "휴대폰", "이메일"]}, "difficulty": {"level": "normal", "label": "보통", "note": "웹진 낱말 퀴즈 3문제"}},
 
+    "byur-pompompurin-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·하트 댓글"}},
+    "hallomarket-young-artist-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·응원 댓글"}},
+    "eidersafety-newyear-wish-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·소원 댓글"}},
+    "perk-scout-3channel-open-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글 한 줄"}},
+    "seosan-newsletter-jan2027-quiz": {"privacy": {"label": "페이스북 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "페이스북 댓글·퀴즈 2종"}},
+    "nise-data-system-naming-2027": {"privacy": {"label": "공모 신청서·성명·연락처", "level": "contact", "login": False, "fields": ["성명", "연락처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "공모 서식 작성·제출"}},
+    "fortunade-2027-money-fortune-comment": {"privacy": {"label": "홈페이지 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "홈페이지 댓글 작성"}},
+    "asean-korea-centre-share-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·게시물 공유 인증"}},
+    "seaworld-2027-signature-quiz-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "퀴즈 정답 댓글"}},
+    "shillaipark-yongsan-newbrand-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·친구 태그 댓글"}},
+    "hibeekorea-xmas-share-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·게시물 공유 인증"}},
+    "seoul-on-emvoting-2026": {"privacy": {"label": "서울온 로그인", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "서울온 로그인·참여"}},
 }
 
 

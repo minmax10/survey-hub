@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T14:28:00+09:00",
+  "updated": "2026-12-27T22:57:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,453 @@
     }
   ],
   "items": [
+    {
+      "id": "byur-pompompurin-comment-2026",
+      "title": "바이유어 X 폼폼푸린 에디션 댓글 이벤트 — 올리브영 5,000원권 (10명)·제품 (1명)",
+      "organizer": "바이유어(ByUR)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "올리브영 기프티콘 5,000원권 (10명), 바이유어X폼폼푸린 에디션 제품 (1명)",
+      "winners": "11명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-27) · ~12.30 · 발표 01.05",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "11명",
+        "count": 11
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·하트 댓글"
+      },
+      "eligibility": [
+        "@byur.official 인스타그램 팔로우 + 게시글 좋아요",
+        "댓글에 하트(♥) 남기기 또는 리포스트 중 하나 (댓글에 ♥만 남겨도 참여)"
+      ],
+      "summary": "바이유어가 폼폼푸린 에디션 출시를 기념해 12월 30일까지 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글에 하트(♥)를 남기면 추첨으로 11명에게 올리브영 5,000원권(10명)과 제품(1명)을 준다.",
+      "tip": "댓글에 하트를 남기거나 스토리로 리포스트하면 참여 완료. 발표는 1월 5일 개별 DM.",
+      "url": "https://www.instagram.com/p/DhUuUO-DdU_/",
+      "sourceNote": "이벤트모아 등재(2026-12-27) · byur.official"
+    },
+    {
+      "id": "hallomarket-young-artist-2026",
+      "title": "할로마켓 청년예술가 응원 댓글 이벤트 — 올리브영 5만원권 (8명)·단팥빵 세트 (20명)",
+      "organizer": "할로마켓",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "올리브영 상품권 5만원권 (8명), 할로마켓 강동점 단팥빵 아메리카노 세트 (20명)",
+      "winners": "28명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-27) · ~12.27 · 발표 12.28",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "28명",
+        "count": 28
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·응원 댓글"
+      },
+      "eligibility": [
+        "@hallomarket.official 인스타그램 팔로우 + 게시글 좋아요",
+        "청년예술가들의 새출발을 응원하는 댓글 작성"
+      ],
+      "summary": "할로마켓이 12월 27일까지 청년예술가 응원 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 청년예술가들의 새출발을 응원하는 댓글을 남기면 추첨으로 28명에게 올리브영 5만원권(8명)과 강동점 단팥빵 아메리카노 세트(20명)를 준다.",
+      "tip": "당첨자는 12월 28일 개별 DM으로 안내한다.",
+      "url": "https://www.instagram.com/p/DgzW5a5khRx/",
+      "sourceNote": "이벤트하우스 등재(2026-12-27) · 할로마켓"
+    },
+    {
+      "id": "eidersafety-newyear-wish-2026",
+      "title": "아이더세이프티 새해 소원 댓글 이벤트 — 메가커피 5천원권 (30명)·발열자켓·안전화 (10명)",
+      "organizer": "아이더세이프티(EIDER SAFETY)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "메가커피 5,000원 금액권 (30명), 발열베스트·발열자켓 (5명), 안전화 (5명)",
+      "winners": "40명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-27) · ~12.27 · 발표 12.29",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "40명",
+        "count": 40
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·소원 댓글"
+      },
+      "eligibility": [
+        "@eidersafety 인스타그램 팔로우 + 게시글 좋아요",
+        "2027년 이루고 싶은 소원을 댓글로 작성"
+      ],
+      "summary": "아이더세이프티가 12월 27일까지 새해 소원 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 2027년 이루고 싶은 소원을 댓글로 남기면 추첨으로 40명에게 메가커피 5,000원권(30명)·발열자켓(5명)·안전화(5명)를 준다.",
+      "tip": "발표는 12월 29일. 메가커피 금액권은 30명으로 당첨 인원이 가장 많다.",
+      "url": "https://www.instagram.com/p/DhUhB-hmVNx/",
+      "sourceNote": "이벤트하우스 등재(2026-12-27) · 아이더세이프티"
+    },
+    {
+      "id": "perk-scout-3channel-open-2026",
+      "title": "혜자스카우트 × 딴짓연구소 3채널 오픈 기념 — 메가MGC커피 아이스 아메리카노 (20명)",
+      "organizer": "혜자스카우트(@perk_scout)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "메가MGC커피 아이스 아메리카노 기프티콘 (20명)",
+      "winners": "20명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-27) · 12.28~2027.01.10 · 발표 01.11",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글 한 줄"
+      },
+      "eligibility": [
+        "@perk_scout 인스타그램 팔로우 + 게시글 좋아요",
+        "댓글에 '참여완료' 또는 응원 한마디 남기기",
+        "(선택) 유튜브 딴짓연구소 구독·네이버 블로그 이웃추가하면 당첨 확률 상승"
+      ],
+      "summary": "혜자스카우트가 딴짓연구소와 함께 3채널 오픈을 기념해 1월 10일까지 커피 추첨 이벤트를 연다. 인스타그램 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 '참여완료'나 응원 한마디를 댓글로 남기면 추첨으로 20명에게 메가MGC커피 아이스 아메리카노를 준다.",
+      "tip": "유튜브·네이버 블로그 채널 추가는 선택 사항으로 당첨 확률이 올라간다. 발표는 1월 11일 계정 공지와 개별 연락.",
+      "url": "https://www.instagram.com/p/DhcwkgjBNzc/",
+      "sourceNote": "이벤트모아 등재(2026-12-27) · 혜자스카우트 × 딴짓연구소"
+    },
+    {
+      "id": "seosan-newsletter-jan2027-quiz",
+      "title": "서산시 서산소식 2027년 1월호 다른그림찾기·낱말퀴즈 이벤트 — 커피 기프티콘 1만원 (20명)",
+      "organizer": "서산시",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "커피 기프티콘 10,000원 상당 (20명)",
+      "winners": "20명",
+      "deadline": "2027-01-13T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-27) · ~2027.01.13",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "페이스북 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "페이스북 댓글·퀴즈 2종"
+      },
+      "eligibility": [
+        "서산시 공식 페이스북 게시물에서 2027년 1월호 다른그림찾기·낱말퀴즈 정답 확인",
+        "페이스북 댓글로 정답·참여 인증 남기기"
+      ],
+      "summary": "서산시가 1월 13일까지 서산소식 2027년 1월호 다른그림찾기·낱말퀴즈 이벤트를 연다. 서산시 공식 페이스북 게시물에서 다른 그림과 낱말 퀴즈 정답을 찾아 댓글로 남기면 추첨으로 20명에게 커피 기프티콘 1만원 상당을 준다.",
+      "tip": "페이스북 계정으로 참여하는 방식이라 자동 응모하지 않고 직접 참여로 남겼다.",
+      "url": "https://www.facebook.com/seosancity1991/posts/pfbid0mPkskEesp5Kwf1XkDoUQ7v538TAX8gnUDfFgf91EwRgtdN11gCQj1ET6HeqjFNqgl",
+      "sourceNote": "이벤트모아 등재(2026-12-27) · 서산시 페이스북"
+    },
+    {
+      "id": "nise-data-system-naming-2027",
+      "title": "국립특수교육원 특수교육 실태조사 데이터 활용 시스템 명칭 공모전 — 상품권 최우수 20만원",
+      "organizer": "국립특수교육원",
+      "category": "naming",
+      "tag": "이름공모",
+      "reward": "상품권 최우수 20만원·우수 5만원",
+      "winners": "미공지",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-27) · ~2027.01.04 · 발표 01.11",
+      "estimatedMinutes": 10,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "미공지"
+      },
+      "privacy": {
+        "label": "공모 신청서·성명·연락처",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "공모 서식 작성·제출"
+      },
+      "eligibility": [
+        "국립특수교육원 누리집 공고에서 공모 요강·제출 서식 확인",
+        "특수교육 실태조사 데이터 활용 시스템의 새 명칭과 설명을 제출 양식에 맞춰 작성"
+      ],
+      "summary": "국립특수교육원이 1월 4일까지 특수교육 실태조사 데이터 활용 시스템의 명칭을 공모한다. 공고에서 제출 서식을 내려받아 시스템 명칭과 제안 내용을 작성해 내면 최우수작에게 상품권 20만원, 우수작에게 5만원을 준다.",
+      "tip": "공공기관 누리집 공고를 거쳐야 해 자동 응모하지 않고 직접 참여로 남겼다. 발표는 1월 11일.",
+      "url": "https://www.nise.go.kr/boardCnts/view.do?boardID=13&boardSeq=745459&lev=0&m=0301&opType=N&page=1&s=nise&searchType=null&statusYN=W",
+      "sourceNote": "이벤트모아 등재(2026-12-27) · 국립특수교육원"
+    },
+    {
+      "id": "fortunade-2027-money-fortune-comment",
+      "title": "포춘에이드 2027년 띠별 운세 재물운 댓글 이벤트 — 커피 1만원 쿠폰 (10명)",
+      "organizer": "포춘에이드",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "프리미엄 커피 1만원 쿠폰 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-02T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-27) · ~2027.01.02",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "홈페이지 댓글 작성"
+      },
+      "eligibility": [
+        "포춘에이드의 2027년 띠별 운세(재물운) 게시글 확인",
+        "게시글에 댓글로 참여 (홈페이지 로그인 후 작성)"
+      ],
+      "summary": "포춘에이드가 1월 2일까지 2027년 띠별 운세 재물운 댓글 이벤트를 연다. 게시글을 읽고 댓글을 남기면 추첨으로 10명에게 프리미엄 커피 1만원 쿠폰을 준다.",
+      "tip": "홈페이지 로그인이 필요한 댓글 방식이라 자동 응모하지 않고 직접 참여로 남겼다.",
+      "url": "https://m.fortunade.com/unse/bbs/view.php?b_id=1&c_id=25&seq=100401",
+      "sourceNote": "이벤트모아 등재(2026-12-27) · 포춘에이드"
+    },
+    {
+      "id": "asean-korea-centre-share-2026",
+      "title": "한-아세안센터 인스타그램·페이스북 소문내기 이벤트 — 아마존 10달러 (50명)·올리브영 1만원 (50명)",
+      "organizer": "한-아세안센터(ASEAN-Korea Centre)",
+      "category": "follow",
+      "tag": "소문내기",
+      "reward": "아마존 기프트카드 10달러 (50명), 올리브영 1만원 상품권 (50명)",
+      "winners": "100명",
+      "deadline": "2026-12-27T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-27) · ~12.27 · 100명",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·게시물 공유 인증"
+      },
+      "eligibility": [
+        "한-아세안센터 인스타그램·페이스북 공식 계정 팔로우",
+        "이벤트 게시물을 스토리·피드에 공유하는 소문내기 참여"
+      ],
+      "summary": "한-아세안센터가 12월 27일까지 인스타그램·페이스북 소문내기 이벤트를 연다. 공식 계정을 팔로우하고 게시물을 공유하면 추첨으로 100명에게 아마존 기프트카드 10달러(50명)와 올리브영 1만원 상품권(50명)을 준다.",
+      "tip": "소문내기(공유) 인증 방식이라 자동 응모하지 않고 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/p/Dg69yA6TUl5/",
+      "sourceNote": "이벤트모아 등재(2026-12-27) · 한-아세안센터"
+    },
+    {
+      "id": "seaworld-2027-signature-quiz-2026",
+      "title": "씨월드 2027 시그니처 〈제주를 양껏!〉 퀴즈 — 공차 제주 그린 스무디 2장 (5명)",
+      "organizer": "씨월드(Seaworld Express)",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "공차 초코바른 제주 그린 스무디 2장 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-27) · ~12.31 · 5명",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "퀴즈 정답 댓글"
+      },
+      "eligibility": [
+        "@seaworld_express 인스타그램 게시물의 퀴즈 확인",
+        "퀴즈 정답을 댓글로 남기기"
+      ],
+      "summary": "씨월드가 12월 31일까지 2027 시그니처 〈제주를 양껏!〉 퀴즈 이벤트를 연다. 게시물의 퀴즈 정답을 댓글로 남기면 정답자 중 추첨으로 5명에게 공차 '초코바른 제주 그린 스무디' 2장을 준다.",
+      "tip": "퀴즈 정답을 확인해야 해서 자동 응모하지 않고 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/p/DhZFuW3AQoO/",
+      "sourceNote": "이벤트모아 등재(2026-12-27) · 씨월드"
+    },
+    {
+      "id": "shillaipark-yongsan-newbrand-2026",
+      "title": "신라아이파크면세점 용산점 신규 브랜드 입점 이벤트 — 할리스 선물 (3명)",
+      "organizer": "신라아이파크면세점",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "할리스 모두를 위한 선물 (3명)",
+      "winners": "3명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-27) · ~12.29 · 발표 01.06",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "3명",
+        "count": 3
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·친구 태그 댓글"
+      },
+      "eligibility": [
+        "@shillaipark 인스타그램 팔로우 + 게시물 좋아요 (필수)",
+        "함께 쇼핑하고 싶은 친구를 댓글에 태그하고 신규 브랜드 입점 소식 공유"
+      ],
+      "summary": "신라아이파크면세점 용산점이 12월 29일까지 블랙야크·브라운브레스 입점 기념 이벤트를 연다. 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 함께 쇼핑하고 싶은 친구를 태그한 댓글을 남기면 추첨으로 3명에게 할리스 선물을 준다.",
+      "tip": "친구 태그가 필수라 자동 응모하지 않고 직접 참여로 남겼다. 발표는 1월 6일.",
+      "url": "https://www.instagram.com/p/DhRZcSin6vK/",
+      "sourceNote": "이벤트모아 등재(2026-12-27) · 신라아이파크면세점"
+    },
+    {
+      "id": "hibeekorea-xmas-share-2026",
+      "title": "히비코리아 크리스마스 맞이 소문내기 이벤트 — 신세계 상품권 (10명)",
+      "organizer": "히비코리아(hibeekorea)",
+      "category": "follow",
+      "tag": "소문내기",
+      "reward": "신세계 상품권 5만원권·3만원권·1만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-27) · ~12.29 · 발표 12.31",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·게시물 공유 인증"
+      },
+      "eligibility": [
+        "@hibeekorea 인스타그램 팔로우",
+        "게시물을 소문내기(공유)하고 인증"
+      ],
+      "summary": "히비코리아가 12월 29일까지 크리스마스 맞이 소문내기 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물을 공유하면 추첨으로 10명에게 신세계 상품권 5만원권·3만원권·1만원권을 준다.",
+      "tip": "소문내기(공유) 방식이라 자동 응모하지 않고 직접 참여로 남겼다. 발표는 12월 31일.",
+      "url": "https://www.instagram.com/p/DhQPI_8mO_K/",
+      "sourceNote": "이벤트모아 등재(2026-12-27) · 히비코리아"
+    },
+    {
+      "id": "seoul-on-emvoting-2026",
+      "title": "서울온 엠보팅 서비스 시행 기념 이벤트 — 모바일 쿠폰 (1,000명)",
+      "organizer": "서울특별시",
+      "category": "vote",
+      "tag": "투표",
+      "reward": "모바일 쿠폰 (1,000명)",
+      "winners": "1,000명",
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-27) · ~2027.01.05",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "1,000명",
+        "count": 1000
+      },
+      "privacy": {
+        "label": "서울온 로그인",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "서울온 로그인·참여"
+      },
+      "eligibility": [
+        "서울온(서울시 통합 소통 플랫폼)에서 엠보팅 서비스 시행 기념 이벤트 확인",
+        "서울온 로그인 후 안내된 투표·이벤트 참여"
+      ],
+      "summary": "서울특별시가 1월 5일까지 서울온 엠보팅 서비스 시행 기념 이벤트를 연다. 서울온에서 진행하는 이벤트에 참여하면 추첨으로 1,000명에게 모바일 쿠폰을 준다.",
+      "tip": "서울온 로그인이 필요해 자동 응모하지 않고 직접 참여로 남겼다.",
+      "url": "https://news.seoul.go.kr/gov/archives/582600",
+      "sourceNote": "이벤트모아 등재(2026-12-27) · 서울특별시 서울온"
+    },
     {
       "id": "gipfel-2026-awards-comment-2026",
       "title": "기펠 2026 GIPFEL AWARDS 댓글 시상 이벤트 — 아이스 아메리카노 (20명)",
