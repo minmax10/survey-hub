@@ -299,6 +299,26 @@ table.g-table { width: 100%; min-width: 580px; border-collapse: collapse; font-s
   .g-steps li { grid-template-columns: 1fr; gap: 2px; }
   .g-rules li { grid-template-columns: 1fr; gap: 2px; }
 }
+/* free checklist strip + launch code */
+.freebar {
+  margin-top: clamp(18px, 2.6vw, 26px); padding: 14px 18px;
+  border: 1px solid var(--rule-2); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0;
+  background: var(--card);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px;
+}
+.freebar p { margin: 0; max-width: 62ch; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
+.freebar strong { color: var(--ink); font-weight: 600; }
+.freebar .fb-tag {
+  display: block; margin-bottom: 4px;
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: .13em;
+  text-transform: uppercase; color: var(--accent);
+}
+.freebar a { font-size: 14px; font-weight: 600; color: var(--ink); border-bottom: 1px solid currentColor; white-space: nowrap; }
+.freebar a:hover { color: var(--accent); }
+.kit-promo { margin: 8px 0 0; max-width: 100%; font-size: 13px; line-height: 1.5; color: var(--ink-2); }
+.kit-promo strong { color: var(--ink); font-weight: 600; }
+.kit-note a { color: var(--ink-2); border-bottom: 1px solid currentColor; }
+.kit-note a:hover { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -340,6 +360,10 @@ table.g-table { width: 100%; min-width: 580px; border-collapse: collapse; font-s
       <span>8 gates · 105 checks · 3 stop gates</span>
       <span>For founders and sourcing buyers</span>
     </p>
+    <div class="freebar">
+      <p><span class="fb-tag">Free printable · $0+ on Gumroad</span><strong>Moving to Korea too?</strong> The Korea First 7 Days checklist — one A4 page, 19 checks for week one — is now free on Gumroad (pay $0). Launch code <strong>KOREA40</strong> takes 40% off the 38-page sourcing kit or the Complete Bundle — first 40 checkouts.</p>
+      <a href="https://ansorpick.gumroad.com/l/korea-first-7-days-checklist" target="_blank" rel="noopener">Get the free checklist →</a>
+    </div>
   </section>
 
   <section class="g-sec" id="rule">
@@ -510,8 +534,9 @@ table.g-table { width: 100%; min-width: 580px; border-collapse: collapse; font-s
     </div>
     <div class="kit-buy">
       <p class="kit-price">$22<small>One-time · PDF + CSV</small></p>
-      <a class="kit-btn" href="https://ansorpick.gumroad.com/l/korea-business-sourcing-precheck-kit" target="_blank" rel="noopener">Get the kit on Gumroad <span class="kit-arrow" aria-hidden="true">→</span></a>
-      <p class="kit-note">Sold by AnswerPick on Gumroad. Personal use. Checked 19 December 2026.</p>
+      <p class="kit-promo">Launch code <strong>KOREA40</strong>: <strong>$13.20</strong> at checkout — 40% off, first 40 checkouts</p>
+      <a class="kit-btn" href="https://ansorpick.gumroad.com/l/korea-business-sourcing-precheck-kit?code=KOREA40" target="_blank" rel="noopener">Get the kit on Gumroad <span class="kit-arrow" aria-hidden="true">→</span></a>
+      <p class="kit-note">Sold by AnswerPick on Gumroad. Personal use. Checked 19 December 2026. Moving to Korea too? The 1-page <a href="https://ansorpick.gumroad.com/l/korea-first-7-days-checklist" target="_blank" rel="noopener">First 7 Days checklist</a> is free ($0+).</p>
     </div>
   </section>
 
@@ -544,7 +569,7 @@ table.g-table { width: 100%; min-width: 580px; border-collapse: collapse; font-s
     </details>
     <details>
       <summary>What is inside the $22 kit?</summary>
-      <p>A 38-page PDF with 8 gates and 105 checks (pass, caution and fail lines, evidence to keep), a 105-check CSV with 11 columns, the 0–100 scorecard, a Korean terms glossary and nine official source links — checked 19 December 2026.</p>
+      <p>A 38-page PDF with 8 gates and 105 checks (pass, caution and fail lines, evidence to keep), a 105-check CSV with 11 columns, the 0–100 scorecard, a Korean terms glossary and nine official source links — checked 19 December 2026. Launch code KOREA40 takes 40% off at checkout ($13.20).</p>
     </details>
   </section>
 

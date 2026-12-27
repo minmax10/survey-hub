@@ -512,7 +512,29 @@
   .masthead, .finder-outer, .site-foot, .fix-mark { display: none; }
   .fix { break-inside: avoid; }
 }
-
+/* free checklist strip + launch code */
+.freebar {
+  margin-top: clamp(18px, 2.6vw, 26px); padding: 14px 18px;
+  border: 1px solid var(--rule-2); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0;
+  background: var(--card);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px;
+}
+.freebar p { margin: 0; max-width: 62ch; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
+.freebar strong { color: var(--ink); font-weight: 600; }
+.freebar .fb-tag {
+  display: block; margin-bottom: 4px;
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: .13em;
+  text-transform: uppercase; color: var(--accent);
+}
+.freebar a { font-size: 14px; font-weight: 600; color: var(--ink); border-bottom: 1px solid currentColor; white-space: nowrap; }
+.freebar a:hover { color: var(--accent); }
+.kit-head p.kit-promo-line {
+  margin-top: 12px; padding: 10px 14px; max-width: 64ch;
+  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; background: var(--accent-soft);
+  font-size: 13.5px; line-height: 1.55; color: var(--ink-2);
+}
+.kit-head p.kit-promo-line a { color: var(--ink); border-bottom: 1px solid currentColor; }
+.kit-head p.kit-promo-line a:hover { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -554,6 +576,10 @@
       <span>Checked against official sources, Dec 2026</span>
       <span>Search in English or Korean · no sign-up</span>
     </p>
+    <div class="freebar">
+      <p><span class="fb-tag">Free printable · $0+ on Gumroad</span><strong>New: the 1-page Korea First 7 Days checklist is free.</strong> 19 tickable checks for week one — SIM, T-money, ARC, phone, bank — with the 2026 fees. Launch code <strong>KOREA40</strong> takes 40% off any kit — first 40 checkouts.</p>
+      <a href="https://ansorpick.gumroad.com/l/korea-first-7-days-checklist" target="_blank" rel="noopener">Get the free checklist →</a>
+    </div>
   </section>
 </main>
 
@@ -640,7 +666,7 @@
               <p class="warn"><b>Watch out</b>A domestic-only card or a shop still running the old ISP window (안전결제) cannot take a foreign card at all — look for a 해외카드 tab or the PayPal button instead of retrying.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The bank counter script — what to show on your phone in Korean — is in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The bank counter script — what to show on your phone in Korean — is in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-02" data-cat="pay">
@@ -678,7 +704,7 @@
               <p class="warn"><b>Watch out</b>Refunds go back to the same card in 3–7 business days, converted at the bank’s rate — you may be a few dollars off what you paid. Coupons do not come back.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Bank, phone and first-month setup are in order in the 30-day playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Bank, phone and first-month setup are in order in the 30-day playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-03" data-cat="pay">
@@ -716,7 +742,7 @@
               <p class="warn"><b>Watch out</b>A home-country number (+86, +1, +81) never receives Korean 본인인증 — the system only matches 01x numbers issued by Korean carriers.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Phone day and bank day, in the right order, with 2026 fees. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Phone day and bank day, in the right order, with 2026 fees. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-04" data-cat="pay">
@@ -754,7 +780,7 @@
               <p class="warn"><b>Watch out</b>A passport-only limited account cannot issue a full certificate — bring your ARC. Certificates expire, so renew in the app before it stops your transfers.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The bank counter script is one of seven in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The bank counter script is one of seven in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-05" data-cat="pay">
@@ -791,7 +817,7 @@
               <p class="warn"><b>Watch out</b>An account held for under three months, or opened with a passport only, is often capped tighter — and some app transfers stay blocked until you visit the branch once.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Chapter 4 of the 71-page playbook prints the ₩1,000,000 account in full; the sourcing kit comes with it in the bundle. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Chapter 4 of the 71-page playbook prints the ₩1,000,000 account in full; the sourcing kit comes with it in the bundle. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-06" data-cat="pay">
@@ -828,7 +854,7 @@
               <p class="warn"><b>Watch out</b>A prepaid line passes SMS but not 본인인증 — register the line in your name before you blame the app.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The phone → bank order, with 2026 fees, is in the playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The phone → bank order, with 2026 fees, is in the playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-07" data-cat="pay">
@@ -865,7 +891,7 @@
               <p class="warn"><b>Watch out</b>Shinhan, Hana, Woori and Nonghyup branch ATMs accept foreign cards far more often than the machines inside convenience stores.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Arrival day, SIM and the first cash — steps 1–2 of the 30-day checklist. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Arrival day, SIM and the first cash — steps 1–2 of the 30-day checklist. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-08" data-cat="pay">
@@ -901,7 +927,7 @@
               <p class="warn"><b>Watch out</b>Your home bank may still charge its own 1–3% foreign-use fee on any purchase here. That one is not DCC and cannot be switched off at the counter.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The 2026 change log and cost tables are in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The 2026 change log and cost tables are in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-09" data-cat="pay">
@@ -939,7 +965,7 @@
               <p class="warn"><b>Watch out</b>KakaoTalk messages get screenshotted and edited. Confirm the account number in a phone call before sending any deposit.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Deposits and leases are in the playbook; supplier payments are covered in the sourcing kit. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Deposits and leases are in the playbook; supplier payments are covered in the sourcing kit. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-10" data-cat="pay">
@@ -977,7 +1003,7 @@
               <p class="warn"><b>Watch out</b>A foreigner’s ARC number is not a 주민등록번호. Choosing the 내국인 tab fails even when the number is typed perfectly.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Seven Korean counter scripts — bank, phone, clinic, immigration — are in the playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Seven Korean counter scripts — bank, phone, clinic, immigration — are in the playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
     </div>
@@ -1029,7 +1055,7 @@
               <p class="warn"><b>Watch out</b>Controllers differ by brand (경동나비엔, 린나이, 귀뚜라미). An E1/E2 code on the LCD means no flame — check the gas valve (fix #15) and call the service number on the boiler sticker.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The 71-page 30-day playbook plus the 38-page sourcing kit. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The 71-page 30-day playbook plus the 38-page sourcing kit. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-12" data-cat="home">
@@ -1067,7 +1093,7 @@
               <p class="warn"><b>Watch out</b>Illegal dumping carries a fine of up to ₩1,000,000 in most districts, and the district finds you by the bag’s origin and any mail inside it.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages, plus the 105-check CSV. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages, plus the 105-check CSV. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-13" data-cat="home">
@@ -1105,7 +1131,7 @@
               <p class="warn"><b>Watch out</b>Leaving bulky waste without a sticker brings a fine and the district comes back to your door. Ask the landlord how the building usually does it.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The 30-day playbook plus the business and sourcing kit. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The 30-day playbook plus the business and sourcing kit. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-14" data-cat="home">
@@ -1142,7 +1168,7 @@
               <p class="warn"><b>Watch out</b>Test the lock yourself after changing settings — some locks re-lock after 5 seconds on 자동잠금 and leave new tenants outside on day one.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Housing, move-in and the rest of the first month. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Housing, move-in and the rest of the first month. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-15" data-cat="home">
@@ -1180,7 +1206,7 @@
               <p class="warn"><b>Watch out</b>A rented flat’s stove may have the child lock on: hold 점화/잠금 for 3 seconds. Locked knobs click but never release gas.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks in one purchase. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks in one purchase. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-16" data-cat="home">
@@ -1218,7 +1244,7 @@
               <p class="warn"><b>Watch out</b>Some older panels have a black test button (누전차단기) to press after the lever. Never tape a breaker in the up position. If the whole building is dark, it’s the district, not you.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The 30-day playbook plus the 38-page sourcing kit. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The 30-day playbook plus the 38-page sourcing kit. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-17" data-cat="home">
@@ -1255,7 +1281,7 @@
               <p class="warn"><b>Watch out</b>Some older buildings have a separate water heater in the bathroom ceiling: the small switch by the bathroom door may be for the heater, not the light.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-18" data-cat="home">
@@ -1292,7 +1318,7 @@
               <p class="warn"><b>Watch out</b>Don’t run a 110 V heating appliance through a travel adapter “just to test it”. The plug fits; the element doesn’t survive.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The settlement playbook and the sourcing kit together. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The settlement playbook and the sourcing kit together. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-19" data-cat="home">
@@ -1329,7 +1355,7 @@
               <p class="warn"><b>Watch out</b>Mould from a leaking pipe or a broken window seal is the landlord’s repair, not yours. Report it in writing with photos — a KakaoTalk message to yourself counts as a dated record.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks in one purchase. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks in one purchase. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-20" data-cat="home">
@@ -1366,7 +1392,7 @@
               <p class="warn"><b>Watch out</b>Damage you caused (a frozen pipe after you switched the boiler off, a dropped appliance) is yours; plain wear and tear is theirs.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Lease, deposit and repair clauses are covered in the playbook. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Lease, deposit and repair clauses are covered in the playbook. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
     </div>
@@ -1417,7 +1443,7 @@
               <p class="warn"><b>Watch out</b>Delivery to a hotel or office needs a number the driver can reach; the app masks both numbers and puts you in a text chat instead.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-22" data-cat="go">
@@ -1454,7 +1480,7 @@
               <p class="warn"><b>Watch out</b>A 1회용 교통카드 (single-journey ticket) carries a ₩500 deposit — feed it back into the fare adjustment machine at the exit to get it back.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The tap-out rule, transfer windows and 2026 fares are in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The tap-out rule, transfer windows and 2026 fares are in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook?code=KOREA40" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-23" data-cat="go">
@@ -1491,7 +1517,7 @@
               <p class="warn"><b>Watch out</b>Only cash tops up at a convenience-store counter. Foreign-issued cards work at ticket machines on Lines 1–8 only.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">T-money, the short-term Climate Card and the 2026 fare changes are in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">T-money, the short-term Climate Card and the 2026 fare changes are in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook?code=KOREA40" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-24" data-cat="go">
@@ -1529,7 +1555,7 @@
               <p class="warn"><b>Watch out</b>Kakao T payment usually needs Korean 본인인증, so set up payment in the app before you need a taxi at 1 am.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Taxi overcharge patterns, the meter and surcharge, and how to report on 1330 are in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Taxi overcharge patterns, the meter and surcharge, and how to report on 1330 are in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook?code=KOREA40" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-25" data-cat="go">
@@ -1567,7 +1593,7 @@
               <p class="warn"><b>Watch out</b>Seollal and Chuseok tickets sell in a two-day rush weeks ahead, and ordinary Friday-evening and Sunday-afternoon trains go first.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The two-month KTX/SRT booking window and the combined booking app are in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The two-month KTX/SRT booking window and the combined booking app are in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook?code=KOREA40" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-26" data-cat="go">
@@ -1605,7 +1631,7 @@
               <p class="warn"><b>Watch out</b>Refunds shrink the closer you cancel to departure, and same-day weekend tickets are often gone by noon.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks in one purchase. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks in one purchase. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-27" data-cat="go">
@@ -1642,7 +1668,7 @@
               <p class="warn"><b>Watch out</b>Both apps are free and need no account for directions. Naver Map also carries Korean store hours and menus better than any English site.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-28" data-cat="go">
@@ -1680,7 +1706,7 @@
               <p class="warn"><b>Watch out</b>The SMS goes to a Korean mobile number. Without one, ask the staff to take your name and call it when the table is ready.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Queue apps, no-show fees and the restaurant price benchmarks are in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Queue apps, no-show fees and the restaurant price benchmarks are in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook?code=KOREA40" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-29" data-cat="go">
@@ -1718,7 +1744,7 @@
               <p class="warn"><b>Watch out</b>AREX stops overnight. If you land after midnight, take the late-night airport bus (N6001 or N6002) or the official taxi rank.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">AREX, limousine bus and taxi compared — with departure cut-offs — in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">AREX, limousine bus and taxi compared — with departure cut-offs — in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook?code=KOREA40" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-30" data-cat="go">
@@ -1756,7 +1782,7 @@
               <p class="warn"><b>Watch out</b>Food deliveries come to the door; courier parcels are often dropped in the building’s 택배함 or at the 경비실 — check both before calling the driver.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The housing chapter and Korean phrases are in the 30-day playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The housing chapter and Korean phrases are in the 30-day playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-51" data-cat="go">
@@ -1794,7 +1820,7 @@
               <p class="warn"><b>Watch out</b>Use the same card on boarding and on exit: a physical card at the front and mobile T-money, Apple Pay or Samsung Wallet at the back read as two different cards, so both look like missed taps. Same route and same vehicle in the same direction does not count as a transfer, and neither does leaving and re-entering the subway.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Bus tap-offs and transfer discounts are covered in the transit playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Bus tap-offs and transfer discounts are covered in the transit playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook?code=KOREA40" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
     </div>
@@ -1844,7 +1870,7 @@
               <p class="warn"><b>Watch out</b>The K-ETA temporary exemption for 22 countries runs to 31 December 2027 — exempt still doesn’t mean paperwork-free: the arrival card is still required.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The 2026 change log and every deadline are in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The 2026 change log and every deadline are in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-32" data-cat="admin">
@@ -1882,7 +1908,7 @@
               <p class="warn"><b>Watch out</b>Some branches take walk-ins only for urgent cases — check the branch notice. The ARC number is what banks, carriers and 본인인증 all need, so apply in week one.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The ARC booking and the first week in order are on the 1-page printable checklist. <a href="https://ansorpick.gumroad.com/l/korea-first-7-days-checklist" target="_blank" rel="noopener">First 7 Days Checklist · $1 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The ARC booking and the first week in order are on the 1-page printable checklist. <a href="https://ansorpick.gumroad.com/l/korea-first-7-days-checklist" target="_blank" rel="noopener">First 7 Days Checklist · Free <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-33" data-cat="admin">
@@ -1920,7 +1946,7 @@
               <p class="warn"><b>Watch out</b>Missing the 15 days is a fine at renewal — and without the report and fixed date your deposit drops behind the landlord’s other creditors.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The move-in-day order — report, 확정일자, lease report — and 12 clauses to paste into the contract are in the jeonse kit. <a href="https://ansorpick.gumroad.com/l/korea-jeonse-wolse-deposit-protection-kit" target="_blank" rel="noopener">Jeonse &amp; Wolse Deposit Kit · $34 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The move-in-day order — report, 확정일자, lease report — and 12 clauses to paste into the contract are in the jeonse kit. <a href="https://ansorpick.gumroad.com/l/korea-jeonse-wolse-deposit-protection-kit?code=KOREA40" target="_blank" rel="noopener">Jeonse &amp; Wolse Deposit Kit · $34 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-34" data-cat="admin">
@@ -1957,7 +1983,7 @@
               <p class="warn"><b>Watch out</b>Renewals take weeks. An expired ARC blocks your bank app, phone verification and almost everything else — start four months out, not two weeks.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The extension clock, HiKorea steps and the F-2-7 points sheet are in the visa kit. <a href="https://ansorpick.gumroad.com/l/korea-visa-extension-f2-7-fine-defense-kit" target="_blank" rel="noopener">Visa Extension &amp; F-2-7 Kit · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The extension clock, HiKorea steps and the F-2-7 points sheet are in the visa kit. <a href="https://ansorpick.gumroad.com/l/korea-visa-extension-f2-7-fine-defense-kit?code=KOREA40" target="_blank" rel="noopener">Visa Extension &amp; F-2-7 Kit · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-35" data-cat="admin">
@@ -1995,7 +2021,7 @@
               <p class="warn"><b>Watch out</b>Unpaid premiums can hold up a visa extension and block hospital cover. One late month is fixable at the NHIS office — go in before the deadline letter arrives.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Who is covered, the 2026 premium and the NHIS bill are in the healthcare playbook. <a href="https://ansorpick.gumroad.com/l/korea-healthcare-emergency-accident-insurance-playbook" target="_blank" rel="noopener">Healthcare &amp; Accident Playbook · $25 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Who is covered, the 2026 premium and the NHIS bill are in the healthcare playbook. <a href="https://ansorpick.gumroad.com/l/korea-healthcare-emergency-accident-insurance-playbook?code=KOREA40" target="_blank" rel="noopener">Healthcare &amp; Accident Playbook · $25 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-36" data-cat="admin">
@@ -2033,7 +2059,7 @@
               <p class="warn"><b>Watch out</b>Hospitals (병원/종합병원) are for bigger problems and cost more. A few clinics charge a small fee for a missed appointment (노쇼).</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The clinic visit — 접수 → 진료 → 수납 → 약국 — with the bill and non-covered items, is in the healthcare playbook. <a href="https://ansorpick.gumroad.com/l/korea-healthcare-emergency-accident-insurance-playbook" target="_blank" rel="noopener">Healthcare &amp; Accident Playbook · $25 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The clinic visit — 접수 → 진료 → 수납 → 약국 — with the bill and non-covered items, is in the healthcare playbook. <a href="https://ansorpick.gumroad.com/l/korea-healthcare-emergency-accident-insurance-playbook?code=KOREA40" target="_blank" rel="noopener">Healthcare &amp; Accident Playbook · $25 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-37" data-cat="admin">
@@ -2070,7 +2096,7 @@
               <p class="warn"><b>Watch out</b>Late-night pharmacies (당번약국) rotate by district; the list is on pharmacy doors and on Naver Map under 야간 약국.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The 119 / ER / clinic matrix, the 1339 script and night-fee rules are in the healthcare playbook. <a href="https://ansorpick.gumroad.com/l/korea-healthcare-emergency-accident-insurance-playbook" target="_blank" rel="noopener">Healthcare &amp; Accident Playbook · $25 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The 119 / ER / clinic matrix, the 1339 script and night-fee rules are in the healthcare playbook. <a href="https://ansorpick.gumroad.com/l/korea-healthcare-emergency-accident-insurance-playbook?code=KOREA40" target="_blank" rel="noopener">Healthcare &amp; Accident Playbook · $25 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-38" data-cat="admin">
@@ -2107,7 +2133,7 @@
               <p class="warn"><b>Watch out</b>Salary from a company you control does not qualify for the flat rate. Ask payroll for the form before the year closes.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Tax, contracts and company setup are in the two playbooks. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Tax, contracts and company setup are in the two playbooks. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-39" data-cat="admin">
@@ -2144,7 +2170,7 @@
               <p class="warn"><b>Watch out</b>If the card was stolen, bring the police report (사고사실 확인원) to the bank too — cards or accounts tied to the number may need re-issuing.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">ARC, bank and renewal rules are in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">ARC, bank and renewal rules are in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-40" data-cat="admin">
@@ -2182,7 +2208,7 @@
               <p class="warn"><b>Watch out</b>An IDP is worth nothing without the home licence beside it, and it expires after one year. Rental companies check both dates.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks in one purchase. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks in one purchase. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
     </div>
@@ -2233,7 +2259,7 @@
               <p class="warn"><b>Watch out</b>편의점 pickup parcels are held only a few days before they are returned. The pickup code is in the SMS, not in the app.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-42" data-cat="daily">
@@ -2271,7 +2297,7 @@
               <p class="warn"><b>Watch out</b>Most store counters only take parcels already boxed and labelled — the kiosk prints the label. Cash, batteries and liquids cannot go by standard courier.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The settlement playbook plus the sourcing kit. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The settlement playbook plus the sourcing kit. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-43" data-cat="daily">
@@ -2309,7 +2335,7 @@
               <p class="warn"><b>Watch out</b>Read your Korean address from a note when you call 119 — you can spell the road name, but the operator needs the 동·호수.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The emergency wallet card, the 119 script and who answers in English are in the healthcare playbook. <a href="https://ansorpick.gumroad.com/l/korea-healthcare-emergency-accident-insurance-playbook" target="_blank" rel="noopener">Healthcare &amp; Accident Playbook · $25 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The emergency wallet card, the 119 script and who answers in English are in the healthcare playbook. <a href="https://ansorpick.gumroad.com/l/korea-healthcare-emergency-accident-insurance-playbook?code=KOREA40" target="_blank" rel="noopener">Healthcare &amp; Accident Playbook · $25 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-44" data-cat="daily">
@@ -2346,7 +2372,7 @@
               <p class="warn"><b>Watch out</b>Numbers starting 1588-, 1599- or 16xx are business lines — dial them as written from inside Korea; from abroad you need the area code the company lists.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">SIM, phone numbers and the one-line-per-180-days rule are in the playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">SIM, phone numbers and the one-line-per-180-days rule are in the playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-45" data-cat="daily">
@@ -2384,7 +2410,7 @@
               <p class="warn"><b>Watch out</b>If you are scammed, call 112 or your bank’s 지급정지 line immediately and report it in the app. Never share one-time codes or install a “verification app” someone sends you.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks, 109 pages. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-46" data-cat="daily">
@@ -2422,7 +2448,7 @@
               <p class="warn"><b>Watch out</b>Contracts sold at your door or on a sudden “today only” discount often come with a 14-day cooling-off period under the door-to-door sales law. What was said in chat does not override the paper.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Phone and internet termination, the overseas-move waiver and the Korean scripts are in the exit kit. <a href="https://ansorpick.gumroad.com/l/korea-exit-pension-tax-telecom-kit" target="_blank" rel="noopener">Exit &amp; Pension Refund Kit · $25 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Phone and internet termination, the overseas-move waiver and the Korean scripts are in the exit kit. <a href="https://ansorpick.gumroad.com/l/korea-exit-pension-tax-telecom-kit?code=KOREA40" target="_blank" rel="noopener">Exit &amp; Pension Refund Kit · $25 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-47" data-cat="daily">
@@ -2460,7 +2486,7 @@
               <p class="warn"><b>Watch out</b>A lost card carries a small fixed excess for any misuse before you report it, so freeze within the hour — the bank asks for the police report afterwards.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">The emergency card in the 30-day playbook lists every number and what to say. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">The emergency card in the 30-day playbook lists every number and what to say. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-48" data-cat="daily">
@@ -2497,7 +2523,7 @@
               <p class="warn"><b>Watch out</b>Renovation noise runs on district-set permitted hours (weekday daytime only). Drilling at night is a fine for the neighbour, not just friction.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Both playbooks in one purchase. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Both playbooks in one purchase. <a href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Complete Bundle · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-49" data-cat="daily">
@@ -2535,7 +2561,7 @@
               <p class="warn"><b>Watch out</b>A line in a friend’s or family member’s name can’t pass verification for banking and blocks your account limits — it has to be yours.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Phone day → bank day is step 4 of the 30-day checklist. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Phone day → bank day is step 4 of the 30-day checklist. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
       <details class="fix" id="fix-50" data-cat="daily">
@@ -2573,7 +2599,7 @@
               <p class="warn"><b>Watch out</b>Some forms still ask for both: put 도로명주소 in the main line and the 지번 only in a field labelled 지번. Drivers navigate by road name and unit number.</p>
             </aside>
           </div>
-          <p class="fix-go"><span class="fix-go-note">Address, lease and the 15-day report are in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
+          <p class="fix-go"><span class="fix-go-note">Address, lease and the 15-day report are in the 71-page playbook. <a href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Korea First 30 Days · $13 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
     </div>
@@ -2605,10 +2631,11 @@
       <span class="kit-kicker">The longer version · AnswerPick playbooks on Gumroad</span>
       <h2 id="kit-title">The 51 fixes are free. These are the <em style="font-style:italic;color:var(--accent)">whole</em> documents.</h2>
       <p>Each fix above links to the book that covers it in depth. The playbooks are the order of operations for the first month; the other kits go deeper on one wall — a visa extension or F-2-7 application, a deposit you cannot lose, a travel day, a hospital night, and the refunds when you leave. The bundle adds the supplier pre-check kit for anyone spending money in Korea.</p>
+      <p class="kit-promo-line"><strong>New this week:</strong> the 1-page First 7 Days checklist is now free (<a href="https://ansorpick.gumroad.com/l/korea-first-7-days-checklist" target="_blank" rel="noopener">$0+ on Gumroad</a>), and launch code <strong>KOREA40</strong> takes 40% off any kit — first 40 checkouts only. The paid links on this page already apply the code.</p>
     </div>
     <div class="kit-cards">
       <article class="kit-card">
-        <span class="kit-kicker">The 1-page start · $1</span>
+        <span class="kit-kicker">The 1-page start · Free ($0+)</span>
         <h3>Korea First 7 Days Survival Checklist</h3>
         <p class="kit-lead">The first week in the order that works, on one A4 page to print and tick.</p>
         <ul class="kit-list">
@@ -2617,8 +2644,8 @@
           <li>Print before you fly; every line lines up with the free guides and the fixes above.</li>
         </ul>
         <div class="kit-foot">
-          <p class="kit-price2">$1<small>One-time · PDF, 1 page</small></p>
-          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-first-7-days-checklist" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
+          <p class="kit-price2">$0+<small>Pay what you want · PDF, 1 page</small></p>
+          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-first-7-days-checklist" target="_blank" rel="noopener">Get it free on Gumroad <span aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="kit-card">
@@ -2632,8 +2659,8 @@
           <li>Cost tables, the 2026 change log, 12 official links and a dated source table.</li>
         </ul>
         <div class="kit-foot">
-          <p class="kit-price2">$13<small>One-time · PDF, 71 pages</small></p>
-          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
+          <p class="kit-price2">$13<small>One-time · PDF, 71 pages · KOREA40 → $7.80</small></p>
+          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-first-30-days-playbook?code=KOREA40" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="kit-card">
@@ -2647,8 +2674,8 @@
           <li>HiKorea booking, the document checklist and a Korean counter script.</li>
         </ul>
         <div class="kit-foot">
-          <p class="kit-price2">$29<small>One-time · 27-page PDF + CSV</small></p>
-          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-visa-extension-f2-7-fine-defense-kit" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
+          <p class="kit-price2">$29<small>One-time · 27-page PDF + CSV · KOREA40 → $17.40</small></p>
+          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-visa-extension-f2-7-fine-defense-kit?code=KOREA40" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="kit-card">
@@ -2662,8 +2689,8 @@
           <li>HUG guarantee conditions (the 126% rule), monthly-rent rules, and the steps if the deposit is not returned.</li>
         </ul>
         <div class="kit-foot">
-          <p class="kit-price2">$34<small>One-time · 27-page PDF + CSV</small></p>
-          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-jeonse-wolse-deposit-protection-kit" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
+          <p class="kit-price2">$34<small>One-time · 27-page PDF + CSV · KOREA40 → $20.40</small></p>
+          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-jeonse-wolse-deposit-protection-kit?code=KOREA40" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="kit-card">
@@ -2677,8 +2704,8 @@
           <li>T-money against the short-term Climate Card, KTX/SRT booking, 20 Korean pocket cards and a 49-row CSV.</li>
         </ul>
         <div class="kit-foot">
-          <p class="kit-price2">$29<small>One-time · 42-page PDF + CSV</small></p>
-          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
+          <p class="kit-price2">$29<small>One-time · 42-page PDF + CSV · KOREA40 → $17.40</small></p>
+          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook?code=KOREA40" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="kit-card">
@@ -2692,8 +2719,8 @@
           <li>20 Korean symptom cards, an emergency wallet card, and mental-health lines (109, 1393).</li>
         </ul>
         <div class="kit-foot">
-          <p class="kit-price2">$25<small>One-time · 40-page PDF + CSV</small></p>
-          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-healthcare-emergency-accident-insurance-playbook" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
+          <p class="kit-price2">$25<small>One-time · 40-page PDF + CSV · KOREA40 → $15</small></p>
+          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-healthcare-emergency-accident-insurance-playbook?code=KOREA40" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="kit-card">
@@ -2707,8 +2734,8 @@
           <li>Bank accounts, insurance and returning the ARC at departure screening — on a 90-day timeline.</li>
         </ul>
         <div class="kit-foot">
-          <p class="kit-price2">$25<small>One-time · 20-page PDF + CSV</small></p>
-          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-exit-pension-tax-telecom-kit" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
+          <p class="kit-price2">$25<small>One-time · 20-page PDF + CSV · KOREA40 → $15</small></p>
+          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-exit-pension-tax-telecom-kit?code=KOREA40" target="_blank" rel="noopener">Get it on Gumroad <span aria-hidden="true">→</span></a>
         </div>
       </article>
       <article class="kit-card is-bundle">
@@ -2722,8 +2749,8 @@
           <li>2026 rules throughout: e-Arrival Card, the ended Climate Card 30-day pass, the 19% → 21% flat tax change.</li>
         </ul>
         <div class="kit-foot">
-          <p class="kit-price2">$29<small>Was $35 · one-time · both PDFs + CSV</small></p>
-          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle" target="_blank" rel="noopener">Get the bundle on Gumroad <span aria-hidden="true">→</span></a>
+          <p class="kit-price2">$29<small>Was $35 · one-time · both PDFs + CSV · KOREA40 → $17.40</small></p>
+          <a class="kit-cta" href="https://ansorpick.gumroad.com/l/korea-complete-2026-bundle?code=KOREA40" target="_blank" rel="noopener">Get the bundle on Gumroad <span aria-hidden="true">→</span></a>
         </div>
       </article>
     </div>
@@ -2745,8 +2772,8 @@
       <p>Checked on 22 December 2026 against official sources: hikorea.go.kr, immigration.go.kr, e-arrivalcard.go.kr, nhis.or.kr, law.go.kr, letskorail.com, kobus.co.kr and Seoul Metropolitan Government notices. Fees and rules change — where a number here no longer matches the official page, the official page wins.</p>
     </details>
     <details>
-      <summary>What do the $1, $13 and $29 links in the fixes point to?</summary>
-      <p>AnswerPick’s guides on Gumroad: the 1-page First 7 Days checklist for $1, Korea First 30 Days (71-page PDF, $13), and the Complete Bundle at $29 (both playbooks plus a 105-check CSV). The newer topic kits cover a visa extension and F-2-7 points ($29), a jeonse or wolse deposit ($34), travel and transit ($29), healthcare and accident insurance ($25), and leaving Korea with the pension and tax refunds ($25). The 51 fixes are free; the link under each fix says which book covers that topic.</p>
+      <summary>What do the free checklist and the $13 and $29 links in the fixes point to?</summary>
+      <p>AnswerPick’s guides on Gumroad: the 1-page First 7 Days checklist is free ($0+, pay what you want), Korea First 30 Days is a 71-page PDF for $13, and the Complete Bundle is $29 (both playbooks plus a 105-check CSV). Launch code KOREA40 takes 40% off any kit at checkout — first 40 checkouts — and the links on this page apply it. The newer topic kits cover a visa extension and F-2-7 points ($29), a jeonse or wolse deposit ($34), travel and transit ($29), healthcare and accident insurance ($25), and leaving Korea with the pension and tax refunds ($25). The 51 fixes are free; the link under each fix says which book covers that topic.</p>
     </details>
     <details>
       <summary>Does a fix replace phoning 1345, 120 or 119?</summary>
