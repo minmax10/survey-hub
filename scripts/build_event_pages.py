@@ -606,13 +606,13 @@ def head_html(item: dict, head: dict, now, closed: bool = False) -> str:
     else:
         title = seo_title(item, now)
         desc = seo_description(item, now)
-    # 마감·이동 페이지는 검색 색인에서 뺀다(2026-12-17 애드센스 '가치가 별로 없는 콘텐츠' 대응).
-    # 사용자에게는 그대로 남겨 두고 내부 링크는 따라가게 한다. 이동 페이지는 정본(canonical)이
-    # 따로 있으므로 canonical 쪽에 맡기고 여기서는 손대지 않는다.
-    if expired and item.get("closedReason") != "moved":
-        robots = "noindex,follow"
-    else:
-        robots = "index,follow,max-image-preview:large,max-snippet:-1"
+    # 개별 공고 페이지는 진행 중이든 마감이든 검색 색인에서 뺀다(2026-12-29 애드센스
+    # '가치가 별로 없는 콘텐츠' 재심사 대응). 2026-12-25 검색 색인 880개 중 832개가 같은
+    # 템플릿으로 찍어 낸 개별 공고 페이지였고 그중 501개는 이미 마감된 페이지였다.
+    # Google 이 자동 생성·중복성 얇은 콘텐츠로 판단하지 않도록 개별 공고는 noindex,follow 로 둔다
+    # (사용자에게는 그대로 열리고 내부 링크는 따라가게 한다). 검색 색인은 매거진·허브 같은
+    # 독창적 콘텐츠로 채우고, 공고 목록은 /events/ 허브에서 계속 색인된다.
+    robots = "noindex,follow"
 
     image = SITE_URL + "og-image.png"
     thumb = item.get("thumb") or ""
@@ -763,6 +763,8 @@ def footer_html(head: dict) -> str:
       <a href="../indie/">인디 랩</a>
       <a href="../about.html">사이트 소개</a>
       <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../contact.html">문의</a>
     </nav>
     <p class="footer-legal">
       © 2026 {SITE_NAME}. 이 사이트는 각 기관의 공식 페이지가 아니며, 마감일·경품·참여 조건은 주최 기관의 공지가 우선합니다.<br>
@@ -1082,6 +1084,58 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
     open_items.sort(key=lambda item: (item.get("deadline") is None, item.get("deadline") or ""))
     closed_items = closed_items or []
     expired_count = len(items) - len(open_items) + len(closed_items)
+    # 허브 하단의 ‘이 목록을 보는 법’과 FAQ. JSON-LD(FAQPage)도 같은 목록으로 만든다.
+    hub_faq = [
+        (
+            "목록은 얼마나 자주 새로워지나요?",
+            "하루 네 번(09:30·14:00·19:00·22:30) 새 공고를 확인해 반영합니다. 마감된 공고는 다음 갱신에 목록에서 내리고, 선착순·정원 도달로 먼저 닫힌 공고는 마감 안내로 바꿉니다.",
+        ),
+        (
+            "마감된 공고를 누르면 없는 페이지가 나오나요?",
+            "아니요. 주소는 그대로 두고 ‘해당 설문·이벤트는 마감되었습니다’ 안내와 지금 접수 중인 공고를 보여 줍니다. 검색이나 외부 링크로 들어온 분이 빈 화면을 보지 않게 하려는 것이고, 마감된 페이지는 검색 색인에 넣지 않습니다.",
+        ),
+        (
+            "로그인·본인인증·인증샷 같은 조건은 어디서 확인하나요?",
+            "카드 아래 조건 칩과 공고 상세 페이지의 ‘참여 조건’에 적어 두었습니다. 공고문이나 응답 폼에 적혀 있지 않은 조건은 추측하지 않고 ‘공고 참조’로 표시합니다.",
+        ),
+        (
+            "공고가 마감됐는데 목록에 아직 보일 때는요?",
+            "갱신이 하루 네 번이라 조기에 닫힌 공고가 잠시 남아 있을 수 있습니다. 상세 페이지의 마감 안내와 주최 기관의 공지를 기준으로 판단해 주세요. 잘못된 항목은 문의 페이지로 알려주시면 확인 후 고칩니다.",
+        ),
+        (
+            "새 공고 제보나 정보 수정은 어떻게 하나요?",
+            "문의 페이지(minmax10.com/contact.html)에 적어 둔 이메일이나 GitHub 이슈로 보내 주세요. 공고 주소와 바뀐 내용을 함께 적어 주시면 확인이 빠릅니다.",
+        ),
+    ]
+    hub_faq_html = "".join(
+        f'<p><strong>{esc(q)}</strong><br>{esc(a)}</p>' for q, a in hub_faq
+    )
+    hub_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": url + "#page",
+                "url": url,
+                "name": "공공기관 설문조사·기프티콘 이벤트 전체 목록",
+                "description": "마감일·선착순·당첨자 발표일·당첨 인원과 참여 조건을 함께 정리한 공공기관 설문조사·기프티콘 이벤트 전체 목록",
+                "inLanguage": "ko-KR",
+                "isPartOf": {"@id": SITE_URL + "#website"},
+            },
+            {
+                "@type": "FAQPage",
+                "@id": url + "#faq",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": q,
+                        "acceptedAnswer": {"@type": "Answer", "text": a},
+                    }
+                    for q, a in hub_faq
+                ],
+            },
+        ],
+    }
     archive_html = ""
     if closed_items:
         rows = []
@@ -1150,6 +1204,9 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
 <meta name="google-adsense-account" content="{ADS_CLIENT}">
 {head['ads_loader']}
 {GA_HEAD}
+<script type="application/ld+json">
+{json.dumps(hub_ld, ensure_ascii=False, indent=2)}
+</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:title" content="공공기관 설문조사·기프티콘 이벤트 전체 목록 | {SITE_NAME}">
@@ -1234,6 +1291,27 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
     {''.join(groups)}
     {archive_html}
   </div>
+  <section class="wrap hub-notes" id="howto">
+    <h2>이 목록을 보는 법</h2>
+    <p>
+      앤서픽은 공공기관·지자체와 기업이 공개한 설문조사, 정책 투표, 퀴즈·댓글 이벤트를 직접 확인해 한곳에 모읍니다.
+      목록은 하루 네 번(09:30·14:00·19:00·22:30) 새 공고를 확인해 갱신하고, 마감이 지난 공고는 목록에서 내립니다.
+    </p>
+    <p>
+      카드에는 제목·주최·경품·마감과 함께 참여 전에 걸러야 할 조건(로그인, 본인인증, 인증샷 첨부, 대면 방문)을 적었습니다.
+      조건은 공고문과 응답 폼에 적힌 것만 옮겼고, 적혀 있지 않으면 ‘공고 참조’로 둡니다.
+      제목을 누르면 공고별 상세 페이지에서 참여 조건과 공식 링크를 볼 수 있고, 마감된 공고의 주소는 지우지 않고 마감 안내로 남깁니다.
+    </p>
+    <p class="hub-notes-links">
+      고르는 기준과 응모 요령은 <a href="../guides/">매거진</a>에,
+      사이트 운영 방식은 <a href="../about.html">소개</a>에,
+      오류 제보와 문의는 <a href="../contact.html">문의</a>에 적어 두었습니다.
+    </p>
+  </section>
+  <section class="wrap hub-notes" id="hub-faq">
+    <h2>자주 묻는 질문</h2>
+    {hub_faq_html}
+  </section>
   <section class="wrap hub-notes" id="indicators">
     <h2>표시 기준</h2>
     <p>
