@@ -1,6 +1,6 @@
 /* =============================================================
-   Korea Field Guide — shared brand layer
-   Loaded after /en/style.css on /en/korea/ and on every
+   AnswerPick Global — Korea Field Guide shared brand layer
+   Loaded after /en/style.css on /en/, /en/korea/ and on every
    /en/korea-*.html guide. Everything here is .kfg-* scoped so
    the existing guide styles on those pages stay untouched.
    ============================================================= */
@@ -141,6 +141,17 @@
   margin-top: clamp(16px, 2vw, 24px); max-width: 60ch;
   font-size: clamp(16px, 1.5vw, 18.5px); line-height: 1.62; color: var(--kfg-cream-2);
 }
+.kfg-byline {
+  margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;
+  font-family: var(--mono); font-size: 10px; letter-spacing: .13em;
+  text-transform: uppercase; color: var(--kfg-cream-2);
+}
+.kfg-byline span[aria-hidden] { color: var(--kfg-line-2); }
+.kfg-byline a {
+  color: var(--kfg-gold); border-bottom: 1px solid transparent;
+  transition: border-color .15s ease, color .15s ease;
+}
+.kfg-byline a:hover { color: var(--kfg-cream); border-bottom-color: var(--kfg-gold); }
 
 .kfg-stamp {
   display: flex; flex-direction: column; align-items: center; gap: 8px;
