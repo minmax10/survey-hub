@@ -305,6 +305,21 @@ table.g-table { width: 100%; min-width: 580px; border-collapse: collapse; font-s
 .kit-promo strong { color: var(--ink); font-weight: 600; }
 .kit-note a { color: var(--ink-2); border-bottom: 1px solid currentColor; }
 .kit-note a:hover { color: var(--accent); }
+/* affiliate booking note (Klook) */
+.aff-box {
+  margin: 22px 0 0; padding: 14px 18px;
+  border: 1px solid var(--rule-2); border-left: 3px solid var(--ink-3); border-radius: 0 8px 8px 0;
+  background: var(--card);
+}
+.aff-box .aff-tag {
+  display: block; margin-bottom: 5px;
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: .13em;
+  text-transform: uppercase; color: var(--ink-3);
+}
+.aff-box p { margin: 0; max-width: 66ch; font-size: 14.5px; line-height: 1.6; color: var(--ink-2); }
+.aff-box a { color: var(--ink); font-weight: 600; border-bottom: 1px solid currentColor; }
+.aff-box a:hover { color: var(--accent); }
+.aff-box .aff-fine { display: block; margin-top: 6px; font-size: 12px; line-height: 1.5; color: var(--ink-3); }
 </style>
 </head>
 <body>
@@ -413,6 +428,11 @@ table.g-table { width: 100%; min-width: 580px; border-collapse: collapse; font-s
         </span>
       </li>
     </ol>
+    <aside class="aff-box" aria-label="Booking note (affiliate link)">
+      <span class="aff-tag">Affiliate link · booked via Klook</span>
+      <p>Day 1, if you’d rather have it ready before you fly: the <a href="https://affiliate.klook.com/redirect?aid=150861&amp;aff_adid=1716937&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F1163-airport-to-seoul-city-center-arex-train-incheon" target="_blank" rel="sponsored noopener noreferrer">AREX Incheon Airport Express ticket</a> (non-stop to Seoul Station in about 43 minutes), the <a href="https://affiliate.klook.com/redirect?aid=150861&amp;aff_adid=1716948&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F121308-incheon-airport-limousine-bus-ticket" target="_blank" rel="sponsored noopener noreferrer">Incheon Airport limousine bus</a> (routes across Seoul, voucher exchanged at the airport) — and a <a href="https://affiliate.klook.com/redirect?aid=150861&amp;aff_adid=1716940&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F109354-south-korea-esim-high-speed-internet-qr-code-voucher%2F" target="_blank" rel="sponsored noopener noreferrer">South Korea 5G eSIM on SKT</a> for data from the moment you land (data only — no Korean number).</p>
+      <span class="aff-fine">Booked via Klook (affiliate link). We may earn a small commission at no extra cost to you.</span>
+    </aside>
   </section>
 
   <section class="g-sec" id="changes">

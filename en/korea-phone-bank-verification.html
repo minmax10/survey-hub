@@ -341,6 +341,21 @@ table.g-table { width: 100%; min-width: 580px; border-collapse: collapse; font-s
 .kit-promo strong { color: var(--ink); font-weight: 600; }
 .kit-note a { color: var(--ink-2); border-bottom: 1px solid currentColor; }
 .kit-note a:hover { color: var(--accent); }
+/* affiliate booking note (Klook) */
+.aff-box {
+  margin: 22px 0 0; padding: 14px 18px;
+  border: 1px solid var(--rule-2); border-left: 3px solid var(--ink-3); border-radius: 0 8px 8px 0;
+  background: var(--card);
+}
+.aff-box .aff-tag {
+  display: block; margin-bottom: 5px;
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: .13em;
+  text-transform: uppercase; color: var(--ink-3);
+}
+.aff-box p { margin: 0; max-width: 66ch; font-size: 14.5px; line-height: 1.6; color: var(--ink-2); }
+.aff-box a { color: var(--ink); font-weight: 600; border-bottom: 1px solid currentColor; }
+.aff-box a:hover { color: var(--accent); }
+.aff-box .aff-fine { display: block; margin-top: 6px; font-size: 12px; line-height: 1.5; color: var(--ink-3); }
 </style>
 </head>
 <body>
@@ -400,6 +415,11 @@ table.g-table { width: 100%; min-width: 580px; border-collapse: collapse; font-s
     <span class="sec-kicker">01 / Why it blocks</span>
     <h2>The order is fixed: ARC, own-name line, bank.</h2>
     <p>Nine times out of ten, the reason a Korean site can’t verify you isn’t your nationality — one link is missing, or you tried them out of order. Apply for the ARC within 90 days of arrival (₩35,000, cash only until 16 September 2027; the mobile ARC has the same legal effect and shows up in bank apps too). A prepaid SIM bought with your passport costs ₩8,800 and lasts up to 90 days, but it can’t pass <span lang="ko">본인인증</span>. With the ARC in hand, take it and your passport to a carrier store and convert the line to your name (<span lang="ko">명의 변경</span>), keeping your number. Since 19 August 2026 foreign nationals can open only one new line per 180 days across all carriers — so convert the line you have instead of buying a second SIM. Bank accounts now open in apps for foreigners: KakaoBank (12 October 2026), K bank (1 December 2026) and Toss Bank all need a Korean-issued ID and an own-name postpaid line.</p>
+    <aside class="aff-box" aria-label="Booking note (affiliate link)">
+      <span class="aff-tag">Affiliate link · booked via Klook</span>
+      <p>If you want data the moment you land, before you reach a carrier counter: the <a href="https://affiliate.klook.com/redirect?aid=150861&amp;aff_adid=1716940&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F109354-south-korea-esim-high-speed-internet-qr-code-voucher%2F" target="_blank" rel="sponsored noopener noreferrer">South Korea 5G eSIM (SKT)</a> is set up by QR code or in the app and lasts 1–30 days. It is data only — no Korean number, so it won’t pass <span lang="ko">본인인증</span>; the passport SIM from a carrier counter is still the line that converts after your ARC.</p>
+      <span class="aff-fine">Booked via Klook (affiliate link). We may earn a small commission at no extra cost to you.</span>
+    </aside>
   </section>
 
   <section class="g-sec" id="traps">

@@ -536,6 +536,21 @@
 }
 .kit-head p.kit-promo-line a { color: var(--ink); border-bottom: 1px solid currentColor; }
 .kit-head p.kit-promo-line a:hover { color: var(--accent); }
+/* affiliate booking note (Klook) */
+.aff-box {
+  margin: 16px 0 0; padding: 13px 16px;
+  border: 1px solid var(--rule-2); border-left: 3px solid var(--ink-3); border-radius: 0 8px 8px 0;
+  background: var(--card);
+}
+.aff-box .aff-tag {
+  display: block; margin-bottom: 5px;
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: .13em;
+  text-transform: uppercase; color: var(--ink-3);
+}
+.aff-box p { margin: 0; max-width: 66ch; font-size: 14px; line-height: 1.6; color: var(--ink-2); }
+.aff-box a { color: var(--ink); font-weight: 600; border-bottom: 1px solid currentColor; }
+.aff-box a:hover { color: var(--accent); }
+.aff-box .aff-fine { display: block; margin-top: 6px; font-size: 12px; line-height: 1.5; color: var(--ink-3); }
 </style>
 </head>
 <body>
@@ -1753,6 +1768,11 @@
               <p class="warn"><b>Careful</b>AREX stops overnight. If you land after midnight, take the late-night airport bus (N6001 or N6002) or the official taxi rank.</p>
             </aside>
           </div>
+          <aside class="aff-box" aria-label="Booking note (affiliate link)">
+            <span class="aff-tag">Affiliate link · booked via Klook</span>
+            <p>Heading in without lining up at the counter: the <a href="https://affiliate.klook.com/redirect?aid=150861&amp;aff_adid=1716937&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F1163-airport-to-seoul-city-center-arex-train-incheon" target="_blank" rel="sponsored noopener noreferrer">AREX Incheon Airport Express ticket</a> (non-stop to Seoul Station, about 43 minutes) and the <a href="https://affiliate.klook.com/redirect?aid=150861&amp;aff_adid=1716948&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F121308-incheon-airport-limousine-bus-ticket" target="_blank" rel="sponsored noopener noreferrer">Incheon Airport limousine bus</a> (routes across Seoul) can both be bought ahead on Klook.</p>
+            <span class="aff-fine">Booked via Klook (affiliate link). We may earn a small commission at no extra cost to you.</span>
+          </aside>
           <p class="fix-go"><span class="fix-go-note">AREX, limousine bus and taxi compared — with departure cut-offs — in the travel playbook. <a href="https://ansorpick.gumroad.com/l/korea-travel-decoder-transit-playbook?code=KOREA40" target="_blank" rel="noopener">Korea Travel Decoder &amp; Transit Playbook · $29 <span aria-hidden="true">→</span></a></span></p>
         </div>
       </details>
