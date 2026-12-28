@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:55:00+09:00",
+  "updated": "2026-12-28T22:55:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,782 @@
     }
   ],
   "items": [
+    {
+      "id": "oliveyoung-newyear-luckycard-2026",
+      "title": "올리브영 새해 행운카드 댓글 이벤트 — 올리브영 기프트카드 1만원권 (10명)",
+      "organizer": "올리브영(oliveyoung_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "올리브영 기프트카드 1만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍·이벤트모아 등재(2026-12-28) · 12.28~12.31 · 발표 01.12",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "좋아요·댓글"
+      },
+      "eligibility": [
+        "@oliveyoung_official 인스타그램 팔로우",
+        "게시물 좋아요",
+        "뽑고 싶은 새해 행운카드 댓글"
+      ],
+      "summary": "올리브영이 12월 31일까지 새해 행운카드 댓글 이벤트를 연다. 공식 인스타그램 게시물에 좋아요를 누르고 뽑고 싶은 행운카드를 댓글로 남기면 추첨으로 10명에게 올리브영 기프트카드 1만원권을 준다.",
+      "tip": "카드 문구를 그대로 적으면 참여된다. 발표는 1월 12일 개별 DM.",
+      "url": "https://www.instagram.com/p/DhfIXLlDpUf/",
+      "sourceNote": "한푼줍줍 등재(2026-12-28) · oliveyoung_official"
+    },
+    {
+      "id": "cu-2027-newyear-snack-comment",
+      "title": "CU 2027 새해 복 신상 댓글 이벤트 — CU 모바일상품권 5천원권 (10명)",
+      "organizer": "CU(cu_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "CU 모바일상품권 5천원권 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍·이벤트모아 등재(2026-12-28) · 12.28~01.04 · 발표 01.11",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "좋아요·댓글"
+      },
+      "eligibility": [
+        "@cu_official 인스타그램 팔로우",
+        "게시물 좋아요",
+        "먼저 먹어보고 싶은 2027 새해 복 신상 제품 댓글"
+      ],
+      "summary": "CU가 1월 4일까지 2027 새해 복 신상 댓글 이벤트를 연다. 공식 인스타그램 게시물에 먼저 먹어보고 싶은 신상 제품을 댓글로 남기면 추첨으로 10명에게 CU 모바일상품권 5천원권을 준다.",
+      "tip": "405 고구마크림큐브빵·레드벨벳소금빵, 연세 레드벨벳롤케익 중 하나를 골라 남기면 된다. 발표는 1월 11일 DM.",
+      "url": "https://www.instagram.com/p/DhfIcHEhjO0/",
+      "sourceNote": "한푼줍줍 등재(2026-12-28) · cu_official"
+    },
+    {
+      "id": "ninetree-parnas-yearend-event-2026",
+      "title": "나인트리 바이 파르나스 연말 N EVENT 댓글 — 투썸플레이스 아이스 아메리카노 R (10명)",
+      "organizer": "나인트리 바이 파르나스(ninetree_by_parnas)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "투썸플레이스 아이스 아메리카노 R (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · 12.23~12.29 · 발표 12.30",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "@ninetree_by_parnas 인스타그램 팔로우",
+        "게시물 좋아요",
+        "연말에 함께하고 싶은 사람과 이유 댓글"
+      ],
+      "summary": "나인트리 바이 파르나스가 12월 29일까지 연말 N EVENT 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 연말에 함께하고 싶은 사람과 이유를 댓글로 남기면 추첨으로 10명에게 투썸플레이스 아이스 아메리카노 R을 준다.",
+      "tip": "발표는 12월 30일 개별 안내.",
+      "url": "https://www.instagram.com/p/DhR99ejpKFm/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · ninetree_by_parnas"
+    },
+    {
+      "id": "woozy-coffee-700th-comment",
+      "title": "우지커피 700호점 달성 댓글 이벤트 — 우지커피 5천원 금액권 (10명)",
+      "organizer": "우지커피(oozy.coffee_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "우지커피 5,000원 금액권 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · 12.28~01.04 · 발표 01.11",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "좋아요·댓글"
+      },
+      "eligibility": [
+        "@oozy.coffee_official 인스타그램 팔로우",
+        "게시물 좋아요",
+        "700호점 축하 댓글"
+      ],
+      "summary": "우지커피가 1월 4일까지 700호점 달성 기념 댓글 이벤트를 연다. 공식 인스타그램 게시물에 좋아요를 누르고 축하 댓글을 남기면 추첨으로 10명에게 우지커피 5천원 금액권을 준다.",
+      "tip": "발표는 1월 11일.",
+      "url": "https://www.instagram.com/p/DheYhtwMdLN/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · oozy.coffee_official"
+    },
+    {
+      "id": "gmarket-yearend-exam-2026",
+      "title": "2026 G마켓 연말고사 퀴즈 댓글 이벤트 — 커피 교환권 (10명)",
+      "organizer": "G마켓(gmarket_newsroom)",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "커피 교환권 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~01.03 · 발표 01.05",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "좋아요·퀴즈 정답 댓글"
+      },
+      "eligibility": [
+        "@gmarket_newsroom 인스타그램 팔로우",
+        "게시물 좋아요",
+        "연말고사 퀴즈 정답 댓글"
+      ],
+      "summary": "G마켓이 1월 3일까지 2026 연말고사 퀴즈 이벤트를 연다. 공식 인스타그램 게시물에 좋아요를 누르고 연말고사 퀴즈 정답을 댓글로 남기면 추첨으로 10명에게 커피 교환권을 준다.",
+      "tip": "정답은 4개. 발표는 1월 5일.",
+      "url": "https://www.instagram.com/p/DhfJPHzqWfu/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · gmarket_newsroom"
+    },
+    {
+      "id": "jackson9s-hotel-coffee-time-2026",
+      "title": "잭슨나인스호텔 크리스마스 커피 타임 댓글 이벤트 — 메가커피 쿠폰 (10명)",
+      "organizer": "잭슨나인스호텔(the_jackson9s_hotel)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "메가커피 쿠폰 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-01T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 등재(2026-12-28) · 12.25~01.01 · 발표 01.05",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "@the_jackson9s_hotel 인스타그램 팔로우",
+        "게시물 좋아요",
+        "나의 커피 마시는 시간 댓글"
+      ],
+      "summary": "잭슨나인스호텔이 1월 1일까지 크리스마스 커피 타임 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 나의 커피 마시는 시간을 댓글로 남기면 추첨으로 10명에게 메가커피 쿠폰을 준다.",
+      "tip": "친구를 태그하면 당첨 확률이 올라간다. 발표는 1월 5일 개별 DM.",
+      "url": "https://www.instagram.com/p/DhUO9f9S1sV/",
+      "sourceNote": "한푼줍줍 등재(2026-12-28) · the_jackson9s_hotel"
+    },
+    {
+      "id": "conarlt-year-word-comment-2026",
+      "title": "ConArlt 올해를 표현하는 한 단어 댓글 이벤트 — 아메리카노 (5명)",
+      "organizer": "ConArlt(conarlt)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "아메리카노 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · 12.24~12.31 · 발표 01.04",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·한 단어 댓글"
+      },
+      "eligibility": [
+        "@conarlt 인스타그램 팔로우",
+        "게시물 좋아요",
+        "올해를 표현하는 한 단어 댓글"
+      ],
+      "summary": "ConArlt가 12월 31일까지 올해를 표현하는 한 단어 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 올해를 표현하는 한 단어를 댓글로 남기면 추첨으로 5명에게 아메리카노를 준다.",
+      "tip": "친구를 태그하면 당첨 확률이 올라간다. 발표는 1월 4일 개별 DM.",
+      "url": "https://www.instagram.com/p/DhU3KSuH9Fh/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · conarlt"
+    },
+    {
+      "id": "ssis-welfare-member-emoticon-2027",
+      "title": "복지멤버십 캐릭터 '복담이' 이모티콘 출시 기념 댓글 이벤트 — 투썸 조각케이크 (40명)",
+      "organizer": "한국사회보장정보원",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "투썸플레이스 조각케이크 (40명)",
+      "winners": "40명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍·이벤트모아 등재(2026-12-28) · ~01.10",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "40명",
+        "count": 40
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·댓글 태그·카톡 채널"
+      },
+      "eligibility": [
+        "@ssiskorea 인스타그램 팔로우",
+        "복지멤버십 홍보 댓글 + 친구 태그",
+        "카카오톡 채널 추가"
+      ],
+      "summary": "한국사회보장정보원이 1월 10일까지 복지멤버십 캐릭터 '복담이' 이모티콘 출시 기념 이벤트를 연다. 공식 인스타그램을 팔로우하고 친구를 태그한 댓글과 카카오톡 채널 추가를 하면 추첨으로 40명에게 투썸플레이스 조각케이크를 준다.",
+      "tip": "친구 태그와 카카오톡 채널 추가까지 해야 한다.",
+      "url": "https://www.instagram.com/p/Dhex52oGJCO/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · ssiskorea"
+    },
+    {
+      "id": "okkudak-newyear-event-2027",
+      "title": "오꾸닭 새해 행사 댓글 이벤트 — 오꾸닭 금액권 2만원권 (10명)",
+      "organizer": "오꾸닭(okkudak_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "오꾸닭 금액권 2만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~01.05",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·친구 태그 댓글"
+      },
+      "eligibility": [
+        "@okkudak_official 인스타그램 팔로우",
+        "1월 행사 소식을 알려주고 싶은 친구 태그",
+        "전하고 싶은 한마디 댓글"
+      ],
+      "summary": "오꾸닭이 1월 5일까지 새해 행사 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 1월 행사 소식을 알려주고 싶은 친구를 태그한 뒤 한마디를 댓글로 남기면 추첨으로 10명에게 오꾸닭 금액권 2만원권을 준다.",
+      "tip": "친구 태그가 필수 조건이다.",
+      "url": "https://www.instagram.com/p/Dhe3L5UnWaO/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · okkudak_official"
+    },
+    {
+      "id": "coha-christmas-sspido-comment-2026",
+      "title": "코하 크리스마스 스삐-도 댓글 이벤트 — 올리브영 모바일 상품권 1만원권 (10명)",
+      "organizer": "코하(COHA)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "올리브영 모바일 상품권 1만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍·이벤트모아 등재(2026-12-28) · ~12.30",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "사이트 댓글"
+      },
+      "eligibility": [
+        "코하 홈페이지 게시글 댓글 참여"
+      ],
+      "summary": "코하가 12월 30일까지 크리스마스 스삐-도 댓글 이벤트를 연다. 코하 홈페이지 이벤트 게시글에 댓글을 남기면 추첨으로 10명에게 올리브영 모바일 상품권 1만원권을 준다.",
+      "tip": "사이트 게시판 댓글 방식이라 로그인이 필요할 수 있다.",
+      "url": "https://coha.kr/board/detail/70026",
+      "sourceNote": "한푼줍줍 등재(2026-12-28) · COHA"
+    },
+    {
+      "id": "daegu-medical-sns-subscribe-2027",
+      "title": "대구의료원 SNS 3개 구독 인증 이벤트 — 스타벅스 1만원권 (100명)",
+      "organizer": "대구의료원",
+      "category": "follow",
+      "tag": "SNS",
+      "reward": "스타벅스 모바일상품권 1만원권 (100명)",
+      "winners": "100명",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · ~01.08 · 발표 01.13",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "SNS 3개 구독 인증"
+      },
+      "eligibility": [
+        "대구의료원 SNS 3개 채널 구독",
+        "구독 인증 제출"
+      ],
+      "summary": "대구의료원이 1월 8일까지 SNS 3개 구독 인증 이벤트를 연다. 대구의료원의 SNS 3개 채널을 구독하고 인증하면 추첨으로 100명에게 스타벅스 모바일상품권 1만원권을 준다.",
+      "tip": "이벤트하우스 324168. 발표는 1월 13일.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324168",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 대구의료원"
+    },
+    {
+      "id": "khealth-thehealth-winter-quiz-2026",
+      "title": "더(The)건강 매거진 겨울호 퀴즈 이벤트 — 투썸플레이스 카페라떼 (30명)",
+      "organizer": "한국건강증진개발원",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "투썸플레이스 카페라떼 기프티콘 (30명)",
+      "winners": "30명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~12.30",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "매거진 퀴즈 응답"
+      },
+      "eligibility": [
+        "보건복지부 누리집 게시글의 겨울호 매거진 퀴즈 참여"
+      ],
+      "summary": "한국건강증진개발원이 12월 30일까지 더(The)건강 매거진 겨울호 퀴즈 이벤트를 연다. 보건복지부 누리집 게시글에서 겨울호 매거진 퀴즈에 답하면 추첨으로 30명에게 투썸플레이스 카페라떼 기프티콘을 준다.",
+      "tip": "보건복지부 누리집 게시글 380800.",
+      "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380800&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · 한국건강증진개발원"
+    },
+    {
+      "id": "sentient-winter-quiz-2026",
+      "title": "센티언트 따뜻한 겨울나기 퀴즈 이벤트 — 스타벅스 2만원권 (35명)",
+      "organizer": "센티언트",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "스타벅스 2만원권 (35명)",
+      "winners": "35명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~01.03",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "35명",
+        "count": 35
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "블로그 퀴즈"
+      },
+      "eligibility": [
+        "네이버 블로그 게시글 퀴즈 참여"
+      ],
+      "summary": "센티언트가 1월 3일까지 따뜻한 겨울나기 퀴즈 이벤트를 연다. 네이버 블로그 게시글의 퀴즈에 참여하면 추첨으로 35명에게 스타벅스 2만원권을 준다.",
+      "tip": "네이버 블로그 댓글 방식이라 네이버 로그인이 필요하다.",
+      "url": "https://blog.naver.com/johnnylucas/224534249876",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · 센티언트"
+    },
+    {
+      "id": "lg-gram-pro-ai-2027-quiz",
+      "title": "LG gram Pro AI 2027 사전 퀴즈 이벤트 — 투썸 아메리카노 R (100명)",
+      "organizer": "LG전자",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "투썸플레이스 아메리카노 R (100명)",
+      "winners": "100명",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~01.04",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "사전 퀴즈 응답"
+      },
+      "eligibility": [
+        "LG전자 이벤트 페이지에서 사전 퀴즈 참여"
+      ],
+      "summary": "LG전자가 1월 4일까지 LG gram Pro AI 2027 사전 퀴즈 이벤트를 연다. LG전자 이벤트 페이지에서 사전 퀴즈에 참여하면 추첨으로 100명에게 투썸플레이스 아메리카노 R을 준다.",
+      "tip": "LG전자 이벤트 페이지에서 진행한다.",
+      "url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01070001",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · LG전자"
+    },
+    {
+      "id": "crezon-homepage-review-2027",
+      "title": "한국창의재단 크레존 새 홈페이지 이용후기 이벤트 — 투썸 아메리카노 (120명)",
+      "organizer": "한국창의재단 크레존",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "투썸플레이스 아메리카노 (120명)",
+      "winners": "120명",
+      "deadline": "2027-01-20T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · ~01.20 · 발표 01.26",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "120명",
+        "count": 120
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "홈페이지 후기 작성"
+      },
+      "eligibility": [
+        "크레존 새 홈페이지 이용 후기 작성"
+      ],
+      "summary": "한국창의재단 크레존이 1월 20일까지 새 홈페이지 이용후기 이벤트를 연다. 크레존 새 홈페이지에 이용 후기를 남기면 추첨으로 120명에게 투썸플레이스 아메리카노를 준다.",
+      "tip": "이벤트하우스 324162. 발표는 1월 26일.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324162",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 한국창의재단 크레존"
+    },
+    {
+      "id": "haitai-hometown-dumpling-game-2027",
+      "title": "해태제과 고향만두 게임 1차 이벤트 — 아이패드 에어 128GB 등 (62명)",
+      "organizer": "해태제과",
+      "category": "quiz",
+      "tag": "간편게임",
+      "reward": "아이패드 에어 128GB 1명·에어팟 프로 3 1명·해태몰 만두교환권 3만원권 30명·와샤오롱 30명",
+      "winners": "62명",
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · ~01.31 · 발표 02.04",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "62명",
+        "count": 62
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "간편게임 참여"
+      },
+      "eligibility": [
+        "해태제과 고향만두 웹 간편게임 참여"
+      ],
+      "summary": "해태제과가 1월 31일까지 고향만두 게임 1차 이벤트를 연다. 웹에서 간편게임을 즐기면 추첨으로 62명에게 아이패드 에어 128GB, 에어팟 프로 3, 해태몰 만두교환권 3만원권, 와샤오롱 등을 준다.",
+      "tip": "이벤트하우스 324164. 발표는 2월 4일.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324164",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 해태제과"
+    },
+    {
+      "id": "nonsan-newyear-wish-2027",
+      "title": "논산시 2027년 새해 소원 댓글 인증 이벤트 — 배스킨라빈스 딸기연유라떼 (20명)",
+      "organizer": "논산시",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "배스킨라빈스 딸기연유라떼 (20명)",
+      "winners": "20명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · ~01.10 · 발표 01.15",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "SNS 팔로우·댓글 인증"
+      },
+      "eligibility": [
+        "논산시 공식 SNS 팔로우",
+        "새해 소원 댓글 인증"
+      ],
+      "summary": "논산시가 1월 10일까지 2027년 새해 소원 댓글 인증 이벤트를 연다. 논산시 공식 SNS를 팔로우하고 새해 소원 댓글을 인증하면 추첨으로 20명에게 배스킨라빈스 딸기연유라떼를 준다.",
+      "tip": "이벤트하우스 324161. 발표는 1월 15일.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324161",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 논산시"
+    },
+    {
+      "id": "gov24-opinion-naverpay-2026",
+      "title": "정부24 의견 남기고 네이버페이 1만원 받자 — 400명 선정",
+      "organizer": "정부24",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "네이버페이 1만원권 (400명)",
+      "winners": "400명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~12.30 · 400명",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "400명",
+        "count": 400
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "의견 작성"
+      },
+      "eligibility": [
+        "정부24 의견 남기기 참여"
+      ],
+      "summary": "정부24가 12월 30일까지 의견 남기기 이벤트를 연다. 정부24에 의견을 남기면 400명에게 네이버페이 1만원권을 준다.",
+      "tip": "이벤트모아 25436 정리분. 공공 사이트 로그인이 필요하다.",
+      "url": "https://eventmoa.net/event/25436",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · 정부24"
+    },
+    {
+      "id": "newyear-wish-blog-comment-2027",
+      "title": "2027년 새해 소원 댓글 이벤트 — 스타벅스 아메리카노 Tall (10명)",
+      "organizer": "여러 정보 이야기",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "스타벅스 아메리카노 Tall 기프티콘 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~01.03",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "블로그 댓글"
+      },
+      "eligibility": [
+        "네이버 블로그 게시글에 새해 소원 댓글"
+      ],
+      "summary": "여러 정보 이야기가 1월 3일까지 2027년 새해 소원 댓글 이벤트를 연다. 네이버 블로그 게시글에 새해 소원을 댓글로 남기면 추첨으로 10명에게 스타벅스 아메리카노 Tall 기프티콘을 준다.",
+      "tip": "네이버 블로그 댓글 방식이라 네이버 로그인이 필요하다.",
+      "url": "https://blog.naver.com/allstories1/224533534312",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · 여러 정보 이야기"
+    },
+    {
+      "id": "mega-coffee-kakao-channel-2027",
+      "title": "메가커피 5천원 상품권 100명 증정 카카오톡 친구추가 이벤트",
+      "organizer": "메가커피",
+      "category": "follow",
+      "tag": "SNS",
+      "reward": "메가커피 모바일금액권 5천원권 (100명)",
+      "winners": "100명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~01.10 · 100명",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "카카오톡 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "카카오톡 채널 추가"
+      },
+      "eligibility": [
+        "카카오톡 채널 친구추가"
+      ],
+      "summary": "메가커피가 1월 10일까지 카카오톡 채널 친구추가 이벤트를 연다. 카카오톡 채널을 추가하면 추첨으로 100명에게 메가커피 모바일금액권 5천원권을 준다.",
+      "tip": "이벤트모아 25486 정리분.",
+      "url": "https://blog.naver.com/allstories1/224534198443",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · 메가커피"
+    },
+    {
+      "id": "kongju-univ-education-survey-2027",
+      "title": "국립공주대학교 교육환경·대학 발전 의견조사 — 아이패드 Air 13인치 등 (103명)",
+      "organizer": "국립공주대학교 IR센터",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "아이패드 Air 13인치 등 (103명)",
+      "winners": "103명",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~01.08",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "103명",
+        "count": 103
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "의견조사 응답"
+      },
+      "eligibility": [
+        "국립공주대학교 의견조사 설문 응답"
+      ],
+      "summary": "국립공주대학교 기획처 IR센터가 1월 8일까지 교육환경·대학 발전 의견조사를 진행한다. 설문에 응답하면 추첨으로 103명에게 아이패드 Air 13인치 등을 준다.",
+      "tip": "공주대 누리집 게시글의 설문 링크에서 응답한다.",
+      "url": "https://cm.kongju.ac.kr/bbs/KNU/2132/436745/artclView.do",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · 국립공주대학교 IR센터"
+    },
     {
       "id": "cosmax-santa-urgent-comment-2026",
       "title": "코스맥스 산타 긴급소집 소식 댓글 이벤트 — 올리브영 기프트카드 1만원 (10명)",
