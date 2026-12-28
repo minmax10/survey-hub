@@ -527,3 +527,27 @@ a.kfg-start-card:hover .kfg-start-cta span { transform: translateX(3px); }
 @media print {
   .kfg-mast, .kfg-close { display: none; }
 }
+
+/* ---------- editorial photo figure (2026-12-29) ------------- */
+
+.g-figure,
+.f-figure {
+  margin: clamp(22px, 3.4vw, 34px) 0 0;
+}
+.g-figure img,
+.f-figure img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border: 1px solid var(--rule); border-radius: 10px;
+  background: #e7e1d3;
+}
+.g-figure figcaption,
+.f-figure figcaption {
+  margin-top: 10px; max-width: 68ch;
+  font-size: 13px; line-height: 1.62; color: var(--ink-3);
+  text-wrap: pretty;
+}
+.g-figure .fig-source,
+.f-figure .fig-source { white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .g-figure img, .f-figure img { background: #211f18; }
+}

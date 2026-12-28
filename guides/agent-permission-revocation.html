@@ -103,6 +103,11 @@
         요즘 AI 에이전트한테 내 대신 일하게 시키는 얘기가 많다. 메일을 정리하고, 설문이나 예약을 처리하고, 심하면 소액 결제까지 대신 해 준다. 이때 제일 먼저 나오는 질문은 대개 "이 봇이 진짜 내 비서가 맞나?"다. 그래서 신원 인증(KYA)이나 영지식 증명(ZKP) 같은 기술이 앞다퉈 붙는다.
       </p>
 
+      <figure class="guide-figure">
+        <img src="../assets/img/guides/agent-permission-revocation-1.webp" width="1200" height="675" alt="카페 카운터 위에 놓인 카드 결제 단말기와 신용카드" loading="lazy" decoding="async">
+        <figcaption>카드를 한 번 연결해 두면, 그 권한을 되돌리는 건 카드사가 아니라 그 카드를 받아들이는 서버 쪽 일이 된다. <span class="fig-source">사진: Cemrecan Yurtman / Pexels</span></figcaption>
+      </figure>
+
       <p>
         근데 정작 현장에서 사고가 터지는 지점은 '들어올 때'가 아니라 '나갈 때'다. 권한을 한 번 내준 뒤에 마음이 바뀌었거나, 에이전트가 이상한 행동을 시작해서 당장 멈춰야 할 때 생각보다 바로 안 끊긴다.
       </p>
@@ -130,6 +135,11 @@
       <p>
         최근 네트워크 트래픽 조사를 보면 전체 웹 HTML 요청의 절반 이상이 이미 봇에서 나온다. 속도가 백 배 빨라진 세상에서는 10분짜리 확인 지연도 옛날 기준으로는 며칠 동안 문 열어둔 거나 다름없다.
       </p>
+
+      <figure class="guide-figure">
+        <img src="../assets/img/guides/agent-permission-revocation-2.webp" width="1200" height="675" alt="비밀번호 입력 문자가 점으로 가려진 로그인 화면" loading="lazy" decoding="async">
+        <figcaption>권한을 내줄 때보다 회수할 때 사고가 난다. 발급자가 끊어도 상대 서버가 아직 그 열쇠를 기억하고 있으면 요청은 그대로 통과한다. <span class="fig-source">사진: Dan Davison / Pexels</span></figcaption>
+      </figure>
 
       <p>
         결국 다음 세대 웹에서 진짜 필요한 건 "너 누구야"를 한 번 더 멋지게 증명하는 기술만은 아니다. "방금 끝냈어"라는 신호가 중간 캐시에 막히지 않고 즉시 멈춤으로 이어지는 구조, 그리고 그 사이의 책임 구간을 0에 가깝게 줄이는 약속이다. 입구만 깐깐하게 막아놓고 출구 문고리가 고장 나 있으면, 아무리 좋은 자물쇠를 채워도 안심이 안 된다.
