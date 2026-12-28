@@ -883,6 +883,26 @@ OVERRIDES: dict[str, dict] = {
     "shillaipark-yongsan-newbrand-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·친구 태그 댓글"}},
     "hibeekorea-xmas-share-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·게시물 공유 인증"}},
     "seoul-on-emvoting-2026": {"privacy": {"label": "서울온 로그인", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "서울온 로그인·참여"}},
+    # 2026-12-28 09:30 회차 신규 19건
+    "cosmax-santa-urgent-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "suto-newyear-wish-prize-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "eballetshop-ballet-fortune-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·운세 댓글"}},
+    "courtyard-pangyo-newyear-wish-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·소망 댓글"}},
+    "kori-nsicc-newyear-question-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·질문 댓글·네이버폼 제출"}},
+    "salvationarmy-kettle-quiz-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·퀴즈 정답 댓글"}},
+    "gyeoligoen-chosung-quiz-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·초성퀴즈 댓글"}},
+    "hug-vision-survey-2027": {"privacy": {"label": "홈페이지 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "구글폼 설문 응답"}},
+    "ulju-ganjeolgot-invite-message-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "영상 감상·태그 댓글"}},
+    "hanam-council-newyear-resolution-2026": {"privacy": {"label": "인스타그램 계정·폼 입력", "level": "contact", "login": False, "fields": ["성명", "연락처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "댓글 캡처·폼 제출"}},
+    "seombiennale-100days-cheer-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·응원 댓글·스토리 공유"}},
+    "shinhan-sec-kakao-yoajung-2027": {"privacy": {"label": "카카오톡 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "카카오톡 채널 추가·공유"}},
+    "tops-pre-notify-daeso-2027": {"privacy": {"label": "홈페이지 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "사전알림 신청·네이버폼 제출"}},
+    "cyber-career-newyear-wish-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·댓글 캡처·폼 제출"}},
+    "gs25-best-product-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·DM 공유·댓글"}},
+    "mofa-sns-content-survey-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·네이버폼 설문·댓글"}},
+    "kepco-enc-sns-survey-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "네이버폼 설문"}},
+    "yesan-10news-vote-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·투표·댓글"}},
+    "db-life-gift-capture-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "릴스 캡처 댓글"}},
 }
 
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:57:00+09:00",
+  "updated": "2026-12-28T09:55:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -32,6 +32,720 @@
     }
   ],
   "items": [
+    {
+      "id": "cosmax-santa-urgent-comment-2026",
+      "title": "코스맥스 산타 긴급소집 소식 댓글 이벤트 — 올리브영 기프트카드 1만원 (10명)",
+      "organizer": "코스맥스(cosmax.official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "올리브영 기프트카드 1만원권 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · 12.24~2027.01.03 · 발표 01.04",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "@cosmax.official 인스타그램 팔로우",
+        "게시글 좋아요 + 댓글 달기"
+      ],
+      "summary": "코스맥스가 1월 3일까지 산타 긴급소집 소식 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글을 남기면 추첨으로 10명에게 올리브영 기프트카드 1만원권을 준다.",
+      "tip": "발표는 1월 4일 개별 안내. 댓글에 산타 이야기에 맞춘 한마디를 남기면 된다.",
+      "url": "https://www.instagram.com/p/DhUkLmWuke_/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · cosmax.official"
+    },
+    {
+      "id": "suto-newyear-wish-prize-2026",
+      "title": "슈퍼투데이 새해 희망 당첨 경품 댓글 이벤트 — 네이버페이 5만원 (11명)",
+      "organizer": "슈퍼투데이(suto.co.kr)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "네이버페이 5만원 (11명)",
+      "winners": "11명",
+      "deadline": "2026-12-29T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · 12.23~12.29 · 발표 12.30",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "11명",
+        "count": 11
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·댓글"
+      },
+      "eligibility": [
+        "@suto.co.kr 인스타그램 팔로우",
+        "당첨되고 싶은 경품을 댓글로 남기기"
+      ],
+      "summary": "슈퍼투데이가 12월 29일까지 새해 희망 당첨 경품 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 새해에 당첨되고 싶은 경품을 댓글로 남기면 추첨으로 11명에게 네이버페이 5만원을 준다.",
+      "tip": "댓글에 '슈퍼투데이'와 받고 싶은 경품을 함께 적는 방식. 발표는 12월 30일.",
+      "url": "https://www.instagram.com/p/DhSD_Ulk_Ck/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · suto.co.kr"
+    },
+    {
+      "id": "eballetshop-ballet-fortune-2027",
+      "title": "이발레샵 2027년 나의 발레 운세 댓글 이벤트 — 스타벅스 기프트카드 1만원 (10명)",
+      "organizer": "이발레샵(eballetshop)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "스타벅스 기프트카드 1만원 (10명)",
+      "winners": "10명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · 12.17~12.31 · 발표 01.06",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·운세 댓글"
+      },
+      "eligibility": [
+        "@eballetshop 인스타그램 팔로우",
+        "선택 번호 또는 운세 댓글 남기기"
+      ],
+      "summary": "이발레샵이 12월 31일까지 2027년 나의 발레 운세 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물의 선택 번호나 운세를 댓글로 남기면 추첨으로 10명에게 스타벅스 기프트카드 1만원을 준다.",
+      "tip": "번호 하나만 남겨도 참여된다. 발표는 1월 6일.",
+      "url": "https://www.instagram.com/p/DhErZxlG-Ro/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · eballetshop"
+    },
+    {
+      "id": "courtyard-pangyo-newyear-wish-2027",
+      "title": "코트야드 판교 2027 NEW YEAR WISH 새해 소망 댓글 이벤트 — 올리브영 1만원 (5명)",
+      "organizer": "코트야드 바이 메리어트 서울 판교",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "올리브영 기프트카드 1만원권 (5명)",
+      "winners": "5명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · 12.27~12.30 · 발표 12.31",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·소망 댓글"
+      },
+      "eligibility": [
+        "@courtyardpangyo 인스타그램 팔로우",
+        "게시글 좋아요",
+        "2027년 새해 소망 댓글 작성"
+      ],
+      "summary": "코트야드 바이 메리어트 서울 판교가 12월 30일까지 2027 NEW YEAR WISH 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 새해 소망을 댓글로 남기면 추첨으로 5명에게 올리브영 기프트카드 1만원권을 준다.",
+      "tip": "당첨자 발표는 12월 31일 개별 DM. 경품 발송을 위해 개인정보 수집 동의가 필요하다.",
+      "url": "https://www.instagram.com/p/Dhb0g5-tCby/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · courtyardpangyo"
+    },
+    {
+      "id": "kori-nsicc-newyear-question-2026",
+      "title": "고리원자력안전정보공유센터 새해맞이 원자력 안전 질문 댓글 — 배달의민족 1만원 (50명)",
+      "organizer": "고리원자력안전정보공유센터",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "배달의민족 상품권 1만원권 (50명)",
+      "winners": "50명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · 12.26~12.30 · 50명",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·질문 댓글·네이버폼 제출"
+      },
+      "eligibility": [
+        "@kori_nsicc 인스타그램 팔로우",
+        "관심 분야 선택 후 질문 댓글 작성",
+        "프로필 링크 네이버폼 신청"
+      ],
+      "summary": "고리원자력안전정보공유센터가 12월 30일까지 새해맞이 원자력 안전 질문 댓글 이벤트를 연다. 인스타그램을 팔로우하고 관심 분야를 골라 질문을 댓글로 남긴 뒤 프로필 링크의 신청폼을 내면 추첨으로 50명에게 배달의민족 1만원권을 준다.",
+      "tip": "댓글만 남기면 끝이 아니라 네이버폼 신청까지 해야 응모가 완료된다. 폼은 네이버 로그인이 필요하다.",
+      "url": "https://www.instagram.com/p/DhZ0X2fmQMD/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · kori_nsicc"
+    },
+    {
+      "id": "salvationarmy-kettle-quiz-2026",
+      "title": "구세군 자선냄비 캠페인 퀴즈 이벤트 — 스타벅스 아메리카노 (30명)",
+      "organizer": "구세군 자선냄비",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "스타벅스 아메리카노 기프티콘 (30명)",
+      "winners": "30명",
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · 12.24~01.05 · 발표 01.08",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·퀴즈 정답 댓글"
+      },
+      "eligibility": [
+        "인스타그램 팔로우 및 좋아요",
+        "게시물의 자선냄비 캠페인 퀴즈 정답을 댓글로 작성"
+      ],
+      "summary": "구세군 자선냄비가 1월 5일까지 자선냄비 캠페인 퀴즈 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 퀴즈 정답을 댓글로 남기면 추첨으로 30명에게 스타벅스 아메리카노 기프티콘을 준다.",
+      "tip": "정답은 게시물 본문에서 확인한다. 발표는 1월 8일.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324123",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 구세군 자선냄비"
+    },
+    {
+      "id": "gyeoligoen-chosung-quiz-2026",
+      "title": "결이고은 피부관리 초성퀴즈 이벤트 — 올리브영 1만원권 (30명)",
+      "organizer": "결이고은",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "올리브영 1만원권 (30명)",
+      "winners": "30명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · 12.24~12.31 · 발표 01.04",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·초성퀴즈 댓글"
+      },
+      "eligibility": [
+        "인스타그램 팔로우 및 좋아요",
+        "피부관리 초성퀴즈 정답 댓글"
+      ],
+      "summary": "결이고은이 12월 31일까지 피부관리 초성퀴즈 이벤트를 연다. 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 초성퀴즈 정답을 댓글로 남기면 추첨으로 30명에게 올리브영 1만원권을 준다.",
+      "tip": "정답은 게시물의 초성 힌트에서 확인한다. 발표는 1월 4일.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324140",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 결이고은"
+    },
+    {
+      "id": "hug-vision-survey-2027",
+      "title": "주택도시보증공사(HUG) 비전 인지도 설문 이벤트 — 스타벅스 Tall (50명)",
+      "organizer": "주택도시보증공사(HUG)",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "스타벅스 아메리카노 Tall (50명)",
+      "winners": "50명",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · 12.25~01.08 · 50명",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "구글폼 설문 응답"
+      },
+      "eligibility": [
+        "구글폼 설문 접속",
+        "HUG 비전 인지도 설문 제출"
+      ],
+      "summary": "주택도시보증공사가 1월 8일까지 HUG 비전 인지도 설문 이벤트를 연다. 구글폼에서 HUG 비전 인지도 설문에 답하고 제출하면 추첨으로 50명에게 스타벅스 아메리카노 Tall을 준다.",
+      "tip": "이벤트하우스 카드 324142. 설문형이라 몇 분이면 끝난다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324142",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 주택도시보증공사"
+    },
+    {
+      "id": "ulju-ganjeolgot-invite-message-2027",
+      "title": "울주문화재단 간절곶 초대 메시지 댓글 이벤트 — 배달의민족 1만원 (100명)",
+      "organizer": "울주문화재단",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "배달의민족 상품권 1만원권 (100명)",
+      "winners": "100명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · 12.25~01.10 · 발표 01.13",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "영상 감상·태그 댓글"
+      },
+      "eligibility": [
+        "공공미술전시 영상 감상",
+        "소중한 사람 태그 + 간절곶 초대 메시지 댓글"
+      ],
+      "summary": "울주문화재단이 1월 10일까지 간절곶 초대 메시지 댓글 이벤트를 연다. 공공미술전시 영상을 본 뒤 소중한 사람을 태그하고 간절곶 초대 메시지를 댓글로 남기면 추첨으로 100명에게 배달의민족 1만원권을 준다.",
+      "tip": "이벤트하우스 카드 324143. 비슷한 이름의 '간절곶 새해 소원' 이벤트가 12월 27일 마감한 기록이 있어 참여 전 마감 여부를 확인하는 게 좋다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324143",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 울주문화재단"
+    },
+    {
+      "id": "hanam-council-newyear-resolution-2026",
+      "title": "하남시의회 새해 결심 댓글 인증 이벤트 — 투썸플레이스 5천원 (30명)",
+      "organizer": "하남시의회",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "투썸플레이스 5천원 상품권 (30명)",
+      "winners": "30명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · 12.25~12.30 · 발표 12.31",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "인스타그램 계정·폼 입력",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "성명",
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "댓글 캡처·폼 제출"
+      },
+      "eligibility": [
+        "인스타그램 팔로우",
+        "새해 결심 댓글 작성",
+        "게시물·댓글 캡처 후 홈페이지 폼 제출"
+      ],
+      "summary": "하남시의회가 12월 30일까지 새해 결심 댓글 인증 이벤트를 연다. 인스타그램을 팔로우하고 새해 결심을 댓글로 남긴 뒤 게시물과 댓글을 캡처해 홈페이지 폼에 제출하면 추첨으로 30명에게 투썸플레이스 5천원 상품권을 준다.",
+      "tip": "캡처와 폼 제출까지 해야 응모가 완료된다. 발표는 12월 31일.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324157",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 하남시의회"
+    },
+    {
+      "id": "seombiennale-100days-cheer-2026",
+      "title": "섬비엔날레 100일 응원댓글 이벤트 — 입장권 90명·스타벅스·치킨 등",
+      "organizer": "섬비엔날레",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "섬비엔날레 입장권 (90명), 스타벅스 커피+조각케이크 (4명), BHC치킨+콜라 (3명), 도미노피자 (2명), 파리바게뜨 케이크 (1명)",
+      "winners": "100명",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · 12.25~01.06 · 100명",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·응원 댓글·스토리 공유"
+      },
+      "eligibility": [
+        "인스타그램 팔로우",
+        "100일 응원 댓글 작성",
+        "스토리 공유 및 계정 태그"
+      ],
+      "summary": "섬비엔날레가 1월 6일까지 100일 응원댓글 이벤트를 연다. 인스타그램을 팔로우하고 100일 응원 댓글을 남긴 뒤 스토리로 공유·계정 태그하면 추첨으로 100명에게 입장권과 스타벅스·BHC치킨·도미노피자·파리바게뜨 상품을 준다.",
+      "tip": "이벤트하우스 카드 324127. 스토리 공유·계정 태그가 참여 조건이다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324127",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 섬비엔날레"
+    },
+    {
+      "id": "shinhan-sec-kakao-yoajung-2027",
+      "title": "신한투자증권 카카오톡 채널 추가하고 요아정 받자 — 5천원권 (1,000명)",
+      "organizer": "신한투자증권",
+      "category": "gift",
+      "tag": "SNS 이벤트",
+      "reward": "신한투자증권 5천원권 (1,000명)",
+      "winners": "1,000명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · 12.27~01.03 · 발표 01.11",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "1,000명",
+        "count": 1000
+      },
+      "privacy": {
+        "label": "카카오톡 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "카카오톡 채널 추가·공유"
+      },
+      "eligibility": [
+        "신한투자증권 카카오톡 채널 추가",
+        "요거트찹쌀떡 레시피 공유 + 친구 태그"
+      ],
+      "summary": "신한투자증권이 1월 3일까지 카카오톡 채널 추가 이벤트를 연다. 신한투자증권 카카오톡 채널을 추가하고 요거트찹쌀떡 레시피를 공유·친구 태그하면 추첨으로 1,000명에게 신한투자증권 5천원권을 준다.",
+      "tip": "이벤트하우스 카드 324145. 카카오톡 채널 추가가 핵심 조건이다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324145",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 신한투자증권"
+    },
+    {
+      "id": "tops-pre-notify-daeso-2027",
+      "title": "한국중소벤처기업유통원 TOPS 사전알림 신청하고 다이소 상품권 받자 — 5천원권 (320명)",
+      "organizer": "한국중소벤처기업유통원",
+      "category": "gift",
+      "tag": "SNS 이벤트",
+      "reward": "다이소 모바일상품권 5천원권 (320명)",
+      "winners": "320명",
+      "deadline": "2027-01-24T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · 12.24~01.24 · 320명",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "320명",
+        "count": 320
+      },
+      "privacy": {
+        "label": "홈페이지 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "사전알림 신청·네이버폼 제출"
+      },
+      "eligibility": [
+        "프로필 참여링크에서 TOPS 사전알림 신청",
+        "네이버폼 참여완료 제출"
+      ],
+      "summary": "한국중소벤처기업유통원이 1월 24일까지 TOPS 사전알림 신청 이벤트를 연다. 프로필 링크에서 TOPS 사전알림을 신청하고 네이버폼으로 참여완료를 제출하면 추첨으로 320명에게 다이소 모바일상품권 5천원권을 준다.",
+      "tip": "이벤트하우스 카드 324150. 사전알림 신청 화면과 폼 제출이 필요하다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324150",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 한국중소벤처기업유통원"
+    },
+    {
+      "id": "cyber-career-newyear-wish-2026",
+      "title": "사이버진로교육센터 새해 소망 댓글 인증하고 컴포즈커피 받자 — 1,100명",
+      "organizer": "사이버진로교육센터",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "컴포즈커피 HOT 아메리카노 (1,100명)",
+      "winners": "1,100명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · ~12.31 · 1,100명",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "1,100명",
+        "count": 1100
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·댓글 캡처·폼 제출"
+      },
+      "eligibility": [
+        "인스타그램 팔로우",
+        "새해 소망 댓글 작성 후 캡처",
+        "홈페이지 폼에 인증샷 제출"
+      ],
+      "summary": "사이버진로교육센터가 12월 31일까지 새해 소망 댓글 인증 이벤트를 연다. 인스타그램을 팔로우하고 새해 소망 댓글을 남긴 뒤 캡처해 홈페이지 폼에 제출하면 추첨으로 1,100명에게 컴포즈커피 HOT 아메리카노를 준다.",
+      "tip": "이벤트하우스 카드 324159. 당첨 인원이 1,100명으로 많아 댓글만 빠르게 남겨도 좋다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324159",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · 사이버진로교육센터"
+    },
+    {
+      "id": "gs25-best-product-2026",
+      "title": "GS25 올해 맛있었던 상품 댓글 이벤트 — GS25 모바일상품권 5천원권 (50명)",
+      "organizer": "GS25",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "GS25 모바일상품권 5천원권 (50명)",
+      "winners": "50명",
+      "deadline": "2027-01-21T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · 12.25~01.21 · 발표 01.22",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·DM 공유·댓글"
+      },
+      "eligibility": [
+        "GS25 인스타그램 팔로우",
+        "게시물을 친구에게 DM 공유",
+        "올해 맛있게 먹은 GS25 상품 댓글"
+      ],
+      "summary": "GS25가 1월 21일까지 올해 맛있었던 GS25 상품 댓글 이벤트를 연다. 인스타그램을 팔로우하고 게시물을 친구에게 DM으로 공유한 뒤 올해 맛있게 먹은 GS25 상품을 댓글로 남기면 추첨으로 50명에게 GS25 모바일상품권 5천원권을 준다.",
+      "tip": "이벤트하우스 카드 324155. 발표는 1월 22일.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324155",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · GS25"
+    },
+    {
+      "id": "mofa-sns-content-survey-2026",
+      "title": "외교부 SNS 콘텐츠 만족도 설문 이벤트 — 애플워치 SE 3 등 (56명)",
+      "organizer": "외교부",
+      "category": "survey",
+      "tag": "만족도",
+      "reward": "애플워치 SE 3 (1명) 등 (56명)",
+      "winners": "56명",
+      "deadline": "2026-12-30T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~12.30 · 56명",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "56명",
+        "count": 56
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·네이버폼 설문·댓글"
+      },
+      "eligibility": [
+        "@jjalconomy 인스타그램 팔로우",
+        "프로필 링크 네이버폼 SNS 콘텐츠 만족도 설문 제출",
+        "이벤트 게시물에 참여완료 댓글"
+      ],
+      "summary": "외교부가 12월 30일까지 SNS 콘텐츠 만족도 설문 이벤트를 연다. 인스타그램을 팔로우하고 네이버폼에서 만족도 설문을 작성한 뒤 이벤트 게시물에 참여완료 댓글을 남기면 추첨으로 56명에게 애플워치 SE 3 등 경품을 준다.",
+      "tip": "당첨자는 게시물 댓글로 발표한다. 설문은 네이버폼에서 진행된다.",
+      "url": "https://www.instagram.com/p/DhZuCUUEWTa/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · jjalconomy"
+    },
+    {
+      "id": "kepco-enc-sns-survey-2026",
+      "title": "한국전력기술 SNS 만족도 조사 설문 이벤트 — 올리브영 1만원권 (30명)",
+      "organizer": "한국전력기술",
+      "category": "survey",
+      "tag": "만족도",
+      "reward": "올리브영 상품권 1만원권 (30명)",
+      "winners": "30명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~12.31 · 30명",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "네이버폼 설문"
+      },
+      "eligibility": [
+        "게시물 QR 네이버폼 접속",
+        "SNS 만족도 설문 응답 후 제출"
+      ],
+      "summary": "한국전력기술이 12월 31일까지 SNS 만족도 조사 설문 이벤트를 연다. 게시물의 QR로 네이버폼에 접속해 SNS 만족도 설문에 답하고 제출하면 추첨으로 30명에게 올리브영 상품권 1만원권을 준다.",
+      "tip": "QR은 게시물 이미지에 있다.",
+      "url": "https://www.instagram.com/p/Dg82iFDCSk6/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · kepco.enc"
+    },
+    {
+      "id": "yesan-10news-vote-2026",
+      "title": "예산군 2026 10대 뉴스 투표 이벤트 — 배달앱 모바일 상품권 1만원권 (30명)",
+      "organizer": "예산군",
+      "category": "vote",
+      "tag": "투표",
+      "reward": "배달앱 모바일 상품권 1만원권 (30명)",
+      "winners": "30명",
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2026-12-28) · ~12.31 · 30명",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·투표·댓글"
+      },
+      "eligibility": [
+        "예산군 공식 SNS 팔로우",
+        "프로필 링크 네이버폼에서 2026 예산군 10대 뉴스 투표",
+        "투표 완료 후 참여완료 댓글"
+      ],
+      "summary": "예산군이 12월 31일까지 2026 예산군 10대 뉴스 투표 이벤트를 연다. 공식 SNS를 팔로우하고 네이버폼에서 10대 뉴스에 투표한 뒤 참여완료 댓글을 남기면 추첨으로 30명에게 배달앱 모바일 상품권 1만원권을 준다.",
+      "tip": "투표 후 참여완료 댓글까지 남겨야 한다.",
+      "url": "https://www.instagram.com/p/DhO-Z9HhIJJ/",
+      "sourceNote": "이벤트모아 등재(2026-12-28) · 예산군"
+    },
+    {
+      "id": "db-life-gift-capture-2026",
+      "title": "DB생명 깜짝선물 캡처 댓글 이벤트 — 네이버페이 1만원권 (30명)",
+      "organizer": "DB생명",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "네이버페이 상품권 1만원권 (30명)",
+      "winners": "30명",
+      "deadline": "2027-01-01T23:59:00+09:00",
+      "deadlineNote": "이벤트하우스 등재(2026-12-28) · 12.25~01.01 · 발표 01.08",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "릴스 캡처 댓글"
+      },
+      "eligibility": [
+        "릴스 시청 후 상자 속 선물 등장 순간 캡처",
+        "캡처 이미지를 댓글로 게시"
+      ],
+      "summary": "DB생명이 1월 1일까지 깜짝선물 캡처 댓글 이벤트를 연다. 릴스를 보고 상자 속 선물이 등장하는 순간을 캡처해 댓글로 남기면 추첨으로 30명에게 네이버페이 상품권 1만원권을 준다.",
+      "tip": "이벤트하우스 카드 324154. 캡처 이미지를 댓글에 첨부해야 한다.",
+      "url": "https://www.eventhouse.kr/sites/catalog.php?no=324154",
+      "sourceNote": "이벤트하우스 등재(2026-12-28) · DB생명"
+    },
     {
       "id": "byur-pompompurin-comment-2026",
       "title": "바이유어 X 폼폼푸린 에디션 댓글 이벤트 — 올리브영 5,000원권 (10명)·제품 (1명)",
