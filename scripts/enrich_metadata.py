@@ -35,6 +35,28 @@ DATA_PATH = ROOT / "data" / "surveys.json"
 # 원문(공고문·응답 폼)을 직접 확인해 규칙 결과를 덮어쓰는 값. 키는 공고 id.
 # 2026-12-08: 구글폼 응답 페이지의 개인정보 동의 문구에서 '수집 항목'을 직접 확인한 값.
 OVERRIDES: dict[str, dict] = {
+    # 2026-12-29 09:30 회차 신규 21건
+    "hosigi-yearend-review-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "morningglory-imaginary-stationery-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글"}},
+    "firstcrack-garage-dripbag-giveaway-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글"}},
+    "goodday-trend-newyear-wish-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "mobis-item-car-awards-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "tirebank-winter-driver-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "withktcu-newsletter-412-quiz-2027": {"privacy": {"label": "인스타그램 계정·구글폼 정보", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "구독 캡처·퀴즈·구글폼"}},
+    "kahp-medicheck-tangerine-quiz-2027": {"privacy": {"label": "인스타그램 계정·네이버폼 정보", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·댓글·네이버폼"}},
+    "goodrich-newyear-bell-event-2027": {"privacy": {"label": "인스타그램 계정·네이버폼 정보", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "댓글·DM 링크·캡처·폼"}},
+    "gs25-tangerine-winterprince-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "친구 태그·DM 공유·댓글"}},
+    "impg-newyear-greeting-comment-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "samsungcnt-sammul-store-content-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "barunchicken-newyear-wish-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "scanbyme-2027-wishlist-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "baekseok-univ-graduation-quiz-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·퀴즈 댓글"}},
+    "littli-story-chosung-quiz-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·퀴즈 댓글"}},
+    "visitguam-2027-redsheep-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "hanamoney-travelog-blog-comment-2026": {"privacy": {"label": "네이버 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "블로그 댓글·인스타 인증 댓글"}},
+    "daiso-2027-newyear-sheep-comment-2027": {"privacy": {"label": "네이버 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "블로그 이웃·댓글"}},
+    "kdca-jeonjijeok-seungwan-comment-2027": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "유튜브 댓글"}},
+    "seoulsports-hangang-bike-quiz-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "팔로우·좋아요·퀴즈·친구 2명 태그"}},
     # 2026-12-25 19:00 회차 신규 35건
     "upost-wish-santa-2026": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
     "gkl-santa-chibion-quiz-2026": {"privacy": {"label": "성명·연락처·인스타그램 계정", "level": "contact", "login": False, "fields": ["성명", "연락처", "인스타그램 아이디"]}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·퀴즈·구글폼 제출"}},
