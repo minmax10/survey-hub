@@ -51,3 +51,5 @@ Pexels License / Pixabay Content License (무료 상업 이용 가능, 워터마
 | `winning-check-routine-1.webp` | Pexels | Emmanuel Jason Eliphalet | https://www.pexels.com/photo/a-person-holding-a-smartphone-with-a-heads-up-notification-9956765/ |
 | `year-end-survey-routine-1.webp` | Pexels | photoGraph | https://www.pexels.com/photo/calendar-on-wall-11706725/ |
 | `zkp-next-web-1.webp` | Pexels | Tima Miroshnichenko | https://www.pexels.com/photo/close-up-view-of-system-hacking-in-a-monitor-5380664/ |
+| `climate-pass-breakeven-1.webp` | Pexels | Theodore Nguyen | https://www.pexels.com/photo/commuters-at-seoul-subway-station-exit-31768195/ |
+| `giveaway-595-3-wins-1.webp` | Pexels | Pavel Danilyuk | https://www.pexels.com/photo/person-holding-a-pen-and-a-clipboard-8205064/ |
