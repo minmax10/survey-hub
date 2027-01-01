@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:02:00+09:00",
+  "updated": "2027-01-01T14:26:00+09:00",
   "site": {
     "name": "앤서픽",
     "tagline": "오늘 열린 설문·이벤트를 한곳에"
@@ -33,102 +33,21 @@
   ],
   "items": [
     {
-      "id": "kyungbok-univ-2027-resolution-comment-2027",
-      "title": "경복대학교 2027 새해 다짐 댓글 이벤트 — 모바일 기프티콘 1만원권 (200명)",
-      "organizer": "경복대학교(kyungbok_university)",
+      "id": "tlj-newyear-sheep-emoji-comment-2027",
+      "title": "뚜레쥬르 '새해 양 이모지' 댓글 이벤트 — 뚜레쥬르 잔액관리 교환권 1만원권 (10명)",
+      "organizer": "뚜레쥬르(touslesjours_kr)",
       "category": "comment",
       "tag": "댓글",
-      "reward": "모바일 기프티콘 1만원권 (200명)",
-      "winners": "200명",
-      "deadline": "2027-01-10T23:59:00+09:00",
-      "deadlineNote": "이벤트모아 등재(2027-01-01) · 1/1~1/10 · 발표 1/13",
-      "estimatedMinutes": 1,
-      "eligibility": [
-        "경복대학교 공식 인스타그램 팔로우",
-        "이벤트 게시물 좋아요 누르기",
-        "댓글에 2027년 새해 다짐 남기기"
-      ],
-      "summary": "경복대학교가 1월 10일까지 '2027 새해 다짐' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 새해 다짐을 남기면 추첨으로 200명에게 모바일 기프티콘 1만원권을 준다.",
-      "tip": "당첨자는 1월 13일 발표한다.",
-      "url": "https://www.instagram.com/p/DhmJQ8CAhHm/",
-      "winChance": {
-        "level": "high",
-        "label": "높음",
-        "note": "200명",
-        "count": 200
-      },
-      "privacy": {
-        "label": "인스타그램 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "팔로우·좋아요·댓글"
-      },
-      "sourceNote": "이벤트모아 등재(2027-01-01) · 경복대학교"
-    },
-    {
-      "id": "tomntoms-2026-thanks-comment-2027",
-      "title": "탐앤탐스 '올 한 해 감사했습니다' 댓글 이벤트 — 탐앤탐스 커피상품권 5만원권",
-      "organizer": "탐앤탐스(tomntoms_coffee)",
-      "category": "comment",
-      "tag": "댓글",
-      "reward": "탐앤탐스 커피상품권 5만원권",
-      "winners": "공고 참조",
+      "reward": "뚜레쥬르 잔액관리 교환권 1만 원권 (10명)",
+      "winners": "10명",
       "deadline": "2027-01-05T23:59:00+09:00",
-      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/5",
+      "deadlineNote": "한푼줍줍·이벤트모아 등재(2027-01-01) · 1/1~1/5 · 발표 1/8",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "탐앤탐스 공식 인스타그램(@tomntoms_coffee) 팔로우",
-        "댓글에 탐앤탐스에 바라거나 응원하고 싶은 점 남기기"
-      ],
-      "summary": "탐앤탐스가 1월 5일까지 '올 한 해 감사했습니다' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 댓글에 탐앤탐스에 바라는 점이나 응원 메시지를 남기면 추첨으로 커피상품권 5만원권을 준다.",
-      "tip": "당첨 인원은 게시물의 공식 페이지 안내를 확인해야 한다.",
-      "url": "https://www.instagram.com/p/DhkAp--OwH2/",
-      "winChance": {
-        "level": "unknown",
-        "label": "공고 참조",
-        "note": "공고 참조"
-      },
-      "privacy": {
-        "label": "인스타그램 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "팔로우·댓글"
-      },
-      "sourceNote": "이벤트모아 등재(2027-01-01) · 탐앤탐스"
-    },
-    {
-      "id": "kamco-2026-glory-comment-2027",
-      "title": "캠코 2026년 영광스러운 순간 댓글 이벤트 — 배스킨라빈스 두쫀아 모찌 피스타치오 모바일쿠폰 (5명)",
-      "organizer": "한국자산관리공사(kamco_kiwoomi)",
-      "category": "comment",
-      "tag": "댓글",
-      "reward": "배스킨라빈스 두쫀아 모찌 피스타치오 모바일쿠폰 (5명)",
-      "winners": "5명",
-      "deadline": "2027-01-04T23:59:00+09:00",
-      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/4 · 발표 1/6",
-      "estimatedMinutes": 1,
-      "eligibility": [
-        "한국자산관리공사 공식 계정(@kamco_kiwoomi) 팔로우 및 게시물 좋아요",
-        "가장 인상 깊었던 수상 실적 하나를 골라 댓글로 축하 메시지 남기기"
-      ],
-      "summary": "캠코가 1월 4일까지 2026년 수상 실적을 돌아보는 댓글 이벤트를 연다. 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 인상 깊었던 수상 실적을 골라 축하 댓글을 남기면 5명에게 배스킨라빈스 모바일쿠폰을 준다.",
-      "tip": "당첨자는 1월 6일 고정 댓글과 개별 DM으로 안내한다.",
-      "url": "https://www.instagram.com/p/DhkHnn9RqRz/",
       "winChance": {
         "level": "low",
         "label": "낮음",
-        "note": "5명",
-        "count": 5
+        "note": "10명",
+        "count": 10
       },
       "privacy": {
         "label": "인스타그램 계정",
@@ -141,248 +60,32 @@
         "label": "쉬움",
         "note": "팔로우·좋아요·댓글"
       },
-      "sourceNote": "이벤트모아 등재(2027-01-01) · 한국자산관리공사"
-    },
-    {
-      "id": "kamco-friends-hug-comment-2027",
-      "title": "캠코프렌즈 '꼬옥 안아드릴게요' 댓글 이벤트 — 이디야커피 HOT 가나초코크림오트 모바일쿠폰 (5명)",
-      "organizer": "한국자산관리공사(kamco_kiwoomi)",
-      "category": "comment",
-      "tag": "댓글",
-      "reward": "이디야커피 HOT 가나초코크림오트(EX) 모바일쿠폰 (5명)",
-      "winners": "5명",
-      "deadline": "2027-01-05T23:59:00+09:00",
-      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/5 · 발표 1/7",
-      "estimatedMinutes": 1,
       "eligibility": [
-        "한국자산관리공사 공식 계정(@kamco_kiwoomi) 팔로우 및 게시물 좋아요",
-        "가장 안기고 싶은 캠코프렌즈 캐릭터와 그 이유를 댓글로 남기기"
+        "뚜레쥬르 공식 인스타그램 팔로우",
+        "이벤트 게시물 좋아요",
+        "댓글에 양 이모지 남기기"
       ],
-      "summary": "캠코가 1월 5일까지 캠코프렌즈 댓글 이벤트를 연다. 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 가장 안기고 싶은 캠코프렌즈 캐릭터와 이유를 댓글로 남기면 5명에게 이디야커피 모바일쿠폰을 준다.",
-      "tip": "당첨자는 1월 7일 고정 댓글과 개별 DM으로 안내한다.",
-      "url": "https://www.instagram.com/p/DhmxdxSmUYZ/",
-      "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "5명",
-        "count": 5
-      },
-      "privacy": {
-        "label": "인스타그램 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "팔로우·좋아요·댓글"
-      },
-      "sourceNote": "이벤트모아 등재(2027-01-01) · 한국자산관리공사"
+      "summary": "뚜레쥬르가 1월 5일까지 '새해 양 이모지' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글에 양 이모지를 남기면 추첨으로 10명에게 뚜레쥬르 잔액관리 교환권 1만 원권을 준다.",
+      "tip": "당첨자는 1월 8일 발표한다.",
+      "url": "https://www.instagram.com/p/Dhokmk_BLmF/",
+      "sourceNote": "한푼줍줍 등재(2027-01-01) · 뚜레쥬르"
     },
     {
-      "id": "cu-one-day-left-comment-2027",
-      "title": "CU '올해는 아직 하루 남았는데' 댓글 이벤트 — CU 모바일상품권 5천원권 (10명)",
-      "organizer": "CU(cu_official)",
+      "id": "yogiyo-newyear-menu-combo-comment-2027",
+      "title": "요기요 '2027 신년 배달 메뉴 꿀조합' 댓글 이벤트 — 요기요 포인트 5,000원 (20명)",
+      "organizer": "요기요(yogiyo_official)",
       "category": "comment",
       "tag": "댓글",
-      "reward": "CU 모바일상품권 5천원권 (10명)",
-      "winners": "10명",
-      "deadline": "2027-01-07T23:59:00+09:00",
-      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/7",
-      "estimatedMinutes": 1,
-      "eligibility": [
-        "댓글에 새해에 꼭 해보고 싶은 일 하나 남기기"
-      ],
-      "summary": "CU가 1월 7일까지 '올해는 아직 하루 남았는데' 댓글 이벤트를 연다. 댓글에 2027년에 꼭 해보고 싶은 일 하나를 남기면 10명에게 CU 모바일상품권 5천원권을 준다.",
-      "tip": "댓글만 남기면 되는 간단한 형태다.",
-      "url": "https://www.instagram.com/p/Dhmv4uvMiuZ/",
-      "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "10명",
-        "count": 10
-      },
-      "privacy": {
-        "label": "인스타그램 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "댓글"
-      },
-      "sourceNote": "이벤트모아 등재(2027-01-01) · CU"
-    },
-    {
-      "id": "gourmetsquare-handletter-pov-comment-2027",
-      "title": "고메스퀘어 손편지 POV 댓글 이벤트 — 고메스퀘어 외식이용권 2매 (10명)",
-      "organizer": "고메스퀘어(gourmetsquare_official)",
-      "category": "comment",
-      "tag": "댓글",
-      "reward": "고메스퀘어 외식이용권 2매씩 (10명)",
-      "winners": "10명",
-      "deadline": "2027-01-06T23:59:00+09:00",
-      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/6",
-      "estimatedMinutes": 1,
-      "eligibility": [
-        "댓글에 고메스퀘어에 기대하는 점 자유롭게 남기기"
-      ],
-      "summary": "고메스퀘어가 1월 6일까지 손편지 POV 댓글 이벤트를 연다. 댓글에 기대하는 점을 자유롭게 남기면 10명에게 외식이용권 2매를 준다.",
-      "tip": "댓글 한 줄이면 된다.",
-      "url": "https://www.instagram.com/p/DhnI0Gtk4VL/",
-      "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "10명",
-        "count": 10
-      },
-      "privacy": {
-        "label": "인스타그램 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "댓글"
-      },
-      "sourceNote": "이벤트모아 등재(2027-01-01) · 고메스퀘어"
-    },
-    {
-      "id": "gourmetsquare-2026-awards-comment-2027",
-      "title": "고메스퀘어 2026 GOURMET AWARDS 댓글 이벤트 — 고메스퀘어 외식이용권 2매 (5명)",
-      "organizer": "고메스퀘어(gourmetsquare_official)",
-      "category": "comment",
-      "tag": "댓글",
-      "reward": "고메스퀘어 외식이용권 2매씩 (5명)",
-      "winners": "5명",
-      "deadline": "2027-01-06T23:59:00+09:00",
-      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/6",
-      "estimatedMinutes": 1,
-      "eligibility": [
-        "댓글에 올해 가장 맛있게 즐겼던 메뉴 남기기"
-      ],
-      "summary": "고메스퀘어가 1월 6일까지 2026 GOURMET AWARDS 댓글 이벤트를 연다. 댓글에 올해 가장 맛있게 즐겼던 메뉴를 남기면 5명에게 외식이용권 2매를 준다.",
-      "tip": "한 해 동안 다녀온 고메스퀘어 메뉴를 떠올려 한 줄 남기면 된다.",
-      "url": "https://www.instagram.com/p/DhnJ-fwk6EB/",
-      "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "5명",
-        "count": 5
-      },
-      "privacy": {
-        "label": "인스타그램 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "댓글"
-      },
-      "sourceNote": "이벤트모아 등재(2027-01-01) · 고메스퀘어"
-    },
-    {
-      "id": "xon-2026-joining-question-comment-2027",
-      "title": "x_on_2026 '저, 입사해도 될까요?' 번호 댓글 이벤트 — 네이버페이 5천원 (10명)",
-      "organizer": "x_on_2026",
-      "category": "comment",
-      "tag": "댓글",
-      "reward": "네이버페이 5천원 (10명)",
-      "winners": "10명",
-      "deadline": "2027-01-06T23:59:00+09:00",
-      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/6",
-      "estimatedMinutes": 1,
-      "eligibility": [
-        "@x_on_2026 팔로우",
-        "게시물에 번호 댓글 남기기(한 계정 1회)"
-      ],
-      "summary": "x_on_2026이 1월 6일까지 '저, 입사해도 될까요?' 번호 댓글 이벤트를 연다. 계정을 팔로우하고 게시물에 번호를 댓글로 남기면 10명에게 네이버페이 5천원을 준다.",
-      "tip": "비공개 계정이나 팔로우하지 않은 계정, 마감 후 댓글은 추첨에서 제외된다.",
-      "url": "https://www.instagram.com/p/Dhm6dSwo2PX/",
-      "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "10명",
-        "count": 10
-      },
-      "privacy": {
-        "label": "인스타그램 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "팔로우·댓글"
-      },
-      "sourceNote": "이벤트모아 등재(2027-01-01) · x_on_2026"
-    },
-    {
-      "id": "ibk-gift-myself-comment-2027",
-      "title": "IBK기업은행 '나에게 주는 상' 댓글 이벤트 — 메가MGC커피 달콤한 하루 세트 (5명)",
-      "organizer": "IBK기업은행(goodibk)",
-      "category": "comment",
-      "tag": "댓글",
-      "reward": "메가MGC커피 달콤한 하루 세트 (5명)",
-      "winners": "5명",
-      "deadline": "2027-01-06T23:59:00+09:00",
-      "deadlineNote": "이벤트모아·한푼줍줍 등재(2027-01-01) · ~1/6 · 발표 1/7",
-      "estimatedMinutes": 1,
-      "eligibility": [
-        "댓글에 세상에 하나뿐인 '나에게 주는 상' 남기기"
-      ],
-      "summary": "IBK기업은행이 1월 6일까지 '나에게 주는 상' 댓글 이벤트를 연다. 댓글에 세상에 하나뿐인 상을 남기면 5명에게 메가MGC커피 달콤한 하루 세트를 준다.",
-      "tip": "당첨자는 1월 7일 발표한다.",
-      "url": "https://www.instagram.com/p/Dhmv3X2kYY7/",
-      "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "5명",
-        "count": 5
-      },
-      "privacy": {
-        "label": "인스타그램 계정",
-        "level": "login",
-        "login": true,
-        "fields": []
-      },
-      "difficulty": {
-        "level": "easy",
-        "label": "쉬움",
-        "note": "댓글"
-      },
-      "sourceNote": "이벤트모아·한푼줍줍 등재(2027-01-01) · IBK기업은행"
-    },
-    {
-      "id": "gs25-jeongmi-newyear-greeting-comment-2027",
-      "title": "GS25 정미년 새해 인사 댓글 이벤트 — GS25 모바일상품권 3천원권 (10명)",
-      "organizer": "GS25(gs25_official)",
-      "category": "comment",
-      "tag": "댓글",
-      "reward": "GS25 모바일상품권 3천원권 (10명)",
-      "winners": "10명",
+      "reward": "요기요 포인트 5,000원 (20명)",
+      "winners": "20명",
       "deadline": "2027-01-08T23:59:00+09:00",
-      "deadlineNote": "한푼줍줍·이벤트모아 등재(2027-01-01) · ~1/8 · 발표 1/15",
+      "deadlineNote": "한푼줍줍 등재(2027-01-01) · 1/1~1/8 · 발표 1/13",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "댓글에 따뜻한 새해 인사 남기기"
-      ],
-      "summary": "GS25가 1월 8일까지 '새해 복 양-껏 받으세요' 댓글 이벤트를 연다. 댓글에 따뜻한 새해 인사를 남기면 10명에게 GS25 모바일상품권 3천원권을 준다.",
-      "tip": "당첨자는 1월 15일 발표한다.",
-      "url": "https://www.instagram.com/p/Dhnf9LMqNME/",
       "winChance": {
-        "level": "low",
-        "label": "낮음",
-        "note": "10명",
-        "count": 10
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
       },
       "privacy": {
         "label": "인스타그램 계정",
@@ -393,29 +96,333 @@
       "difficulty": {
         "level": "easy",
         "label": "쉬움",
-        "note": "댓글"
+        "note": "팔로우·좋아요·댓글"
       },
-      "sourceNote": "한푼줍줍·이벤트모아 등재(2027-01-01) · GS25"
+      "eligibility": [
+        "요기요 공식 인스타그램 팔로우",
+        "이벤트 게시물 좋아요",
+        "댓글에 신년 배달 메뉴 꿀조합 남기기"
+      ],
+      "summary": "요기요가 1월 8일까지 '2027 신년 배달 메뉴 꿀조합' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 신년 배달 메뉴 꿀조합을 남기면 추첨으로 20명에게 요기요 포인트 5,000원을 준다.",
+      "tip": "당첨자는 1월 13일 발표한다.",
+      "url": "https://www.instagram.com/p/Dhokp2CoK7T/",
+      "sourceNote": "한푼줍줍 등재(2027-01-01) · 요기요"
     },
     {
-      "id": "xiaomi-korea-newyear-comment-2027",
-      "title": "샤오미코리아 새해 인사 댓글 이벤트 — 새해맞이 깜짝 선물 (3명)",
-      "organizer": "샤오미코리아(xiaomi.korea)",
+      "id": "sklike-workout-resolution-comment-2027",
+      "title": "스크라이크 '올해의 운동 다짐' 댓글 이벤트 — 네이버페이 포인트 3만원 (5명)",
+      "organizer": "스크라이크(skliketv)",
       "category": "comment",
       "tag": "댓글",
-      "reward": "새해맞이 깜짝 선물 (3명)",
-      "winners": "3명",
+      "reward": "네이버페이 포인트 3만원 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-07T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 등재(2027-01-01) · ~1/7",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "스크라이크 공식 인스타그램(@skliketv) 팔로우",
+        "이벤트 게시물 좋아요",
+        "올해의 운동 다짐 댓글 남기기"
+      ],
+      "summary": "스크라이크가 1월 7일까지 '올해의 운동 다짐' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 올해의 운동 다짐을 댓글로 남기면 추첨으로 5명에게 네이버페이 포인트 3만원을 준다.",
+      "tip": "당첨 인원이 5명이라 규모는 작은 편이다.",
+      "url": "https://www.instagram.com/p/DhokmbPnSDb/",
+      "sourceNote": "한푼줍줍 등재(2027-01-01) · 스크라이크"
+    },
+    {
+      "id": "shilla-ipark-dutyfree-newyear-wish-comment-2027",
+      "title": "신라아이파크면세점 '새해 소망' 댓글 이벤트 — 할리스 '오늘도 파이팅' (5명)",
+      "organizer": "신라아이파크면세점(shilladf_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "할리스 '오늘도 파이팅' (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-07T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 등재(2027-01-01) · ~1/7",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "신라아이파크면세점 공식 인스타그램 팔로우",
+        "이벤트 게시물 좋아요",
+        "새해 소망 댓글 남기기"
+      ],
+      "summary": "신라아이파크면세점이 1월 7일까지 '새해 소망' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 새해 소망을 남기면 추첨으로 5명에게 할리스 '오늘도 파이팅'을 준다.",
+      "tip": "당첨 인원이 5명이라 규모는 작은 편이다.",
+      "url": "https://www.instagram.com/p/DhoknmPQGzE/",
+      "sourceNote": "한푼줍줍 등재(2027-01-01) · 신라아이파크면세점"
+    },
+    {
+      "id": "drpiel-happy-attic-stage3-comment-2027",
+      "title": "닥터피엘 '행복 다락방 STAGE 03' 댓글 이벤트 — 배달의민족 3만원(3명)·투썸 아메리카노 2잔(2명)",
+      "organizer": "닥터피엘(dr.piel_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "배달의민족 3만원 상품권 (3명) + 투썸플레이스 아메리카노 2잔 세트 (2명)",
+      "winners": "5명",
       "deadline": "2027-01-04T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/4",
       "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
       "eligibility": [
-        "@xiaomi.korea 공식 계정 팔로우",
+        "닥터피엘 공식 인스타그램(@dr.piel_official) 팔로우",
         "게시물 좋아요",
-        "댓글에 샤오미코리아에 바라는 점이나 전하고 싶은 이야기 남기기"
+        "생일과 함께 나온 2027 소소운세를 댓글로 공유"
       ],
-      "summary": "샤오미코리아가 1월 4일까지 새해 인사 댓글 이벤트를 연다. 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 바라는 점이나 전하고 싶은 이야기를 남기면 3명에게 새해맞이 깜짝 선물을 준다.",
-      "tip": "경품 내용은 게시물 안내를 참고한다.",
-      "url": "https://www.instagram.com/p/DhkOA_3TqOs/",
+      "summary": "닥터피엘이 1월 4일까지 '행복 다락방 STAGE 03' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 생일과 함께 나온 2027 소소운세를 댓글로 남기면 5명에게 배달의민족 상품권과 투썸 아메리카노를 준다.",
+      "tip": "생일 월·일을 입력해 운세를 확인한 뒤 댓글로 남기는 방식이다.",
+      "url": "https://www.instagram.com/p/Dhom9QYHwUy/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 닥터피엘"
+    },
+    {
+      "id": "dunkin-berry-chewy-comment-2027",
+      "title": "던킨 'BERRY CHEWY' 댓글 이벤트 — 던킨 모바일 교환권 1만원권 (5명)",
+      "organizer": "던킨(dunkin_kr)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "던킨 모바일 교환권 1만원권 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-07T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/7",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·댓글"
+      },
+      "eligibility": [
+        "던킨 공식 인스타그램 팔로우",
+        "새해 소원 댓글 남기기",
+        "(선택) 친구 태그 시 당첨 확률 UP"
+      ],
+      "summary": "던킨이 1월 7일까지 'BERRY CHEWY' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 댓글로 새해 소원을 남기면 추첨으로 5명에게 던킨 모바일 교환권 1만원권을 준다.",
+      "tip": "친구를 태그하면 당첨 확률이 올라간다고 안내한다.",
+      "url": "https://www.instagram.com/p/DhokxSetoyn/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 던킨"
+    },
+    {
+      "id": "emart24-first-taste-pick-comment-2027",
+      "title": "이마트24 '먹복 가득 담아 고르는 올해의 첫 맛' 댓글 이벤트 — 이마트24 모바일상품권 3천원권 (5명)",
+      "organizer": "이마트24(emart24_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "이마트24 모바일상품권 3천원권 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-12T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/12",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "이마트24 공식 인스타그램 팔로우",
+        "이벤트 게시물 좋아요",
+        "신상 4종 중 가장 먹고 싶은 메뉴를 댓글로 남기기"
+      ],
+      "summary": "이마트24가 1월 12일까지 '올해의 첫 맛' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 신상 메뉴 중 가장 먹고 싶은 것을 댓글로 남기면 5명에게 이마트24 모바일상품권 3천원권을 준다.",
+      "tip": "같은 기간 이마트24 인스타그램에서 여러 게시물로 나뉘어 진행된다.",
+      "url": "https://www.instagram.com/p/Dhokm96vtLv/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 이마트24"
+    },
+    {
+      "id": "emart24-newyear-first-meal-comment-2027",
+      "title": "이마트24 '새해 첫 끼부터 달콤한 디저트까지' 댓글 이벤트 — 이마트24 모바일상품권 3천원권 (5명)",
+      "organizer": "이마트24(emart24_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "이마트24 모바일상품권 3천원권 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-12T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/12",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "이마트24 공식 인스타그램 팔로우",
+        "이벤트 게시물 좋아요",
+        "복주머니에 담고 싶은 신상 메뉴를 댓글로 남기기"
+      ],
+      "summary": "이마트24가 1월 12일까지 '새해 첫 끼부터 달콤한 디저트까지' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 복주머니에 담고 싶은 신상 메뉴를 댓글로 남기면 5명에게 이마트24 모바일상품권 3천원권을 준다.",
+      "tip": "같은 이벤트가 3개 게시물에서 동시에 진행된다고 안내한다.",
+      "url": "https://www.instagram.com/p/DhorsT6O4a-/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 이마트24"
+    },
+    {
+      "id": "emart24-newyear-abundant-comment-2027",
+      "title": "이마트24 '새해부터 이렇게 푸짐해도 되는 거양?' 댓글 이벤트 — 이마트24 모바일상품권 3천원권 (5명)",
+      "organizer": "이마트24(emart24_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "이마트24 모바일상품권 3천원권 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-12T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/12",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "이마트24 공식 인스타그램 팔로우",
+        "이벤트 게시물 좋아요",
+        "가장 먹고 싶은 신상 메뉴를 댓글로 남기기"
+      ],
+      "summary": "이마트24가 1월 12일까지 '새해부터 이렇게 푸짐해도 되는 거양?' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 가장 먹고 싶은 신상 메뉴를 댓글로 남기면 5명에게 이마트24 모바일상품권 3천원권을 준다.",
+      "tip": "같은 이벤트가 3개 게시물에서 동시에 진행된다고 안내한다.",
+      "url": "https://www.instagram.com/p/DhorkwGBPbt/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 이마트24"
+    },
+    {
+      "id": "emart24-newyear-first-bite-comment-2027",
+      "title": "이마트24 '새해 첫 끼는 큐떱이랑 함께하는 거양?' 댓글 이벤트 — 이마트24 모바일상품권 3천원권 (5명)",
+      "organizer": "이마트24(emart24_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "이마트24 모바일상품권 3천원권 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-12T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/12",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "이마트24 공식 인스타그램 팔로우",
+        "이벤트 게시물 좋아요",
+        "새해 첫 끼로 먹고 싶은 메뉴를 댓글로 남기기"
+      ],
+      "summary": "이마트24가 1월 12일까지 '새해 첫 끼는 큐떱이랑 함께하는 거양?' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 새해 첫 끼로 먹고 싶은 메뉴를 댓글로 남기면 5명에게 이마트24 모바일상품권 3천원권을 준다.",
+      "tip": "같은 이벤트가 3개 게시물에서 동시에 진행된다고 안내한다.",
+      "url": "https://www.instagram.com/p/DhoreE4Bn9n/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 이마트24"
+    },
+    {
+      "id": "hansot-price-rise-comment-2027",
+      "title": "한솥 '치솟는 물가, 무너지는 지갑!' 댓글 이벤트 — 한솥 3,000원 쿠폰 (3명)",
+      "organizer": "한솥(hansot_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "한솥 3,000원 쿠폰 (3명)",
+      "winners": "3명",
+      "deadline": "2027-01-18T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/18",
+      "estimatedMinutes": 1,
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -433,32 +440,32 @@
         "label": "쉬움",
         "note": "팔로우·좋아요·댓글"
       },
-      "sourceNote": "이벤트모아 등재(2027-01-01) · 샤오미코리아"
+      "eligibility": [
+        "한솥 공식 인스타그램(@hansot_official) 팔로우(필수)",
+        "게시물 좋아요",
+        "1월 매일할인 메뉴 중 먹고 싶은 메뉴 댓글 남기기"
+      ],
+      "summary": "한솥이 1월 18일까지 '치솟는 물가, 무너지는 지갑!' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 1월 매일할인 메뉴 중 먹고 싶은 것을 댓글로 남기면 3명에게 한솥 3,000원 쿠폰을 준다.",
+      "tip": "팔로우가 필수 조건이다.",
+      "url": "https://www.instagram.com/p/DhorkeUBxpm/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 한솥"
     },
     {
-      "id": "eerae-lena-newyear-giveaway-2027",
-      "title": "LENA NEW YEAR GIVEAWAY (@eerae_) — 신세계상품권 5만원(1명)·스타벅스 기프트카드 2만원(2명)·스타벅스 아메리카노(5명)",
-      "organizer": "LENA(eerae_)",
+      "id": "cu-newyear-greeting-comment-2027",
+      "title": "CU '새해 복 많이 받으시라고 준비했습니다' 댓글 이벤트 — CU 모바일 상품권 5천원권 (10명)",
+      "organizer": "CU(cu_official)",
       "category": "comment",
       "tag": "댓글",
-      "reward": "신세계 상품권 5만원(1명) + 스타벅스 기프트카드 2만원(2명) + 스타벅스 아메리카노(5명)",
-      "winners": "8명",
-      "deadline": "2027-01-07T23:59:00+09:00",
-      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/7",
+      "reward": "CU 모바일 상품권 5천원권 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/8",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "@eerae_ 팔로우",
-        "이벤트 게시물 좋아요",
-        "댓글에 새해 소원 남기기"
-      ],
-      "summary": "LENA(@eerae_)가 1월 7일까지 'NEW YEAR GIVEAWAY' 댓글 이벤트를 연다. 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 새해 소원을 댓글로 남기면 8명에게 신세계상품권과 스타벅스 상품을 준다.",
-      "tip": "당첨자는 개별 연락으로 안내한다.",
-      "url": "https://www.instagram.com/p/DhlDTOYoIVF/",
       "winChance": {
         "level": "low",
         "label": "낮음",
-        "note": "8명",
-        "count": 8
+        "note": "10명",
+        "count": 10
       },
       "privacy": {
         "label": "인스타그램 계정",
@@ -471,31 +478,107 @@
         "label": "쉬움",
         "note": "팔로우·좋아요·댓글"
       },
-      "sourceNote": "이벤트모아 등재(2027-01-01) · LENA"
+      "eligibility": [
+        "CU 공식 인스타그램 팔로우",
+        "게시물 좋아요",
+        "1+1 신상품 중 먹고 싶은 것을 댓글로 남기기"
+      ],
+      "summary": "CU가 1월 8일까지 새해 인사 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 1+1 신상품 중 먹고 싶은 것을 댓글로 남기면 10명에게 CU 모바일 상품권 5천원권을 준다.",
+      "tip": "댓글만 남겨도 되는 간단한 형태다.",
+      "url": "https://www.instagram.com/p/DhoreWFPTz8/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · CU"
     },
     {
-      "id": "maeil-2027-newyear-wish-comment-2027",
-      "title": "매일유업 2027 새해 소원 댓글 이벤트 — 매일유업 제품 4종 중 랜덤 1박스 (14명)",
-      "organizer": "매일유업(freshmaeil)",
+      "id": "ssg-seven-meme-wish-comment-2027",
+      "title": "SSG닷컴 '쓱칠이도 #식스세븐 밈 탑승 완!' 댓글 이벤트 — SSG 상품권 1만원 (10명)",
+      "organizer": "SSG닷컴(ssg.com_official)",
       "category": "comment",
       "tag": "댓글",
-      "reward": "매일유업 제품 4종 중 랜덤 1박스 (14명)",
-      "winners": "14명",
-      "deadline": "2027-01-08T23:59:00+09:00",
-      "deadlineNote": "한푼줍줍 등재(2027-01-01) · 1/1~1/8 · 발표 1/11",
+      "reward": "SSG 상품권 1만 원 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · 1/1~1/3 · 발표 1/11",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "매일유업 공식 계정(@freshmaeil) 팔로우(필수)",
-        "댓글에 2027년 이루고 싶은 새해 소원 남기기"
-      ],
-      "summary": "매일유업이 1월 8일까지 '2027 새해 소원' 댓글 이벤트를 연다. 공식 계정을 팔로우하고 댓글에 새해 소원을 남기면 14명에게 상하목장 콩물두유·퓨어틴·셀렉스 프로틴바·피크닉 사과 중 1박스를 준다.",
-      "tip": "미팔로워·비공개 계정은 제외되고, 당첨자는 1월 11일 개별 DM으로 안내한다.",
-      "url": "https://www.instagram.com/p/Dhnf86jOQVy/",
       "winChance": {
         "level": "low",
         "label": "낮음",
-        "note": "14명",
-        "count": 14
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "두 계정 팔로우·댓글"
+      },
+      "eligibility": [
+        "@ssg.com_official·@ssg.com_grocery 두 계정 모두 팔로우",
+        "새해 이루고 싶은 소망 댓글 남기기"
+      ],
+      "summary": "SSG닷컴이 1월 3일까지 '쓱칠이도 #식스세븐 밈 탑승 완!' 댓글 이벤트를 연다. 공식 인스타그램 두 계정을 모두 팔로우하고 새해 소망을 댓글로 남기면 10명에게 SSG 상품권 1만 원권을 준다.",
+      "tip": "두 계정(@ssg.com_official, @ssg.com_grocery)을 모두 팔로우해야 한다. 당첨자는 1월 11일 발표한다.",
+      "url": "https://www.instagram.com/p/DhoreBDH1yX/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · SSG닷컴"
+    },
+    {
+      "id": "bioclen-lens-care-yearend-comment-2027",
+      "title": "바이오클렌 '2026 나의 렌즈관리 연말 결산' 댓글 이벤트 — 이삭토스트 5천원 기프티콘 (40명)",
+      "organizer": "바이오클렌(bioclen_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "이삭토스트 5천원 기프티콘 (40명)",
+      "winners": "40명",
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/5",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "40명",
+        "count": 40
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "바이오클렌 공식 인스타그램(@bioclen_official) 팔로우",
+        "게시물 좋아요",
+        "렌즈 관리 유형에 맞는 댓글 남기기"
+      ],
+      "summary": "바이오클렌이 1월 5일까지 '2026 나의 렌즈관리 연말 결산' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 렌즈 관리 유형에 맞는 댓글을 남기면 40명에게 이삭토스트 5천원 기프티콘을 준다.",
+      "tip": "당첨 인원이 40명이라 규모가 있는 편이다.",
+      "url": "https://www.instagram.com/p/DhjXw2UqQm5/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 바이오클렌"
+    },
+    {
+      "id": "modernhouse-500k-followers-comment-2027",
+      "title": "모던하우스 '50만 팔로워 달성' 축하 댓글 이벤트 — 모던하우스 5만 포인트 (50명)",
+      "organizer": "모던하우스(modernhouse_korea)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "모던하우스 5만 포인트 (50명)",
+      "winners": "50명",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · 12/31~1/6 · 발표 1/8",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
       },
       "privacy": {
         "label": "인스타그램 계정",
@@ -508,26 +591,1377 @@
         "label": "쉬움",
         "note": "팔로우·댓글"
       },
-      "sourceNote": "한푼줍줍 등재(2027-01-01) · 매일유업"
+      "eligibility": [
+        "모던하우스 공식 인스타그램(@modernhouse_korea) 팔로우",
+        "50만 팔로워 달성 축하 메시지를 댓글로 남기기"
+      ],
+      "summary": "모던하우스가 1월 6일까지 인스타그램 50만 팔로워 달성 기념 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 축하 메시지를 댓글로 남기면 50명에게 모던하우스 5만 포인트를 준다.",
+      "tip": "당첨자는 1월 8일 개별 DM과 댓글로 발표한다.",
+      "url": "https://www.instagram.com/p/DhmwLLzIB3U/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 모던하우스"
     },
     {
-      "id": "jellyvely-2026-best-moment-comment-2027",
-      "title": "젤리블리 2026 최고의 순간 댓글 이벤트 — 젤리블리 설향딸기 20입 1박스 (5명)",
-      "organizer": "젤리블리(jellyvely_official)",
+      "id": "pascucci-hello-2027-wish-comment-2027",
+      "title": "파스쿠찌 'HELLO, 2027!' 새해 소원 댓글 이벤트 — 파스쿠찌 모바일 상품권 1만원권 (3명)",
+      "organizer": "파스쿠찌(pascucci_kr)",
       "category": "comment",
       "tag": "댓글",
-      "reward": "젤리블리 설향딸기 20입 1박스 (5명)",
-      "winners": "5명",
-      "deadline": "2027-01-06T23:59:00+09:00",
-      "deadlineNote": "한푼줍줍 등재(2027-01-01) · 12/31~1/6",
+      "reward": "파스쿠찌 모바일 상품권 1만원권 (3명)",
+      "winners": "3명",
+      "deadline": "2027-01-01T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/1 · 발표 1/6",
       "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "3명",
+        "count": 3
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
       "eligibility": [
-        "@jellyvely_official 팔로우 + 게시물 좋아요",
-        "댓글에 올해 기억에 남는 추억 남기기"
+        "파스쿠찌 공식 인스타그램(@pascucci_kr) 팔로우(필수)",
+        "게시물 좋아요",
+        "2027년 이루고 싶은 소원 하나를 댓글로 남기기"
       ],
-      "summary": "젤리블리가 1월 6일까지 '2026 최고의 순간' 댓글 이벤트를 연다. 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 올해 기억에 남는 추억을 댓글로 남기면 5명에게 젤리블리 설향딸기 20입 1박스를 준다.",
-      "tip": "친구를 함께 불러도 좋지만 필수는 아니다.",
-      "url": "https://www.instagram.com/p/Dhme4WguvTo/",
+      "summary": "파스쿠찌가 1월 1일까지 'HELLO, 2027!' 새해 소원 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 2027년 이루고 싶은 소원을 댓글로 남기면 3명에게 파스쿠찌 모바일 상품권 1만원권을 준다.",
+      "tip": "당첨자는 1월 6일 개별 DM으로 안내한다.",
+      "url": "https://www.instagram.com/p/DhorisbgYWx/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 파스쿠찌"
+    },
+    {
+      "id": "ulju-sunrise-2027-resolution-youtube-2027",
+      "title": "울주군 '2027 간절곶 일출 보기 & 새해 다짐' 댓글 이벤트 — 커피 모바일 기프티콘 1만원 상당 (100명)",
+      "organizer": "울주군 공식 유튜브 채널",
+      "category": "comment",
+      "tag": "유튜브 댓글",
+      "reward": "커피 모바일 기프티콘 1만 원 상당 (100명)",
+      "winners": "100명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 등재(2027-01-01) · ~1/3",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "유튜브 댓글"
+      },
+      "eligibility": [
+        "울주군 공식 유튜브 영상을 보고 새해 다짐을 댓글로 남기기"
+      ],
+      "summary": "울주군이 1월 3일까지 '2027 간절곶 일출 보기 & 새해 다짐' 댓글 이벤트를 연다. 공식 유튜브 영상을 보고 새해 다짐을 댓글로 남기면 100명에게 커피 모바일 기프티콘 1만 원 상당을 준다.",
+      "tip": "유튜브 로그인과 댓글 작성이 필요해 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=TPtTwC2wjWI",
+      "sourceNote": "한푼줍줍 등재(2027-01-01) · 울주군"
+    },
+    {
+      "id": "jeongsikpum-vegemil-jan-parenting-comment-2027",
+      "title": "정식품 베지밀 1월 육아건강상담 댓글 이벤트 — 베지밀 1박스(3명)·이마트 상품권 5,000원권(2명)",
+      "organizer": "정식품",
+      "category": "comment",
+      "tag": "블로그 댓글",
+      "reward": "베지밀 1박스 (3명) + 이마트 상품권 5,000원권 (2명)",
+      "winners": "5명",
+      "deadline": "2027-01-22T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍·이벤트모아 등재(2027-01-01) · ~1/22",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "네이버 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "블로그 댓글"
+      },
+      "eligibility": [
+        "정식품 네이버 블로그 이벤트 글에 육아 건강 고민 댓글 남기기",
+        "(선택) 이벤트 글 공유하기"
+      ],
+      "summary": "정식품이 1월 22일까지 베지밀 1월 육아건강상담 댓글 이벤트를 연다. 블로그 이벤트 글에 육아 건강 고민을 댓글로 남기면 5명에게 베지밀 1박스와 이마트 상품권 5,000원권을 준다.",
+      "tip": "네이버 블로그 댓글 참여라 직접 참여로 남겼다.",
+      "url": "https://blog.naver.com/vegemilstory/224537768005",
+      "sourceNote": "한푼줍줍·이벤트모아 등재(2027-01-01) · 정식품"
+    },
+    {
+      "id": "woori-fg-2027-moodboard-event-2027",
+      "title": "우리금융그룹 '2027 우리는 해! 무드보드' 이벤트 — 푸라닭 세트(7명)·투썸 아메리카노 R(20명)",
+      "organizer": "우리금융그룹(woorifg.official)",
+      "category": "event",
+      "tag": "스토리 공유",
+      "reward": "푸라닭 블랙알리오 세트 (7명) + 투썸플레이스 아메리카노 R (20명)",
+      "winners": "27명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · 1/1~1/10 · 발표 1/11",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "27명",
+        "count": 27
+      },
+      "privacy": {
+        "label": "인스타그램 계정·구글폼",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "무드보드·스토리 공유·댓글·구글폼"
+      },
+      "eligibility": [
+        "우리금융그룹 공식 인스타그램(@woorifg.official) 팔로우(필수)",
+        "'우리는 해' 하이라이트 게시물에서 무드보드 꾸미기",
+        "무드보드 스토리 공유 시 @woorifg.official 태그",
+        "게시물 댓글에 '할 수 있어!' 응원 메시지 남기기",
+        "프로필 링크 구글폼 작성"
+      ],
+      "summary": "우리금융그룹이 1월 10일까지 '2027 우리는 해! 무드보드' 이벤트를 연다. 무드보드를 꾸며 스토리에 공유하고 게시물 댓글과 구글폼까지 작성하면 27명에게 푸라닭 세트와 투썸 아메리카노를 준다.",
+      "tip": "무드보드 꾸미기·스토리 공유·댓글·구글폼 4단계를 모두 해야 인정된다. 다단계라 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/p/DhokoozEyP3/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 우리금융그룹"
+    },
+    {
+      "id": "woori-am-live-seminar-question-2027",
+      "title": "우리자산운용 2027 미국주식 전망 LIVE 세미나 질문 이벤트 — KFC 크리스피치킨·스탠리 텀블러·메가커피 (340명)",
+      "organizer": "우리자산운용(wooriam)",
+      "category": "event",
+      "tag": "질문·설문",
+      "reward": "KFC 크리스피치킨 8조각 (20명) + 스탠리 텀블러 591mL (20명) + 메가커피 아이스 아메리카노 (300명)",
+      "winners": "340명",
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/5",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "340명",
+        "count": 340
+      },
+      "privacy": {
+        "label": "유튜브 계정·설문",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "LIVE 세미나 질문·설문"
+      },
+      "eligibility": [
+        "유튜브 LIVE 세미나를 보고 사전 질문·설문에 참여하기"
+      ],
+      "summary": "우리자산운용이 1월 5일까지 2027 미국주식 전망 LIVE 세미나 질문 이벤트를 연다. 세미나 사전 질문·설문에 참여하면 340명에게 KFC 치킨, 스탠리 텀블러, 메가커피 아메리카노를 준다.",
+      "tip": "유튜브 세미나·설문 참여라 직접 참여로 남겼다. 당첨 인원이 340명으로 많다.",
+      "url": "https://www.youtube.com/watch?v=0FS4Ncmuml0",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 우리자산운용"
+    },
+    {
+      "id": "gs25-gaya-newyear-greeting-2027",
+      "title": "GS25 가야본점 새해 인사 댓글 이벤트 — 상품권 3천원권 (10명)",
+      "organizer": "GS25 가야본점(@gs25_gaya)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "상품권 3천원권 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/8",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "Threads 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "Threads 댓글"
+      },
+      "eligibility": [
+        "Threads 게시물에 새해 인사 댓글 남기기"
+      ],
+      "summary": "GS25 가야본점이 1월 8일까지 새해 인사 댓글 이벤트를 연다. Threads 게시물에 새해 인사 댓글을 남기면 10명에게 상품권 3천원권을 준다.",
+      "tip": "Threads 게시물 댓글 참여라 직접 참여로 남겼다.",
+      "url": "https://www.threads.com/@gs25_gaya/post/DhoWzFIjkJP",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · GS25 가야본점"
+    },
+    {
+      "id": "saenghwal-health-assoc-yearend-survey-2027",
+      "title": "생활건강체육진흥회 2026 연말 설문조사 — 모바일 상품권 2만원권(우수 의견 10명)·5천원권(정성 응답 90명)",
+      "organizer": "생활건강체육진흥회",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "모바일 상품권 2만원권 (우수 의견 10명) + 모바일 상품권 5천원권 (정성 응답 90명)",
+      "winners": "100명",
+      "deadline": "2027-01-20T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/20",
+      "estimatedMinutes": 5,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "설문 폼·연락처",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "온라인 설문"
+      },
+      "eligibility": [
+        "설문 링크에서 2026 연말 설문 응답 제출"
+      ],
+      "summary": "생활건강체육진흥회가 1월 20일까지 연말 설문조사를 연다. 설문에 응답하면 우수 의견 10명에게 모바일 상품권 2만원권, 정성 응답 90명에게 5천원권을 준다.",
+      "tip": "설문 응답만 하면 되는 형태라 직접 참여로 남겼다.",
+      "url": "https://www.araform.kr/form/service/MQO4X3",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 생활건강체육진흥회"
+    },
+    {
+      "id": "gwangju-city-raising-kids-review-2027",
+      "title": "광주시 '아이 낳고 키우기 좋은 광주' 감상평 이벤트 — 버거킹 콰트로치즈와퍼세트",
+      "organizer": "광주시청",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "버거킹 콰트로치즈와퍼세트",
+      "winners": "공고 참조",
+      "deadline": "2027-01-02T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/2",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "공고 참조"
+      },
+      "privacy": {
+        "label": "페이스북 계정·폼",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "페이스북 댓글·폼 제출"
+      },
+      "eligibility": [
+        "광주시 공식 페이스북 게시물 구독",
+        "게시물 감상평 댓글 남기기",
+        "폼 제출"
+      ],
+      "summary": "광주시가 1월 2일까지 '아이 낳고 키우기 좋은 광주' 감상평 이벤트를 연다. 공식 페이스북 게시물을 구독하고 감상평을 댓글로 남긴 뒤 폼을 제출하면 추첨으로 버거킹 콰트로치즈와퍼세트를 준다.",
+      "tip": "페이스북 댓글과 폼 제출이 필요해 직접 참여로 남겼다. 마감이 1월 2일로 임박했다.",
+      "url": "https://www.facebook.com/gjcitylove/posts/pfbid0oM7w9FYeLVdoJMRKrEBJcrLgXrxLEFp18W1iJhK1ge9rRF29pdBd8tqxRxAHVYovl",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 광주시청"
+    },
+    {
+      "id": "napnap-newyear-greeting-blog-comment-2027",
+      "title": "냅냅 새해 인사 블로그 댓글 이벤트 — 올리브영 상품권",
+      "organizer": "냅냅(nap_nap_official)",
+      "category": "comment",
+      "tag": "블로그 댓글",
+      "reward": "올리브영 상품권",
+      "winners": "공고 참조",
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/31",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "공고 참조"
+      },
+      "privacy": {
+        "label": "네이버 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "블로그 댓글"
+      },
+      "eligibility": [
+        "냅냅 네이버 블로그 이벤트 글에 새해 인사 댓글 남기기"
+      ],
+      "summary": "냅냅이 1월 31일까지 새해 인사 블로그 댓글 이벤트를 연다. 이벤트 글에 댓글을 남기면 추첨으로 올리브영 상품권을 준다.",
+      "tip": "네이버 블로그 댓글 참여라 직접 참여로 남겼다.",
+      "url": "https://blog.naver.com/nap_nap_official/224538290920",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 냅냅"
+    },
+    {
+      "id": "isu-group-jan-attendance-2027",
+      "title": "이수그룹 1월 이수캐스트 출석체크 이벤트 — 스타벅스 아메리카노 기프티콘 (40명)",
+      "organizer": "이수그룹",
+      "category": "event",
+      "tag": "출석체크",
+      "reward": "스타벅스 아메리카노 기프티콘 (40명)",
+      "winners": "40명",
+      "deadline": "2027-01-29T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/29",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "40명",
+        "count": 40
+      },
+      "privacy": {
+        "label": "네이버 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "블로그 이웃·출석 댓글"
+      },
+      "eligibility": [
+        "이수그룹 네이버 블로그 이웃 추가",
+        "1월 이수캐스트 출석체크 댓글 참여"
+      ],
+      "summary": "이수그룹이 1월 29일까지 '우리 매일 만나요! 이수캐스트 1월 출석체크' 이벤트를 연다. 블로그 이웃을 추가하고 출석체크 댓글을 남기면 40명에게 스타벅스 아메리카노 기프티콘을 준다.",
+      "tip": "네이버 블로그 참여라 직접 참여로 남겼다.",
+      "url": "https://blog.naver.com/isugroup/224535618576",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 이수그룹"
+    },
+    {
+      "id": "semas-jan-study-king-2027",
+      "title": "소상공인시장진흥공단 '1월 이달의 공부왕' 이벤트 — 교보문고 기프트카드 5만원권·CU 모바일 금액권 5천원권",
+      "organizer": "소상공인시장진흥공단",
+      "category": "event",
+      "tag": "로그인",
+      "reward": "1등 공부왕 교보문고 기프트카드 5만원권 + 응원상 CU 모바일 금액권 5천원권",
+      "winners": "40명",
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/31",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "40명",
+        "count": 40
+      },
+      "privacy": {
+        "label": "네이버 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "로그인·블로그 참여"
+      },
+      "eligibility": [
+        "공단 네이버 블로그 이벤트 글 확인 후 로그인해 참여"
+      ],
+      "summary": "소상공인시장진흥공단이 1월 31일까지 '1월 이달의 공부왕' 이벤트를 연다. 로그인 후 참여하면 1등 공부왕에게 교보문고 기프트카드 5만원권, 응원상으로 CU 모바일 금액권 5천원권을 준다.",
+      "tip": "로그인이 필요한 형태라 직접 참여로 남겼다.",
+      "url": "https://blog.naver.com/marketagency/224538141972",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 소상공인시장진흥공단"
+    },
+    {
+      "id": "donghak-jan-quiz-youtube-2027",
+      "title": "동학농민혁명기념재단 소식지 1월 퀴즈 이벤트 — 네이버페이 1만원 상품권",
+      "organizer": "동학농민혁명기념재단",
+      "category": "quiz",
+      "tag": "유튜브 댓글",
+      "reward": "네이버페이 1만원 상품권",
+      "winners": "공고 참조",
+      "deadline": "2027-01-25T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/25",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "공고 참조"
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "유튜브 퀴즈 댓글"
+      },
+      "eligibility": [
+        "유튜브 소식지 영상을 보고 객관식 퀴즈 정답을 댓글로 남기기"
+      ],
+      "summary": "동학농민혁명기념재단이 1월 25일까지 소식지 1월 퀴즈 이벤트를 연다. 유튜브 영상을 보고 객관식 퀴즈 정답을 댓글로 남기면 추첨으로 네이버페이 1만원 상품권을 준다.",
+      "tip": "유튜브 댓글 참여라 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=HdlEWgHbm80",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 동학농민혁명기념재단"
+    },
+    {
+      "id": "hanumul-jan-blank-quiz-2027",
+      "title": "한우물정수기 1월 빈칸 퀴즈 이벤트 — GS 모바일 상품권 2만원(1명)·1만원(2명)·3천원(20명)",
+      "organizer": "한우물정수기",
+      "category": "quiz",
+      "tag": "유튜브 댓글",
+      "reward": "GS 모바일 상품권 2만원 (1명) + 1만원 (2명) + 3천원 (20명)",
+      "winners": "23명",
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/31",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "23명",
+        "count": 23
+      },
+      "privacy": {
+        "label": "유튜브 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "유튜브 구독·퀴즈 댓글"
+      },
+      "eligibility": [
+        "유튜브 채널 구독 및 영상 좋아요",
+        "영상 속 빈칸 퀴즈 정답을 댓글로 남기기"
+      ],
+      "summary": "한우물정수기가 1월 31일까지 1월의 빈칸 퀴즈 이벤트를 연다. 유튜브 채널을 구독하고 영상에 좋아요를 누른 뒤 빈칸 퀴즈 정답을 댓글로 남기면 23명에게 GS 모바일 상품권을 준다.",
+      "tip": "유튜브 구독·댓글 참여라 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=R3iz9yW1NiI",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 한우물정수기"
+    },
+    {
+      "id": "touslesjours-please-keep-selling-comment-2027",
+      "title": "뚜레쥬르 '뚜쥬에서 계속 팔아 주세요' 댓글 이벤트 — 뚜레쥬르 잔액관리 교환권 1만원권 (5명)",
+      "organizer": "뚜레쥬르(touslesjours_kr)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "[뚜레쥬르] 잔액관리 교환권 1만 원권 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/4",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·좋아요·저장·댓글"
+      },
+      "eligibility": [
+        "뚜레쥬르 공식 인스타그램 팔로우",
+        "게시물 좋아요·저장",
+        "계속 팔았으면 하는 메뉴 댓글 남기기"
+      ],
+      "summary": "뚜레쥬르가 1월 4일까지 '뚜쥬에서 계속 팔아 주세요' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 계속 팔았으면 하는 메뉴를 댓글로 남기면 5명에게 뚜레쥬르 교환권 1만원권을 준다.",
+      "tip": "인스타그램 조건이 여러 개 붙어 있어 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/p/DhjbAk0GZrw/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 뚜레쥬르"
+    },
+    {
+      "id": "vanleeuwen-2027-giftcard-comment-2027",
+      "title": "밴루엔 'HELLO, 2027!' 댓글 이벤트 — 밴루엔 기프트카드 2만원권 (3명)",
+      "organizer": "밴루엔(vanleeuwenicecream.kr)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "밴루엔 기프트카드 2만원권 (3명)",
+      "winners": "3명",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/6",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "3명",
+        "count": 3
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·친구 태그·댓글"
+      },
+      "eligibility": [
+        "밴루엔 공식 인스타그램 팔로우",
+        "친구 태그",
+        "댓글 참여"
+      ],
+      "summary": "밴루엔이 1월 6일까지 'HELLO, 2027!' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 친구를 태그해 댓글을 남기면 3명에게 밴루엔 기프트카드 2만원권을 준다.",
+      "tip": "친구 태그 등 조건이 여러 개라 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/p/DhSRkeLzQd6/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 밴루엔"
+    },
+    {
+      "id": "haitai-butterring-instagram-2027",
+      "title": "해태제과 버터링 with 에쉬레버터 인스타그램 이벤트 — 버터링 86g·194g (50명)",
+      "organizer": "해태제과(haitai_co)",
+      "category": "event",
+      "tag": "팔로우",
+      "reward": "버터링 with 에쉬레버터 86g & 194g (50명)",
+      "winners": "50명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/3",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "팔로우·이벤트 참여(제품 배송)"
+      },
+      "eligibility": [
+        "해태제과 공식 인스타그램 팔로우",
+        "게시물 이벤트 참여"
+      ],
+      "summary": "해태제과가 1월 3일까지 버터링 with 에쉬레버터 인스타그램 이벤트를 연다. 공식 인스타그램을 팔로우하고 이벤트에 참여하면 50명에게 버터링 86g·194g을 준다.",
+      "tip": "배송형 제품 경품이라 당첨 시 주소 안내가 필요해 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/reel/DhUuRbEsZrP/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 해태제과"
+    },
+    {
+      "id": "gangwon-edu-gambling-prevention-quiz-2027",
+      "title": "강원특별자치도교육청·강원경찰청 청소년 도박 예방 웹드라마 시청자 퀴즈 — 네이버페이 1만원권 (100명)",
+      "organizer": "강원특별자치도교육청·강원경찰청",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "네이버페이 1만원권 (100명 추첨)",
+      "winners": "100명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/3",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "구글폼",
+        "level": "contact",
+        "login": false,
+        "fields": [
+          "연락처"
+        ]
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "영상 시청·구글폼 퀴즈"
+      },
+      "eligibility": [
+        "청소년 도박 예방 웹드라마 시청",
+        "구글폼으로 시청자 퀴즈 응답 제출"
+      ],
+      "summary": "강원특별자치도교육청과 강원경찰청이 1월 3일까지 청소년 도박 예방 웹드라마 시청자 퀴즈 이벤트를 연다. 웹드라마를 보고 구글폼으로 퀴즈에 응답하면 100명에게 네이버페이 1만원권을 준다.",
+      "tip": "구글폼 퀴즈 응답이라 직접 참여로 남겼다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 강원특별자치도교육청"
+    },
+    {
+      "id": "raumclean-shinsegae-comment-2027",
+      "title": "라움클린 참여 댓글 이벤트 — 신세계상품권 10만원(2명)·배달의민족 2만원(5명)·스타벅스 1만원(10명)",
+      "organizer": "라움클린",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "신세계상품권 10만원권 (2명) + 배달의민족 상품권 2만원권 (5명) + 스타벅스 교환권 1만원권 (10명)",
+      "winners": "17명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/3",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "17명",
+        "count": 17
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "인스타그램 댓글"
+      },
+      "eligibility": [
+        "라움클린 인스타그램 이벤트 게시물에 참여 댓글 남기기"
+      ],
+      "summary": "라움클린이 1월 3일까지 참여 댓글 이벤트를 연다. 인스타그램 게시물에 댓글을 남기면 신세계상품권 10만원권(2명), 배달의민족 2만원권(5명), 스타벅스 1만원권(10명)을 준다.",
+      "tip": "인스타그램 댓글 이벤트라 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/p/DgeHyp0SrPH/",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 라움클린"
+    },
+    {
+      "id": "samsung-cnt-trainee-cheer-comment-2027",
+      "title": "삼성물산 상사부문 '취준생 친구 응원 댓글' 이벤트 — 교보문고 1만원권 (20명)",
+      "organizer": "삼성물산 상사부문",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "교보문고 1만원권 (20명)",
+      "winners": "20명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/3",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "인스타그램 댓글"
+      },
+      "eligibility": [
+        "삼성물산 상사부문 인스타그램 이벤트 게시물에 응원 댓글 남기기"
+      ],
+      "summary": "삼성물산 상사부문이 1월 3일까지 취준생 친구 응원 댓글 이벤트를 연다. 인스타그램 게시물에 응원 댓글을 남기면 20명에게 교보문고 1만원권을 준다.",
+      "tip": "인스타그램 댓글 이벤트라 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/p/DgY5DVMkgY3/",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 삼성물산 상사부문"
+    },
+    {
+      "id": "changwon-univ-namhae-quiz-2027",
+      "title": "국립창원대 남해캠퍼스 대학협력 퀴즈 이벤트 — GS25 모바일상품권 1만원 (10명)",
+      "organizer": "국립창원대학교 남해캠퍼스",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "GS25 모바일상품권 1만원 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/4",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "인스타그램 퀴즈 댓글"
+      },
+      "eligibility": [
+        "국립창원대 남해캠퍼스 인스타그램 이벤트 게시물에서 퀴즈 정답 댓글 남기기"
+      ],
+      "summary": "국립창원대 남해캠퍼스가 1월 4일까지 대학협력 퀴즈 이벤트를 연다. 인스타그램 게시물에 퀴즈 정답을 댓글로 남기면 10명에게 GS25 모바일상품권 1만원을 준다.",
+      "tip": "인스타그램 댓글 참여라 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/p/DgoYhPZEuNj/",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 국립창원대 남해캠퍼스"
+    },
+    {
+      "id": "kiat-itube-content-survey-2027",
+      "title": "KIAT i-Tube 2026년 2차 홍보 콘텐츠 만족도 조사 — 이삭토스트 기프티콘 (60명)",
+      "organizer": "한국산업기술진흥원(KIAT) i-Tube",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "이삭토스트 기프티콘 (60명 추첨)",
+      "winners": "60명",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/6",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "60명",
+        "count": 60
+      },
+      "privacy": {
+        "label": "구글폼",
+        "level": "contact",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "구글폼 설문"
+      },
+      "eligibility": [
+        "i-Tube 홍보 콘텐츠를 본 뒤 구글폼 만족도 조사 응답 제출"
+      ],
+      "summary": "KIAT i-Tube가 1월 6일까지 2026년 2차 홍보 콘텐츠 만족도 조사를 연다. 구글폼으로 설문에 응답하면 60명에게 이삭토스트 기프티콘을 준다.",
+      "tip": "구글폼 설문이라 직접 참여로 남겼다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdSkvKzwvrY3O0rTYwO4cr0GV595I_cgC6MEWEx0QG-C82gPg/viewform",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · KIAT i-Tube"
+    },
+    {
+      "id": "uwon-univ-admissions-quiz-2027",
+      "title": "유원대학교 정시모집 퀴즈 이벤트 — 아이패드 A16(1명)·에어팟5(2명)·편의점 상품권 1만원(20명)",
+      "organizer": "유원대학교",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "아이패드 A16 (1명) + 에어팟5 (2명) + 편의점 상품권 1만원 (20명)",
+      "winners": "23명",
+      "deadline": "2027-01-07T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/7",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "23명",
+        "count": 23
+      },
+      "privacy": {
+        "label": "네이버 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "블로그 퀴즈 참여"
+      },
+      "eligibility": [
+        "유원대학교 네이버 블로그 이벤트 글에서 정시모집 퀴즈 풀기"
+      ],
+      "summary": "유원대학교가 1월 7일까지 정시모집 퀴즈 이벤트를 연다. 블로그 이벤트 글에서 퀴즈를 풀어 참여하면 아이패드 A16(1명), 에어팟5(2명), 편의점 상품권 1만원(20명)을 준다.",
+      "tip": "네이버 블로그 퀴즈 참여라 직접 참여로 남겼다.",
+      "url": "https://blog.naver.com/u1univ/224506825094",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 유원대학교"
+    },
+    {
+      "id": "nise-special-ed-satisfaction-2027",
+      "title": "국립특수교육원 특수교육 실태조사 데이터 활용 시스템 이용자 만족도 조사 — 모바일 교환권 1만원 상당 (50명)",
+      "organizer": "국립특수교육원",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "모바일 교환권 1만원 상당 (50명 추첨)",
+      "winners": "50명",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/8",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "50명",
+        "count": 50
+      },
+      "privacy": {
+        "label": "설문 폼",
+        "level": "contact",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "설문 응답"
+      },
+      "eligibility": [
+        "국립특수교육원 설문 링크에서 이용자 만족도 조사 응답 제출"
+      ],
+      "summary": "국립특수교육원이 1월 8일까지 특수교육 실태조사 데이터 활용 시스템 이용자 만족도 조사를 연다. 설문에 응답하면 50명에게 모바일 교환권 1만원 상당을 준다.",
+      "tip": "설문 응답형이라 직접 참여로 남겼다.",
+      "url": "https://sv.nise.go.kr/AAABbq",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 국립특수교육원"
+    },
+    {
+      "id": "epost-logistics-budget-survey-2027",
+      "title": "우체국물류지원단 국민 눈높이 기준 예산 운용 적정성 설문조사 — 기프티콘 추첨",
+      "organizer": "우체국물류지원단",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "기프티콘 추첨 (종류·금액 미표기)",
+      "winners": "공고 참조",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/8",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "공고 참조"
+      },
+      "privacy": {
+        "label": "네이버폼",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "네이버폼 설문"
+      },
+      "eligibility": [
+        "네이버폼 설문에서 예산 운용 적정성 문항 응답 제출"
+      ],
+      "summary": "우체국물류지원단이 1월 8일까지 국민 눈높이 기준 예산 운용 적정성 설문조사를 연다. 네이버폼으로 설문에 응답하면 추첨으로 기프티콘을 준다.",
+      "tip": "네이버폼 설문이라 직접 참여로 남겼다.",
+      "url": "https://form.naver.com/response/JYEFNB3PWv4",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 우체국물류지원단"
+    },
+    {
+      "id": "khealth-quit-smoking-style-test-2027",
+      "title": "한국건강증진개발원 금연 스타일 테스트 이벤트 — LG 스탠바이미 2(1명)·CGV 2인 패키지(10명)·GS 모바일 상품권(30명)",
+      "organizer": "한국건강증진개발원",
+      "category": "event",
+      "tag": "테스트 참여",
+      "reward": "LG 스탠바이미 2 (1명) + CGV 2인 패키지 (10명) + GS 모바일 상품권 (30명)",
+      "winners": "41명",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/8",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "41명",
+        "count": 41
+      },
+      "privacy": {
+        "label": "테스트 링크",
+        "level": "contact",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "인스타 프로필 링크 테스트"
+      },
+      "eligibility": [
+        "한국건강증진개발원 인스타그램(@k_health_promotion) 프로필의 테스트 링크 접속",
+        "금연 스타일 테스트 참여"
+      ],
+      "summary": "한국건강증진개발원이 1월 8일까지 금연 스타일 테스트 이벤트를 연다. 인스타그램 프로필의 링크에서 테스트에 참여하면 LG 스탠바이미 2(1명), CGV 2인 패키지(10명), GS 모바일 상품권(30명)을 준다.",
+      "tip": "인스타그램 프로필 링크의 테스트 참여라 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/k_health_promotion/",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 한국건강증진개발원"
+    },
+    {
+      "id": "seongbuk-newsletter-jan-quiz-2027",
+      "title": "성북구 성북소리 1월호 독자 퀴즈 — 모바일 커피쿠폰 (20명)",
+      "organizer": "서울특별시 성북구",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "모바일 커피쿠폰 1매 (20명 추첨)",
+      "winners": "20명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/10",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "네이버폼",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "소식지 퀴즈·네이버폼"
+      },
+      "eligibility": [
+        "성북소리 1월호를 읽고 네이버폼에 독자 퀴즈 정답 제출"
+      ],
+      "summary": "성북구가 1월 10일까지 성북소리 1월호 독자 퀴즈를 연다. 소식지를 읽고 네이버폼으로 퀴즈 정답을 제출하면 20명에게 모바일 커피쿠폰을 준다.",
+      "tip": "네이버폼 퀴즈 참여라 직접 참여로 남겼다.",
+      "url": "https://form.naver.com/response/GH9ltBBWh5l",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 성북구"
+    },
+    {
+      "id": "elle-voice-hanssem-safe-ground-survey-2027",
+      "title": "엘르보이스 × 한샘 'THE SAFE GROUND' 캠페인 설문 — 네이버페이 3,000원 포인트 (100명)",
+      "organizer": "엘르보이스 × 한샘",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "네이버페이 3,000원 포인트 리워드 (100명 추첨)",
+      "winners": "100명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/10",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "설문 폼",
+        "level": "contact",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "온라인 설문"
+      },
+      "eligibility": [
+        "스모어 폼 링크에서 'THE SAFE GROUND' 캠페인 설문 응답 제출"
+      ],
+      "summary": "엘르보이스와 한샘이 1월 10일까지 'THE SAFE GROUND' 캠페인 설문을 연다. 폼으로 설문에 응답하면 100명에게 네이버페이 3,000원 포인트를 준다.",
+      "tip": "설문 응답형이라 직접 참여로 남겼다.",
+      "url": "https://smore.im/form/Kcui5moPLN",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 엘르보이스 × 한샘"
+    },
+    {
+      "id": "chungju-jan-puzzle-quiz-2027",
+      "title": "충주시 상품 실은 퍼즐퀴즈 2027년 1월호 — 충주사랑 상품권 3만원",
+      "organizer": "충주시",
+      "category": "quiz",
+      "tag": "퀴즈",
+      "reward": "충주사랑 상품권 3만원",
+      "winners": "공고 참조",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/10",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "공고 참조"
+      },
+      "privacy": {
+        "label": "네이버폼",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "퍼즐퀴즈·네이버폼"
+      },
+      "eligibility": [
+        "충주시 퍼즐퀴즈 1월호를 풀고 네이버폼에 정답 제출"
+      ],
+      "summary": "충주시가 1월 10일까지 상품 실은 퍼즐퀴즈 2027년 1월호를 연다. 퍼즐을 풀어 네이버폼으로 정답을 제출하면 추첨으로 충주사랑 상품권 3만원을 준다.",
+      "tip": "네이버폼 퀴즈 참여라 직접 참여로 남겼다.",
+      "url": "https://form.naver.com/response/1TTeccTgivR",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 충주시"
+    },
+    {
+      "id": "kvic-jan-satisfaction-survey-2027",
+      "title": "한국벤처투자 2027년 1월 기관 만족도 조사 — 네이버페이 포인트 3,000원 (30명)",
+      "organizer": "한국벤처투자(KVIC)",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "네이버페이 포인트 3,000원 (30명 추첨)",
+      "winners": "30명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/10",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "구글폼",
+        "level": "contact",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "구글폼 설문"
+      },
+      "eligibility": [
+        "구글폼으로 한국벤처투자 기관 만족도 조사 응답 제출"
+      ],
+      "summary": "한국벤처투자가 1월 10일까지 2027년 1월 기관 만족도 조사를 연다. 구글폼으로 응답하면 30명에게 네이버페이 포인트 3,000원을 준다.",
+      "tip": "구글폼 설문이라 직접 참여로 남겼다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfSFEMSjEMBnuR_Hh13ei9LgDtAY_aKMQ7zGBBTf1_DmdwSpw/viewform",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 한국벤처투자"
+    },
+    {
+      "id": "huenet-office-worker-newyear-plan-2027",
+      "title": "휴넷 2027년 직장인 새해 계획 설문조사 — 메가커피 아메리카노 (20명)",
+      "organizer": "휴넷",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "메가커피 아메리카노 (20명 추첨)",
+      "winners": "20명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/10",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "20명",
+        "count": 20
+      },
+      "privacy": {
+        "label": "네이버폼",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "네이버폼 설문"
+      },
+      "eligibility": [
+        "네이버폼에서 2027년 직장인 새해 계획 설문 응답 제출"
+      ],
+      "summary": "휴넷이 1월 10일까지 2027년 직장인 새해 계획 설문조사를 연다. 네이버폼으로 설문에 응답하면 20명에게 메가커피 아메리카노를 준다.",
+      "tip": "직장인 대상 설문이라 바로 응답할 수 있다. 네이버폼 설문이라 직접 참여로 남겼다.",
+      "url": "https://form.naver.com/response/2y8v0Phch6a",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 휴넷"
+    },
+    {
+      "id": "funkeys-typing-challenge-2027",
+      "title": "펀키스 타자왕 챌린지 참여 이벤트 — 네이버페이 5,000원 쿠폰(10명)·타건샵 상품권 5만원(1명)·키보드(1명)",
+      "organizer": "펀키스(브라보텍)",
+      "category": "event",
+      "tag": "챌린지",
+      "reward": "네이버페이 5,000원 쿠폰 (10명) + 펀키스 타건샵 상품권 5만원 (1명) + 선택한 키보드 (1명)",
+      "winners": "12명",
+      "deadline": "2027-01-11T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍·이벤트모아 등재(2027-01-01) · ~1/11",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "12명",
+        "count": 12
+      },
+      "privacy": {
+        "label": "웹 챌린지",
+        "level": "contact",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "타자 챌린지 참여"
+      },
+      "eligibility": [
+        "펀키스 타자왕 챌린지 페이지에서 타자 챌린지 참여"
+      ],
+      "summary": "펀키스가 1월 11일까지 타자왕 챌린지 이벤트를 연다. 챌린지 페이지에서 타자 테스트에 참여하면 12명에게 네이버페이 쿠폰, 타건샵 상품권, 키보드를 준다.",
+      "tip": "웹 타자 챌린지 참여형이라 직접 참여로 남겼다.",
+      "url": "https://funkeys.co.kr/typing",
+      "sourceNote": "깨알줍줍·이벤트모아 등재(2027-01-01) · 펀키스"
+    },
+    {
+      "id": "talent-academy-employment-survey-2027",
+      "title": "(사)인재육성아카데미 취업지원 프로그램 설문조사 — 치킨 기프티콘(10명)·커피 기프티콘(20명)",
+      "organizer": "(사)인재육성아카데미",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "치킨 기프티콘 (10명) + 커피 기프티콘 (20명)",
+      "winners": "30명",
+      "deadline": "2027-01-15T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/15",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "mid",
+        "label": "보통",
+        "note": "30명",
+        "count": 30
+      },
+      "privacy": {
+        "label": "구글폼",
+        "level": "contact",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "구글폼 설문"
+      },
+      "eligibility": [
+        "구글폼으로 취업지원 프로그램 설문조사 응답 제출"
+      ],
+      "summary": "(사)인재육성아카데미가 1월 15일까지 취업지원 프로그램 설문조사 이벤트를 연다. 구글폼으로 설문에 응답하면 30명에게 치킨·커피 기프티콘을 준다.",
+      "tip": "구글폼 설문이라 직접 참여로 남겼다.",
+      "url": "https://forms.gle/bqRxTontGPbbhCrP9",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 인재육성아카데미"
+    },
+    {
+      "id": "hotdealhunter-won-ui-haengbok-2027",
+      "title": "핫딜헌터 × 만원의 행복 무료응모 이벤트 — 메가커피 아메리카노 R (5명)",
+      "organizer": "핫딜헌터 × 만원의 행복",
+      "category": "event",
+      "tag": "폼 응모",
+      "reward": "메가커피 아메리카노 R사이즈 (5명 추첨)",
+      "winners": "5명",
+      "deadline": "2027-01-15T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/15",
+      "estimatedMinutes": 2,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "구글폼",
+        "level": "contact",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "구글폼 응모"
+      },
+      "eligibility": [
+        "구글폼에서 무료응모 이벤트 신청서 제출"
+      ],
+      "summary": "핫딜헌터와 만원의 행복이 1월 15일까지 무료응모 이벤트를 연다. 구글폼으로 응모하면 5명에게 메가커피 아메리카노 R사이즈를 준다.",
+      "tip": "구글폼 응모라 직접 참여로 남겼다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeXPjeGd9gP2jLyxBvSjha2QM9dlT_Gld0Itbtt2bxVqZGlIQ/viewform",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 핫딜헌터"
+    },
+    {
+      "id": "toeic-speaking-confidence-survey-2027",
+      "title": "한국토익위원회 영어 말하기 자신감 설문 — 토익 응시권·YBM 수강권·맥도날드 기프티콘 등 (145명)",
+      "organizer": "한국토익위원회(YBM)",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "토익 응시권(10명) + 토익스피킹 응시권(10명) + YBM어학원 수강권 20만원(5명) + 맥도날드 기프티콘 등",
+      "winners": "145명",
+      "deadline": "2027-01-20T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/20",
+      "estimatedMinutes": 4,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "145명",
+        "count": 145
+      },
+      "privacy": {
+        "label": "구글폼",
+        "level": "contact",
+        "login": false,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "구글폼 설문"
+      },
+      "eligibility": [
+        "구글폼으로 영어 커뮤니케이션 역량 설문 응답 제출"
+      ],
+      "summary": "한국토익위원회가 1월 20일까지 영어 말하기 자신감을 묻는 설문을 연다. 구글폼으로 응답하면 145명에게 토익 응시권, YBM 수강권, 맥도날드 기프티콘 등을 준다.",
+      "tip": "구글폼 설문이라 직접 참여로 남겼다.",
+      "url": "https://forms.gle/zmmpwePiV91vwBS26",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 한국토익위원회"
+    },
+    {
+      "id": "daedeok-lifelong-learning-demand-2027",
+      "title": "대전 대덕구 평생학습관 강좌 실수요 조사 — 모바일 기프티콘 (100명)",
+      "organizer": "대전 대덕구 평생학습관",
+      "category": "survey",
+      "tag": "설문",
+      "reward": "모바일 기프티콘 (100명 추첨)",
+      "winners": "100명",
+      "deadline": "2027-01-29T23:59:00+09:00",
+      "deadlineNote": "깨알줍줍 등재(2027-01-01) · ~1/29",
+      "estimatedMinutes": 3,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "100명",
+        "count": 100
+      },
+      "privacy": {
+        "label": "네이버폼",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "normal",
+        "label": "보통",
+        "note": "네이버폼 설문"
+      },
+      "eligibility": [
+        "네이버폼으로 평생학습관 강좌 실수요 조사 응답 제출"
+      ],
+      "summary": "대전 대덕구 평생학습관이 1월 29일까지 야간·주말 및 어린이·청소년 강좌 실수요 조사를 연다. 네이버폼으로 응답하면 100명에게 모바일 기프티콘을 준다.",
+      "tip": "네이버폼 설문이라 직접 참여로 남겼다.",
+      "url": "https://form.naver.com/response/2WpiSan7Ndj",
+      "sourceNote": "깨알줍줍 등재(2027-01-01) · 대전 대덕구 평생학습관"
+    },
+    {
+      "id": "kyungbok-univ-2027-resolution-comment-2027",
+      "title": "경복대학교 2027 새해 다짐 댓글 이벤트 — 모바일 기프티콘 1만원권 (200명)",
+      "organizer": "경복대학교(kyungbok_university)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "모바일 기프티콘 1만원권 (200명)",
+      "winners": "200명",
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · 1/1~1/10 · 발표 1/13",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "high",
+        "label": "높음",
+        "note": "200명",
+        "count": 200
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "경복대학교 공식 인스타그램 팔로우",
+        "이벤트 게시물 좋아요 누르기",
+        "댓글에 2027년 새해 다짐 남기기"
+      ],
+      "summary": "경복대학교가 1월 10일까지 '2027 새해 다짐' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 새해 다짐을 남기면 추첨으로 200명에게 모바일 기프티콘 1만원권을 준다.",
+      "tip": "당첨자는 1월 13일 발표한다.",
+      "url": "https://www.instagram.com/p/DhmJQ8CAhHm/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 경복대학교"
+    },
+    {
+      "id": "tomntoms-2026-thanks-comment-2027",
+      "title": "탐앤탐스 '올 한 해 감사했습니다' 댓글 이벤트 — 탐앤탐스 커피상품권 5만원권",
+      "organizer": "탐앤탐스(tomntoms_coffee)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "탐앤탐스 커피상품권 5만원권",
+      "winners": "공고 참조",
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/5",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "unknown",
+        "label": "공고 참조",
+        "note": "공고 참조"
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·댓글"
+      },
+      "eligibility": [
+        "탐앤탐스 공식 인스타그램(@tomntoms_coffee) 팔로우",
+        "댓글에 탐앤탐스에 바라거나 응원하고 싶은 점 남기기"
+      ],
+      "summary": "탐앤탐스가 1월 5일까지 '올 한 해 감사했습니다' 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 댓글에 탐앤탐스에 바라는 점이나 응원 메시지를 남기면 추첨으로 커피상품권 5만원권을 준다.",
+      "tip": "당첨 인원은 게시물의 공식 페이지 안내를 확인해야 한다.",
+      "url": "https://www.instagram.com/p/DhkAp--OwH2/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 탐앤탐스"
+    },
+    {
+      "id": "kamco-2026-glory-comment-2027",
+      "title": "캠코 2026년 영광스러운 순간 댓글 이벤트 — 배스킨라빈스 두쫀아 모찌 피스타치오 모바일쿠폰 (5명)",
+      "organizer": "한국자산관리공사(kamco_kiwoomi)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "배스킨라빈스 두쫀아 모찌 피스타치오 모바일쿠폰 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/4 · 발표 1/6",
+      "estimatedMinutes": 1,
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -545,26 +1979,171 @@
         "label": "쉬움",
         "note": "팔로우·좋아요·댓글"
       },
-      "sourceNote": "한푼줍줍 등재(2027-01-01) · 젤리블리"
+      "eligibility": [
+        "한국자산관리공사 공식 계정(@kamco_kiwoomi) 팔로우 및 게시물 좋아요",
+        "가장 인상 깊었던 수상 실적 하나를 골라 댓글로 축하 메시지 남기기"
+      ],
+      "summary": "캠코가 1월 4일까지 2026년 수상 실적을 돌아보는 댓글 이벤트를 연다. 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 인상 깊었던 수상 실적을 골라 축하 댓글을 남기면 5명에게 배스킨라빈스 모바일쿠폰을 준다.",
+      "tip": "당첨자는 1월 6일 고정 댓글과 개별 DM으로 안내한다.",
+      "url": "https://www.instagram.com/p/DhkHnn9RqRz/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 한국자산관리공사"
     },
     {
-      "id": "samlip-figinthegarden-sauce-comment-2027",
-      "title": "삼립 피그인더가든 저당소스 댓글 이벤트 — 피그인더가든 저당소스 3종 (10명)",
-      "organizer": "삼립(samlip.official)",
+      "id": "kamco-friends-hug-comment-2027",
+      "title": "캠코프렌즈 '꼬옥 안아드릴게요' 댓글 이벤트 — 이디야커피 HOT 가나초코크림오트 모바일쿠폰 (5명)",
+      "organizer": "한국자산관리공사(kamco_kiwoomi)",
       "category": "comment",
       "tag": "댓글",
-      "reward": "피그인더가든 저당소스 3종 (10명)",
-      "winners": "10명",
-      "deadline": "2027-01-03T23:59:00+09:00",
-      "deadlineNote": "한푼줍줍 등재(2027-01-01) · 12/30~1/3 · 발표 1/5",
+      "reward": "이디야커피 HOT 가나초코크림오트(EX) 모바일쿠폰 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/5 · 발표 1/7",
       "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
       "eligibility": [
-        "삼립 @samlip.official 인스타그램 팔로우",
-        "댓글에 피그인더가든 저당소스를 먹어보고 싶은 이유 남기기"
+        "한국자산관리공사 공식 계정(@kamco_kiwoomi) 팔로우 및 게시물 좋아요",
+        "가장 안기고 싶은 캠코프렌즈 캐릭터와 그 이유를 댓글로 남기기"
       ],
-      "summary": "삼립이 1월 3일까지 피그인더가든 저당소스 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 댓글에 저당소스를 먹어보고 싶은 이유를 남기면 10명에게 저당소스 3종을 준다.",
-      "tip": "릴스 게시물이며 1월 3일 마감이다.",
-      "url": "https://www.instagram.com/reel/DhkLFpFJ1pn/",
+      "summary": "캠코가 1월 5일까지 캠코프렌즈 댓글 이벤트를 연다. 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 가장 안기고 싶은 캠코프렌즈 캐릭터와 이유를 댓글로 남기면 5명에게 이디야커피 모바일쿠폰을 준다.",
+      "tip": "당첨자는 1월 7일 고정 댓글과 개별 DM으로 안내한다.",
+      "url": "https://www.instagram.com/p/DhmxdxSmUYZ/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 한국자산관리공사"
+    },
+    {
+      "id": "cu-one-day-left-comment-2027",
+      "title": "CU '올해는 아직 하루 남았는데' 댓글 이벤트 — CU 모바일상품권 5천원권 (10명)",
+      "organizer": "CU(cu_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "CU 모바일상품권 5천원권 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-07T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/7",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "댓글"
+      },
+      "eligibility": [
+        "댓글에 새해에 꼭 해보고 싶은 일 하나 남기기"
+      ],
+      "summary": "CU가 1월 7일까지 '올해는 아직 하루 남았는데' 댓글 이벤트를 연다. 댓글에 2027년에 꼭 해보고 싶은 일 하나를 남기면 10명에게 CU 모바일상품권 5천원권을 준다.",
+      "tip": "댓글만 남기면 되는 간단한 형태다.",
+      "url": "https://www.instagram.com/p/Dhmv4uvMiuZ/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · CU"
+    },
+    {
+      "id": "gourmetsquare-handletter-pov-comment-2027",
+      "title": "고메스퀘어 손편지 POV 댓글 이벤트 — 고메스퀘어 외식이용권 2매 (10명)",
+      "organizer": "고메스퀘어(gourmetsquare_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "고메스퀘어 외식이용권 2매씩 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/6",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "댓글"
+      },
+      "eligibility": [
+        "댓글에 고메스퀘어에 기대하는 점 자유롭게 남기기"
+      ],
+      "summary": "고메스퀘어가 1월 6일까지 손편지 POV 댓글 이벤트를 연다. 댓글에 기대하는 점을 자유롭게 남기면 10명에게 외식이용권 2매를 준다.",
+      "tip": "댓글 한 줄이면 된다.",
+      "url": "https://www.instagram.com/p/DhnI0Gtk4VL/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 고메스퀘어"
+    },
+    {
+      "id": "gourmetsquare-2026-awards-comment-2027",
+      "title": "고메스퀘어 2026 GOURMET AWARDS 댓글 이벤트 — 고메스퀘어 외식이용권 2매 (5명)",
+      "organizer": "고메스퀘어(gourmetsquare_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "고메스퀘어 외식이용권 2매씩 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/6",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "댓글"
+      },
+      "eligibility": [
+        "댓글에 올해 가장 맛있게 즐겼던 메뉴 남기기"
+      ],
+      "summary": "고메스퀘어가 1월 6일까지 2026 GOURMET AWARDS 댓글 이벤트를 연다. 댓글에 올해 가장 맛있게 즐겼던 메뉴를 남기면 5명에게 외식이용권 2매를 준다.",
+      "tip": "한 해 동안 다녀온 고메스퀘어 메뉴를 떠올려 한 줄 남기면 된다.",
+      "url": "https://www.instagram.com/p/DhnJ-fwk6EB/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 고메스퀘어"
+    },
+    {
+      "id": "xon-2026-joining-question-comment-2027",
+      "title": "x_on_2026 '저, 입사해도 될까요?' 번호 댓글 이벤트 — 네이버페이 5천원 (10명)",
+      "organizer": "x_on_2026",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "네이버페이 5천원 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/6",
+      "estimatedMinutes": 1,
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -582,6 +2161,272 @@
         "label": "쉬움",
         "note": "팔로우·댓글"
       },
+      "eligibility": [
+        "@x_on_2026 팔로우",
+        "게시물에 번호 댓글 남기기(한 계정 1회)"
+      ],
+      "summary": "x_on_2026이 1월 6일까지 '저, 입사해도 될까요?' 번호 댓글 이벤트를 연다. 계정을 팔로우하고 게시물에 번호를 댓글로 남기면 10명에게 네이버페이 5천원을 준다.",
+      "tip": "비공개 계정이나 팔로우하지 않은 계정, 마감 후 댓글은 추첨에서 제외된다.",
+      "url": "https://www.instagram.com/p/Dhm6dSwo2PX/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · x_on_2026"
+    },
+    {
+      "id": "ibk-gift-myself-comment-2027",
+      "title": "IBK기업은행 '나에게 주는 상' 댓글 이벤트 — 메가MGC커피 달콤한 하루 세트 (5명)",
+      "organizer": "IBK기업은행(goodibk)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "메가MGC커피 달콤한 하루 세트 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": "이벤트모아·한푼줍줍 등재(2027-01-01) · ~1/6 · 발표 1/7",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "댓글"
+      },
+      "eligibility": [
+        "댓글에 세상에 하나뿐인 '나에게 주는 상' 남기기"
+      ],
+      "summary": "IBK기업은행이 1월 6일까지 '나에게 주는 상' 댓글 이벤트를 연다. 댓글에 세상에 하나뿐인 상을 남기면 5명에게 메가MGC커피 달콤한 하루 세트를 준다.",
+      "tip": "당첨자는 1월 7일 발표한다.",
+      "url": "https://www.instagram.com/p/Dhmv3X2kYY7/",
+      "sourceNote": "이벤트모아·한푼줍줍 등재(2027-01-01) · IBK기업은행"
+    },
+    {
+      "id": "gs25-jeongmi-newyear-greeting-comment-2027",
+      "title": "GS25 정미년 새해 인사 댓글 이벤트 — GS25 모바일상품권 3천원권 (10명)",
+      "organizer": "GS25(gs25_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "GS25 모바일상품권 3천원권 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍·이벤트모아 등재(2027-01-01) · ~1/8 · 발표 1/15",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "댓글"
+      },
+      "eligibility": [
+        "댓글에 따뜻한 새해 인사 남기기"
+      ],
+      "summary": "GS25가 1월 8일까지 '새해 복 양-껏 받으세요' 댓글 이벤트를 연다. 댓글에 따뜻한 새해 인사를 남기면 10명에게 GS25 모바일상품권 3천원권을 준다.",
+      "tip": "당첨자는 1월 15일 발표한다.",
+      "url": "https://www.instagram.com/p/Dhnf9LMqNME/",
+      "sourceNote": "한푼줍줍·이벤트모아 등재(2027-01-01) · GS25"
+    },
+    {
+      "id": "xiaomi-korea-newyear-comment-2027",
+      "title": "샤오미코리아 새해 인사 댓글 이벤트 — 새해맞이 깜짝 선물 (3명)",
+      "organizer": "샤오미코리아(xiaomi.korea)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "새해맞이 깜짝 선물 (3명)",
+      "winners": "3명",
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/4",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "3명",
+        "count": 3
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "@xiaomi.korea 공식 계정 팔로우",
+        "게시물 좋아요",
+        "댓글에 샤오미코리아에 바라는 점이나 전하고 싶은 이야기 남기기"
+      ],
+      "summary": "샤오미코리아가 1월 4일까지 새해 인사 댓글 이벤트를 연다. 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 바라는 점이나 전하고 싶은 이야기를 남기면 3명에게 새해맞이 깜짝 선물을 준다.",
+      "tip": "경품 내용은 게시물 안내를 참고한다.",
+      "url": "https://www.instagram.com/p/DhkOA_3TqOs/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · 샤오미코리아"
+    },
+    {
+      "id": "eerae-lena-newyear-giveaway-2027",
+      "title": "LENA NEW YEAR GIVEAWAY (@eerae_) — 신세계상품권 5만원(1명)·스타벅스 기프트카드 2만원(2명)·스타벅스 아메리카노(5명)",
+      "organizer": "LENA(eerae_)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "신세계 상품권 5만원(1명) + 스타벅스 기프트카드 2만원(2명) + 스타벅스 아메리카노(5명)",
+      "winners": "8명",
+      "deadline": "2027-01-07T23:59:00+09:00",
+      "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/7",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "8명",
+        "count": 8
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "@eerae_ 팔로우",
+        "이벤트 게시물 좋아요",
+        "댓글에 새해 소원 남기기"
+      ],
+      "summary": "LENA(@eerae_)가 1월 7일까지 'NEW YEAR GIVEAWAY' 댓글 이벤트를 연다. 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 새해 소원을 댓글로 남기면 8명에게 신세계상품권과 스타벅스 상품을 준다.",
+      "tip": "당첨자는 개별 연락으로 안내한다.",
+      "url": "https://www.instagram.com/p/DhlDTOYoIVF/",
+      "sourceNote": "이벤트모아 등재(2027-01-01) · LENA"
+    },
+    {
+      "id": "maeil-2027-newyear-wish-comment-2027",
+      "title": "매일유업 2027 새해 소원 댓글 이벤트 — 매일유업 제품 4종 중 랜덤 1박스 (14명)",
+      "organizer": "매일유업(freshmaeil)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "매일유업 제품 4종 중 랜덤 1박스 (14명)",
+      "winners": "14명",
+      "deadline": "2027-01-08T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 등재(2027-01-01) · 1/1~1/8 · 발표 1/11",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "14명",
+        "count": 14
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·댓글"
+      },
+      "eligibility": [
+        "매일유업 공식 계정(@freshmaeil) 팔로우(필수)",
+        "댓글에 2027년 이루고 싶은 새해 소원 남기기"
+      ],
+      "summary": "매일유업이 1월 8일까지 '2027 새해 소원' 댓글 이벤트를 연다. 공식 계정을 팔로우하고 댓글에 새해 소원을 남기면 14명에게 상하목장 콩물두유·퓨어틴·셀렉스 프로틴바·피크닉 사과 중 1박스를 준다.",
+      "tip": "미팔로워·비공개 계정은 제외되고, 당첨자는 1월 11일 개별 DM으로 안내한다.",
+      "url": "https://www.instagram.com/p/Dhnf86jOQVy/",
+      "sourceNote": "한푼줍줍 등재(2027-01-01) · 매일유업"
+    },
+    {
+      "id": "jellyvely-2026-best-moment-comment-2027",
+      "title": "젤리블리 2026 최고의 순간 댓글 이벤트 — 젤리블리 설향딸기 20입 1박스 (5명)",
+      "organizer": "젤리블리(jellyvely_official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "젤리블리 설향딸기 20입 1박스 (5명)",
+      "winners": "5명",
+      "deadline": "2027-01-06T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 등재(2027-01-01) · 12/31~1/6",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "5명",
+        "count": 5
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·좋아요·댓글"
+      },
+      "eligibility": [
+        "@jellyvely_official 팔로우 + 게시물 좋아요",
+        "댓글에 올해 기억에 남는 추억 남기기"
+      ],
+      "summary": "젤리블리가 1월 6일까지 '2026 최고의 순간' 댓글 이벤트를 연다. 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 올해 기억에 남는 추억을 댓글로 남기면 5명에게 젤리블리 설향딸기 20입 1박스를 준다.",
+      "tip": "친구를 함께 불러도 좋지만 필수는 아니다.",
+      "url": "https://www.instagram.com/p/Dhme4WguvTo/",
+      "sourceNote": "한푼줍줍 등재(2027-01-01) · 젤리블리"
+    },
+    {
+      "id": "samlip-figinthegarden-sauce-comment-2027",
+      "title": "삼립 피그인더가든 저당소스 댓글 이벤트 — 피그인더가든 저당소스 3종 (10명)",
+      "organizer": "삼립(samlip.official)",
+      "category": "comment",
+      "tag": "댓글",
+      "reward": "피그인더가든 저당소스 3종 (10명)",
+      "winners": "10명",
+      "deadline": "2027-01-03T23:59:00+09:00",
+      "deadlineNote": "한푼줍줍 등재(2027-01-01) · 12/30~1/3 · 발표 1/5",
+      "estimatedMinutes": 1,
+      "winChance": {
+        "level": "low",
+        "label": "낮음",
+        "note": "10명",
+        "count": 10
+      },
+      "privacy": {
+        "label": "인스타그램 계정",
+        "level": "login",
+        "login": true,
+        "fields": []
+      },
+      "difficulty": {
+        "level": "easy",
+        "label": "쉬움",
+        "note": "팔로우·댓글"
+      },
+      "eligibility": [
+        "삼립 @samlip.official 인스타그램 팔로우",
+        "댓글에 피그인더가든 저당소스를 먹어보고 싶은 이유 남기기"
+      ],
+      "summary": "삼립이 1월 3일까지 피그인더가든 저당소스 댓글 이벤트를 연다. 공식 인스타그램을 팔로우하고 댓글에 저당소스를 먹어보고 싶은 이유를 남기면 10명에게 저당소스 3종을 준다.",
+      "tip": "릴스 게시물이며 1월 3일 마감이다.",
+      "url": "https://www.instagram.com/reel/DhkLFpFJ1pn/",
       "sourceNote": "한푼줍줍 등재(2027-01-01) · 삼립"
     },
     {
@@ -595,13 +2440,6 @@
       "deadline": "2027-01-10T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/10",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "@botanicaltherapy.official 팔로우",
-        "댓글에 '팔로우 완료' 남기기(whittle_zip도 팔로우하면 확률 UP)"
-      ],
-      "summary": "보타니컬테라피가 인스타그램 계정 오픈 기념으로 1월 10일까지 팔로우 인증 댓글 이벤트를 연다. 공식 계정을 팔로우하고 댓글에 '팔로우 완료'를 남기면 추첨으로 신세계 상품권 3만원을 준다.",
-      "tip": "whittle_zip 계정도 팔로우하면 당첨 확률이 올라간다.",
-      "url": "https://www.instagram.com/p/Dhj9WNQimMB/",
       "winChance": {
         "level": "unknown",
         "label": "공고 참조",
@@ -618,6 +2456,13 @@
         "label": "쉬움",
         "note": "팔로우·댓글"
       },
+      "eligibility": [
+        "@botanicaltherapy.official 팔로우",
+        "댓글에 '팔로우 완료' 남기기(whittle_zip도 팔로우하면 확률 UP)"
+      ],
+      "summary": "보타니컬테라피가 인스타그램 계정 오픈 기념으로 1월 10일까지 팔로우 인증 댓글 이벤트를 연다. 공식 계정을 팔로우하고 댓글에 '팔로우 완료'를 남기면 추첨으로 신세계 상품권 3만원을 준다.",
+      "tip": "whittle_zip 계정도 팔로우하면 당첨 확률이 올라간다.",
+      "url": "https://www.instagram.com/p/Dhj9WNQimMB/",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 보타니컬테라피"
     },
     {
@@ -631,14 +2476,6 @@
       "deadline": "2027-01-07T23:59:00+09:00",
       "deadlineNote": "KT 인스타그램 확인(2027-01-01) · 12/31~1/7 · 발표 1/11",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "KT 인스타그램(@kt.corp) 팔로우",
-        "게시물 좋아요",
-        "댓글에 이음큐브에게 묻고 싶은 음식 레시피 남기기"
-      ],
-      "summary": "KT가 1월 7일까지 '지니야, 떡국 10인분 레시피 알려줘' 댓글 이벤트를 연다. KT 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 이음큐브에게 묻고 싶은 음식 레시피를 남기면 30명에게 롯데 모바일교환권과 공차 모바일금액권을 준다.",
-      "tip": "댓글에 '지니야'를 불러 질문 형태로 남기면 된다. 당첨자는 1월 11일 발표한다.",
-      "url": "https://www.instagram.com/p/DhmGf0hiaGu/",
       "winChance": {
         "level": "mid",
         "label": "보통",
@@ -656,6 +2493,14 @@
         "label": "쉬움",
         "note": "팔로우·좋아요·댓글"
       },
+      "eligibility": [
+        "KT 인스타그램(@kt.corp) 팔로우",
+        "게시물 좋아요",
+        "댓글에 이음큐브에게 묻고 싶은 음식 레시피 남기기"
+      ],
+      "summary": "KT가 1월 7일까지 '지니야, 떡국 10인분 레시피 알려줘' 댓글 이벤트를 연다. KT 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 이음큐브에게 묻고 싶은 음식 레시피를 남기면 30명에게 롯데 모바일교환권과 공차 모바일금액권을 준다.",
+      "tip": "댓글에 '지니야'를 불러 질문 형태로 남기면 된다. 당첨자는 1월 11일 발표한다.",
+      "url": "https://www.instagram.com/p/DhmGf0hiaGu/",
       "sourceNote": "KT 인스타그램 확인(2027-01-01) · KT"
     },
     {
@@ -669,14 +2514,6 @@
       "deadline": "2027-01-06T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · 12/30~1/6 · 발표 1/8",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "KT 인스타그램(@kt.corp) 팔로우",
-        "게시물 좋아요",
-        "댓글에 올 한 해 열심히 살아온 나에게 응원 한마디 남기기"
-      ],
-      "summary": "KT가 1월 6일까지 '차가운 겨울이 찾아오면' 댓글 이벤트를 연다. KT 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 한 해를 보낸 나에게 응원 한마디를 남기면 30명에게 투썸플레이스·배스킨라빈스 모바일쿠폰을 준다.",
-      "tip": "박노해 시 '겨울 산책'을 활용한 릴스다. 당첨자는 1월 8일 발표한다.",
-      "url": "https://www.instagram.com/reel/Dhj28fGTCZf/",
       "winChance": {
         "level": "mid",
         "label": "보통",
@@ -694,6 +2531,14 @@
         "label": "쉬움",
         "note": "팔로우·좋아요·댓글"
       },
+      "eligibility": [
+        "KT 인스타그램(@kt.corp) 팔로우",
+        "게시물 좋아요",
+        "댓글에 올 한 해 열심히 살아온 나에게 응원 한마디 남기기"
+      ],
+      "summary": "KT가 1월 6일까지 '차가운 겨울이 찾아오면' 댓글 이벤트를 연다. KT 인스타그램을 팔로우하고 게시물에 좋아요를 누른 뒤 댓글로 한 해를 보낸 나에게 응원 한마디를 남기면 30명에게 투썸플레이스·배스킨라빈스 모바일쿠폰을 준다.",
+      "tip": "박노해 시 '겨울 산책'을 활용한 릴스다. 당첨자는 1월 8일 발표한다.",
+      "url": "https://www.instagram.com/reel/Dhj28fGTCZf/",
       "sourceNote": "이벤트모아 등재(2027-01-01) · KT"
     },
     {
@@ -707,13 +2552,6 @@
       "deadline": "2027-01-10T23:59:00+09:00",
       "deadlineNote": "한푼줍줍 등재(2027-01-01) · 12/29~1/10 · 발표 1/14",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "유튜브 영상을 보고 가장 인상 깊었던 콘텐츠와 이유를 댓글로 남기기",
-        "네이버폼에서 5개 부문별 콘텐츠 투표·응모"
-      ],
-      "summary": "미래에셋 스마트머니가 1월 10일까지 콘텐츠 어워즈 투표·댓글 이벤트를 연다. 유튜브 댓글과 네이버폼 투표를 모두 하면 부문별 추첨으로 300명에게 도미노피자와 콜라를 준다.",
-      "tip": "댓글과 네이버폼 투표를 모두 해야 인정된다. 유튜브 로그인이 필요해 직접 참여 후보로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=_9rt-Vw-_NM",
       "winChance": {
         "level": "high",
         "label": "높음",
@@ -731,6 +2569,13 @@
         "label": "보통",
         "note": "유튜브 댓글·네이버폼 투표"
       },
+      "eligibility": [
+        "유튜브 영상을 보고 가장 인상 깊었던 콘텐츠와 이유를 댓글로 남기기",
+        "네이버폼에서 5개 부문별 콘텐츠 투표·응모"
+      ],
+      "summary": "미래에셋 스마트머니가 1월 10일까지 콘텐츠 어워즈 투표·댓글 이벤트를 연다. 유튜브 댓글과 네이버폼 투표를 모두 하면 부문별 추첨으로 300명에게 도미노피자와 콜라를 준다.",
+      "tip": "댓글과 네이버폼 투표를 모두 해야 인정된다. 유튜브 로그인이 필요해 직접 참여 후보로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=_9rt-Vw-_NM",
       "sourceNote": "한푼줍줍 등재(2027-01-01) · 미래에셋 스마트머니"
     },
     {
@@ -744,13 +2589,6 @@
       "deadline": "2027-01-03T23:59:00+09:00",
       "deadlineNote": "한푼줍줍 등재(2027-01-01) · 12/29~1/3 · 발표 1/8",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "<웨어울프> 예고편을 보고 기대평 댓글 작성",
-        "이벤트 응모 폼(네이버폼)에 정보 입력 후 제출"
-      ],
-      "summary": "무코가 1월 3일까지 영화 <웨어울프> 예고편 기대평 이벤트를 연다. 예고편 기대평을 남기고 응모 폼을 제출하면 25명에게 예매권 2매를 준다.",
-      "tip": "무코 사이트 로그인이 필요해 직접 참여로 남겼다.",
-      "url": "https://muko.kr/p_event/21929570",
       "winChance": {
         "level": "mid",
         "label": "보통",
@@ -768,6 +2606,13 @@
         "label": "보통",
         "note": "로그인·댓글·응모 폼"
       },
+      "eligibility": [
+        "<웨어울프> 예고편을 보고 기대평 댓글 작성",
+        "이벤트 응모 폼(네이버폼)에 정보 입력 후 제출"
+      ],
+      "summary": "무코가 1월 3일까지 영화 <웨어울프> 예고편 기대평 이벤트를 연다. 예고편 기대평을 남기고 응모 폼을 제출하면 25명에게 예매권 2매를 준다.",
+      "tip": "무코 사이트 로그인이 필요해 직접 참여로 남겼다.",
+      "url": "https://muko.kr/p_event/21929570",
       "sourceNote": "한푼줍줍 등재(2027-01-01) · 무코"
     },
     {
@@ -781,13 +2626,6 @@
       "deadline": "2027-01-20T23:59:00+09:00",
       "deadlineNote": "한푼줍줍 등재(2027-01-01) · 1/1~1/20 · 발표 1/27",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "안전·건강·사랑 중 하나를 골라 '나의 새해 약속'을 블로그 댓글로 남기기",
-        "(선택) 이벤트 글을 공유하고 링크를 대댓글로 남기기"
-      ],
-      "summary": "DB손해보험이 1월 20일까지 '나의 새해 약속' 댓글 이벤트를 연다. 안전·건강·사랑 중 하나를 골라 새해 약속을 댓글로 남기면 10명에게 네이버페이 1만원권을 준다.",
-      "tip": "블로그 이웃이 아니면 당첨에서 제외될 수 있어 네이버 로그인이 필요한 직접 참여로 남겼다.",
-      "url": "https://blog.naver.com/dbins_promy/224538641939",
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -805,6 +2643,13 @@
         "label": "보통",
         "note": "블로그 댓글"
       },
+      "eligibility": [
+        "안전·건강·사랑 중 하나를 골라 '나의 새해 약속'을 블로그 댓글로 남기기",
+        "(선택) 이벤트 글을 공유하고 링크를 대댓글로 남기기"
+      ],
+      "summary": "DB손해보험이 1월 20일까지 '나의 새해 약속' 댓글 이벤트를 연다. 안전·건강·사랑 중 하나를 골라 새해 약속을 댓글로 남기면 10명에게 네이버페이 1만원권을 준다.",
+      "tip": "블로그 이웃이 아니면 당첨에서 제외될 수 있어 네이버 로그인이 필요한 직접 참여로 남겼다.",
+      "url": "https://blog.naver.com/dbins_promy/224538641939",
       "sourceNote": "한푼줍줍 등재(2027-01-01) · DB손해보험"
     },
     {
@@ -818,12 +2663,6 @@
       "deadline": "2027-01-29T18:00:00+09:00",
       "deadlineNote": "한푼줍줍 등재(2027-01-01) · 1/1~1/29 18:00 · 발표 2/1",
       "estimatedMinutes": 3,
-      "eligibility": [
-        "부산시보 1월호를 보고 숨은그림 정답을 찾아 홈페이지에서 제출"
-      ],
-      "summary": "부산시가 1월 29일까지 부산시보 2027년 1월호 숨은그림 찾기 이벤트를 연다. 숨은그림을 찾아 정답을 제출하면 추첨으로 모바일 문화상품권 1만원을 준다.",
-      "tip": "부산시 홈페이지에서 정답을 입력해야 해 직접 참여로 남겼다.",
-      "url": "https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1838&prgcode=EVT_00000000001&event_gubun=SITE",
       "winChance": {
         "level": "unknown",
         "label": "공고 참조",
@@ -842,6 +2681,12 @@
         "label": "보통",
         "note": "홈페이지 숨은그림 정답"
       },
+      "eligibility": [
+        "부산시보 1월호를 보고 숨은그림 정답을 찾아 홈페이지에서 제출"
+      ],
+      "summary": "부산시가 1월 29일까지 부산시보 2027년 1월호 숨은그림 찾기 이벤트를 연다. 숨은그림을 찾아 정답을 제출하면 추첨으로 모바일 문화상품권 1만원을 준다.",
+      "tip": "부산시 홈페이지에서 정답을 입력해야 해 직접 참여로 남겼다.",
+      "url": "https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1838&prgcode=EVT_00000000001&event_gubun=SITE",
       "sourceNote": "한푼줍줍 등재(2027-01-01) · 부산광역시"
     },
     {
@@ -855,14 +2700,6 @@
       "deadline": "2027-01-17T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/17",
       "estimatedMinutes": 3,
-      "eligibility": [
-        "제로서울 인스타그램(@zero_seoul_0) 팔로우",
-        "팔로우 인증 화면 캡처하기",
-        "네이버 폼에 인증 화면과 인스타그램 ID 제출하기"
-      ],
-      "summary": "서울시 기후환경본부가 1월 17일까지 제로서울 인스타그램 팔로우 이벤트를 연다. 팔로우 인증 화면을 캡처해 네이버 폼에 제출하면 80명에게 네이버페이 1만원권을 준다.",
-      "tip": "인증 캡처와 네이버 폼 제출이 필요해 직접 참여로 남겼다.",
-      "url": "https://form.naver.com/response/5N3JDAbvCYn",
       "winChance": {
         "level": "mid",
         "label": "보통",
@@ -880,6 +2717,14 @@
         "label": "보통",
         "note": "팔로우·캡처·네이버폼"
       },
+      "eligibility": [
+        "제로서울 인스타그램(@zero_seoul_0) 팔로우",
+        "팔로우 인증 화면 캡처하기",
+        "네이버 폼에 인증 화면과 인스타그램 ID 제출하기"
+      ],
+      "summary": "서울시 기후환경본부가 1월 17일까지 제로서울 인스타그램 팔로우 이벤트를 연다. 팔로우 인증 화면을 캡처해 네이버 폼에 제출하면 80명에게 네이버페이 1만원권을 준다.",
+      "tip": "인증 캡처와 네이버 폼 제출이 필요해 직접 참여로 남겼다.",
+      "url": "https://form.naver.com/response/5N3JDAbvCYn",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 서울시 기후환경본부"
     },
     {
@@ -893,14 +2738,6 @@
       "deadline": "2027-01-14T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/14",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "아주대병원TV 유튜브 구독",
-        "2027년 새해 소원을 댓글로 남기기",
-        "안내 링크 구글폼에 개인정보 제출"
-      ],
-      "summary": "아주대병원TV가 1월 14일까지 '2027년 새해 소원을 말해봐' 구독자 이벤트를 연다. 유튜브를 구독하고 새해 소원을 댓글로 남긴 뒤 구글폼에 정보를 제출하면 100명에게 상품권과 치킨·커피를 준다.",
-      "tip": "유튜브 로그인과 구글폼 제출이 필요해 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=4sxFEpkJYW0",
       "winChance": {
         "level": "high",
         "label": "높음",
@@ -921,6 +2758,14 @@
         "label": "보통",
         "note": "유튜브 구독·댓글·구글폼"
       },
+      "eligibility": [
+        "아주대병원TV 유튜브 구독",
+        "2027년 새해 소원을 댓글로 남기기",
+        "안내 링크 구글폼에 개인정보 제출"
+      ],
+      "summary": "아주대병원TV가 1월 14일까지 '2027년 새해 소원을 말해봐' 구독자 이벤트를 연다. 유튜브를 구독하고 새해 소원을 댓글로 남긴 뒤 구글폼에 정보를 제출하면 100명에게 상품권과 치킨·커피를 준다.",
+      "tip": "유튜브 로그인과 구글폼 제출이 필요해 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=4sxFEpkJYW0",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 아주대병원TV"
     },
     {
@@ -934,13 +2779,6 @@
       "deadline": "2027-01-08T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/8",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "서원대학교 유튜브 구독 화면 캡처",
-        "네이버폼으로 캡처 제출"
-      ],
-      "summary": "서원대학교가 1월 8일까지 유튜브 구독 인증 이벤트를 연다. 유튜브 구독 화면을 캡처해 네이버폼으로 제출하면 100명에게 빽다방 아메리카노를 준다.",
-      "tip": "유튜브 구독과 캡처 제출이 필요해 직접 참여로 남겼다.",
-      "url": "https://www.facebook.com/seowonlove/posts/pfbid0h7rUG4XH8LEHFk175o3DG58WYkQ8ihgNUVHR59J6DTqTa8HDRUrJwgqJNTxt8rGRl",
       "winChance": {
         "level": "high",
         "label": "높음",
@@ -961,6 +2799,13 @@
         "label": "보통",
         "note": "유튜브 구독 캡처·네이버폼"
       },
+      "eligibility": [
+        "서원대학교 유튜브 구독 화면 캡처",
+        "네이버폼으로 캡처 제출"
+      ],
+      "summary": "서원대학교가 1월 8일까지 유튜브 구독 인증 이벤트를 연다. 유튜브 구독 화면을 캡처해 네이버폼으로 제출하면 100명에게 빽다방 아메리카노를 준다.",
+      "tip": "유튜브 구독과 캡처 제출이 필요해 직접 참여로 남겼다.",
+      "url": "https://www.facebook.com/seowonlove/posts/pfbid0h7rUG4XH8LEHFk175o3DG58WYkQ8ihgNUVHR59J6DTqTa8HDRUrJwgqJNTxt8rGRl",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 서원대학교"
     },
     {
@@ -974,14 +2819,6 @@
       "deadline": "2027-01-10T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/10",
       "estimatedMinutes": 3,
-      "eligibility": [
-        "BDU 공식 인스타그램(@bdu_univ)·페이스북·유튜브 중 한 곳 이상 팔로우·구독",
-        "이벤트 게시물 좋아요",
-        "네이버폼에 퀴즈 정답과 SNS 인증 화면·개인정보 제출"
-      ],
-      "summary": "부산디지털대학교가 1월 10일까지 새해 퀴즈 이벤트를 연다. SNS를 팔로우하고 게시물에 좋아요를 누른 뒤 네이버폼에 퀴즈 정답과 인증 화면을 제출하면 50명에게 스타벅스 기프티콘을 준다.",
-      "tip": "네이버폼 제출과 개인정보 입력이 필요해 직접 참여로 남겼다.",
-      "url": "https://www.facebook.com/smartBDU/posts/pfbid02V4ueGzxbyGRsUxtuFWtf5T5or7wCqgkpTuRs1CfxoeBBncACehtGxf4etAPV3cPLl",
       "winChance": {
         "level": "mid",
         "label": "보통",
@@ -1002,6 +2839,14 @@
         "label": "보통",
         "note": "퀴즈·SNS 인증·네이버폼"
       },
+      "eligibility": [
+        "BDU 공식 인스타그램(@bdu_univ)·페이스북·유튜브 중 한 곳 이상 팔로우·구독",
+        "이벤트 게시물 좋아요",
+        "네이버폼에 퀴즈 정답과 SNS 인증 화면·개인정보 제출"
+      ],
+      "summary": "부산디지털대학교가 1월 10일까지 새해 퀴즈 이벤트를 연다. SNS를 팔로우하고 게시물에 좋아요를 누른 뒤 네이버폼에 퀴즈 정답과 인증 화면을 제출하면 50명에게 스타벅스 기프티콘을 준다.",
+      "tip": "네이버폼 제출과 개인정보 입력이 필요해 직접 참여로 남겼다.",
+      "url": "https://www.facebook.com/smartBDU/posts/pfbid02V4ueGzxbyGRsUxtuFWtf5T5or7wCqgkpTuRs1CfxoeBBncACehtGxf4etAPV3cPLl",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 부산디지털대학교"
     },
     {
@@ -1015,14 +2860,6 @@
       "deadline": "2027-01-20T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/20",
       "estimatedMinutes": 5,
-      "eligibility": [
-        "개편된 '모두의 재정' 사이트를 이용해 보기",
-        "프로필 링크 네이버폼으로 이용 후기·개선 의견 제출",
-        "게시물에 참여 완료 댓글 남기기"
-      ],
-      "summary": "한국재정정보원이 1월 20일까지 '모두의 재정' 개편 기념 베타테스트 이벤트를 연다. 사이트 이용 후기와 개선 의견을 네이버폼으로 제출하고 댓글을 남기면 100명에게 5,000원 상당 경품을 준다.",
-      "tip": "네이버폼 의견 제출이 필요해 직접 참여로 남겼다.",
-      "url": "https://www.facebook.com/kpfis/posts/pfbid02Fy2QA59rDNeM4WseSK2wEMNU372jGbb3c54qSKZzLZQSdPpJJq21HmS9e645d5aQl",
       "winChance": {
         "level": "high",
         "label": "높음",
@@ -1040,6 +2877,14 @@
         "label": "보통",
         "note": "베타테스트·의견 제출"
       },
+      "eligibility": [
+        "개편된 '모두의 재정' 사이트를 이용해 보기",
+        "프로필 링크 네이버폼으로 이용 후기·개선 의견 제출",
+        "게시물에 참여 완료 댓글 남기기"
+      ],
+      "summary": "한국재정정보원이 1월 20일까지 '모두의 재정' 개편 기념 베타테스트 이벤트를 연다. 사이트 이용 후기와 개선 의견을 네이버폼으로 제출하고 댓글을 남기면 100명에게 5,000원 상당 경품을 준다.",
+      "tip": "네이버폼 의견 제출이 필요해 직접 참여로 남겼다.",
+      "url": "https://www.facebook.com/kpfis/posts/pfbid02Fy2QA59rDNeM4WseSK2wEMNU372jGbb3c54qSKZzLZQSdPpJJq21HmS9e645d5aQl",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 한국재정정보원"
     },
     {
@@ -1053,12 +2898,6 @@
       "deadline": "2027-01-07T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/7",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "국세청 공식 페이스북 게시물에서 부가세신고 안내문 3가지 안 중 선호하는 안을 댓글로 선택"
-      ],
-      "summary": "국세청이 1월 7일까지 더 쉬운 부가세신고 안내문을 고르는 설문 이벤트를 연다. 공식 페이스북 게시물에 선호하는 안을 댓글로 남기면 100명에게 커피 상품권 1만원을 준다.",
-      "tip": "페이스북 댓글 참여라 직접 참여로 남겼다.",
-      "url": "https://www.facebook.com/ntsKorea/posts/pfbid02KQDvxW9fitvdq1VyspWXTgischUGRNYcJb1JGi51PUsWQVtUKMWcZjcRRGuiRbf7l",
       "winChance": {
         "level": "high",
         "label": "높음",
@@ -1076,6 +2915,12 @@
         "label": "쉬움",
         "note": "페이스북 댓글"
       },
+      "eligibility": [
+        "국세청 공식 페이스북 게시물에서 부가세신고 안내문 3가지 안 중 선호하는 안을 댓글로 선택"
+      ],
+      "summary": "국세청이 1월 7일까지 더 쉬운 부가세신고 안내문을 고르는 설문 이벤트를 연다. 공식 페이스북 게시물에 선호하는 안을 댓글로 남기면 100명에게 커피 상품권 1만원을 준다.",
+      "tip": "페이스북 댓글 참여라 직접 참여로 남겼다.",
+      "url": "https://www.facebook.com/ntsKorea/posts/pfbid02KQDvxW9fitvdq1VyspWXTgischUGRNYcJb1JGi51PUsWQVtUKMWcZjcRRGuiRbf7l",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 국세청"
     },
     {
@@ -1089,14 +2934,6 @@
       "deadline": "2027-01-13T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/13",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "한화TV 유튜브 구독",
-        "'주황 벽돌길의 비밀' 영상 좋아요",
-        "2026년을 함께해 준 고마운 사람에게 감사 댓글 남기기"
-      ],
-      "summary": "한화TV가 1월 13일까지 2026 한화 사회공헌 이야기 댓글 이벤트를 연다. 채널을 구독하고 영상에 좋아요를 누른 뒤 감사한 사람에게 댓글을 남기면 60명에게 케이크·치킨·커피를 준다.",
-      "tip": "유튜브 구독·댓글이라 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=hCp2-VzVAA4",
       "winChance": {
         "level": "mid",
         "label": "보통",
@@ -1114,6 +2951,14 @@
         "label": "쉬움",
         "note": "유튜브 구독·좋아요·댓글"
       },
+      "eligibility": [
+        "한화TV 유튜브 구독",
+        "'주황 벽돌길의 비밀' 영상 좋아요",
+        "2026년을 함께해 준 고마운 사람에게 감사 댓글 남기기"
+      ],
+      "summary": "한화TV가 1월 13일까지 2026 한화 사회공헌 이야기 댓글 이벤트를 연다. 채널을 구독하고 영상에 좋아요를 누른 뒤 감사한 사람에게 댓글을 남기면 60명에게 케이크·치킨·커피를 준다.",
+      "tip": "유튜브 구독·댓글이라 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=hCp2-VzVAA4",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 한화TV"
     },
     {
@@ -1127,13 +2972,6 @@
       "deadline": "2027-01-13T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/13",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "유니클로 코리아 유튜브 채널 구독 및 본 영상 좋아요",
-        "영상 시청 후 12월 신상품 중 최애 아이템을 댓글로 남기기"
-      ],
-      "summary": "유니클로가 1월 13일까지 '12월 신상품 총정리' 구독자 이벤트를 연다. 유튜브를 구독하고 영상에 좋아요를 누른 뒤 최애 신상품을 댓글로 남기면 10명에게 유니클로 모바일 금액권 3만원권을 준다.",
-      "tip": "유튜브 구독·댓글이라 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=aV44eq4xZ1k",
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -1151,6 +2989,13 @@
         "label": "쉬움",
         "note": "유튜브 구독·좋아요·댓글"
       },
+      "eligibility": [
+        "유니클로 코리아 유튜브 채널 구독 및 본 영상 좋아요",
+        "영상 시청 후 12월 신상품 중 최애 아이템을 댓글로 남기기"
+      ],
+      "summary": "유니클로가 1월 13일까지 '12월 신상품 총정리' 구독자 이벤트를 연다. 유튜브를 구독하고 영상에 좋아요를 누른 뒤 최애 신상품을 댓글로 남기면 10명에게 유니클로 모바일 금액권 3만원권을 준다.",
+      "tip": "유튜브 구독·댓글이라 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=aV44eq4xZ1k",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 유니클로"
     },
     {
@@ -1164,13 +3009,6 @@
       "deadline": "2027-01-06T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/6",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "현대해상 채널 구독",
-        "육아 친구에게 전하고 싶은 한마디를 댓글로 남기기"
-      ],
-      "summary": "현대해상이 1월 6일까지 우리아이연구소 EP.12 댓글 이벤트를 연다. 채널을 구독하고 육아 친구에게 전하고 싶은 한마디를 댓글로 남기면 5명에게 신세계 모바일상품권 3만원권을 준다.",
-      "tip": "유튜브 댓글이라 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=pZNmC0z1Z1I",
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -1188,6 +3026,13 @@
         "label": "쉬움",
         "note": "유튜브 구독·댓글"
       },
+      "eligibility": [
+        "현대해상 채널 구독",
+        "육아 친구에게 전하고 싶은 한마디를 댓글로 남기기"
+      ],
+      "summary": "현대해상이 1월 6일까지 우리아이연구소 EP.12 댓글 이벤트를 연다. 채널을 구독하고 육아 친구에게 전하고 싶은 한마디를 댓글로 남기면 5명에게 신세계 모바일상품권 3만원권을 준다.",
+      "tip": "유튜브 댓글이라 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=pZNmC0z1Z1I",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 현대해상"
     },
     {
@@ -1201,15 +3046,6 @@
       "deadline": "2027-01-08T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/8",
       "estimatedMinutes": 4,
-      "eligibility": [
-        "TIPA 유튜브 채널 구독 인증 캡처",
-        "알이득 EP.04 영상 시청·좋아요",
-        "영상 댓글에 퀴즈 정답과 응원 메시지 남기기",
-        "댓글·구독 인증 화면을 캡처해 구글폼 제출"
-      ],
-      "summary": "TIPA가 1월 8일까지 알이득 EP.04 모빌테크 편 퀴즈 이벤트를 연다. 유튜브를 구독하고 영상을 본 뒤 댓글에 퀴즈 정답과 응원 메시지를 남기고 인증 화면을 구글폼으로 제출하면 10명에게 CGV 영화관람권을 준다.",
-      "tip": "유튜브 시청·캡처·구글폼 제출이라 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=nnJWt-HbfXc",
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -1227,6 +3063,15 @@
         "label": "보통",
         "note": "유튜브 시청·캡처·구글폼"
       },
+      "eligibility": [
+        "TIPA 유튜브 채널 구독 인증 캡처",
+        "알이득 EP.04 영상 시청·좋아요",
+        "영상 댓글에 퀴즈 정답과 응원 메시지 남기기",
+        "댓글·구독 인증 화면을 캡처해 구글폼 제출"
+      ],
+      "summary": "TIPA가 1월 8일까지 알이득 EP.04 모빌테크 편 퀴즈 이벤트를 연다. 유튜브를 구독하고 영상을 본 뒤 댓글에 퀴즈 정답과 응원 메시지를 남기고 인증 화면을 구글폼으로 제출하면 10명에게 CGV 영화관람권을 준다.",
+      "tip": "유튜브 시청·캡처·구글폼 제출이라 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=nnJWt-HbfXc",
       "sourceNote": "이벤트모아 등재(2027-01-01) · TIPA"
     },
     {
@@ -1240,14 +3085,6 @@
       "deadline": "2027-01-08T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/8",
       "estimatedMinutes": 4,
-      "eligibility": [
-        "보고 싶은 SH 주택과 이유를 댓글로 작성 후 캡처",
-        "SH tv 유튜브 채널 구독 인증샷 캡처",
-        "네이버 폼에 인증 사진 첨부·제출"
-      ],
-      "summary": "SH가 1월 8일까지 2027 새해맞이 이벤트를 연다. 보고 싶은 SH 주택과 이유를 댓글로 남기고 유튜브 구독 인증을 캡처해 네이버 폼에 제출하면 20명에게 모바일 교환권을 준다.",
-      "tip": "유튜브 구독과 인증 사진·네이버 폼 제출이 필요해 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=EG_D2R7EVso",
       "winChance": {
         "level": "mid",
         "label": "보통",
@@ -1265,6 +3102,14 @@
         "label": "보통",
         "note": "유튜브 구독·캡처·네이버폼"
       },
+      "eligibility": [
+        "보고 싶은 SH 주택과 이유를 댓글로 작성 후 캡처",
+        "SH tv 유튜브 채널 구독 인증샷 캡처",
+        "네이버 폼에 인증 사진 첨부·제출"
+      ],
+      "summary": "SH가 1월 8일까지 2027 새해맞이 이벤트를 연다. 보고 싶은 SH 주택과 이유를 댓글로 남기고 유튜브 구독 인증을 캡처해 네이버 폼에 제출하면 20명에게 모바일 교환권을 준다.",
+      "tip": "유튜브 구독과 인증 사진·네이버 폼 제출이 필요해 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=EG_D2R7EVso",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 서울주택도시개발공사"
     },
     {
@@ -1278,14 +3123,6 @@
       "deadline": "2027-01-05T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/5 · 발표 1/8",
       "estimatedMinutes": 4,
-      "eligibility": [
-        "브라보 마이 라이프 홈페이지 회원가입 후 가입 완료 화면 캡처",
-        "공식 인스타그램(@bravomylifemag) 이벤트 게시물에 응원 댓글",
-        "프로필 링크 참여 인증 폼에 캡처 첨부·제출"
-      ],
-      "summary": "혜택한장이 1월 5일까지 브라보 마이 라이프 홈페이지 새 단장 기념 커피 쿠폰 이벤트를 연다. 홈페이지 가입 화면을 캡처해 인스타그램 응원 댓글과 인증 폼 제출을 하면 100명에게 스타벅스 아메리카노를 준다.",
-      "tip": "회원가입·캡처·인증 폼 제출이 필요해 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=E4PISP_m0oo",
       "winChance": {
         "level": "high",
         "label": "높음",
@@ -1303,6 +3140,14 @@
         "label": "보통",
         "note": "회원가입·캡처·댓글·폼"
       },
+      "eligibility": [
+        "브라보 마이 라이프 홈페이지 회원가입 후 가입 완료 화면 캡처",
+        "공식 인스타그램(@bravomylifemag) 이벤트 게시물에 응원 댓글",
+        "프로필 링크 참여 인증 폼에 캡처 첨부·제출"
+      ],
+      "summary": "혜택한장이 1월 5일까지 브라보 마이 라이프 홈페이지 새 단장 기념 커피 쿠폰 이벤트를 연다. 홈페이지 가입 화면을 캡처해 인스타그램 응원 댓글과 인증 폼 제출을 하면 100명에게 스타벅스 아메리카노를 준다.",
+      "tip": "회원가입·캡처·인증 폼 제출이 필요해 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=E4PISP_m0oo",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 혜택한장"
     },
     {
@@ -1316,14 +3161,6 @@
       "deadline": "2027-01-05T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/5 · 발표 1/12",
       "estimatedMinutes": 4,
-      "eligibility": [
-        "한국전기연구원 유튜브·인스타그램·네이버 블로그 중 2곳 이상 구독",
-        "공식 인스타그램(@kokoma_keri) 게시물 좋아요·새해 소원 댓글",
-        "구독·댓글 인증 화면을 캡처해 네이버폼 제출"
-      ],
-      "summary": "혜택한장이 1월 5일까지 한국전기연구원 소원 댓글 이벤트를 연다. 유튜브·인스타그램·블로그 중 2곳 이상을 구독하고 소원 댓글을 남긴 뒤 인증 화면을 네이버폼으로 제출하면 35명에게 치킨과 커피를 준다.",
-      "tip": "2곳 이상 구독·캡처·네이버폼 제출이 필요해 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=pf2PjPFaWDg",
       "winChance": {
         "level": "mid",
         "label": "보통",
@@ -1341,6 +3178,14 @@
         "label": "보통",
         "note": "구독 2곳·댓글·네이버폼"
       },
+      "eligibility": [
+        "한국전기연구원 유튜브·인스타그램·네이버 블로그 중 2곳 이상 구독",
+        "공식 인스타그램(@kokoma_keri) 게시물 좋아요·새해 소원 댓글",
+        "구독·댓글 인증 화면을 캡처해 네이버폼 제출"
+      ],
+      "summary": "혜택한장이 1월 5일까지 한국전기연구원 소원 댓글 이벤트를 연다. 유튜브·인스타그램·블로그 중 2곳 이상을 구독하고 소원 댓글을 남긴 뒤 인증 화면을 네이버폼으로 제출하면 35명에게 치킨과 커피를 준다.",
+      "tip": "2곳 이상 구독·캡처·네이버폼 제출이 필요해 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=pf2PjPFaWDg",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 혜택한장"
     },
     {
@@ -1354,13 +3199,6 @@
       "deadline": "2027-01-04T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/4",
       "estimatedMinutes": 3,
-      "eligibility": [
-        "안양시 홈페이지에서 AI 시민비서 이용",
-        "네이버폼 설문조사 참여"
-      ],
-      "summary": "안양시가 1월 4일까지 AI 시민비서 이용 설문 이벤트를 연다. 안양시 홈페이지에서 AI 시민비서를 이용한 뒤 네이버폼 설문에 참여하면 100명에게 커피쿠폰을 준다.",
-      "tip": "안양시 홈페이지와 네이버폼 설문 참여라 직접 참여로 남겼다.",
-      "url": "https://eventmoa.net/event/27065",
       "winChance": {
         "level": "high",
         "label": "높음",
@@ -1378,6 +3216,13 @@
         "label": "보통",
         "note": "홈페이지 이용·설문"
       },
+      "eligibility": [
+        "안양시 홈페이지에서 AI 시민비서 이용",
+        "네이버폼 설문조사 참여"
+      ],
+      "summary": "안양시가 1월 4일까지 AI 시민비서 이용 설문 이벤트를 연다. 안양시 홈페이지에서 AI 시민비서를 이용한 뒤 네이버폼 설문에 참여하면 100명에게 커피쿠폰을 준다.",
+      "tip": "안양시 홈페이지와 네이버폼 설문 참여라 직접 참여로 남겼다.",
+      "url": "https://eventmoa.net/event/27065",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 혜택한장"
     },
     {
@@ -1391,13 +3236,6 @@
       "deadline": "2027-01-31T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/31",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "영상 끝까지 시청 + 구독 + 좋아요",
-        "댓글에 2026년 목표 달성 결과나 2027년 엉뚱한 목표 남기기"
-      ],
-      "summary": "서울민이 1월 31일까지 '01년생 서울 직장인 2026년 목표 달성' 유튜브 댓글 이벤트를 연다. 영상을 보고 구독·좋아요를 누른 뒤 댓글로 목표 이야기를 남기면 2명에게 기프티콘을 준다.",
-      "tip": "구독을 유지하면 매달 자동 응모된다고 안내한다. 유튜브 댓글이라 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=_KIc_x8zL0Y",
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -1415,6 +3253,13 @@
         "label": "쉬움",
         "note": "유튜브 구독·좋아요·댓글"
       },
+      "eligibility": [
+        "영상 끝까지 시청 + 구독 + 좋아요",
+        "댓글에 2026년 목표 달성 결과나 2027년 엉뚱한 목표 남기기"
+      ],
+      "summary": "서울민이 1월 31일까지 '01년생 서울 직장인 2026년 목표 달성' 유튜브 댓글 이벤트를 연다. 영상을 보고 구독·좋아요를 누른 뒤 댓글로 목표 이야기를 남기면 2명에게 기프티콘을 준다.",
+      "tip": "구독을 유지하면 매달 자동 응모된다고 안내한다. 유튜브 댓글이라 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=_KIc_x8zL0Y",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 서울민"
     },
     {
@@ -1428,14 +3273,6 @@
       "deadline": "2027-01-08T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/8",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "이스타항공 공식 인스타그램 이벤트 게시물 방문",
-        "프로필 링크의 기내식 투표 사이트에서 먹어보고 싶은 메뉴 두 가지 선택",
-        "온라인 투표 제출"
-      ],
-      "summary": "이스타항공이 1월 8일까지 기내식 투표 이벤트를 연다. 공식 인스타그램 프로필 링크의 투표 사이트에서 먹고 싶은 기내식 두 가지를 고르면 11명에게 국내선 왕복항공권과 신세계상품권을 준다.",
-      "tip": "인스타그램 프로필 링크의 투표 사이트로 이동해 참여한다. 직접 참여로 남겼다.",
-      "url": "https://blog.naver.com/allstories1/224538957628",
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -1453,6 +3290,14 @@
         "label": "보통",
         "note": "기내식 투표"
       },
+      "eligibility": [
+        "이스타항공 공식 인스타그램 이벤트 게시물 방문",
+        "프로필 링크의 기내식 투표 사이트에서 먹어보고 싶은 메뉴 두 가지 선택",
+        "온라인 투표 제출"
+      ],
+      "summary": "이스타항공이 1월 8일까지 기내식 투표 이벤트를 연다. 공식 인스타그램 프로필 링크의 투표 사이트에서 먹고 싶은 기내식 두 가지를 고르면 11명에게 국내선 왕복항공권과 신세계상품권을 준다.",
+      "tip": "인스타그램 프로필 링크의 투표 사이트로 이동해 참여한다. 직접 참여로 남겼다.",
+      "url": "https://blog.naver.com/allstories1/224538957628",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 이스타항공"
     },
     {
@@ -1466,12 +3311,6 @@
       "deadline": "2027-01-03T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/3",
       "estimatedMinutes": 1,
-      "eligibility": [
-        "신한투자증권 카카오톡 채널 친구추가"
-      ],
-      "summary": "신한투자증권이 1월 3일까지 카카오톡 채널 친구추가 이벤트를 연다. 채널을 추가하면 추첨으로 요아정 모바일금액권 5,000원권을 준다.",
-      "tip": "카카오톡 채널 추가가 필요해 직접 참여로 남겼다.",
-      "url": "https://eventmoa.net/event/27088",
       "winChance": {
         "level": "unknown",
         "label": "공고 참조",
@@ -1488,6 +3327,12 @@
         "label": "쉬움",
         "note": "카카오톡 채널 추가"
       },
+      "eligibility": [
+        "신한투자증권 카카오톡 채널 친구추가"
+      ],
+      "summary": "신한투자증권이 1월 3일까지 카카오톡 채널 친구추가 이벤트를 연다. 채널을 추가하면 추첨으로 요아정 모바일금액권 5,000원권을 준다.",
+      "tip": "카카오톡 채널 추가가 필요해 직접 참여로 남겼다.",
+      "url": "https://eventmoa.net/event/27088",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 신한투자증권"
     },
     {
@@ -1501,14 +3346,6 @@
       "deadline": "2027-01-05T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · 1/1~1/5",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "G마켓 계정 팔로우",
-        "게시글 좋아요",
-        "'1일이야' + 1월 월첫세일 영상 중 최애 장면 캡처를 댓글로 남기기"
-      ],
-      "summary": "G마켓이 1월 5일까지 월첫세일 댓글 이벤트를 연다. 계정을 팔로우하고 게시글에 좋아요를 누른 뒤 '1일이야'와 최애 장면 캡처를 댓글로 남기면 5명에게 스마일머니 5천원권을 준다.",
-      "tip": "영상 장면 캡처를 댓글에 올려야 해 직접 참여로 남겼다.",
-      "url": "https://www.instagram.com/p/Dhnf8hTALy-/",
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -1526,6 +3363,14 @@
         "label": "보통",
         "note": "팔로우·좋아요·캡처 댓글"
       },
+      "eligibility": [
+        "G마켓 계정 팔로우",
+        "게시글 좋아요",
+        "'1일이야' + 1월 월첫세일 영상 중 최애 장면 캡처를 댓글로 남기기"
+      ],
+      "summary": "G마켓이 1월 5일까지 월첫세일 댓글 이벤트를 연다. 계정을 팔로우하고 게시글에 좋아요를 누른 뒤 '1일이야'와 최애 장면 캡처를 댓글로 남기면 5명에게 스마일머니 5천원권을 준다.",
+      "tip": "영상 장면 캡처를 댓글에 올려야 해 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/p/Dhnf8hTALy-/",
       "sourceNote": "이벤트모아 등재(2027-01-01) · G마켓"
     },
     {
@@ -1539,12 +3384,6 @@
       "deadline": "2027-01-08T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/8",
       "estimatedMinutes": 3,
-      "eligibility": [
-        "서민금융진흥원 공식 페이스북 게시물 안내에 따라 명칭 제안 댓글 참여"
-      ],
-      "summary": "서민금융진흥원이 1월 8일까지 기관 명칭 제안 이벤트를 연다. 공식 페이스북 게시물에 새 명칭을 댓글로 제안하면 우수제안상 온누리상품권 10만원, 참여상 5천원을 준다.",
-      "tip": "페이스북 댓글 참여라 직접 참여로 남겼다.",
-      "url": "https://www.facebook.com/seominkinfa/posts/pfbid02wpM7qLN4EFzrQp3PUMK1EtQmxYut1MY4nPYvtDjeuyjhYbqiYAyVdrMK3H4Sn3mbl",
       "winChance": {
         "level": "high",
         "label": "높음",
@@ -1562,6 +3401,12 @@
         "label": "쉬움",
         "note": "페이스북 댓글 제안"
       },
+      "eligibility": [
+        "서민금융진흥원 공식 페이스북 게시물 안내에 따라 명칭 제안 댓글 참여"
+      ],
+      "summary": "서민금융진흥원이 1월 8일까지 기관 명칭 제안 이벤트를 연다. 공식 페이스북 게시물에 새 명칭을 댓글로 제안하면 우수제안상 온누리상품권 10만원, 참여상 5천원을 준다.",
+      "tip": "페이스북 댓글 참여라 직접 참여로 남겼다.",
+      "url": "https://www.facebook.com/seominkinfa/posts/pfbid02wpM7qLN4EFzrQp3PUMK1EtQmxYut1MY4nPYvtDjeuyjhYbqiYAyVdrMK3H4Sn3mbl",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 서민금융진흥원"
     },
     {
@@ -1575,14 +3420,6 @@
       "deadline": "2027-01-03T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/3",
       "estimatedMinutes": 3,
-      "eligibility": [
-        "몰테일 블로그 이웃 추가",
-        "본 게시글 제외 인상 깊었던 글에 공감·스크랩",
-        "댓글로 참여 완료와 스크랩 링크 남기기"
-      ],
-      "summary": "몰테일이 1월 3일까지 블로그 공유 이벤트를 연다. 블로그 이웃을 추가하고 다른 글을 공감·스크랩한 뒤 댓글로 링크를 남기면 10명에게 스타벅스 아메리카노를 준다.",
-      "tip": "네이버 블로그 이웃·스크랩이 필요해 직접 참여로 남겼다.",
-      "url": "https://blog.naver.com/mallteriyang/224536652547",
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -1600,6 +3437,14 @@
         "label": "보통",
         "note": "블로그 이웃·스크랩·댓글"
       },
+      "eligibility": [
+        "몰테일 블로그 이웃 추가",
+        "본 게시글 제외 인상 깊었던 글에 공감·스크랩",
+        "댓글로 참여 완료와 스크랩 링크 남기기"
+      ],
+      "summary": "몰테일이 1월 3일까지 블로그 공유 이벤트를 연다. 블로그 이웃을 추가하고 다른 글을 공감·스크랩한 뒤 댓글로 링크를 남기면 10명에게 스타벅스 아메리카노를 준다.",
+      "tip": "네이버 블로그 이웃·스크랩이 필요해 직접 참여로 남겼다.",
+      "url": "https://blog.naver.com/mallteriyang/224536652547",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 몰테일"
     },
     {
@@ -1613,12 +3458,6 @@
       "deadline": "2027-01-15T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/15",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "이벤트1 참여 후 영상 내용에 대해 자유롭게 댓글 남기기"
-      ],
-      "summary": "뿅글이가 1월 15일까지 유튜브 댓글 이벤트를 연다. 영상 내용에 대한 댓글을 남기면 10명에게 올리브영 1만원 기프티콘을 준다.",
-      "tip": "유튜브 댓글이라 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=KN_5veMZNzM",
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -1636,6 +3475,12 @@
         "label": "쉬움",
         "note": "유튜브 댓글"
       },
+      "eligibility": [
+        "이벤트1 참여 후 영상 내용에 대해 자유롭게 댓글 남기기"
+      ],
+      "summary": "뿅글이가 1월 15일까지 유튜브 댓글 이벤트를 연다. 영상 내용에 대한 댓글을 남기면 10명에게 올리브영 1만원 기프티콘을 준다.",
+      "tip": "유튜브 댓글이라 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=KN_5veMZNzM",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 뿅글이"
     },
     {
@@ -1649,13 +3494,6 @@
       "deadline": "2027-01-03T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/3",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "울산 중구 유튜브 '울산큰애기TV' 구독",
-        "뛰먹 6화 시청 후 좋아요·댓글 달기"
-      ],
-      "summary": "울산 중구가 1월 3일까지 '뛰먹' 6화 댓글 이벤트를 연다. 울산큰애기TV를 구독하고 영상에 좋아요와 댓글을 남기면 12명에게 다이소 기프티콘 2만원 상당을 준다.",
-      "tip": "유튜브 구독·댓글이라 직접 참여로 남겼다.",
-      "url": "https://www.instagram.com/p/DhmySFaE_Za/",
       "winChance": {
         "level": "low",
         "label": "낮음",
@@ -1673,6 +3511,13 @@
         "label": "쉬움",
         "note": "유튜브 구독·좋아요·댓글"
       },
+      "eligibility": [
+        "울산 중구 유튜브 '울산큰애기TV' 구독",
+        "뛰먹 6화 시청 후 좋아요·댓글 달기"
+      ],
+      "summary": "울산 중구가 1월 3일까지 '뛰먹' 6화 댓글 이벤트를 연다. 울산큰애기TV를 구독하고 영상에 좋아요와 댓글을 남기면 12명에게 다이소 기프티콘 2만원 상당을 준다.",
+      "tip": "유튜브 구독·댓글이라 직접 참여로 남겼다.",
+      "url": "https://www.instagram.com/p/DhmySFaE_Za/",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 울산 중구"
     },
     {
@@ -1686,12 +3531,6 @@
       "deadline": "2027-01-22T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/22",
       "estimatedMinutes": 3,
-      "eligibility": [
-        "게시물 안내의 구글폼 링크로 설문 응답"
-      ],
-      "summary": "국립부경대 도서관이 1월 22일까지 '세계로 열람실' 운영 방안을 묻는 설문을 연다. 구글폼으로 응답하면 50명에게 모바일 커피상품권을 준다.",
-      "tip": "구글폼 설문이라 직접 참여로 남겼다.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScnTEgtwKbwH8v6hq58x-764-W5YS_sAU1Qx7ZfhCT_s7zKYA/viewform",
       "winChance": {
         "level": "mid",
         "label": "보통",
@@ -1711,6 +3550,12 @@
         "label": "보통",
         "note": "구글폼 설문"
       },
+      "eligibility": [
+        "게시물 안내의 구글폼 링크로 설문 응답"
+      ],
+      "summary": "국립부경대 도서관이 1월 22일까지 '세계로 열람실' 운영 방안을 묻는 설문을 연다. 구글폼으로 응답하면 50명에게 모바일 커피상품권을 준다.",
+      "tip": "구글폼 설문이라 직접 참여로 남겼다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScnTEgtwKbwH8v6hq58x-764-W5YS_sAU1Qx7ZfhCT_s7zKYA/viewform",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 국립부경대 도서관"
     },
     {
@@ -1724,13 +3569,6 @@
       "deadline": "2027-01-10T23:59:00+09:00",
       "deadlineNote": "이벤트모아 등재(2027-01-01) · ~1/10",
       "estimatedMinutes": 2,
-      "eligibility": [
-        "유튜브 영상에 영화 기대평 댓글 작성",
-        "설명란 네이버폼 신청서 제출"
-      ],
-      "summary": "가톨릭튜브가 1월 10일까지 영화 <제로 A.D.: 새로운 시대> 초대 이벤트를 연다. 유튜브 영상에 기대평을 남기고 네이버폼 신청서를 제출하면 추첨으로 초대권을 준다.",
-      "tip": "유튜브 댓글과 네이버폼 제출이 필요해 직접 참여로 남겼다.",
-      "url": "https://www.youtube.com/watch?v=aHad2ivkicI",
       "winChance": {
         "level": "unknown",
         "label": "공고 참조",
@@ -1747,6 +3585,13 @@
         "label": "보통",
         "note": "유튜브 댓글·네이버폼"
       },
+      "eligibility": [
+        "유튜브 영상에 영화 기대평 댓글 작성",
+        "설명란 네이버폼 신청서 제출"
+      ],
+      "summary": "가톨릭튜브가 1월 10일까지 영화 <제로 A.D.: 새로운 시대> 초대 이벤트를 연다. 유튜브 영상에 기대평을 남기고 네이버폼 신청서를 제출하면 추첨으로 초대권을 준다.",
+      "tip": "유튜브 댓글과 네이버폼 제출이 필요해 직접 참여로 남겼다.",
+      "url": "https://www.youtube.com/watch?v=aHad2ivkicI",
       "sourceNote": "이벤트모아 등재(2027-01-01) · 가톨릭튜브"
     },
     {
