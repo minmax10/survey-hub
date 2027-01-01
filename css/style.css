@@ -287,6 +287,7 @@ img, svg { max-width: 100%; }
   font-size: 12.5px;
   font-weight: 500;
   cursor: pointer;
+  transition: color 0.12s ease, border-color 0.12s ease;
   transition: color 0.12s ease;
 }
 .quiet-btn:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
@@ -1096,6 +1097,7 @@ a.tab.is-magazine:hover { color: var(--ink); }
   height: 100%;
   padding: 17px 15px 19px;
   text-decoration: none;
+  transition: background-color 0.15s ease;
 }
 .guide-strip-list a:hover { background: var(--bg-soft); }
 .guide-strip-list .kicker {
@@ -1282,10 +1284,12 @@ a.tab.is-magazine:hover { color: var(--ink); }
   .detail-facts > div { padding: 13px 12px 14px 0; border-left: 0; }
   .detail-facts > div:nth-child(even) { padding-left: 14px; border-left: 1px solid var(--line); }
   .detail-facts > div:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  .detail-facts > div:nth-child(7) { grid-column: 1 / -1; padding-left: 0; border-left: 0; }
 }
 @media (min-width: 701px) {
   .detail-facts > div:nth-child(n + 5) { border-top: 1px solid var(--line); }
   .detail-facts > div:nth-child(5) { padding-left: 0; border-left: 0; }
+  .detail-facts > div:nth-child(7) { grid-column: span 2; }
 }
 
 .detail-section { padding: 28px 0 4px; }
@@ -2641,14 +2645,15 @@ a.tab.is-magazine { color: var(--ink-2); }
 .guide-strip-list a:hover { background: var(--paper-hover); }
 .guide-strip-list .kicker { margin-bottom: 7px; color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: 0.04em; }
 .guide-strip-list strong {
+  display: block;
   margin-bottom: 7px;
+  min-height: 3em;
   font-family: var(--display);
   font-size: 17px;
   font-weight: 400;
   line-height: 1.5;
   letter-spacing: 0;
 }
-.guide-strip-list li:first-child strong { font-size: 21px; line-height: 1.45; }
 .guide-strip-list p { font-size: 12.5px; line-height: 1.7; }
 @media (max-width: 900px) {
   .guide-strip-list { grid-template-columns: 1fr 1fr; }
@@ -2657,9 +2662,11 @@ a.tab.is-magazine { color: var(--ink-2); }
 }
 @media (max-width: 640px) {
   .guide-strip-list { grid-template-columns: 1fr; }
-  .guide-strip-list li { border-right: 0; border-bottom: 1px solid var(--rule-soft); }
+  .guide-strip-list li,
+  .guide-strip-list li:nth-child(3n) { border-right: 0; border-bottom: 1px solid var(--rule-soft); }
   .guide-strip-list li:last-child { border-bottom: 0; }
   .guide-strip-list a { padding: 14px 0 16px; }
+  .guide-strip-list strong { min-height: 0; }
 }
 
 /* A-10) 선별 기준 · FAQ ----------------------------------------- */
