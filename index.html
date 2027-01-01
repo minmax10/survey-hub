@@ -219,11 +219,6 @@
     <div class="lead-main">
       <p class="stamp"><span class="dot" aria-hidden="true"></span><span id="updatedStamp">업데이트 확인 중</span></p>
       <h1 id="page-title">공공기관·지자체 <em>설문·기프티콘 이벤트</em><br>한곳에 모았습니다</h1>
-      <p class="lede">
-        설문이나 이벤트를 찾아 들어갔는데 회원가입부터 요구하는 경우가 적지 않습니다.
-        공공기관·지자체 설문조사와 기프티콘 이벤트, 비대면 리서치를 모아 마감일, 선착순 여부,
-        당첨 인원, 발표일, 그리고 로그인·이름·연락처·캡처처럼 참여할 때 필요한 조건을 함께 적어 둡니다.
-      </p>
       <div class="head-foot">
         <a class="go-main" href="#todaySpotlight"><span>오늘 마감 <b id="goTodayCount">—</b>건부터 보기 ↓</span></a>
         <button class="quiet-btn" type="button" id="copyPageLink">이 페이지 링크 복사</button>
@@ -238,7 +233,6 @@
         <div><dt>7일 내 마감</dt><dd data-stat="week">—</dd></div>
         <div><dt>최고 경품</dt><dd data-stat="top">—</dd></div>
       </dl>
-      <p class="ledger-note">마감 시각이 지난 공고는 목록에서 빠집니다. 링크는 모두 주최 기관의 공식 주소입니다.</p>
     </aside>
   </section>
 
@@ -248,7 +242,6 @@
     <div class="sec-head">
       <span class="sec-no">01</span>
       <h2 id="report-title">직접 해 보고 정리한 기록</h2>
-      <p class="sec-sub">공고에 적힌 값만 세어 정리한 숫자입니다. 조건 항목을 누르면 해당하는 공고가 바로 펼쳐집니다.</p>
     </div>
     <ul class="report-stats">
       <li><span class="k">누적 직접 응모</span><b>468<small>건</small></b><span class="sub">12월 25일 기준</span></li>
@@ -297,7 +290,6 @@
     <div class="spot-head">
       <span class="sec-no">02</span>
       <h2 id="todayTitle">오늘 마감</h2>
-      <p class="spot-sub" id="todaySub">오늘 안에 접수가 끝나는 공고입니다.</p>
       <a class="spot-all" href="events/">전체 공고 목록 →</a>
     </div>
     <ul class="spot-list" id="spotList"></ul>
@@ -306,7 +298,6 @@
   <div class="wrap sec-head list-head">
     <span class="sec-no">03</span>
     <h2>전체 공고</h2>
-    <p class="sec-sub">마감 임박 순입니다. 탭·검색·필터로 조건을 좁혀 보세요.</p>
     <a class="sec-link" href="events/">전체 공고 페이지</a>
   </div>
 
@@ -407,247 +398,178 @@
       <span class="sec-no">04</span>
       <div class="guides-strip-title">
         <h2 id="guides-title">매거진</h2>
-        <p>응모 전에 읽어두면 도움이 되는 글. 공고 고르는 법부터 당첨 확인까지 정리했습니다.</p>
       </div>
       <a href="guides/">매거진 전체 보기 →</a>
     </div>
     <ul class="guide-strip-list">
       <li>
         <a href="guides/ai-agent-accountability.html">
-          <span class="kicker">특집 · 스콜라십</span>
           <strong>AI가 내 이름으로 일하면, 책임은 누가 지나</strong>
-          <p>이름표는 붙었는데 승인 기록이 없다. 문서 135건이 묶은 것과 비워 둔 것, 사용자를 '본인'이라 부르는 함정.</p>
         </a>
       </li>
       <li>
         <a href="guides/musk-first-principles.html">
-          <span class="kicker">특집 · 수익화</span>
           <strong>일론 머스크는 100만 달러를 만들기 전에 두려움부터 숫자로 적었다</strong>
-          <p>두려움을 숫자로, 100만 달러를 곱셈으로. AI로 첫 1,000달러를 만드는 7일 실행표와 프롬프트.</p>
         </a>
       </li>
       <li>
         <a href="guides/agent-permission-revocation.html">
-          <span class="kicker">특집 · 규제와 기술</span>
           <strong>AI 비서한테 카드 맡기는 세상, "그만 써" 한마디가 안 통하는 이유</strong>
-          <p>권한은 내줄 때보다 회수할 때가 어렵습니다. 멈춤 신호가 캐시에 막히는 동안 AI 에이전트는 계속 통과합니다.</p>
         </a>
       </li>
       <li>
         <a href="guides/zkp-next-web.html">
-          <span class="kicker">특집 · 규제와 기술</span>
           <strong>신원은 안 밝히고 '사람'만 증명하는 법 — 영지식 증명은 어디까지 왔나</strong>
-          <p>여권 대신 증명 한 장. 프라이버시 패스, EU 연령 확인, World ID, 패스키가 각각 무엇을 증명하고 숨기는지.</p>
         </a>
       </li>
       <li>
         <a href="guides/kya-agentic-payments.html">
-          <span class="kicker">특집 · 규제와 기술</span>
           <strong>AI가 대신 돈을 낼 때, 은행은 무엇을 믿을까</strong>
-          <p>에이전트는 열쇠를 갖지 않고, 사람의 서명은 세 번. 7개 결제 프로토콜에서 나온 결함 22건.</p>
         </a>
       </li>
       <li>
         <a href="guides/dead-internet-survey-paradox.html">
-          <span class="kicker">특집 · 스콜라십</span>
           <strong>죽은 인터넷 시대의 설문조사, 왜 아직 사람에게 묻는가</strong>
-          <p>웹 트래픽의 53퍼센트가 봇, 새 페이지의 약 28퍼센트가 AI. 그래도 조사는 사람을 찾는다. 논문 17편.</p>
         </a>
       </li>
       <li>
         <a href="guides/public-survey-odds.html">
-          <span class="kicker">1편 · 경쟁률</span>
           <strong>공공기관 설문 이벤트, 왜 생각보다 잘 될까?</strong>
-          <p>응모자는 얼마나 몰릴까. 확률을 자릿수로 가늠하는 법과 응모 전 확인할 세 가지.</p>
         </a>
       </li>
       <li>
         <a href="guides/privacy-line.html">
-          <span class="kicker">2편 · 개인정보</span>
           <strong>개인정보 지키면서 경품 챙기는 현실적인 선</strong>
-          <p>넣어도 되는 정보, 절대 넣지 말아야 할 정보, 당첨 사칭을 걸러내는 다섯 가지.</p>
         </a>
       </li>
       <li>
         <a href="guides/focus-group-screening.html">
-          <span class="kicker">3편 · 좌담회</span>
           <strong>비대면 좌담회, 스크리닝에서 안 떨어지는 법</strong>
-          <p>사례비 5만~15만 원. 공고 읽는 순서부터 답변 요령, 사례금 세금까지.</p>
         </a>
       </li>
       <li>
         <a href="guides/quiz-answer-guide.html">
-          <span class="kicker">4편 · 퀴즈</span>
           <strong>지자체 퀴즈, 정답 1분 만에 찾는 법</strong>
-          <p>퀴즈는 방금 홍보한 내용에서 나옵니다. 보도자료·웹진에서 근거 찾는 순서.</p>
         </a>
       </li>
       <li>
         <a href="guides/winning-check-routine.html">
-          <span class="kicker">5편 · 당첨 확인</span>
           <strong>당첨 문자·기프티콘 놓치지 않는 루틴</strong>
-          <p>스팸함 확인부터 발표일 관리, 기프티콘 유효기간까지.</p>
         </a>
       </li>
       <li>
         <a href="guides/condition-filter-guide.html">
-          <span class="kicker">6편 · 참여 조건</span>
           <strong>참여 조건만 보고 10초 만에 거르는 법</strong>
-          <p>로그인·배송 주소·SNS. 참여 방법 세 줄에서 시간과 노출을 따져 걸러냅니다.</p>
         </a>
       </li>
       <li>
         <a href="guides/event-type-map.html">
-          <span class="kicker">7편 · 유형별 비교</span>
           <strong>같은 '이벤트'가 아닙니다</strong>
-          <p>투표·설문은 3분, 체험단은 3주. 유형별 시간과 보상, 탈락 위험 비교표.</p>
         </a>
       </li>
       <li>
         <a href="guides/form-platform-compare.html">
-          <span class="kicker">8편 · 응모 폼</span>
           <strong>구글폼·네이버폼, 어디서 막히나</strong>
-          <p>로그인·중복 제한·첨부·수정 가능 여부가 도구마다 다릅니다. 날아가는 지점과 대비법.</p>
         </a>
       </li>
       <li>
         <a href="guides/survey-answer-guide.html">
-          <span class="kicker">9편 · 문항 답변</span>
           <strong>설문 주관식, 세 문장이면 충분합니다</strong>
-          <p>상황 한 문장, 불편 한 문장, 개선 한 줄. 무성의 응답으로 걸리는 지점까지.</p>
         </a>
       </li>
       <li>
         <a href="guides/reward-reading-guide.html">
-          <span class="kicker">10편 · 경품과 세금</span>
           <strong>'5천원권'과 '5천 포인트'는 다릅니다</strong>
-          <p>표기를 실제 가치로 환산하는 법과 5만원 넘는 경품의 원천징수 기준.</p>
         </a>
       </li>
       <li>
         <a href="guides/new-event-sources.html">
-          <span class="kicker">11편 · 공고 찾기</span>
           <strong>새 공고는 어디에 먼저 올라오나</strong>
-          <p>검색은 색인까지 며칠. 기관 게시판 네 곳을 도는 주 1회 10분 루틴.</p>
         </a>
       </li>
       <li>
         <a href="guides/gifticon-claim-guide.html">
-          <span class="kicker">12편 · 당첨과 수령</span>
           <strong>기프티콘·포인트, 당첨 후 챙기는 법</strong>
-          <p>문자·카카오톡 선물함·앱 쿠폰함·이메일·실물. 받기 버튼과 교환처, 세 층으로 된 유효기간.</p>
         </a>
       </li>
       <li>
         <a href="guides/official-answer-search.html">
-          <span class="kicker">13편 · 퀴즈와 자료</span>
           <strong>PDF·카드뉴스에서 근거 찾는 법</strong>
-          <p>검색이 안 되는 스캔 PDF, 열리지 않는 한글 붙임. 그 안에서 근거 문장을 뽑는 순서.</p>
         </a>
       </li>
       <li>
         <a href="guides/year-end-survey-routine.html">
-          <span class="kicker">14편 · 시간 배분</span>
           <strong>연말 만족도 조사, 참여 순서</strong>
-          <p>12월에는 문항이 길고 경품이 작습니다. 1분당 기대값으로 줄 세우는 법.</p>
         </a>
       </li>
       <li>
         <a href="guides/monthly-ledger-review.html">
-          <span class="kicker">15편 · 결산과 판단</span>
           <strong>한 달 해보고 시급으로 환산해 보니</strong>
-          <p>받은 것 3만 원, 쓴 시간 8시간 40분. 시간이 새는 곳과 덜어낸 루트.</p>
         </a>
       </li>
       <li>
         <a href="guides/early-close-timing.html">
-          <span class="kicker">16편 · 마감과 타이밍</span>
           <strong>마감일보다 먼저 끝나는 이벤트</strong>
-          <p>예산·정원·근무 시간이 실제 마감을 정합니다. 조기 마감 신호 읽는 법.</p>
         </a>
       </li>
       <li>
         <a href="guides/naming-contest-copy.html">
-          <span class="kicker">17편 · 공모전과 문구</span>
           <strong>네이밍 공모전, 100자 안에 이기는 구조</strong>
-          <p>심사표 배점을 먼저 읽고, 사유는 뜻·이유·쓰임 세 문장으로.</p>
         </a>
       </li>
       <li>
         <a href="guides/prize-tax-22-percent.html">
-          <span class="kicker">18편 · 원천징수</span>
           <strong>5만 원과 22% 사이</strong>
-          <p>같은 100만원이 78만원, 91만 2천원, 95만 6천원으로 갈리는 이유.</p>
         </a>
       </li>
       <li>
         <a href="guides/overseas-paid-surveys.html">
-          <span class="kicker">19편 · 해외 유료 리서치</span>
           <strong>한국에서 받을 수 있는 해외 설문</strong>
-          <p>Prolific·Prime Opinion·Swagbucks. 참여 가능 여부와 출금 조건 비교.</p>
         </a>
       </li>
       <li>
         <a href="guides/sns-event-checklist.html">
-          <span class="kicker">22편 · SNS 이벤트</span>
           <strong>인스타 이벤트, 열심히 응모하고도 당첨에서 빠지는 이유</strong>
-          <p>계정 공개 여부, 게시물 수, 팔로우 유지, 아이디가 잘린 인증샷.</p>
         </a>
       </li>
       <li>
         <a href="guides/local-event-eligibility.html">
-          <span class="kicker">23편 · 참여 자격</span>
           <strong>시청·구청 이벤트, 우리 동네 아니어도 응모해도 되나?</strong>
-          <p>지자체 공고문 두 줄에서 자격을 가르는 순서.</p>
         </a>
       </li>
       <li>
         <a href="guides/quiz-answer-speed.html">
-          <span class="kicker">24편 · 초성·OX 퀴즈</span>
           <strong>초성 퀴즈·OX 퀴즈 이벤트, 정답 3초 만에 확인하고 제출하는 법</strong>
-          <p>문제 속 고유명사 하나로 기관 페이지 배너·보도자료까지 찾아가는 순서와, 제출 화면에서 걸리는 지점.</p>
         </a>
       </li>
       <li>
         <a href="guides/public-survey-winning-tips.html">
-          <span class="kicker">25편 · 설문과 확률</span>
           <strong>공공기관·지자체 설문조사, 경품 당첨 확률 높이는 실전 팁</strong>
-          <p>당첨 인원과 경품 단가로 기대값을 가늠하고, 무성의 응답·연락 실수로 빠지는 자리를 줄이는 법.</p>
         </a>
       </li>
       <li>
         <a href="guides/google-form-draft-save.html">
-          <span class="kicker">26편 · 응모 폼</span>
           <strong>구글폼 설문, 입력한 게 날아가는 건 '초안 저장됨'을 안 기다려서입니다</strong>
-          <p>'초안 저장됨'이 뜨기 전에 '다음'을 누르면 마지막 답이 빠집니다. '업데이트'가 1페이지로 되돌리는 이유와 화면 문구별 대처, 재발을 막는 세 가지.</p>
         </a>
       </li>
       <li>
         <a href="guides/entry-condition-3min.html">
-          <span class="kicker">27편 · 응모 조건</span>
           <strong>이 이벤트 3분이면 끝날까, 응모 조건 세 줄이면 알 수 있어요</strong>
-          <p>팔로우만 하면 30초, 캡처 첨부는 5분, 지인 소환은 혼자서 안 됩니다. 조건 세 줄과 폼 주소로 3분 안에 끝날 일인지 미리 가르는 법.</p>
         </a>
       </li>
       <li>
         <a href="guides/inapp-browser-login.html">
-          <span class="kicker">30편 · 인앱 브라우저</span>
           <strong>카톡에서 연 구글폼, 로그인 화면에서 멈추는 이유</strong>
-          <p>앱 안 브라우저에서 구글 로그인이 막히는 이유와 밖으로 여는 메뉴, 응모 전에 챙길 것.</p>
         </a>
       </li>
       <li>
         <a href="guides/climate-pass-breakeven.html">
-          <span class="kicker">31편 · 생활 · 교통비</span>
           <strong>기후동행패스, 서울 청년은 월 얼마부터 본전일까</strong>
-          <p>기후동행카드 30일권은 9월로 끝났다. 정률 30%와 정액형 55,000원·90,000원이 갈리는 지점은 월 78,571원.</p>
         </a>
       </li>
       <li>
         <a href="guides/giveaway-595-3-wins.html">
-          <span class="kicker">32편 · 데이터 · 당첨 기록</span>
           <strong>595건 응모해 3건 당첨, 무작정 누르면 안 되는 이유</strong>
-          <p>595건 응모에 당첨 3건. 걸린 3건은 모두 당첨 인원이 세 자리였다. 같은 시간으로 확률을 높이는 순서.</p>
         </a>
       </li>
     </ul>
@@ -794,6 +716,6 @@
 </noscript>
 
 <script src="js/ads.js?v=20261212a" defer></script>
-<script src="js/app.js?v=20261226a" defer></script>
+<script src="js/app.js?v=20270101a" defer></script>
 </body>
 </html>

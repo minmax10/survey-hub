@@ -780,12 +780,6 @@
     if (dom.spotTitle) {
       dom.spotTitle.textContent = pick.kind === 'today' ? '오늘 마감' : '마감 임박';
     }
-    if (dom.spotSub) {
-      dom.spotSub.textContent =
-        pick.kind === 'today'
-          ? '오늘 안에 접수가 끝나는 공고입니다. 마감 시각을 확인하고 바로 참여하세요.'
-          : '오늘 마감은 없습니다. 7일 안에 닫히는 공고부터 보여 드립니다.';
-    }
     clear(dom.spotList);
     var fragment = document.createDocumentFragment();
     pick.items.forEach(function (item) {
@@ -1091,11 +1085,7 @@
       }
     });
 
-    return el('div', { className: 'detail-share' }, [
-      el('span', { className: 'detail-share-label', text: '지인에게 보내기' }),
-      copyButton,
-      shareButton
-    ]);
+    return el('div', { className: 'detail-share' }, [copyButton, shareButton]);
   }
 
   function detailChecks(item, expired) {
@@ -1131,19 +1121,11 @@
   function guideSection(item) {
     var guides = GUIDE_LINKS[item.category] || GUIDE_LINKS.vote;
     var rows = guides.map(function (guide) {
-      return el('li', {}, [
-        el('a', { attrs: { href: guide.href } }, [
-          el('span', { text: guide.title }),
-          el('span', { className: 'kicker', text: guide.kicker })
-        ])
-      ]);
+      return el('li', {}, [el('a', { attrs: { href: guide.href } }, [el('span', { text: guide.title })])]);
     });
     rows.push(
       el('li', {}, [
-        el('a', { attrs: { href: 'guides/' } }, [
-          el('span', { text: '설문참여 꿀팁 전체 보기' }),
-          el('span', { className: 'kicker', text: '3편' })
-        ])
+        el('a', { attrs: { href: 'guides/' } }, [el('span', { text: '설문참여 꿀팁 전체 보기' })])
       ])
     );
     return el('section', { className: 'detail-guides' }, [
@@ -1320,16 +1302,7 @@
           text: '공식 페이지 주소를 확인할 수 없습니다'
         });
 
-    var ctaBlock = el('div', { className: 'detail-cta-block' }, [
-      cta,
-      el('p', {
-        className: 'detail-cta-note',
-        text: expired
-          ? '마감 시각이 지난 공고입니다. 주최 기관의 공지로 다시 열렸는지 확인해 보세요.'
-          : '주최 기관의 공식 페이지가 새 창에서 열립니다. 마감·경품 조건은 공지가 우선합니다.'
-      }),
-      detailShare(item)
-    ]);
+    var ctaBlock = el('div', { className: 'detail-cta-block' }, [cta, detailShare(item)]);
 
     var wrapper = el('div', { className: 'wrap detail-wrap' }, [
       backButton(),

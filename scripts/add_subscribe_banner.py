@@ -17,15 +17,12 @@ GUIDES = ROOT / "guides"
 SCRIPT_TAG = '<script src="../js/subscribe.js?v=20261231a" defer></script>'
 
 BANNER = '''    <aside class="subscribe" aria-labelledby="subscribe-title">
-      <p class="subscribe-kicker">재방문 구독</p>
       <h2 class="subscribe-title" id="subscribe-title">새 공고가 올라오면 RSS로 받아 보세요</h2>
-      <p class="subscribe-desc">공고 목록과 매거진을 RSS 리더(Feedly, Inoreader 등)에 넣으면 새 글이 올라올 때 바로 받을 수 있어요. 가입도, 이메일 주소도 필요 없습니다.</p>
       <div class="subscribe-actions">
         <a class="subscribe-rss" href="../rss.xml" type="application/rss+xml"><span class="rss-ico" aria-hidden="true">RSS</span> RSS 구독</a>
         <button class="subscribe-copy" type="button" data-copy-rss="https://minmax10.com/rss.xml" aria-label="RSS 주소 복사">주소 복사</button>
       </div>
       <p class="subscribe-url"><code>https://minmax10.com/rss.xml</code></p>
-      <p class="subscribe-note">텔레그램·이메일 알림은 준비 중입니다. 지금은 RSS로 새 공고를 받아 보세요.</p>
     </aside>
 
 '''

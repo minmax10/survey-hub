@@ -329,7 +329,6 @@ def render_section(items: list[dict], now) -> str:
     <div class="sec-head">
       <span class="sec-no">01</span>
       <h2 id="report-title">직접 해 보고 정리한 기록</h2>
-      <p class="sec-sub">공고에 적힌 값만 세어 정리한 숫자입니다. 조건 항목을 누르면 해당하는 공고가 바로 펼쳐집니다.</p>
     </div>
     <ul class="report-stats">
       <li><span class="k">누적 직접 응모</span><b>{DIRECT_APPLIED}<small>건</small></b><span class="sub">{esc(DIRECT_APPLIED_ASOF)}</span></li>

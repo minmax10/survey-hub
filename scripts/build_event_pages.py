@@ -900,9 +900,7 @@ def guide_html(item: dict) -> str:
     guides = CATEGORY_GUIDE.get(item["category"], CATEGORY_GUIDE["vote"])
     cards = "".join(
         f'<li class="guide-mini"><a href="../{esc(path)}">'
-        f'<span class="guide-mini-kicker">{esc(kicker)}</span>'
-        f'<strong>{esc(title)}</strong>'
-        f'<span class="guide-mini-more">읽기 →</span></a></li>'
+        f'<strong>{esc(title)}</strong></a></li>'
         for path, title, kicker in guides
     )
     return (
@@ -949,7 +947,7 @@ def closed_banner_html(item: dict, items: list[dict], now) -> str:
             '<div class="closed-banner" role="status">'
             '<p class="closed-mark">주최 측이 더 일찍 접수를 닫았습니다</p>'
             f'<p class="closed-text">{dated}공고에 적힌 날짜보다 먼저 신청이 마감됐습니다. 지금은 접수할 수 없습니다. '
-            "이 페이지는 검색·외부 링크로 들어온 분을 위해 남겨 두었습니다. 아래에서 지금 접수 중인 공고를 확인해 보세요.</p>"
+            "아래에서 지금 접수 중인 공고를 확인해 보세요.</p>"
             + (f'<p class="closed-sub">{esc(note)}</p>' if note else '')
             + '<a class="detail-cta closed-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
             + (f'<p class="closed-sub">지금 참여 가능한 공고 {len(chosen)}건</p>{picks}' if chosen else '')
@@ -964,8 +962,8 @@ def closed_banner_html(item: dict, items: list[dict], now) -> str:
     return (
         '<div class="closed-banner" role="status">'
         '<p class="closed-mark">해당 설문·이벤트는 마감(종료)되었습니다</p>'
-        f'<p class="closed-text">{when} 지금은 접수할 수 없습니다. 이 페이지는 검색·외부 링크로 '
-        "들어온 분을 위해 남겨 두었습니다. 아래에서 지금 접수 중인 공고를 확인해 보세요.</p>"
+        f'<p class="closed-text">{when} 지금은 접수할 수 없습니다. '
+        "아래에서 지금 접수 중인 공고를 확인해 보세요.</p>"
         '<a class="detail-cta closed-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
         + (f'<p class="closed-sub">지금 참여 가능한 공고 {len(chosen)}건</p>{picks}' if chosen else '')
         + "</div>"
@@ -1003,11 +1001,10 @@ def page_html(item: dict, items: list[dict], head: dict, now, closed: bool = Fal
 
     if expired:
         cta = '<a class="detail-cta" href="../">지금 진행 중인 설문·이벤트 보러가기</a>'
-        cta_note = (
-            f"{item.get('organizer', '주최 기관')} 공지에서 다시 열렸는지 확인하려면 "
-            f'<a href="{esc(cta_url)}" target="_blank" rel="noopener noreferrer">공식 페이지</a>를 열어보세요.'
+        cta_note_html = (
+            f'<p class="detail-cta-note"><a href="{esc(cta_url)}" target="_blank" rel="noopener noreferrer">공식 페이지</a></p>'
             if cta_url
-            else "주최 기관 공지에서 같은 이벤트가 다시 열리는지 확인해 보세요."
+            else ""
         )
     else:
         cta = (
@@ -1016,7 +1013,7 @@ def page_html(item: dict, items: list[dict], head: dict, now, closed: bool = Fal
             if cta_url
             else '<span class="detail-cta is-past">공식 페이지 주소를 확인할 수 없습니다</span>'
         )
-        cta_note = "주최 기관의 공식 페이지가 새 창에서 열립니다. 마감·경품 조건은 공지가 우선합니다."
+        cta_note_html = ""
 
     # 예전에는 106개 페이지가 같은 300자 설명을 반복했다. 전체 설명은 허브(events/index.html)의
     # ‘표시 기준’ 한 곳에만 두고, 각 페이지에는 한 줄과 링크만 남긴다.
@@ -1067,7 +1064,7 @@ def page_html(item: dict, items: list[dict], head: dict, now, closed: bool = Fal
 
   <div class="detail-cta-block">
     {cta}
-    <p class="detail-cta-note">{cta_note}</p>
+    {cta_note_html}
   </div>
 
   {guide_html(item)}
@@ -1240,7 +1237,6 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
   <section class="wrap page-head">
     <p class="stamp"><span class="dot" aria-hidden="true"></span>{len(open_items)}건 응모 가능 · 마감된 {expired_count}건은 내렸습니다</p>
     <h1 id="page-title">공공기관 설문조사·기프티콘 이벤트 전체 목록</h1>
-    <p class="lede">만족도 조사, 퀴즈 정답 이벤트, 선착순 경품까지 — 공고마다 마감일과 당첨 인원, 당첨자 발표일, 개인정보 요구 범위와 참여할 때 필요한 조건(로그인·캡처·첨부·대면 방문 등)을 함께 적었습니다. 제목을 누르면 공고별 페이지에서 참여 조건과 공식 링크를 볼 수 있습니다.</p>
   </section>
 
   <div class="toolbar" id="hubToolbar">
@@ -1291,23 +1287,6 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
     {''.join(groups)}
     {archive_html}
   </div>
-  <section class="wrap hub-notes" id="howto">
-    <h2>이 목록을 보는 법</h2>
-    <p>
-      앤서픽은 공공기관·지자체와 기업이 공개한 설문조사, 정책 투표, 퀴즈·댓글 이벤트를 직접 확인해 한곳에 모읍니다.
-      목록은 하루 네 번(09:30·14:00·19:00·22:30) 새 공고를 확인해 갱신하고, 마감이 지난 공고는 목록에서 내립니다.
-    </p>
-    <p>
-      카드에는 제목·주최·경품·마감과 함께 참여 전에 걸러야 할 조건(로그인, 본인인증, 인증샷 첨부, 대면 방문)을 적었습니다.
-      조건은 공고문과 응답 폼에 적힌 것만 옮겼고, 적혀 있지 않으면 ‘공고 참조’로 둡니다.
-      제목을 누르면 공고별 상세 페이지에서 참여 조건과 공식 링크를 볼 수 있고, 마감된 공고의 주소는 지우지 않고 마감 안내로 남깁니다.
-    </p>
-    <p class="hub-notes-links">
-      고르는 기준과 응모 요령은 <a href="../guides/">매거진</a>에,
-      사이트 운영 방식은 <a href="../about.html">소개</a>에,
-      오류 제보와 문의는 <a href="../contact.html">문의</a>에 적어 두었습니다.
-    </p>
-  </section>
   <section class="wrap hub-notes" id="hub-faq">
     <h2>자주 묻는 질문</h2>
     {hub_faq_html}
@@ -1328,15 +1307,12 @@ def hub_html(items: list[dict], head: dict, now, closed_items: list[dict] | None
   </section>
   <section class="wrap" aria-label="구독 안내">
     <aside class="subscribe subscribe-wide" aria-labelledby="subscribe-title">
-      <p class="subscribe-kicker">재방문 구독</p>
       <h2 class="subscribe-title" id="subscribe-title">새 공고가 올라오면 RSS로 받아 보세요</h2>
-      <p class="subscribe-desc">공고 목록과 매거진을 RSS 리더(Feedly, Inoreader 등)에 넣으면 새 글이 올라올 때 바로 받을 수 있어요. 가입도, 이메일 주소도 필요 없습니다.</p>
       <div class="subscribe-actions">
         <a class="subscribe-rss" href="../rss.xml" type="application/rss+xml"><span class="rss-ico" aria-hidden="true">RSS</span> RSS 구독</a>
         <button class="subscribe-copy" type="button" data-copy-rss="https://minmax10.com/rss.xml" aria-label="RSS 주소 복사">주소 복사</button>
       </div>
       <p class="subscribe-url"><code>https://minmax10.com/rss.xml</code></p>
-      <p class="subscribe-note">텔레그램·이메일 알림은 준비 중입니다. 지금은 RSS로 새 공고를 받아 보세요.</p>
     </aside>
   </section>
 </main>
