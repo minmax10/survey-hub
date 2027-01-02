@@ -35,6 +35,33 @@ DATA_PATH = ROOT / "data" / "surveys.json"
 # 원문(공고문·응답 폼)을 직접 확인해 규칙 결과를 덮어쓰는 값. 키는 공고 id.
 # 2026-12-08: 구글폼 응답 페이지의 개인정보 동의 문구에서 '수집 항목'을 직접 확인한 값.
 OVERRIDES: dict[str, dict] = {
+    # 2027-01-02 19:00 회차 신규 26건
+    "kims-dream-material-vote-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·투표 댓글"}},
+    "korea-video-univ-movie-genre-vote-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·투표 댓글"}},
+    "innon-newyear-greeting-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "therabreath-2027-resolution-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "jadamchicken-newyear-greeting-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "inherittax-first-coffee-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "shabu20-newyear-wish-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "namhyun-kimchi-bomdong-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "riroschool-winter-vacation-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "daewangnim-yeoju-rice-pascucci-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "daesang-tteokguk-story-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글"}},
+    "hyundaiwia-red-sheep-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "wepark-jeju-newyear-gift-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "roro-archives-newyear-greeting-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "weleda-newyear-wish-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "gugujok-2026-happy-memory-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "seoul-economy-minwoondove-ep8-2027": {"privacy": {"label": "유튜브 계정·네이버폼", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "유튜브 구독·댓글·퀴즈·네이버폼"}},
+    "visitguam-lucky-card-2027": {"privacy": {"label": "응모 폼(이름·휴대폰)", "level": "contact", "login": False, "fields": ["이름", "휴대폰 번호"]}, "difficulty": {"level": "easy", "label": "쉬움", "note": "카드 6장 중 선택·이름·전화번호 입력"}},
+    "olens-newyear-goal-tag-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글·친구 태그"}},
+    "tongyeong-morebeer-story-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우 2개·스토리 공유·댓글"}},
+    "tongyeong-ganggusikdang-story-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우 2개·스토리 공유·댓글"}},
+    "kyobosbi-red-sheep-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "댓글·고정 댓글 확인 후 폼 작성"}},
+    "fredpizza-newyear-fortune-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·스토리 공유·태그"}},
+    "eungtteok-mala-friend-tag-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우 2개·좋아요·친구 태그"}},
+    "aia-life-together-better-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "sodambooks-quiz-2027": {"privacy": {"label": "인스타그램 계정·응모 폼", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "퀴즈 풀이·결과 화면 응모 폼"}},
     # 2027-01-02 14:00 회차 신규 26건
     "pizza-alvolo-newyear-flag-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
     "sobang-jumanji-winter-safety-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글"}},
