@@ -35,6 +35,33 @@ DATA_PATH = ROOT / "data" / "surveys.json"
 # 원문(공고문·응답 폼)을 직접 확인해 규칙 결과를 덮어쓰는 값. 키는 공고 id.
 # 2026-12-08: 구글폼 응답 페이지의 개인정보 동의 문구에서 '수집 항목'을 직접 확인한 값.
 OVERRIDES: dict[str, dict] = {
+    # 2027-01-02 14:00 회차 신규 26건
+    "pizza-alvolo-newyear-flag-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "sobang-jumanji-winter-safety-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글"}},
+    "nongshim-mentos-zaksim-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글"}},
+    "yangyang-on-shanghai-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·친구 태그 댓글"}},
+    "renu-lens-eye-care-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글·친구 태그"}},
+    "leobeulli3-gift-event-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글·스토리 공유"}},
+    "wave-sensle-module-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·댓글·친구 태그"}},
+    "millimom-newyear-wish-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글"}},
+    "bareunpet-newyear-wish-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "joyxjoy-newyear-gratitude-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·좋아요·댓글"}},
+    "breadbarbershop-future-playground-quiz-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "퀴즈 댓글"}},
+    "beautyjwajwa-youtube-subscriber-2027": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "구독·좋아요·댓글"}},
+    "nst-toomuch-research-view-cert-2027": {"privacy": {"label": "유튜브 계정·구글폼", "level": "login", "login": True, "fields": ["성명", "연락처"]}, "difficulty": {"level": "normal", "label": "보통", "note": "구독·댓글 2편·구글폼"}},
+    "workman-workdol-alba-list-2027": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "구독·좋아요·댓글"}},
+    "dupon-dakhyung-newyear-comment-2027": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "구독·댓글"}},
+    "benefit-hanjang-tip-comment-2027": {"privacy": {"label": "유튜브 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "댓글"}},
+    "kwangdong-heotgaecha-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·친구 태그·댓글"}},
+    "gyeongju-donggungwon-jan-event-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "팔로우·친구 태그"}},
+    "peanutpick-2027-survey": {"privacy": {"label": "설문 폼", "level": "none", "login": False, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "홈페이지 4문항 설문"}},
+    "seomin-finance-product-name-contest-2027": {"privacy": {"label": "네이버폼", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "네이버폼 6문항·명칭 제안"}},
+    "dongnae-eolssu-quiz-366-2027": {"privacy": {"label": "홈페이지 응모", "level": "none", "login": False, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "홈페이지 퀴즈 응모"}},
+    "sodam-pub-selfie-death-quiz-2027": {"privacy": {"label": "홈페이지 응모", "level": "none", "login": False, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "웹 퀴즈 10문제"}},
+    "kaa-saf-quiz-2027": {"privacy": {"label": "홈페이지 응모", "level": "none", "login": False, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "홈페이지 퀴즈 응모"}},
+    "kdn-ai-talktalk-ep6-quiz-2027": {"privacy": {"label": "네이버폼", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "네이버폼 11문항"}},
+    "kdn-life-ep12-quiz-2027": {"privacy": {"label": "네이버폼", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "normal", "label": "보통", "note": "네이버폼 10문항"}},
+    "gasapp-mydata-alert-2027": {"privacy": {"label": "네이버폼", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "네이버폼 알림 신청"}},
     # 2027-01-02 09:30 회차 신규 29건
     "skt-aidol-call-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "좋아요·댓글"}},
     "skt-aidol-certificate-comment-2027": {"privacy": {"label": "인스타그램 계정", "level": "login", "login": True, "fields": []}, "difficulty": {"level": "easy", "label": "쉬움", "note": "좋아요·댓글"}},
