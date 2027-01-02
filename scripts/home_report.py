@@ -35,8 +35,8 @@ INDEX_PATH = ROOT / "index.html"
 # 직접 응모하며 남긴 수동 기록(자동 집계 불가) — 바뀌면 이 두 값만 고친다.
 DIRECT_APPLIED = 468
 DIRECT_APPLIED_ASOF = "12월 25일 기준"
-PRIZES_RECEIVED = 3
-PRIZES_RECEIVED_LIST = "한국관광공사 커피 · 행안부 GS25 5천원권 · 소방청 메가커피"
+PRIZES_RECEIVED = 10
+PRIZES_RECEIVED_LIST = "확인 4건(한국관광공사 커피 · 행안부 GS25 5천원권 · 소방청 메가커피 · 롯데웰푸드 치즈스틱) · 발송처 미확인 쿠폰 6건"
 
 FIRST_PAGE = 12  # 먼저 보여 주는 건수. 나머지는 '더 보기' 안에 접어 둔다.
 
